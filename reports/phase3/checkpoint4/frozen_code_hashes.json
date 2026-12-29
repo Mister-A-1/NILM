@@ -1,0 +1,15 @@
+{
+  "note": "SHA-256 of the files that define the frozen Checkpoint 4 models. Recorded after the freeze; not checked automatically.",
+  "python": "3.9.25",
+  "numpy": "2.0.2",
+  "pandas": "2.3.3",
+  "scikit_learn": "1.6.1",
+  "sha256": {
+    "src/phase3/signatures.py": "b74b4cc607786f0150b4b12ac3d60d2131d795b940bcf6be364f25c41f833e42",
+    "src/phase3/training_data.py": "e3ef1e38f82a1c001a13e179b61a1304835f45421fb66572ab4777474eb77b94",
+    "src/phase3/models.py": "8d77fe9292ee04652ee06f4a97711922ea7602280e64c2b41a60220624557d4c",
+    "src/phase3/unknown.py": "86a6a56e6260521900f24e31e12f7d2f3b76a12e29c9acf01718cc37b628f390",
+    "src/phase3/frozen_settings.json": "70143d11411ce16a17ad91fbc1aa0bb1e8b8c4ec09b71b35a4176fb88611becf",
+    "reports/phase3/training_table.csv": "1d2fce1f0d526b81e20ab8d8838192f1c88e56f02642502451b605882f43f988"
+  }
+}

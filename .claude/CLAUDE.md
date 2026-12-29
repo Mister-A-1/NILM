@@ -82,7 +82,7 @@ Phase 2 covers:
 - Event verification.
 - Event reporting.
 
-Anonymous appliance grouping is **not** part of Phase 2. It has moved to Phase 3 (section 4). In Phase 2 reports, every event's Appliance ID is `Unassigned`.
+Anonymous appliance grouping is **not** part of Phase 2. It is Phase 2.1 (section 4). In Phase 2 reports, every event's Appliance ID is `Unassigned`.
 
 ### Objective
 
@@ -122,7 +122,7 @@ The function must work with arrays supplied by the existing dataset loader. It s
 7. ON/OFF event recording.
 8. Excel report generation.
 
-Anonymous appliance grouping, previously stage 7, is now a Phase 3 stage.
+Anonymous appliance grouping, previously stage 7, is now Phase 2.1.
 
 ### Electrical features
 
@@ -191,27 +191,44 @@ All evidence is preserved in `reports/phase2/audit_evidence/`, with per-round SH
    - Effect on synthetic white noise: the threshold for detecting a jump rises from about 8σ to about 10.6σ, so some steps near the floor are missed.
    - Effect on the real recordings: none, because their noise keeps this threshold well below the 5 W minimum step.
 
-## 4. Phase 3 — Anonymous appliance grouping (not started)
+## 4. Phase 2.1 — Anonymous appliance grouping (implemented and independently audited)
 
-Phase 3 covers associating recurring electrical signatures into anonymous appliance groups (`App1`, `App2`, …) and linking each group's ON/OFF events. It uses the Phase 2 event output as its input. Do not start Phase 3 implementation until it is explicitly authorized.
+Phase 2 detects switching events. Phase 2.1 consumes those events and links the ones that probably belong to the same appliance. It does not detect events or identify appliance types.
 
-### Appliance grouping rules
+- **Code:** `src/phase2_1/` (`grouping.py`, `report.py`, `run.py`). Tests: `tests/phase2_1/`. Ground-truth evaluation: `src/phase2_1_eval/`, never imported by `phase2_1`.
+- **Input:** the unrounded `events` table returned by `disaggregate()`. Phase 2 code is not modified.
+- **Output:** one single-sheet workbook per run, `reports/phase2_1/test_NNNN.xlsx`. The number is one above the highest existing one; gaps are not reused and files are never overwritten.
+- **Run:** `PYTHONPATH=src python -m phase2_1.run 1877`
 
-CUSUM detects changes; it does not identify appliances by itself.
+### Grouping rules
 
-A separate grouping stage must associate recurring electrical signatures.
+1. IDs are anonymous (`App1`, `App2`, …), ordered by first appearance, and valid within one recording only. Never guess appliance names.
+2. Verified events are eligible. Uncertain events are eligible only if every status reason is in `USABLE_REASONS`; cancelling, merged, split, closely spaced or unknown reasons are not.
+3. ON and OFF are compared by magnitude: ΔP within 20 % (at least 3 W), ΔQ within 10 % of apparent power (at least 3 var), and ΔIrms must not contradict. All thresholds are in `GroupingConfig`.
+4. If another candidate is nearly as good, the match is refused, unless every lookalike load was off at some moment in between (a separate switching cycle).
+5. A group needs an ON/OFF pair and must alternate ON → OFF → ON → OFF. A leftover event joins only as a group's first OFF or last ON, and only if no other ungrouped lookalike competes.
+6. Confidence is High or Medium. A pair containing an Uncertain event is at most Medium.
+7. Everything else stays `Unassigned` with a reason. Never pair by elimination or widen tolerances to raise coverage.
+8. Appliance labels, markers and counts must never be used for grouping (section 5).
 
-Use anonymous identifiers:
+The 41 pilot recordings listed in `phase2_1_eval/evaluate.py` were used to choose the tolerances and must stay out of any final evaluation.
 
-- `App1`
-- `App2`
-- `App3`
+Every group found in the real recordings is a single ON/OFF pair, so repeated switching and leftover joining are verified on synthetic events only.
 
-Do not guess appliance names.
+### Audit and evaluation record (2026-12-29)
 
-Do not force every event into a group. Use `Unassigned` for uncertain or unmatched events.
+The first audit failed on guessed overlapping lookalikes. After the fix, the re-audit gave **PASS WITH ISSUES**; its one minor issue (documentation of the second limitation below) is resolved.
 
-Do not claim accurate separation when events overlap or signatures are indistinguishable.
+| Evaluation (pilot excluded) | Coverage | Correct / wrong / unverifiable pairs | Recall, detected pairs | Recall, end-to-end |
+|---|---|---|---|---|
+| All 535 recordings | 0.531 | 457 / 1 / 192 | 0.637 | 0.413 |
+| 324 without marker flags | 0.543 | 356 / 1 / 19 | 0.638 | 0.504 |
+
+Limitations:
+
+1. Appliances whose ON and OFF signatures differ stay `Unassigned`; none of the 108 air-conditioner pairs was grouped.
+2. If the detector missed or merged a similar switch, even a High confidence pair can be wrong.
+3. Indistinguishable appliances used one after the other share an ID.
 
 ## 5. Ground-truth rules
 
@@ -228,7 +245,11 @@ They must never be used:
 
 Keep evaluation separate from the actual disaggregation pipeline.
 
-## 6. Excel report requirements
+Submetered labels may be used as Phase 3 training targets (section 10). The rules above still apply to all aggregate labels and markers.
+
+## 6. Excel report requirements (Phase 2)
+
+The Phase 2.1 workbook is described in section 4.
 
 Each run must generate an `.xlsx` report.
 
@@ -244,7 +265,7 @@ Include:
 - Duration.
 - Basic voltage/current measurements.
 - Detected event count.
-- Anonymous appliance group count. Phase 2 reports show "Not computed (grouping not implemented yet)"; groups are assigned in Phase 3.
+- Anonymous appliance group count. Phase 2 reports show "Not computed (grouping not implemented yet)"; groups are assigned in Phase 2.1.
 
 ### Sheet 2: Appliance Events
 
@@ -266,19 +287,17 @@ Do not include raw waveform arrays, lengthy explanations, or unnecessary charts.
 
 ### Implementation Agent
 
-- Implements Phase 2.
-- Writes code and tests.
-- Generates Excel reports.
-- Does not modify Phase 1.
+- Implements Phase 2.1 in `src/phase2_1/` and `tests/phase2_1/`.
+- Writes code and tests, and generates the Excel workbooks.
+- Does not modify Phase 1 or Phase 2.
 
 ### Audit Agent
 
-- Independently reviews the implementation.
-- Verifies dataset integrity and Phase 1 protection.
+- Independently reviews the implementation, read-only.
+- Verifies dataset integrity and Phase 1 and Phase 2 protection.
 - Checks for ground-truth leakage.
-- Tests detection, Excel output, and (in Phase 3) grouping.
-- Produces an audit report.
-- Does not modify implementation files or Phase 1.
+- Tests grouping and Excel output.
+- Reports findings in chat, not in a report file.
 
 Agents must not edit the same files simultaneously.
 
@@ -293,6 +312,8 @@ Agents must not edit the same files simultaneously.
 - Document important assumptions.
 - Do not hide errors or silently discard invalid data.
 - Keep experiments reproducible.
+- Work token-efficiently: read only the relevant files and sections, and run targeted tests before the full suite.
+- Create only files needed for implementation, tests or required outputs. Report findings in chat, not in new documents.
 
 ## 9. Completion criteria
 
@@ -312,12 +333,84 @@ Agents must not edit the same files simultaneously.
 - Tests pass.
 - The independent Audit Agent provides its findings.
 
-### Phase 3 (not started)
+### Phase 2.1 (met on 2026-12-29)
 
-- Recurring signatures can be grouped anonymously.
-- ON/OFF events are reported for each group.
-- Uncertain events remain unassigned.
+- Recurring signatures are grouped anonymously, and ON/OFF events are listed for each group.
+- Uncertain matches remain `Unassigned`, and detector measurements are unchanged.
 - Ground-truth labels do not leak into grouping.
+- Grouping is evaluated on non-pilot recordings, separately from prediction.
 - Tests pass, and the independent Audit Agent provides its findings.
+
+## 10. Phase 3 — Appliance category identification (Checkpoints 0-4b complete; Checkpoint 5 not started)
+
+Phase 3 assigns an appliance category (Fan, Fridge, …) to the anonymous groups of Phase 2.1, using electrical signatures learned from the submetered recordings. The approved proposal and its decisions are dated 2026-12-29.
+
+**Work proceeds one checkpoint at a time. Stop after each checkpoint, report, and wait for the user's approval.**
+
+### Boundaries
+
+1. Phase 1, Phase 2 and Phase 2.1 code, tests and reports are read-only, and so are the master dataset and `.claude/DATASET_SPECIFICATION.md`. Phase 3 may import earlier code but never change it.
+2. Planned locations: `src/phase3/`, `src/phase3_eval/`, `tests/phase3/`, `models/phase3/` (git-ignored) and `reports/phase3/`. Never overwrite an existing report.
+3. Submetered `appliance.type` labels (recordings 0001–1876) are the training targets. They are never input features.
+4. Aggregate labels, markers and appliance counts are read only in `src/phase3_eval/`, which `phase3` never imports. They are never used as model inputs, for training or to form a prediction.
+
+### Models
+
+- Compare KNN and Random Forest with a ΔP/ΔQ-only baseline. Random Forest is the primary candidate, but the final choice follows the measured results.
+- **Model A (unseen appliances, headline result):** trained on the home campaigns (2013 and 2014), 11 categories.
+- **Model B (known appliances):** also trained on the eligible lab recordings (2017), including lab-only categories. The aggregate recordings use the same physical lab units, so its aggregate results show recognition of known units, never generalization.
+- Blender (2 recordings) is not a training category.
+- Return `Unknown` with a reason when the signature is unusable or the model is not confident. Never fill in missing features.
+
+### Physical appliance units
+
+PLAID provides no physical instance IDs. Any unit ID is **inferred** from campaign, house, type, brand, model, ratings and year, and must always be described as inferred. Before use:
+
+- Document the exact grouping rules, and list ambiguous or incomplete metadata.
+- Check for possible incorrect merges and splits, and explain their effect on the data split.
+
+Split by house, where a house is campaign + location (`house1` in 2013 and in 2014 are treated as different homes). A house must never be in both the training and the test part of a split.
+
+### Waveform subtraction
+
+The signature of an aggregate event is the voltage-aligned current after minus before the event for ON, and before minus after for OFF. Before any model is trained, validate with synthetic tests and the pilot recordings:
+
+- Voltage-cycle alignment and before/after window selection.
+- ON and OFF subtraction.
+- The effect of overlapping events and of voltage variation.
+- Similarity of the recovered current waveform to the submetered signature.
+
+Do not use ΔIrms as the appliance's own current: RMS currents do not add.
+
+### Features and calibration
+
+- Scale-free features are the primary representation.
+- Test the fundamental-current magnitude separately, with and without it, and check that any gain does not depend on campaign-specific calibration.
+- Measured power is well below rated power in the 2014 and 2017 recordings, for an unknown reason. Never invent a calibration correction or adjust recorded values.
+
+### Evaluation
+
+1. **Tier 1:** submetered home recordings, nested cross-validation grouped by house.
+2. **Tier 2:** aggregate events at the true marker times, which excludes detection and grouping errors.
+3. **Tier 3:** the actual Phase 2.1 groups (end to end).
+
+- Fit scaling, feature selection, hyperparameters and the `Unknown` threshold on training folds only.
+- Use the 41 pilot recordings for development checks. Score the other 535 aggregate recordings once, after all settings are frozen.
+- Main metric: macro-F1. Also report accuracy, per-class precision, recall and F1, the confusion matrix and the `Unknown` rate.
+- Verified events that Phase 2.1 left `Unassigned` may be classified as a separate experiment. Label them single-event predictions, not appliance groups, and never include them in group-level results.
+
+### Checkpoints
+
+| Checkpoint | Content |
+|---|---|
+| 0 | Environment, dependency and these rules |
+| 1 | Signature extraction and waveform-subtraction validation |
+| 2 | Training table and inferred units |
+| 3 | Baseline, KNN and Random Forest (Tier 1) |
+| 4 | `Unknown` handling; settings frozen |
+| 4b | One decision per Phase 2.1 group; group thresholds from submetered data only |
+| 5 | Identification pipeline and Excel output |
+| 6 | Final evaluation (Tiers 2 and 3) |
+| 7 | Independent audit |
 
 **Always prioritize correctness, traceability, and a working minimal implementation over adding more features.**

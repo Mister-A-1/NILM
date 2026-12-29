@@ -1,0 +1,225 @@
+model,kind,test,known,configuration,category,units,groups,correct,wrong,unknown,uncertain,correct_unit_weighted,wrong_unit_weighted,unknown_unit_weighted,uncertain_unit_weighted,accepted_as
+A,knn,external,False,one_direction,Blender,1,2,0.0,1.0,0.0,0.0,0.0,1.0,0.0,0.0,"Compact Fluorescent Lamp 1, Vacuum 1"
+A,knn,external,False,one_direction,Coffee maker,1,10,0.0,1.0,0.0,0.0,0.0,1.0,0.0,0.0,Hairdryer 10
+A,knn,external,False,one_direction,Hair Iron,1,10,0.0,1.0,0.0,0.0,0.0,1.0,0.0,0.0,Hairdryer 10
+A,knn,external,False,one_direction,Soldering Iron,1,10,0.0,0.9,0.1,0.0,0.0,0.9,0.1,0.0,Fridge 9
+A,knn,external,False,one_direction,Water kettle,1,10,0.0,1.0,0.0,0.0,0.0,1.0,0.0,0.0,Hairdryer 10
+A,knn,known,True,one_direction,Air Conditioner,21,388,0.4588,0.2216,0.3196,0.0,0.4311,0.2401,0.3289,0.0,"Air Conditioner 178, Fan 45, Fridge 24"
+A,knn,known,True,one_direction,Compact Fluorescent Lamp,39,410,0.9512,0.0488,0.0,0.0,0.9615,0.0385,0.0,0.0,"Compact Fluorescent Lamp 390, Laptop 20"
+A,knn,known,True,one_direction,Fan,30,420,0.4405,0.469,0.0905,0.0,0.47,0.4411,0.0889,0.0,"Fan 185, Air Conditioner 75, Incandescent Light Bulb 59"
+A,knn,known,True,one_direction,Fridge,30,175,0.6571,0.16,0.1829,0.0,0.6479,0.1731,0.179,0.0,"Fridge 115, Incandescent Light Bulb 14, Air Conditioner 7"
+A,knn,known,True,one_direction,Hairdryer,37,492,0.7764,0.1118,0.1118,0.0,0.8024,0.0698,0.1278,0.0,"Hairdryer 382, Heater 41, Microwave 10"
+A,knn,known,True,one_direction,Heater,13,170,0.3059,0.5471,0.1471,0.0,0.2962,0.5769,0.1269,0.0,"Hairdryer 73, Heater 52, Air Conditioner 20"
+A,knn,known,True,one_direction,Incandescent Light Bulb,30,294,0.7823,0.1361,0.0816,0.0,0.78,0.14,0.08,0.0,"Incandescent Light Bulb 230, Fan 30, Hairdryer 9"
+A,knn,known,True,one_direction,Laptop,40,365,0.8575,0.0712,0.0712,0.0,0.86,0.065,0.075,0.0,"Laptop 313, Air Conditioner 12, Compact Fluorescent Lamp 11"
+A,knn,known,True,one_direction,Microwave,32,400,0.89,0.0725,0.0375,0.0,0.8969,0.0602,0.043,0.0,"Microwave 356, Laptop 15, Hairdryer 8"
+A,knn,known,True,one_direction,Vacuum,15,146,1.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,Vacuum 146
+A,knn,known,True,one_direction,Washing Machine,18,147,0.6735,0.2585,0.068,0.0,0.6475,0.3037,0.0488,0.0,"Washing Machine 99, Laptop 17, Fridge 14"
+A,knn,known,True,two_directions,Air Conditioner,21,194,0.4021,0.1082,0.366,0.1237,0.4045,0.098,0.3837,0.1137,"Air Conditioner 78, Fan 16, Fridge 2"
+A,knn,known,True,two_directions,Compact Fluorescent Lamp,39,205,0.9512,0.0488,0.0,0.0,0.9615,0.0385,0.0,0.0,"Compact Fluorescent Lamp 195, Laptop 10"
+A,knn,known,True,two_directions,Fan,30,210,0.3905,0.4,0.1429,0.0667,0.4133,0.3822,0.1467,0.0578,"Fan 82, Air Conditioner 35, Incandescent Light Bulb 22"
+A,knn,known,True,two_directions,Fridge,30,87,0.6322,0.069,0.1954,0.1034,0.6066,0.1133,0.1879,0.0922,"Fridge 55, Incandescent Light Bulb 3, Air Conditioner 2"
+A,knn,known,True,two_directions,Hairdryer,37,246,0.8293,0.1463,0.0244,0.0,0.8677,0.107,0.0252,0.0,"Hairdryer 204, Heater 22, Laptop 5"
+A,knn,known,True,two_directions,Heater,13,85,0.2706,0.5765,0.0941,0.0588,0.2462,0.6,0.0769,0.0769,"Hairdryer 39, Heater 23, Air Conditioner 10"
+A,knn,known,True,two_directions,Incandescent Light Bulb,30,147,0.8027,0.1224,0.0272,0.0476,0.8,0.1267,0.0267,0.0467,"Incandescent Light Bulb 118, Fan 13, Hairdryer 5"
+A,knn,known,True,two_directions,Laptop,36,169,0.8639,0.071,0.0355,0.0296,0.8486,0.0667,0.0556,0.0292,"Laptop 146, Compact Fluorescent Lamp 7, Air Conditioner 5"
+A,knn,known,True,two_directions,Microwave,32,200,0.89,0.045,0.065,0.0,0.8969,0.0328,0.0703,0.0,"Microwave 178, Laptop 5, Fan 2"
+A,knn,known,True,two_directions,Vacuum,15,73,1.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,Vacuum 73
+A,knn,known,True,two_directions,Washing Machine,18,72,0.6111,0.1806,0.0833,0.125,0.5938,0.2648,0.0549,0.0864,"Washing Machine 44, Laptop 7, Fridge 5"
+A,knn,withheld,False,one_direction,Air Conditioner,21,388,0.0,0.7216,0.2784,0.0,0.0,0.7875,0.2125,0.0,"Fan 168, Fridge 64, Heater 19"
+A,knn,withheld,False,one_direction,Compact Fluorescent Lamp,39,410,0.0,0.9902,0.0098,0.0,0.0,0.9897,0.0103,0.0,"Laptop 363, Microwave 43"
+A,knn,withheld,False,one_direction,Fan,30,420,0.0,0.7381,0.2619,0.0,0.0,0.7689,0.2311,0.0,"Incandescent Light Bulb 110, Air Conditioner 107, Fridge 38"
+A,knn,withheld,False,one_direction,Fridge,30,175,0.0,0.8343,0.1657,0.0,0.0,0.8206,0.1794,0.0,"Air Conditioner 98, Washing Machine 22, Incandescent Light Bulb 19"
+A,knn,withheld,False,one_direction,Hairdryer,37,492,0.0,0.5874,0.4126,0.0,0.0,0.6232,0.3768,0.0,"Heater 208, Microwave 42, Laptop 30"
+A,knn,withheld,False,one_direction,Heater,13,170,0.0,1.0,0.0,0.0,0.0,1.0,0.0,0.0,"Hairdryer 124, Air Conditioner 30, Vacuum 16"
+A,knn,withheld,False,one_direction,Incandescent Light Bulb,30,294,0.0,0.8776,0.1224,0.0,0.0,0.88,0.12,0.0,"Fan 174, Fridge 71, Hairdryer 10"
+A,knn,withheld,False,one_direction,Laptop,40,365,0.0,0.7836,0.2164,0.0,0.0,0.774,0.226,0.0,"Compact Fluorescent Lamp 147, Microwave 75, Washing Machine 51"
+A,knn,withheld,False,one_direction,Microwave,32,400,0.0,0.9075,0.0925,0.0,0.0,0.8992,0.1008,0.0,"Washing Machine 189, Laptop 92, Hairdryer 27"
+A,knn,withheld,False,one_direction,Vacuum,15,146,0.0,0.9658,0.0342,0.0,0.0,0.9667,0.0333,0.0,"Air Conditioner 121, Fan 20"
+A,knn,withheld,False,one_direction,Washing Machine,18,147,0.0,0.8776,0.1224,0.0,0.0,0.8747,0.1253,0.0,"Fridge 65, Fan 40, Laptop 17"
+A,knn,withheld,False,two_directions,Air Conditioner,21,194,0.0,0.2938,0.4639,0.2423,0.0,0.4105,0.4694,0.1201,"Fan 38, Fridge 16, Heater 2"
+A,knn,withheld,False,two_directions,Compact Fluorescent Lamp,39,205,0.0,0.9317,0.0195,0.0488,0.0,0.9205,0.0205,0.059,"Laptop 175, Microwave 16"
+A,knn,withheld,False,two_directions,Fan,30,210,0.0,0.7095,0.2762,0.0143,0.0,0.7578,0.2311,0.0111,"Air Conditioner 54, Incandescent Light Bulb 52, Fridge 24"
+A,knn,withheld,False,two_directions,Fridge,30,87,0.0,0.5402,0.3563,0.1034,0.0,0.5256,0.3767,0.0978,"Air Conditioner 38, Washing Machine 6, Incandescent Light Bulb 3"
+A,knn,withheld,False,two_directions,Hairdryer,37,246,0.0,0.6911,0.3049,0.0041,0.0,0.7507,0.2439,0.0054,"Heater 106, Microwave 40, Laptop 20"
+A,knn,withheld,False,two_directions,Heater,13,85,0.0,1.0,0.0,0.0,0.0,1.0,0.0,0.0,"Hairdryer 62, Air Conditioner 15, Vacuum 8"
+A,knn,withheld,False,two_directions,Incandescent Light Bulb,30,147,0.0,0.8299,0.0884,0.0816,0.0,0.83,0.0867,0.0833,"Fan 86, Fridge 30, Hairdryer 5"
+A,knn,withheld,False,two_directions,Laptop,36,169,0.0,0.787,0.1124,0.1006,0.0,0.748,0.1054,0.1466,"Compact Fluorescent Lamp 72, Microwave 34, Washing Machine 25"
+A,knn,withheld,False,two_directions,Microwave,32,200,0.0,0.115,0.855,0.03,0.0,0.1172,0.8641,0.0188,"Washing Machine 12, Vacuum 5, Hairdryer 3"
+A,knn,withheld,False,two_directions,Vacuum,15,73,0.0,0.863,0.137,0.0,0.0,0.8667,0.1333,0.0,"Air Conditioner 58, Fan 5"
+A,knn,withheld,False,two_directions,Washing Machine,18,72,0.0,0.8333,0.1667,0.0,0.0,0.8889,0.1111,0.0,"Fridge 31, Fan 21, Laptop 7"
+A,rf,external,False,one_direction,Blender,1,2,0.0,1.0,0.0,0.0,0.0,1.0,0.0,0.0,"Compact Fluorescent Lamp 1, Vacuum 1"
+A,rf,external,False,one_direction,Coffee maker,1,10,0.0,1.0,0.0,0.0,0.0,1.0,0.0,0.0,Hairdryer 10
+A,rf,external,False,one_direction,Hair Iron,1,10,0.0,1.0,0.0,0.0,0.0,1.0,0.0,0.0,Hairdryer 10
+A,rf,external,False,one_direction,Soldering Iron,1,10,0.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0,
+A,rf,external,False,one_direction,Water kettle,1,10,0.0,0.9,0.1,0.0,0.0,0.9,0.1,0.0,"Heater 6, Hairdryer 3"
+A,rf,known,True,one_direction,Air Conditioner,21,388,0.4485,0.2577,0.2938,0.0,0.474,0.2401,0.2859,0.0,"Air Conditioner 174, Fan 72, Fridge 19"
+A,rf,known,True,one_direction,Compact Fluorescent Lamp,39,410,0.9244,0.0732,0.0024,0.0,0.9333,0.0641,0.0026,0.0,"Compact Fluorescent Lamp 379, Laptop 30"
+A,rf,known,True,one_direction,Fan,30,420,0.5048,0.3476,0.1476,0.0,0.4956,0.36,0.1444,0.0,"Fan 212, Air Conditioner 94, Incandescent Light Bulb 34"
+A,rf,known,True,one_direction,Fridge,30,175,0.6971,0.1486,0.1543,0.0,0.7126,0.1542,0.1332,0.0,"Fridge 122, Incandescent Light Bulb 13, Air Conditioner 7"
+A,rf,known,True,one_direction,Hairdryer,37,492,0.8659,0.061,0.0732,0.0,0.8887,0.0736,0.0377,0.0,"Hairdryer 426, Heater 30"
+A,rf,known,True,one_direction,Heater,13,170,0.3824,0.4294,0.1882,0.0,0.3936,0.4333,0.1731,0.0,"Hairdryer 66, Heater 65, Air Conditioner 7"
+A,rf,known,True,one_direction,Incandescent Light Bulb,30,294,0.7585,0.2143,0.0272,0.0,0.755,0.2167,0.0283,0.0,"Incandescent Light Bulb 223, Fan 49, Hairdryer 10"
+A,rf,known,True,one_direction,Laptop,40,365,0.9041,0.0384,0.0575,0.0,0.9025,0.035,0.0625,0.0,"Laptop 330, Compact Fluorescent Lamp 12, Washing Machine 2"
+A,rf,known,True,one_direction,Microwave,32,400,0.935,0.025,0.04,0.0,0.9297,0.0156,0.0547,0.0,"Microwave 374, Hairdryer 5, Fridge 3"
+A,rf,known,True,one_direction,Vacuum,15,146,0.9795,0.0137,0.0068,0.0,0.98,0.0133,0.0067,0.0,"Vacuum 143, Air Conditioner 2"
+A,rf,known,True,one_direction,Washing Machine,18,147,0.5782,0.381,0.0408,0.0,0.5698,0.3583,0.0719,0.0,"Washing Machine 85, Fridge 27, Laptop 17"
+A,rf,known,True,two_directions,Air Conditioner,21,194,0.3454,0.1031,0.4072,0.1443,0.4409,0.0925,0.3412,0.1254,"Air Conditioner 67, Fan 17, Vacuum 1"
+A,rf,known,True,two_directions,Compact Fluorescent Lamp,39,205,0.922,0.0732,0.0,0.0049,0.9308,0.0641,0.0,0.0051,"Compact Fluorescent Lamp 189, Laptop 15"
+A,rf,known,True,two_directions,Fan,30,210,0.5,0.3476,0.1,0.0524,0.4822,0.3578,0.1133,0.0467,"Fan 105, Air Conditioner 49, Incandescent Light Bulb 15"
+A,rf,known,True,two_directions,Fridge,30,87,0.7241,0.069,0.1494,0.0575,0.7389,0.1133,0.1161,0.0317,"Fridge 63, Incandescent Light Bulb 3, Air Conditioner 2"
+A,rf,known,True,two_directions,Hairdryer,37,246,0.8618,0.0691,0.061,0.0081,0.8853,0.0865,0.0215,0.0068,"Hairdryer 212, Heater 17"
+A,rf,known,True,two_directions,Heater,13,85,0.3765,0.4706,0.1294,0.0235,0.3923,0.4974,0.1,0.0103,"Hairdryer 32, Heater 32, Air Conditioner 8"
+A,rf,known,True,two_directions,Incandescent Light Bulb,30,147,0.7211,0.1701,0.034,0.0748,0.7183,0.1733,0.035,0.0733,"Incandescent Light Bulb 106, Fan 19, Hairdryer 5"
+A,rf,known,True,two_directions,Laptop,36,169,0.9053,0.0296,0.0414,0.0237,0.8861,0.0278,0.0611,0.025,"Laptop 153, Compact Fluorescent Lamp 5"
+A,rf,known,True,two_directions,Microwave,32,200,0.915,0.01,0.075,0.0,0.9125,0.0062,0.0812,0.0,"Microwave 183, Fan 1, Fridge 1"
+A,rf,known,True,two_directions,Vacuum,15,73,0.9726,0.0,0.0,0.0274,0.9733,0.0,0.0,0.0267,Vacuum 71
+A,rf,known,True,two_directions,Washing Machine,18,72,0.5556,0.3611,0.0417,0.0417,0.5494,0.3543,0.0728,0.0235,"Washing Machine 40, Fridge 13, Laptop 7"
+A,rf,withheld,False,one_direction,Air Conditioner,21,388,0.0,0.5644,0.4356,0.0,0.0,0.5531,0.4469,0.0,"Fan 156, Fridge 54, Hairdryer 4"
+A,rf,withheld,False,one_direction,Compact Fluorescent Lamp,39,410,0.0,1.0,0.0,0.0,0.0,1.0,0.0,0.0,Laptop 410
+A,rf,withheld,False,one_direction,Fan,30,420,0.0,0.6857,0.3143,0.0,0.0,0.6911,0.3089,0.0,"Air Conditioner 142, Incandescent Light Bulb 100, Fridge 25"
+A,rf,withheld,False,one_direction,Fridge,30,175,0.0,0.7029,0.2971,0.0,0.0,0.7008,0.2992,0.0,"Air Conditioner 86, Washing Machine 21, Incandescent Light Bulb 13"
+A,rf,withheld,False,one_direction,Hairdryer,37,492,0.0,0.4715,0.5285,0.0,0.0,0.4475,0.5525,0.0,"Heater 174, Fan 29, Air Conditioner 29"
+A,rf,withheld,False,one_direction,Heater,13,170,0.0,0.8294,0.1706,0.0,0.0,0.8628,0.1372,0.0,"Hairdryer 99, Air Conditioner 22, Fan 20"
+A,rf,withheld,False,one_direction,Incandescent Light Bulb,30,294,0.0,0.8639,0.1361,0.0,0.0,0.8658,0.1342,0.0,"Fan 179, Fridge 54, Air Conditioner 11"
+A,rf,withheld,False,one_direction,Laptop,40,365,0.0,0.8795,0.1205,0.0,0.0,0.8914,0.1086,0.0,"Compact Fluorescent Lamp 148, Washing Machine 119, Microwave 54"
+A,rf,withheld,False,one_direction,Microwave,32,400,0.0,0.115,0.885,0.0,0.0,0.1078,0.8922,0.0,"Laptop 29, Vacuum 8, Hairdryer 5"
+A,rf,withheld,False,one_direction,Vacuum,15,146,0.0,0.774,0.226,0.0,0.0,0.7533,0.2467,0.0,Air Conditioner 113
+A,rf,withheld,False,one_direction,Washing Machine,18,147,0.0,0.8299,0.1701,0.0,0.0,0.7552,0.2448,0.0,"Fridge 89, Laptop 18, Air Conditioner 10"
+A,rf,withheld,False,two_directions,Air Conditioner,21,194,0.0,0.5052,0.4227,0.0722,0.0,0.3782,0.5737,0.0481,"Fan 88, Fridge 8, Vacuum 1"
+A,rf,withheld,False,two_directions,Compact Fluorescent Lamp,39,205,0.0,1.0,0.0,0.0,0.0,1.0,0.0,0.0,Laptop 205
+A,rf,withheld,False,two_directions,Fan,30,210,0.0,0.6714,0.2952,0.0333,0.0,0.6556,0.2978,0.0467,"Air Conditioner 68, Incandescent Light Bulb 48, Fridge 15"
+A,rf,withheld,False,two_directions,Fridge,30,87,0.0,0.5747,0.3448,0.0805,0.0,0.5728,0.3472,0.08,"Air Conditioner 40, Washing Machine 6, Incandescent Light Bulb 3"
+A,rf,withheld,False,two_directions,Hairdryer,37,246,0.0,0.4756,0.5244,0.0,0.0,0.4509,0.5491,0.0,"Heater 87, Fan 15, Air Conditioner 15"
+A,rf,withheld,False,two_directions,Heater,13,85,0.0,0.8824,0.1176,0.0,0.0,0.8974,0.1026,0.0,"Hairdryer 50, Air Conditioner 11, Fan 10"
+A,rf,withheld,False,two_directions,Incandescent Light Bulb,30,147,0.0,0.8776,0.1156,0.0068,0.0,0.88,0.1133,0.0067,"Fan 90, Fridge 27, Air Conditioner 7"
+A,rf,withheld,False,two_directions,Laptop,36,169,0.0,0.7515,0.1243,0.1243,0.0,0.7659,0.1135,0.1206,"Compact Fluorescent Lamp 57, Washing Machine 46, Microwave 24"
+A,rf,withheld,False,two_directions,Microwave,32,200,0.0,0.01,0.99,0.0,0.0,0.0062,0.9938,0.0,Fridge 2
+A,rf,withheld,False,two_directions,Vacuum,15,73,0.0,0.8082,0.1918,0.0,0.0,0.7867,0.2133,0.0,Air Conditioner 59
+A,rf,withheld,False,two_directions,Washing Machine,18,72,0.0,0.7917,0.2083,0.0,0.0,0.7185,0.2815,0.0,"Fridge 43, Laptop 7, Air Conditioner 5"
+B,knn,external,False,one_direction,Blender,1,2,0.0,1.0,0.0,0.0,0.0,1.0,0.0,0.0,"Compact Fluorescent Lamp 1, Vacuum 1"
+B,knn,known,False,one_direction,Coffee maker,1,10,0.0,1.0,0.0,0.0,0.0,1.0,0.0,0.0,Hairdryer 10
+B,knn,known,False,one_direction,Hair Iron,1,10,0.0,1.0,0.0,0.0,0.0,1.0,0.0,0.0,Hairdryer 10
+B,knn,known,False,one_direction,Soldering Iron,1,10,0.0,1.0,0.0,0.0,0.0,1.0,0.0,0.0,Incandescent Light Bulb 10
+B,knn,known,False,one_direction,Water kettle,1,10,0.0,1.0,0.0,0.0,0.0,1.0,0.0,0.0,Heater 10
+B,knn,known,True,one_direction,Air Conditioner,22,398,0.7136,0.2864,0.0,0.0,0.7454,0.2546,0.0,0.0,"Air Conditioner 284, Fan 72, Incandescent Light Bulb 22"
+B,knn,known,True,one_direction,Compact Fluorescent Lamp,40,420,0.9381,0.0619,0.0,0.0,0.9475,0.0525,0.0,0.0,"Compact Fluorescent Lamp 394, Laptop 26"
+B,knn,known,True,one_direction,Fan,31,430,0.5698,0.4302,0.0,0.0,0.6118,0.3882,0.0,0.0,"Fan 245, Air Conditioner 110, Incandescent Light Bulb 37"
+B,knn,known,True,one_direction,Fridge,31,195,0.8051,0.1949,0.0,0.0,0.7898,0.2102,0.0,0.0,"Fridge 157, Incandescent Light Bulb 13, Fan 11"
+B,knn,known,True,one_direction,Hairdryer,37,492,0.8902,0.1098,0.0,0.0,0.9155,0.0845,0.0,0.0,"Hairdryer 438, Heater 30, Air Conditioner 14"
+B,knn,known,True,one_direction,Heater,13,170,0.4118,0.5882,0.0,0.0,0.4346,0.5654,0.0,0.0,"Hairdryer 100, Heater 70"
+B,knn,known,True,one_direction,Incandescent Light Bulb,31,304,0.8322,0.1678,0.0,0.0,0.8226,0.1774,0.0,0.0,"Incandescent Light Bulb 253, Fan 21, Fridge 20"
+B,knn,known,True,one_direction,Laptop,40,365,0.8795,0.1205,0.0,0.0,0.8769,0.1231,0.0,0.0,"Laptop 321, Compact Fluorescent Lamp 17, Washing Machine 12"
+B,knn,known,True,one_direction,Microwave,32,400,0.9475,0.0525,0.0,0.0,0.9672,0.0328,0.0,0.0,"Microwave 379, Vacuum 10, Heater 5"
+B,knn,known,True,one_direction,Vacuum,16,156,1.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,Vacuum 156
+B,knn,known,True,one_direction,Washing Machine,18,147,0.7415,0.2585,0.0,0.0,0.7006,0.2994,0.0,0.0,"Washing Machine 109, Laptop 17, Fridge 15"
+B,knn,known,True,two_directions,Air Conditioner,21,194,0.6289,0.0979,0.2371,0.0361,0.612,0.065,0.2706,0.0524,"Air Conditioner 122, Fan 14, Incandescent Light Bulb 4"
+B,knn,known,True,two_directions,Compact Fluorescent Lamp,39,205,0.9268,0.0537,0.0195,0.0,0.9359,0.0436,0.0205,0.0,"Compact Fluorescent Lamp 190, Laptop 11"
+B,knn,known,True,two_directions,Fan,30,210,0.5476,0.3762,0.0476,0.0286,0.5933,0.3222,0.0444,0.04,"Fan 115, Air Conditioner 46, Incandescent Light Bulb 15"
+B,knn,known,True,two_directions,Fridge,30,87,0.7011,0.0575,0.1609,0.0805,0.7089,0.1067,0.1111,0.0733,"Fridge 61, Incandescent Light Bulb 3, Fan 1"
+B,knn,known,True,two_directions,Hairdryer,37,246,0.8821,0.1016,0.0163,0.0,0.9065,0.0755,0.018,0.0,"Hairdryer 217, Heater 15, Laptop 5"
+B,knn,known,True,two_directions,Heater,13,85,0.3765,0.5529,0.0471,0.0235,0.3962,0.5269,0.0615,0.0154,"Hairdryer 47, Heater 32"
+B,knn,known,True,two_directions,Incandescent Light Bulb,30,147,0.8231,0.1361,0.0408,0.0,0.8133,0.1467,0.04,0.0,"Incandescent Light Bulb 121, Fan 8, Fridge 7"
+B,knn,known,True,two_directions,Laptop,36,169,0.8166,0.0355,0.0651,0.0828,0.8014,0.0556,0.0625,0.0806,"Laptop 138, Hairdryer 3, Compact Fluorescent Lamp 2"
+B,knn,known,True,two_directions,Microwave,32,200,0.935,0.04,0.025,0.0,0.9594,0.025,0.0156,0.0,"Microwave 187, Vacuum 5, Fan 2"
+B,knn,known,True,two_directions,Vacuum,15,73,1.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,Vacuum 73
+B,knn,known,True,two_directions,Washing Machine,18,72,0.7083,0.1667,0.0556,0.0694,0.6667,0.2037,0.0741,0.0556,"Washing Machine 51, Laptop 7, Fridge 5"
+B,knn,lab,False,one_direction,Air Conditioner,1,10,0.0,1.0,0.0,0.0,0.0,1.0,0.0,0.0,Fan 10
+B,knn,lab,False,one_direction,Coffee maker,1,10,0.0,1.0,0.0,0.0,0.0,1.0,0.0,0.0,Hairdryer 10
+B,knn,lab,False,one_direction,Compact Fluorescent Lamp,1,10,0.0,1.0,0.0,0.0,0.0,1.0,0.0,0.0,Laptop 10
+B,knn,lab,False,one_direction,Fan,1,10,0.0,1.0,0.0,0.0,0.0,1.0,0.0,0.0,Air Conditioner 10
+B,knn,lab,False,one_direction,Fridge,1,20,0.0,1.0,0.0,0.0,0.0,1.0,0.0,0.0,"Washing Machine 18, Air Conditioner 2"
+B,knn,lab,False,one_direction,Hair Iron,1,10,0.0,1.0,0.0,0.0,0.0,1.0,0.0,0.0,Hairdryer 10
+B,knn,lab,False,one_direction,Incandescent Light Bulb,1,10,0.0,1.0,0.0,0.0,0.0,1.0,0.0,0.0,Fan 10
+B,knn,lab,False,one_direction,Soldering Iron,1,10,0.0,1.0,0.0,0.0,0.0,1.0,0.0,0.0,Fridge 10
+B,knn,lab,False,one_direction,Vacuum,1,10,0.0,1.0,0.0,0.0,0.0,1.0,0.0,0.0,Heater 10
+B,knn,lab,False,one_direction,Water kettle,1,10,0.0,1.0,0.0,0.0,0.0,1.0,0.0,0.0,Heater 10
+B,knn,withheld,False,one_direction,Air Conditioner,22,398,0.0,1.0,0.0,0.0,0.0,1.0,0.0,0.0,"Fan 273, Fridge 64, Incandescent Light Bulb 24"
+B,knn,withheld,False,one_direction,Coffee maker,1,10,0.0,1.0,0.0,0.0,0.0,1.0,0.0,0.0,Hairdryer 10
+B,knn,withheld,False,one_direction,Compact Fluorescent Lamp,40,420,0.0,1.0,0.0,0.0,0.0,1.0,0.0,0.0,Laptop 420
+B,knn,withheld,False,one_direction,Fan,31,430,0.0,1.0,0.0,0.0,0.0,1.0,0.0,0.0,"Air Conditioner 226, Incandescent Light Bulb 92, Washing Machine 40"
+B,knn,withheld,False,one_direction,Fridge,31,195,0.0,1.0,0.0,0.0,0.0,1.0,0.0,0.0,"Washing Machine 85, Air Conditioner 69, Fan 21"
+B,knn,withheld,False,one_direction,Hair Iron,1,10,0.0,1.0,0.0,0.0,0.0,1.0,0.0,0.0,Hairdryer 10
+B,knn,withheld,False,one_direction,Hairdryer,37,492,0.0,1.0,0.0,0.0,0.0,1.0,0.0,0.0,"Heater 248, Microwave 82, Hair Iron 62"
+B,knn,withheld,False,one_direction,Heater,13,170,0.0,1.0,0.0,0.0,0.0,1.0,0.0,0.0,"Hairdryer 154, Vacuum 16"
+B,knn,withheld,False,one_direction,Incandescent Light Bulb,31,304,0.0,1.0,0.0,0.0,0.0,1.0,0.0,0.0,"Fan 135, Fridge 98, Air Conditioner 61"
+B,knn,withheld,False,one_direction,Laptop,40,365,0.0,1.0,0.0,0.0,0.0,1.0,0.0,0.0,"Compact Fluorescent Lamp 167, Washing Machine 101, Microwave 37"
+B,knn,withheld,False,one_direction,Microwave,32,400,0.0,1.0,0.0,0.0,0.0,1.0,0.0,0.0,"Washing Machine 174, Air Conditioner 89, Vacuum 73"
+B,knn,withheld,False,one_direction,Soldering Iron,1,10,0.0,1.0,0.0,0.0,0.0,1.0,0.0,0.0,Incandescent Light Bulb 10
+B,knn,withheld,False,one_direction,Vacuum,16,156,0.0,1.0,0.0,0.0,0.0,1.0,0.0,0.0,"Heater 82, Microwave 41, Air Conditioner 28"
+B,knn,withheld,False,one_direction,Washing Machine,18,147,0.0,1.0,0.0,0.0,0.0,1.0,0.0,0.0,"Fridge 80, Fan 45, Laptop 17"
+B,knn,withheld,False,one_direction,Water kettle,1,10,0.0,1.0,0.0,0.0,0.0,1.0,0.0,0.0,Heater 10
+B,knn,withheld,False,two_directions,Air Conditioner,21,194,0.0,0.6392,0.3608,0.0,0.0,0.6751,0.3249,0.0,"Fan 103, Fridge 14, Incandescent Light Bulb 5"
+B,knn,withheld,False,two_directions,Compact Fluorescent Lamp,39,205,0.0,1.0,0.0,0.0,0.0,1.0,0.0,0.0,Laptop 205
+B,knn,withheld,False,two_directions,Fan,30,210,0.0,0.8952,0.1048,0.0,0.0,0.9067,0.0933,0.0,"Air Conditioner 103, Incandescent Light Bulb 42, Microwave 18"
+B,knn,withheld,False,two_directions,Fridge,30,87,0.0,0.5517,0.4483,0.0,0.0,0.5667,0.4333,0.0,"Washing Machine 23, Air Conditioner 21, Incandescent Light Bulb 3"
+B,knn,withheld,False,two_directions,Hairdryer,37,246,0.0,0.9837,0.0163,0.0,0.0,0.9703,0.0297,0.0,"Heater 123, Microwave 41, Hair Iron 31"
+B,knn,withheld,False,two_directions,Heater,13,85,0.0,1.0,0.0,0.0,0.0,1.0,0.0,0.0,"Hairdryer 77, Vacuum 8"
+B,knn,withheld,False,two_directions,Incandescent Light Bulb,30,147,0.0,0.8571,0.068,0.0748,0.0,0.86,0.0667,0.0733,"Fan 56, Fridge 41, Air Conditioner 24"
+B,knn,withheld,False,two_directions,Laptop,36,169,0.0,0.8107,0.1893,0.0,0.0,0.8242,0.1758,0.0,"Compact Fluorescent Lamp 61, Washing Machine 41, Microwave 17"
+B,knn,withheld,False,two_directions,Microwave,32,200,0.0,0.105,0.45,0.445,0.0,0.0969,0.4469,0.4562,"Washing Machine 12, Vacuum 5, Fan 3"
+B,knn,withheld,False,two_directions,Vacuum,15,73,0.0,0.7534,0.0274,0.2192,0.0,0.76,0.0267,0.2133,"Heater 29, Air Conditioner 13, Microwave 13"
+B,knn,withheld,False,two_directions,Washing Machine,18,72,0.0,0.9306,0.0694,0.0,0.0,0.9148,0.0852,0.0,"Fridge 39, Fan 21, Laptop 7"
+B,rf,external,False,one_direction,Blender,1,2,0.0,1.0,0.0,0.0,0.0,1.0,0.0,0.0,"Compact Fluorescent Lamp 1, Vacuum 1"
+B,rf,known,False,one_direction,Coffee maker,1,10,0.0,1.0,0.0,0.0,0.0,1.0,0.0,0.0,Hairdryer 10
+B,rf,known,False,one_direction,Hair Iron,1,10,0.0,1.0,0.0,0.0,0.0,1.0,0.0,0.0,Hairdryer 10
+B,rf,known,False,one_direction,Soldering Iron,1,10,0.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0,
+B,rf,known,False,one_direction,Water kettle,1,10,0.0,1.0,0.0,0.0,0.0,1.0,0.0,0.0,"Hairdryer 9, Heater 1"
+B,rf,known,True,one_direction,Air Conditioner,22,398,0.6432,0.1935,0.1633,0.0,0.6576,0.1488,0.1936,0.0,"Air Conditioner 256, Fan 57, Fridge 16"
+B,rf,known,True,one_direction,Compact Fluorescent Lamp,40,420,0.9262,0.0714,0.0024,0.0,0.935,0.0625,0.0025,0.0,"Compact Fluorescent Lamp 389, Laptop 30"
+B,rf,known,True,one_direction,Fan,31,430,0.6302,0.3279,0.0419,0.0,0.6333,0.3151,0.0516,0.0,"Fan 271, Air Conditioner 111, Incandescent Light Bulb 30"
+B,rf,known,True,one_direction,Fridge,31,195,0.7949,0.0718,0.1333,0.0,0.7446,0.1,0.1554,0.0,"Fridge 155, Incandescent Light Bulb 13, Fan 1"
+B,rf,known,True,one_direction,Hairdryer,37,492,0.8557,0.0793,0.065,0.0,0.9173,0.0599,0.0228,0.0,"Hairdryer 421, Heater 29, Air Conditioner 10"
+B,rf,known,True,one_direction,Heater,13,170,0.3941,0.5176,0.0882,0.0,0.3885,0.5385,0.0731,0.0,"Hairdryer 88, Heater 67"
+B,rf,known,True,one_direction,Incandescent Light Bulb,31,304,0.8289,0.0822,0.0888,0.0,0.8298,0.0806,0.0895,0.0,"Incandescent Light Bulb 252, Air Conditioner 10, Fan 9"
+B,rf,known,True,one_direction,Laptop,40,365,0.9507,0.0082,0.0411,0.0,0.955,0.0075,0.0375,0.0,"Laptop 347, Washing Machine 3"
+B,rf,known,True,one_direction,Microwave,32,400,0.935,0.02,0.045,0.0,0.9328,0.0125,0.0547,0.0,"Microwave 374, Hairdryer 5, Fan 2"
+B,rf,known,True,one_direction,Vacuum,16,156,1.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,Vacuum 156
+B,rf,known,True,one_direction,Washing Machine,18,147,0.6803,0.2517,0.068,0.0,0.6531,0.2074,0.1395,0.0,"Washing Machine 100, Laptop 17, Fridge 12"
+B,rf,known,True,two_directions,Air Conditioner,21,194,0.5464,0.0773,0.201,0.1753,0.6179,0.0758,0.1698,0.1365,"Air Conditioner 106, Fan 13, Hairdryer 1"
+B,rf,known,True,two_directions,Compact Fluorescent Lamp,39,205,0.922,0.0732,0.0,0.0049,0.9308,0.0641,0.0,0.0051,"Compact Fluorescent Lamp 189, Laptop 15"
+B,rf,known,True,two_directions,Fan,30,210,0.5905,0.3,0.0333,0.0762,0.5956,0.2867,0.0333,0.0844,"Fan 124, Air Conditioner 48, Incandescent Light Bulb 15"
+B,rf,known,True,two_directions,Fridge,30,87,0.7701,0.0345,0.1149,0.0805,0.74,0.0833,0.1367,0.04,"Fridge 67, Incandescent Light Bulb 3"
+B,rf,known,True,two_directions,Hairdryer,37,246,0.8374,0.0569,0.0691,0.0366,0.902,0.0432,0.0242,0.0306,"Hairdryer 206, Heater 9, Air Conditioner 5"
+B,rf,known,True,two_directions,Heater,13,85,0.3765,0.4941,0.0941,0.0353,0.3692,0.5077,0.0769,0.0462,"Hairdryer 42, Heater 32"
+B,rf,known,True,two_directions,Incandescent Light Bulb,30,147,0.8571,0.0884,0.0544,0.0,0.8583,0.0867,0.055,0.0,"Incandescent Light Bulb 126, Air Conditioner 5, Hairdryer 4"
+B,rf,known,True,two_directions,Laptop,36,169,0.929,0.0,0.0533,0.0178,0.9292,0.0,0.05,0.0208,Laptop 157
+B,rf,known,True,two_directions,Microwave,32,200,0.94,0.005,0.055,0.0,0.9438,0.0031,0.0531,0.0,"Microwave 188, Fan 1"
+B,rf,known,True,two_directions,Vacuum,15,73,1.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,Vacuum 73
+B,rf,known,True,two_directions,Washing Machine,18,72,0.6806,0.2083,0.0694,0.0417,0.6395,0.1877,0.1395,0.0333,"Washing Machine 49, Laptop 7, Air Conditioner 4"
+B,rf,lab,False,one_direction,Air Conditioner,1,10,0.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0,
+B,rf,lab,False,one_direction,Coffee maker,1,10,0.0,1.0,0.0,0.0,0.0,1.0,0.0,0.0,Water kettle 10
+B,rf,lab,False,one_direction,Compact Fluorescent Lamp,1,10,0.0,1.0,0.0,0.0,0.0,1.0,0.0,0.0,Laptop 10
+B,rf,lab,False,one_direction,Fan,1,10,0.0,1.0,0.0,0.0,0.0,1.0,0.0,0.0,Air Conditioner 10
+B,rf,lab,False,one_direction,Fridge,1,20,0.0,0.5,0.5,0.0,0.0,0.5,0.5,0.0,Air Conditioner 10
+B,rf,lab,False,one_direction,Hair Iron,1,10,0.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0,
+B,rf,lab,False,one_direction,Incandescent Light Bulb,1,10,0.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0,
+B,rf,lab,False,one_direction,Soldering Iron,1,10,0.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0,
+B,rf,lab,False,one_direction,Vacuum,1,10,0.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0,
+B,rf,lab,False,one_direction,Water kettle,1,10,0.0,1.0,0.0,0.0,0.0,1.0,0.0,0.0,Coffee maker 10
+B,rf,withheld,False,one_direction,Air Conditioner,22,398,0.0,0.7035,0.2965,0.0,0.0,0.5597,0.4403,0.0,"Fan 231, Fridge 45, Hairdryer 2"
+B,rf,withheld,False,one_direction,Coffee maker,1,10,0.0,1.0,0.0,0.0,0.0,1.0,0.0,0.0,Hairdryer 10
+B,rf,withheld,False,one_direction,Compact Fluorescent Lamp,40,420,0.0,0.9905,0.0095,0.0,0.0,0.99,0.01,0.0,Laptop 416
+B,rf,withheld,False,one_direction,Fan,31,430,0.0,0.6326,0.3674,0.0,0.0,0.6301,0.3699,0.0,"Air Conditioner 163, Incandescent Light Bulb 79, Fridge 30"
+B,rf,withheld,False,one_direction,Fridge,31,195,0.0,0.6,0.4,0.0,0.0,0.646,0.354,0.0,"Air Conditioner 79, Washing Machine 23, Incandescent Light Bulb 13"
+B,rf,withheld,False,one_direction,Hair Iron,1,10,0.0,1.0,0.0,0.0,0.0,1.0,0.0,0.0,Hairdryer 10
+B,rf,withheld,False,one_direction,Hairdryer,37,492,0.0,0.565,0.435,0.0,0.0,0.5241,0.4759,0.0,"Heater 152, Hair Iron 68, Air Conditioner 58"
+B,rf,withheld,False,one_direction,Heater,13,170,0.0,0.9529,0.0471,0.0,0.0,0.9538,0.0462,0.0,"Hairdryer 152, Microwave 10"
+B,rf,withheld,False,one_direction,Incandescent Light Bulb,31,304,0.0,0.8257,0.1743,0.0,0.0,0.8177,0.1823,0.0,"Fan 168, Fridge 57, Air Conditioner 20"
+B,rf,withheld,False,one_direction,Laptop,40,365,0.0,0.8027,0.1973,0.0,0.0,0.8236,0.1764,0.0,"Compact Fluorescent Lamp 157, Washing Machine 112, Microwave 24"
+B,rf,withheld,False,one_direction,Microwave,32,400,0.0,0.045,0.955,0.0,0.0,0.0297,0.9703,0.0,"Laptop 5, Vacuum 5, Hairdryer 5"
+B,rf,withheld,False,one_direction,Soldering Iron,1,10,0.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0,
+B,rf,withheld,False,one_direction,Vacuum,16,156,0.0,0.3397,0.6603,0.0,0.0,0.3313,0.6688,0.0,Air Conditioner 53
+B,rf,withheld,False,one_direction,Washing Machine,18,147,0.0,0.7687,0.2313,0.0,0.0,0.763,0.237,0.0,"Fridge 89, Laptop 16, Air Conditioner 8"
+B,rf,withheld,False,one_direction,Water kettle,1,10,0.0,1.0,0.0,0.0,0.0,1.0,0.0,0.0,"Hairdryer 9, Heater 1"
+B,rf,withheld,False,two_directions,Air Conditioner,21,194,0.0,0.5619,0.3763,0.0619,0.0,0.4523,0.5118,0.0358,"Fan 101, Fridge 7, Hairdryer 1"
+B,rf,withheld,False,two_directions,Compact Fluorescent Lamp,39,205,0.0,0.9805,0.0195,0.0,0.0,0.9795,0.0205,0.0,Laptop 201
+B,rf,withheld,False,two_directions,Fan,30,210,0.0,0.6381,0.3619,0.0,0.0,0.6489,0.3511,0.0,"Air Conditioner 80, Incandescent Light Bulb 39, Fridge 15"
+B,rf,withheld,False,two_directions,Fridge,30,87,0.0,0.5517,0.3678,0.0805,0.0,0.5617,0.4017,0.0367,"Air Conditioner 37, Washing Machine 7, Incandescent Light Bulb 3"
+B,rf,withheld,False,two_directions,Hairdryer,37,246,0.0,0.5407,0.4593,0.0,0.0,0.4894,0.5106,0.0,"Heater 75, Hair Iron 30, Air Conditioner 28"
+B,rf,withheld,False,two_directions,Heater,13,85,0.0,0.8941,0.1059,0.0,0.0,0.9154,0.0846,0.0,Hairdryer 76
+B,rf,withheld,False,two_directions,Incandescent Light Bulb,30,147,0.0,0.7619,0.1769,0.0612,0.0,0.755,0.1833,0.0617,"Fan 79, Fridge 19, Air Conditioner 10"
+B,rf,withheld,False,two_directions,Laptop,36,169,0.0,0.6923,0.2544,0.0533,0.0,0.7161,0.2325,0.0514,"Compact Fluorescent Lamp 62, Washing Machine 49, Microwave 6"
+B,rf,withheld,False,two_directions,Microwave,32,200,0.0,0.005,0.995,0.0,0.0,0.0031,0.9969,0.0,Fridge 1
+B,rf,withheld,False,two_directions,Vacuum,15,73,0.0,0.3836,0.6164,0.0,0.0,0.3733,0.6267,0.0,Air Conditioner 28
+B,rf,withheld,False,two_directions,Washing Machine,18,72,0.0,0.7639,0.2361,0.0,0.0,0.7654,0.2346,0.0,"Fridge 44, Laptop 7, Air Conditioner 4"

@@ -1,0 +1,12 @@
+true \ predicted,Air Conditioner,Compact Fluorescent Lamp,Fan,Fridge,Hairdryer,Heater,Incandescent Light Bulb,Laptop,Microwave,Vacuum,Washing Machine
+Air Conditioner,0,50,0,0,0,0,0,338,0,0,0
+Compact Fluorescent Lamp,0,50,0,0,0,0,0,360,0,0,0
+Fan,0,70,0,0,0,0,0,350,0,0,0
+Fridge,0,44,0,0,0,0,0,131,0,0,0
+Hairdryer,0,90,0,0,0,0,0,402,0,0,0
+Heater,0,42,0,0,0,0,0,128,0,0,0
+Incandescent Light Bulb,0,58,0,0,0,0,0,236,0,0,0
+Laptop,0,96,0,0,0,0,0,269,0,0,0
+Microwave,0,90,0,0,0,0,0,310,0,0,0
+Vacuum,0,50,0,0,0,0,0,96,0,0,0
+Washing Machine,0,32,0,0,0,0,0,115,0,0,0

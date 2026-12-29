@@ -1,0 +1,2017 @@
+recording,time_s,event,grouped,true,model,kind,features,known,predicted
+1877,1.3578666666666668,ON,True,Fan,A,knn,pq,True,Air Conditioner
+1877,2.9421,ON,False,Air Conditioner,A,knn,pq,True,Air Conditioner
+1877,5.676966666666667,OFF,True,Fan,A,knn,pq,True,Air Conditioner
+1877,7.111133333333333,OFF,False,Air Conditioner,A,knn,pq,True,Air Conditioner
+1878,1.2240333333333333,ON,True,Fan,A,knn,pq,True,Air Conditioner
+1878,2.9916,ON,True,Vacuum,A,knn,pq,True,Vacuum
+1878,5.642966666666666,OFF,True,Vacuum,A,knn,pq,True,Vacuum
+1878,6.810233333333334,OFF,True,Fan,A,knn,pq,True,Fan
+1885,1.6439,ON,False,Air Conditioner,A,knn,pq,True,Air Conditioner
+1885,3.8606666666666665,ON,False,Water kettle,A,knn,pq,False,Hairdryer
+1885,6.110766666666667,OFF,False,Water kettle,A,knn,pq,False,Heater
+1885,7.5441666666666665,OFF,False,Air Conditioner,A,knn,pq,True,Fan
+1901,2.2127333333333334,ON,True,Water kettle,A,knn,pq,False,Hairdryer
+1901,4.4457,ON,False,Fridge,A,knn,pq,True,Fridge
+1901,9.811366666666666,OFF,True,Water kettle,A,knn,pq,False,Heater
+1901,13.027433333333333,OFF,False,Fridge,A,knn,pq,True,Fan
+1917,1.8256666666666668,ON,True,Coffee maker,A,knn,pq,False,Heater
+1917,3.325833333333333,ON,True,Vacuum,A,knn,pq,True,Vacuum
+1917,6.1094333333333335,OFF,True,Vacuum,A,knn,pq,True,Vacuum
+1917,7.909633333333334,OFF,True,Coffee maker,A,knn,pq,False,Heater
+1933,1.2734333333333334,ON,True,Fridge,A,knn,pq,True,Fridge
+1933,5.2405,ON,False,Air Conditioner,A,knn,pq,True,Air Conditioner
+1933,12.324666666666667,OFF,False,Air Conditioner,A,knn,pq,True,Air Conditioner
+1933,14.291533333333334,OFF,True,Fridge,A,knn,pq,True,Air Conditioner
+1949,7.4427666666666665,ON,True,Soldering Iron,A,knn,pq,False,Laptop
+1949,16.512566666666668,OFF,True,Laptop,A,knn,pq,True,Laptop
+1949,18.0964,OFF,True,Soldering Iron,A,knn,pq,False,Air Conditioner
+1965,1.2856,ON,False,Air Conditioner,A,knn,pq,True,Air Conditioner
+1965,2.9353,ON,True,Incandescent Light Bulb,A,knn,pq,True,Air Conditioner
+1965,4.285066666666666,ON,False,Hair Iron,A,knn,pq,False,Fan
+1965,7.001266666666667,OFF,False,Air Conditioner,A,knn,pq,True,Air Conditioner
+1965,8.434366666666667,OFF,True,Incandescent Light Bulb,A,knn,pq,True,Fan
+1965,9.7175,OFF,False,Hair Iron,A,knn,pq,False,Air Conditioner
+1981,1.5114666666666667,ON,False,Hair Iron,A,knn,pq,False,Air Conditioner
+1981,3.5782,ON,False,Fan,A,knn,pq,True,Air Conditioner
+1981,6.261566666666667,ON,True,Water kettle,A,knn,pq,False,Heater
+1981,8.194966666666666,OFF,False,Hair Iron,A,knn,pq,False,Air Conditioner
+1981,9.878333333333334,OFF,False,Fan,A,knn,pq,True,Fan
+1981,11.595033333333333,OFF,True,Water kettle,A,knn,pq,False,Hairdryer
+1997,2.6320666666666668,ON,False,Coffee maker,A,knn,pq,False,Heater
+1997,4.799766666666667,ON,True,Vacuum,A,knn,pq,True,Air Conditioner
+1997,12.4532,ON,False,Soldering Iron,A,knn,pq,False,Laptop
+1997,14.7209,OFF,False,Coffee maker,A,knn,pq,False,Heater
+1997,16.2883,OFF,True,Vacuum,A,knn,pq,True,Vacuum
+1997,16.8052,OFF,False,Soldering Iron,A,knn,pq,False,Air Conditioner
+2000,1.6407,ON,True,Coffee maker,A,knn,pq,False,Heater
+2000,8.274033333333334,ON,True,Hair Iron,A,knn,pq,False,Air Conditioner
+2000,11.7405,OFF,True,Coffee maker,A,knn,pq,False,Heater
+2000,14.356933333333334,OFF,False,Fridge,A,knn,pq,True,Air Conditioner
+2000,16.440133333333332,OFF,True,Hair Iron,A,knn,pq,False,Air Conditioner
+2013,2.1289,ON,False,Coffee maker,A,knn,pq,False,Heater
+2013,5.062366666666667,ON,False,Compact Fluorescent Lamp,A,knn,pq,True,Compact Fluorescent Lamp
+2013,7.0958,ON,True,Vacuum,A,knn,pq,True,Vacuum
+2013,9.979333333333333,OFF,False,Coffee maker,A,knn,pq,False,Heater
+2013,13.4298,OFF,True,Vacuum,A,knn,pq,True,Vacuum
+2029,1.5042,ON,True,Fan,A,knn,pq,True,Air Conditioner
+2029,3.554333333333333,ON,True,Hair Iron,A,knn,pq,False,Fan
+2029,6.0712,ON,True,Coffee maker,A,knn,pq,False,Hairdryer
+2029,8.454666666666666,OFF,True,Fan,A,knn,pq,True,Fridge
+2029,10.371466666666667,OFF,True,Hair Iron,A,knn,pq,False,Air Conditioner
+2029,11.854866666666666,OFF,True,Coffee maker,A,knn,pq,False,Heater
+2045,1.1477,ON,True,Fridge,A,knn,pq,True,Air Conditioner
+2045,3.1984666666666666,ON,True,Coffee maker,A,knn,pq,False,Hairdryer
+2045,6.149633333333333,OFF,True,Fridge,A,knn,pq,True,Air Conditioner
+2045,7.967033333333333,OFF,True,Coffee maker,A,knn,pq,False,Heater
+2061,1.2483,ON,True,Incandescent Light Bulb,A,knn,pq,True,Air Conditioner
+2061,9.046666666666667,ON,True,Soldering Iron,A,knn,pq,False,Air Conditioner
+2061,10.879633333333333,OFF,True,Incandescent Light Bulb,A,knn,pq,True,Fan
+2061,12.829266666666667,OFF,True,Soldering Iron,A,knn,pq,False,Air Conditioner
+2077,1.1887333333333334,ON,True,Water kettle,A,knn,pq,False,Hairdryer
+2077,7.289666666666666,OFF,True,Water kettle,A,knn,pq,False,Hairdryer
+2093,3.7420666666666667,ON,True,Incandescent Light Bulb,A,knn,pq,True,Air Conditioner
+2093,7.776166666666667,OFF,True,Incandescent Light Bulb,A,knn,pq,True,Air Conditioner
+2109,2.4313,ON,True,Hair Iron,A,knn,pq,False,Fan
+2109,4.2478,ON,True,Fan,A,knn,pq,True,Air Conditioner
+2109,7.097533333333334,OFF,True,Fan,A,knn,pq,True,Fan
+2109,8.464033333333333,OFF,True,Hair Iron,A,knn,pq,False,Air Conditioner
+2125,1.8185333333333333,ON,True,Hair Iron,A,knn,pq,False,Fan
+2125,3.618133333333333,ON,True,Incandescent Light Bulb,A,knn,pq,True,Fan
+2125,5.934266666666667,OFF,True,Incandescent Light Bulb,A,knn,pq,True,Fan
+2125,7.3173,OFF,True,Hair Iron,A,knn,pq,False,Air Conditioner
+2141,1.2067333333333334,ON,False,Air Conditioner,A,knn,pq,True,Air Conditioner
+2141,2.8896333333333333,ON,False,Hair Iron,A,knn,pq,False,Incandescent Light Bulb
+2141,5.988933333333334,OFF,False,Air Conditioner,A,knn,pq,True,Air Conditioner
+2141,7.521933333333333,OFF,False,Hair Iron,A,knn,pq,False,Air Conditioner
+2157,2.0321666666666665,ON,False,Fan,A,knn,pq,True,Air Conditioner
+2157,5.166266666666667,ON,True,Fridge,A,knn,pq,True,Air Conditioner
+2157,12.084566666666667,OFF,True,Fridge,A,knn,pq,True,Fan
+2157,13.7683,OFF,False,Fan,A,knn,pq,True,Fan
+2173,1.3419333333333334,ON,True,Vacuum,A,knn,pq,True,Vacuum
+2173,6.542033333333333,OFF,True,Vacuum,A,knn,pq,True,Vacuum
+2189,1.2421666666666666,ON,True,Fan,A,knn,pq,True,Air Conditioner
+2189,2.9760666666666666,ON,True,Incandescent Light Bulb,A,knn,pq,True,Air Conditioner
+2189,5.627,OFF,True,Fan,A,knn,pq,True,Fan
+2189,6.994166666666667,OFF,True,Incandescent Light Bulb,A,knn,pq,True,Air Conditioner
+2200,1.7279666666666667,ON,True,Coffee maker,A,knn,pq,False,Heater
+2200,4.9299333333333335,ON,True,Fan,A,knn,pq,True,Air Conditioner
+2200,8.0819,OFF,True,Fan,A,knn,pq,True,Fan
+2317,3.3872,ON,True,Fan,A,knn,pq,True,Air Conditioner
+2365,1.4073333333333333,ON,False,Air Conditioner,A,knn,pq,True,Air Conditioner
+2365,2.0241333333333333,ON,False,Compact Fluorescent Lamp,A,knn,pq,True,Compact Fluorescent Lamp
+2365,6.8918,OFF,False,Air Conditioner,A,knn,pq,True,Air Conditioner
+2381,1.8843333333333334,ON,False,Air Conditioner,A,knn,pq,True,Air Conditioner
+2381,2.3011,ON,False,Fan,A,knn,pq,True,Air Conditioner
+2381,6.4019,OFF,False,Air Conditioner,A,knn,pq,True,Air Conditioner
+2381,8.0689,OFF,False,Fan,A,knn,pq,True,Fan
+2397,0.46596666666666664,ON,True,Hair Iron,A,knn,pq,False,Air Conditioner
+2397,4.3503,ON,False,Air Conditioner,A,knn,pq,True,Air Conditioner
+2397,4.833733333333333,OFF,True,Hair Iron,A,knn,pq,False,Air Conditioner
+2397,9.218,OFF,False,Air Conditioner,A,knn,pq,True,Air Conditioner
+2413,1.9977,ON,False,Air Conditioner,A,knn,pq,True,Fan
+2413,2.2643333333333335,ON,True,Vacuum,A,knn,pq,True,Vacuum
+2413,5.214,OFF,False,Air Conditioner,A,knn,pq,True,Air Conditioner
+2413,6.7138333333333335,OFF,True,Vacuum,A,knn,pq,True,Vacuum
+2429,0.8022,ON,True,Water kettle,A,knn,pq,False,Hairdryer
+2429,3.5201,ON,False,Air Conditioner,A,knn,pq,True,Fan
+2429,3.9536333333333333,OFF,True,Water kettle,A,knn,pq,False,Heater
+2429,7.321833333333333,OFF,False,Air Conditioner,A,knn,pq,True,Air Conditioner
+2445,8.591066666666666,ON,True,Hair Iron,A,knn,pq,False,Air Conditioner
+2445,10.5406,ON,False,Soldering Iron,A,knn,pq,False,Air Conditioner
+2445,13.6065,OFF,False,Soldering Iron,A,knn,pq,False,Air Conditioner
+2445,15.456066666666667,OFF,True,Hair Iron,A,knn,pq,False,Air Conditioner
+2452,1.5408333333333333,ON,True,Water kettle,A,knn,pq,False,Hairdryer
+2452,6.841566666666667,OFF,True,Water kettle,A,knn,pq,False,Hairdryer
+2452,10.9423,ON,True,Soldering Iron,A,knn,pq,False,Laptop
+2452,13.892966666666666,OFF,True,Soldering Iron,A,knn,pq,False,Air Conditioner
+1877,1.3578666666666668,ON,True,Fan,A,knn,scale_free,True,Air Conditioner
+1877,2.9421,ON,False,Air Conditioner,A,knn,scale_free,True,Air Conditioner
+1877,5.676966666666667,OFF,True,Fan,A,knn,scale_free,True,Air Conditioner
+1877,7.111133333333333,OFF,False,Air Conditioner,A,knn,scale_free,True,Hairdryer
+1878,1.2240333333333333,ON,True,Fan,A,knn,scale_free,True,Air Conditioner
+1878,2.9916,ON,True,Vacuum,A,knn,scale_free,True,Vacuum
+1878,5.642966666666666,OFF,True,Vacuum,A,knn,scale_free,True,Vacuum
+1878,6.810233333333334,OFF,True,Fan,A,knn,scale_free,True,Fan
+1885,1.6439,ON,False,Air Conditioner,A,knn,scale_free,True,Air Conditioner
+1885,3.8606666666666665,ON,False,Water kettle,A,knn,scale_free,False,Hairdryer
+1885,6.110766666666667,OFF,False,Water kettle,A,knn,scale_free,False,Hairdryer
+1885,7.5441666666666665,OFF,False,Air Conditioner,A,knn,scale_free,True,Hairdryer
+1901,2.2127333333333334,ON,True,Water kettle,A,knn,scale_free,False,Hairdryer
+1901,4.4457,ON,False,Fridge,A,knn,scale_free,True,Fridge
+1901,9.811366666666666,OFF,True,Water kettle,A,knn,scale_free,False,Hairdryer
+1901,13.027433333333333,OFF,False,Fridge,A,knn,scale_free,True,Fridge
+1917,1.8256666666666668,ON,True,Coffee maker,A,knn,scale_free,False,Hairdryer
+1917,3.325833333333333,ON,True,Vacuum,A,knn,scale_free,True,Vacuum
+1917,6.1094333333333335,OFF,True,Vacuum,A,knn,scale_free,True,Vacuum
+1917,7.909633333333334,OFF,True,Coffee maker,A,knn,scale_free,False,Hairdryer
+1933,1.2734333333333334,ON,True,Fridge,A,knn,scale_free,True,Air Conditioner
+1933,5.2405,ON,False,Air Conditioner,A,knn,scale_free,True,Fridge
+1933,12.324666666666667,OFF,False,Air Conditioner,A,knn,scale_free,True,Fridge
+1933,14.291533333333334,OFF,True,Fridge,A,knn,scale_free,True,Fridge
+1949,7.4427666666666665,ON,True,Soldering Iron,A,knn,scale_free,False,Incandescent Light Bulb
+1949,16.512566666666668,OFF,True,Laptop,A,knn,scale_free,True,Laptop
+1949,18.0964,OFF,True,Soldering Iron,A,knn,scale_free,False,Fridge
+1965,1.2856,ON,False,Air Conditioner,A,knn,scale_free,True,Air Conditioner
+1965,2.9353,ON,True,Incandescent Light Bulb,A,knn,scale_free,True,Incandescent Light Bulb
+1965,4.285066666666666,ON,False,Hair Iron,A,knn,scale_free,False,Hairdryer
+1965,7.001266666666667,OFF,False,Air Conditioner,A,knn,scale_free,True,Fridge
+1965,8.434366666666667,OFF,True,Incandescent Light Bulb,A,knn,scale_free,True,Hairdryer
+1965,9.7175,OFF,False,Hair Iron,A,knn,scale_free,False,Hairdryer
+1981,1.5114666666666667,ON,False,Hair Iron,A,knn,scale_free,False,Hairdryer
+1981,3.5782,ON,False,Fan,A,knn,scale_free,True,Air Conditioner
+1981,6.261566666666667,ON,True,Water kettle,A,knn,scale_free,False,Hairdryer
+1981,8.194966666666666,OFF,False,Hair Iron,A,knn,scale_free,False,Hairdryer
+1981,9.878333333333334,OFF,False,Fan,A,knn,scale_free,True,Air Conditioner
+1981,11.595033333333333,OFF,True,Water kettle,A,knn,scale_free,False,Hairdryer
+1997,2.6320666666666668,ON,False,Coffee maker,A,knn,scale_free,False,Hairdryer
+1997,4.799766666666667,ON,True,Vacuum,A,knn,scale_free,True,Vacuum
+1997,12.4532,ON,False,Soldering Iron,A,knn,scale_free,False,Incandescent Light Bulb
+1997,14.7209,OFF,False,Coffee maker,A,knn,scale_free,False,Heater
+1997,16.2883,OFF,True,Vacuum,A,knn,scale_free,True,Vacuum
+1997,16.8052,OFF,False,Soldering Iron,A,knn,scale_free,False,Fridge
+2000,1.6407,ON,True,Coffee maker,A,knn,scale_free,False,Hairdryer
+2000,8.274033333333334,ON,True,Hair Iron,A,knn,scale_free,False,Hairdryer
+2000,11.7405,OFF,True,Coffee maker,A,knn,scale_free,False,Hairdryer
+2000,14.356933333333334,OFF,False,Fridge,A,knn,scale_free,True,Fridge
+2000,16.440133333333332,OFF,True,Hair Iron,A,knn,scale_free,False,Hairdryer
+2013,2.1289,ON,False,Coffee maker,A,knn,scale_free,False,Hairdryer
+2013,5.062366666666667,ON,False,Compact Fluorescent Lamp,A,knn,scale_free,True,Compact Fluorescent Lamp
+2013,7.0958,ON,True,Vacuum,A,knn,scale_free,True,Vacuum
+2013,9.979333333333333,OFF,False,Coffee maker,A,knn,scale_free,False,Heater
+2013,13.4298,OFF,True,Vacuum,A,knn,scale_free,True,Vacuum
+2029,1.5042,ON,True,Fan,A,knn,scale_free,True,Air Conditioner
+2029,3.554333333333333,ON,True,Hair Iron,A,knn,scale_free,False,Hairdryer
+2029,6.0712,ON,True,Coffee maker,A,knn,scale_free,False,Hairdryer
+2029,8.454666666666666,OFF,True,Fan,A,knn,scale_free,True,Air Conditioner
+2029,10.371466666666667,OFF,True,Hair Iron,A,knn,scale_free,False,Hairdryer
+2029,11.854866666666666,OFF,True,Coffee maker,A,knn,scale_free,False,Hairdryer
+2045,1.1477,ON,True,Fridge,A,knn,scale_free,True,Fridge
+2045,3.1984666666666666,ON,True,Coffee maker,A,knn,scale_free,False,Hairdryer
+2045,6.149633333333333,OFF,True,Fridge,A,knn,scale_free,True,Fridge
+2045,7.967033333333333,OFF,True,Coffee maker,A,knn,scale_free,False,Hairdryer
+2061,1.2483,ON,True,Incandescent Light Bulb,A,knn,scale_free,True,Incandescent Light Bulb
+2061,9.046666666666667,ON,True,Soldering Iron,A,knn,scale_free,False,Incandescent Light Bulb
+2061,10.879633333333333,OFF,True,Incandescent Light Bulb,A,knn,scale_free,True,Hairdryer
+2061,12.829266666666667,OFF,True,Soldering Iron,A,knn,scale_free,False,Fridge
+2077,1.1887333333333334,ON,True,Water kettle,A,knn,scale_free,False,Hairdryer
+2077,7.289666666666666,OFF,True,Water kettle,A,knn,scale_free,False,Hairdryer
+2093,3.7420666666666667,ON,True,Incandescent Light Bulb,A,knn,scale_free,True,Incandescent Light Bulb
+2093,7.776166666666667,OFF,True,Incandescent Light Bulb,A,knn,scale_free,True,Incandescent Light Bulb
+2109,2.4313,ON,True,Hair Iron,A,knn,scale_free,False,Hairdryer
+2109,4.2478,ON,True,Fan,A,knn,scale_free,True,Air Conditioner
+2109,7.097533333333334,OFF,True,Fan,A,knn,scale_free,True,Fan
+2109,8.464033333333333,OFF,True,Hair Iron,A,knn,scale_free,False,Hairdryer
+2125,1.8185333333333333,ON,True,Hair Iron,A,knn,scale_free,False,Hairdryer
+2125,3.618133333333333,ON,True,Incandescent Light Bulb,A,knn,scale_free,True,Incandescent Light Bulb
+2125,5.934266666666667,OFF,True,Incandescent Light Bulb,A,knn,scale_free,True,Hairdryer
+2125,7.3173,OFF,True,Hair Iron,A,knn,scale_free,False,Hairdryer
+2141,1.2067333333333334,ON,False,Air Conditioner,A,knn,scale_free,True,Air Conditioner
+2141,2.8896333333333333,ON,False,Hair Iron,A,knn,scale_free,False,Hairdryer
+2141,5.988933333333334,OFF,False,Air Conditioner,A,knn,scale_free,True,Air Conditioner
+2141,7.521933333333333,OFF,False,Hair Iron,A,knn,scale_free,False,Hairdryer
+2157,2.0321666666666665,ON,False,Fan,A,knn,scale_free,True,Air Conditioner
+2157,5.166266666666667,ON,True,Fridge,A,knn,scale_free,True,Fridge
+2157,12.084566666666667,OFF,True,Fridge,A,knn,scale_free,True,Fridge
+2157,13.7683,OFF,False,Fan,A,knn,scale_free,True,Fan
+2173,1.3419333333333334,ON,True,Vacuum,A,knn,scale_free,True,Vacuum
+2173,6.542033333333333,OFF,True,Vacuum,A,knn,scale_free,True,Vacuum
+2189,1.2421666666666666,ON,True,Fan,A,knn,scale_free,True,Air Conditioner
+2189,2.9760666666666666,ON,True,Incandescent Light Bulb,A,knn,scale_free,True,Incandescent Light Bulb
+2189,5.627,OFF,True,Fan,A,knn,scale_free,True,Air Conditioner
+2189,6.994166666666667,OFF,True,Incandescent Light Bulb,A,knn,scale_free,True,Incandescent Light Bulb
+2200,1.7279666666666667,ON,True,Coffee maker,A,knn,scale_free,False,Hairdryer
+2200,4.9299333333333335,ON,True,Fan,A,knn,scale_free,True,Air Conditioner
+2200,8.0819,OFF,True,Fan,A,knn,scale_free,True,Air Conditioner
+2317,3.3872,ON,True,Fan,A,knn,scale_free,True,Air Conditioner
+2365,1.4073333333333333,ON,False,Air Conditioner,A,knn,scale_free,True,Air Conditioner
+2365,2.0241333333333333,ON,False,Compact Fluorescent Lamp,A,knn,scale_free,True,Compact Fluorescent Lamp
+2365,6.8918,OFF,False,Air Conditioner,A,knn,scale_free,True,Fridge
+2381,1.8843333333333334,ON,False,Air Conditioner,A,knn,scale_free,True,Air Conditioner
+2381,2.3011,ON,False,Fan,A,knn,scale_free,True,Air Conditioner
+2381,6.4019,OFF,False,Air Conditioner,A,knn,scale_free,True,Fridge
+2381,8.0689,OFF,False,Fan,A,knn,scale_free,True,Fan
+2397,0.46596666666666664,ON,True,Hair Iron,A,knn,scale_free,False,Hairdryer
+2397,4.3503,ON,False,Air Conditioner,A,knn,scale_free,True,Air Conditioner
+2397,4.833733333333333,OFF,True,Hair Iron,A,knn,scale_free,False,Hairdryer
+2397,9.218,OFF,False,Air Conditioner,A,knn,scale_free,True,Fridge
+2413,1.9977,ON,False,Air Conditioner,A,knn,scale_free,True,Air Conditioner
+2413,2.2643333333333335,ON,True,Vacuum,A,knn,scale_free,True,Vacuum
+2413,5.214,OFF,False,Air Conditioner,A,knn,scale_free,True,Air Conditioner
+2413,6.7138333333333335,OFF,True,Vacuum,A,knn,scale_free,True,Vacuum
+2429,0.8022,ON,True,Water kettle,A,knn,scale_free,False,Hairdryer
+2429,3.5201,ON,False,Air Conditioner,A,knn,scale_free,True,Air Conditioner
+2429,3.9536333333333333,OFF,True,Water kettle,A,knn,scale_free,False,Hairdryer
+2429,7.321833333333333,OFF,False,Air Conditioner,A,knn,scale_free,True,Fridge
+2445,8.591066666666666,ON,True,Hair Iron,A,knn,scale_free,False,Hairdryer
+2445,10.5406,ON,False,Soldering Iron,A,knn,scale_free,False,Incandescent Light Bulb
+2445,13.6065,OFF,False,Soldering Iron,A,knn,scale_free,False,Air Conditioner
+2445,15.456066666666667,OFF,True,Hair Iron,A,knn,scale_free,False,Hairdryer
+2452,1.5408333333333333,ON,True,Water kettle,A,knn,scale_free,False,Hairdryer
+2452,6.841566666666667,OFF,True,Water kettle,A,knn,scale_free,False,Hairdryer
+2452,10.9423,ON,True,Soldering Iron,A,knn,scale_free,False,Incandescent Light Bulb
+2452,13.892966666666666,OFF,True,Soldering Iron,A,knn,scale_free,False,Fridge
+1877,1.3578666666666668,ON,True,Fan,A,knn,scale_free_i1,True,Air Conditioner
+1877,2.9421,ON,False,Air Conditioner,A,knn,scale_free_i1,True,Air Conditioner
+1877,5.676966666666667,OFF,True,Fan,A,knn,scale_free_i1,True,Air Conditioner
+1877,7.111133333333333,OFF,False,Air Conditioner,A,knn,scale_free_i1,True,Air Conditioner
+1878,1.2240333333333333,ON,True,Fan,A,knn,scale_free_i1,True,Air Conditioner
+1878,2.9916,ON,True,Vacuum,A,knn,scale_free_i1,True,Vacuum
+1878,5.642966666666666,OFF,True,Vacuum,A,knn,scale_free_i1,True,Vacuum
+1878,6.810233333333334,OFF,True,Fan,A,knn,scale_free_i1,True,Air Conditioner
+1885,1.6439,ON,False,Air Conditioner,A,knn,scale_free_i1,True,Fan
+1885,3.8606666666666665,ON,False,Water kettle,A,knn,scale_free_i1,False,Heater
+1885,6.110766666666667,OFF,False,Water kettle,A,knn,scale_free_i1,False,Heater
+1885,7.5441666666666665,OFF,False,Air Conditioner,A,knn,scale_free_i1,True,Air Conditioner
+1901,2.2127333333333334,ON,True,Water kettle,A,knn,scale_free_i1,False,Heater
+1901,4.4457,ON,False,Fridge,A,knn,scale_free_i1,True,Fridge
+1901,9.811366666666666,OFF,True,Water kettle,A,knn,scale_free_i1,False,Heater
+1901,13.027433333333333,OFF,False,Fridge,A,knn,scale_free_i1,True,Fan
+1917,1.8256666666666668,ON,True,Coffee maker,A,knn,scale_free_i1,False,Hairdryer
+1917,3.325833333333333,ON,True,Vacuum,A,knn,scale_free_i1,True,Vacuum
+1917,6.1094333333333335,OFF,True,Vacuum,A,knn,scale_free_i1,True,Vacuum
+1917,7.909633333333334,OFF,True,Coffee maker,A,knn,scale_free_i1,False,Hairdryer
+1933,1.2734333333333334,ON,True,Fridge,A,knn,scale_free_i1,True,Fridge
+1933,5.2405,ON,False,Air Conditioner,A,knn,scale_free_i1,True,Air Conditioner
+1933,12.324666666666667,OFF,False,Air Conditioner,A,knn,scale_free_i1,True,Fridge
+1933,14.291533333333334,OFF,True,Fridge,A,knn,scale_free_i1,True,Air Conditioner
+1949,7.4427666666666665,ON,True,Soldering Iron,A,knn,scale_free_i1,False,Air Conditioner
+1949,16.512566666666668,OFF,True,Laptop,A,knn,scale_free_i1,True,Laptop
+1949,18.0964,OFF,True,Soldering Iron,A,knn,scale_free_i1,False,Air Conditioner
+1965,1.2856,ON,False,Air Conditioner,A,knn,scale_free_i1,True,Air Conditioner
+1965,2.9353,ON,True,Incandescent Light Bulb,A,knn,scale_free_i1,True,Incandescent Light Bulb
+1965,4.285066666666666,ON,False,Hair Iron,A,knn,scale_free_i1,False,Hairdryer
+1965,7.001266666666667,OFF,False,Air Conditioner,A,knn,scale_free_i1,True,Fridge
+1965,8.434366666666667,OFF,True,Incandescent Light Bulb,A,knn,scale_free_i1,True,Fan
+1965,9.7175,OFF,False,Hair Iron,A,knn,scale_free_i1,False,Hairdryer
+1981,1.5114666666666667,ON,False,Hair Iron,A,knn,scale_free_i1,False,Hairdryer
+1981,3.5782,ON,False,Fan,A,knn,scale_free_i1,True,Air Conditioner
+1981,6.261566666666667,ON,True,Water kettle,A,knn,scale_free_i1,False,Heater
+1981,8.194966666666666,OFF,False,Hair Iron,A,knn,scale_free_i1,False,Hairdryer
+1981,9.878333333333334,OFF,False,Fan,A,knn,scale_free_i1,True,Air Conditioner
+1981,11.595033333333333,OFF,True,Water kettle,A,knn,scale_free_i1,False,Heater
+1997,2.6320666666666668,ON,False,Coffee maker,A,knn,scale_free_i1,False,Hairdryer
+1997,4.799766666666667,ON,True,Vacuum,A,knn,scale_free_i1,True,Vacuum
+1997,12.4532,ON,False,Soldering Iron,A,knn,scale_free_i1,False,Incandescent Light Bulb
+1997,14.7209,OFF,False,Coffee maker,A,knn,scale_free_i1,False,Hairdryer
+1997,16.2883,OFF,True,Vacuum,A,knn,scale_free_i1,True,Vacuum
+1997,16.8052,OFF,False,Soldering Iron,A,knn,scale_free_i1,False,Air Conditioner
+2000,1.6407,ON,True,Coffee maker,A,knn,scale_free_i1,False,Hairdryer
+2000,8.274033333333334,ON,True,Hair Iron,A,knn,scale_free_i1,False,Hairdryer
+2000,11.7405,OFF,True,Coffee maker,A,knn,scale_free_i1,False,Hairdryer
+2000,14.356933333333334,OFF,False,Fridge,A,knn,scale_free_i1,True,Fridge
+2000,16.440133333333332,OFF,True,Hair Iron,A,knn,scale_free_i1,False,Hairdryer
+2013,2.1289,ON,False,Coffee maker,A,knn,scale_free_i1,False,Hairdryer
+2013,5.062366666666667,ON,False,Compact Fluorescent Lamp,A,knn,scale_free_i1,True,Compact Fluorescent Lamp
+2013,7.0958,ON,True,Vacuum,A,knn,scale_free_i1,True,Vacuum
+2013,9.979333333333333,OFF,False,Coffee maker,A,knn,scale_free_i1,False,Hairdryer
+2013,13.4298,OFF,True,Vacuum,A,knn,scale_free_i1,True,Vacuum
+2029,1.5042,ON,True,Fan,A,knn,scale_free_i1,True,Air Conditioner
+2029,3.554333333333333,ON,True,Hair Iron,A,knn,scale_free_i1,False,Hairdryer
+2029,6.0712,ON,True,Coffee maker,A,knn,scale_free_i1,False,Hairdryer
+2029,8.454666666666666,OFF,True,Fan,A,knn,scale_free_i1,True,Air Conditioner
+2029,10.371466666666667,OFF,True,Hair Iron,A,knn,scale_free_i1,False,Hairdryer
+2029,11.854866666666666,OFF,True,Coffee maker,A,knn,scale_free_i1,False,Hairdryer
+2045,1.1477,ON,True,Fridge,A,knn,scale_free_i1,True,Fridge
+2045,3.1984666666666666,ON,True,Coffee maker,A,knn,scale_free_i1,False,Hairdryer
+2045,6.149633333333333,OFF,True,Fridge,A,knn,scale_free_i1,True,Fridge
+2045,7.967033333333333,OFF,True,Coffee maker,A,knn,scale_free_i1,False,Hairdryer
+2061,1.2483,ON,True,Incandescent Light Bulb,A,knn,scale_free_i1,True,Incandescent Light Bulb
+2061,9.046666666666667,ON,True,Soldering Iron,A,knn,scale_free_i1,False,Air Conditioner
+2061,10.879633333333333,OFF,True,Incandescent Light Bulb,A,knn,scale_free_i1,True,Fan
+2061,12.829266666666667,OFF,True,Soldering Iron,A,knn,scale_free_i1,False,Air Conditioner
+2077,1.1887333333333334,ON,True,Water kettle,A,knn,scale_free_i1,False,Heater
+2077,7.289666666666666,OFF,True,Water kettle,A,knn,scale_free_i1,False,Heater
+2093,3.7420666666666667,ON,True,Incandescent Light Bulb,A,knn,scale_free_i1,True,Fan
+2093,7.776166666666667,OFF,True,Incandescent Light Bulb,A,knn,scale_free_i1,True,Incandescent Light Bulb
+2109,2.4313,ON,True,Hair Iron,A,knn,scale_free_i1,False,Hairdryer
+2109,4.2478,ON,True,Fan,A,knn,scale_free_i1,True,Air Conditioner
+2109,7.097533333333334,OFF,True,Fan,A,knn,scale_free_i1,True,Air Conditioner
+2109,8.464033333333333,OFF,True,Hair Iron,A,knn,scale_free_i1,False,Hairdryer
+2125,1.8185333333333333,ON,True,Hair Iron,A,knn,scale_free_i1,False,Hairdryer
+2125,3.618133333333333,ON,True,Incandescent Light Bulb,A,knn,scale_free_i1,True,Incandescent Light Bulb
+2125,5.934266666666667,OFF,True,Incandescent Light Bulb,A,knn,scale_free_i1,True,Fan
+2125,7.3173,OFF,True,Hair Iron,A,knn,scale_free_i1,False,Hairdryer
+2141,1.2067333333333334,ON,False,Air Conditioner,A,knn,scale_free_i1,True,Air Conditioner
+2141,2.8896333333333333,ON,False,Hair Iron,A,knn,scale_free_i1,False,Hairdryer
+2141,5.988933333333334,OFF,False,Air Conditioner,A,knn,scale_free_i1,True,Air Conditioner
+2141,7.521933333333333,OFF,False,Hair Iron,A,knn,scale_free_i1,False,Hairdryer
+2157,2.0321666666666665,ON,False,Fan,A,knn,scale_free_i1,True,Air Conditioner
+2157,5.166266666666667,ON,True,Fridge,A,knn,scale_free_i1,True,Fridge
+2157,12.084566666666667,OFF,True,Fridge,A,knn,scale_free_i1,True,Fridge
+2157,13.7683,OFF,False,Fan,A,knn,scale_free_i1,True,Air Conditioner
+2173,1.3419333333333334,ON,True,Vacuum,A,knn,scale_free_i1,True,Vacuum
+2173,6.542033333333333,OFF,True,Vacuum,A,knn,scale_free_i1,True,Vacuum
+2189,1.2421666666666666,ON,True,Fan,A,knn,scale_free_i1,True,Air Conditioner
+2189,2.9760666666666666,ON,True,Incandescent Light Bulb,A,knn,scale_free_i1,True,Fan
+2189,5.627,OFF,True,Fan,A,knn,scale_free_i1,True,Air Conditioner
+2189,6.994166666666667,OFF,True,Incandescent Light Bulb,A,knn,scale_free_i1,True,Incandescent Light Bulb
+2200,1.7279666666666667,ON,True,Coffee maker,A,knn,scale_free_i1,False,Hairdryer
+2200,4.9299333333333335,ON,True,Fan,A,knn,scale_free_i1,True,Air Conditioner
+2200,8.0819,OFF,True,Fan,A,knn,scale_free_i1,True,Air Conditioner
+2317,3.3872,ON,True,Fan,A,knn,scale_free_i1,True,Air Conditioner
+2365,1.4073333333333333,ON,False,Air Conditioner,A,knn,scale_free_i1,True,Air Conditioner
+2365,2.0241333333333333,ON,False,Compact Fluorescent Lamp,A,knn,scale_free_i1,True,Compact Fluorescent Lamp
+2365,6.8918,OFF,False,Air Conditioner,A,knn,scale_free_i1,True,Fridge
+2381,1.8843333333333334,ON,False,Air Conditioner,A,knn,scale_free_i1,True,Air Conditioner
+2381,2.3011,ON,False,Fan,A,knn,scale_free_i1,True,Air Conditioner
+2381,6.4019,OFF,False,Air Conditioner,A,knn,scale_free_i1,True,Fridge
+2381,8.0689,OFF,False,Fan,A,knn,scale_free_i1,True,Air Conditioner
+2397,0.46596666666666664,ON,True,Hair Iron,A,knn,scale_free_i1,False,Hairdryer
+2397,4.3503,ON,False,Air Conditioner,A,knn,scale_free_i1,True,Air Conditioner
+2397,4.833733333333333,OFF,True,Hair Iron,A,knn,scale_free_i1,False,Hairdryer
+2397,9.218,OFF,False,Air Conditioner,A,knn,scale_free_i1,True,Air Conditioner
+2413,1.9977,ON,False,Air Conditioner,A,knn,scale_free_i1,True,Air Conditioner
+2413,2.2643333333333335,ON,True,Vacuum,A,knn,scale_free_i1,True,Vacuum
+2413,5.214,OFF,False,Air Conditioner,A,knn,scale_free_i1,True,Fridge
+2413,6.7138333333333335,OFF,True,Vacuum,A,knn,scale_free_i1,True,Vacuum
+2429,0.8022,ON,True,Water kettle,A,knn,scale_free_i1,False,Heater
+2429,3.5201,ON,False,Air Conditioner,A,knn,scale_free_i1,True,Air Conditioner
+2429,3.9536333333333333,OFF,True,Water kettle,A,knn,scale_free_i1,False,Heater
+2429,7.321833333333333,OFF,False,Air Conditioner,A,knn,scale_free_i1,True,Air Conditioner
+2445,8.591066666666666,ON,True,Hair Iron,A,knn,scale_free_i1,False,Hairdryer
+2445,10.5406,ON,False,Soldering Iron,A,knn,scale_free_i1,False,Incandescent Light Bulb
+2445,13.6065,OFF,False,Soldering Iron,A,knn,scale_free_i1,False,Incandescent Light Bulb
+2445,15.456066666666667,OFF,True,Hair Iron,A,knn,scale_free_i1,False,Hairdryer
+2452,1.5408333333333333,ON,True,Water kettle,A,knn,scale_free_i1,False,Heater
+2452,6.841566666666667,OFF,True,Water kettle,A,knn,scale_free_i1,False,Heater
+2452,10.9423,ON,True,Soldering Iron,A,knn,scale_free_i1,False,Air Conditioner
+2452,13.892966666666666,OFF,True,Soldering Iron,A,knn,scale_free_i1,False,Air Conditioner
+1877,1.3578666666666668,ON,True,Fan,A,knn,combined,True,Air Conditioner
+1877,2.9421,ON,False,Air Conditioner,A,knn,combined,True,Air Conditioner
+1877,5.676966666666667,OFF,True,Fan,A,knn,combined,True,Fan
+1877,7.111133333333333,OFF,False,Air Conditioner,A,knn,combined,True,Air Conditioner
+1878,1.2240333333333333,ON,True,Fan,A,knn,combined,True,Fan
+1878,2.9916,ON,True,Vacuum,A,knn,combined,True,Vacuum
+1878,5.642966666666666,OFF,True,Vacuum,A,knn,combined,True,Vacuum
+1878,6.810233333333334,OFF,True,Fan,A,knn,combined,True,Fan
+1885,1.6439,ON,False,Air Conditioner,A,knn,combined,True,Fan
+1885,3.8606666666666665,ON,False,Water kettle,A,knn,combined,False,Heater
+1885,6.110766666666667,OFF,False,Water kettle,A,knn,combined,False,Heater
+1885,7.5441666666666665,OFF,False,Air Conditioner,A,knn,combined,True,Fan
+1901,2.2127333333333334,ON,True,Water kettle,A,knn,combined,False,Heater
+1901,4.4457,ON,False,Fridge,A,knn,combined,True,Fridge
+1901,9.811366666666666,OFF,True,Water kettle,A,knn,combined,False,Heater
+1901,13.027433333333333,OFF,False,Fridge,A,knn,combined,True,Fan
+1917,1.8256666666666668,ON,True,Coffee maker,A,knn,combined,False,Hairdryer
+1917,3.325833333333333,ON,True,Vacuum,A,knn,combined,True,Vacuum
+1917,6.1094333333333335,OFF,True,Vacuum,A,knn,combined,True,Vacuum
+1917,7.909633333333334,OFF,True,Coffee maker,A,knn,combined,False,Hairdryer
+1933,1.2734333333333334,ON,True,Fridge,A,knn,combined,True,Fridge
+1933,5.2405,ON,False,Air Conditioner,A,knn,combined,True,Air Conditioner
+1933,12.324666666666667,OFF,False,Air Conditioner,A,knn,combined,True,Fridge
+1933,14.291533333333334,OFF,True,Fridge,A,knn,combined,True,Air Conditioner
+1949,7.4427666666666665,ON,True,Soldering Iron,A,knn,combined,False,Fridge
+1949,16.512566666666668,OFF,True,Laptop,A,knn,combined,True,Laptop
+1949,18.0964,OFF,True,Soldering Iron,A,knn,combined,False,Fridge
+1965,1.2856,ON,False,Air Conditioner,A,knn,combined,True,Fan
+1965,2.9353,ON,True,Incandescent Light Bulb,A,knn,combined,True,Incandescent Light Bulb
+1965,4.285066666666666,ON,False,Hair Iron,A,knn,combined,False,Hairdryer
+1965,7.001266666666667,OFF,False,Air Conditioner,A,knn,combined,True,Fridge
+1965,8.434366666666667,OFF,True,Incandescent Light Bulb,A,knn,combined,True,Fan
+1965,9.7175,OFF,False,Hair Iron,A,knn,combined,False,Hairdryer
+1981,1.5114666666666667,ON,False,Hair Iron,A,knn,combined,False,Hairdryer
+1981,3.5782,ON,False,Fan,A,knn,combined,True,Air Conditioner
+1981,6.261566666666667,ON,True,Water kettle,A,knn,combined,False,Heater
+1981,8.194966666666666,OFF,False,Hair Iron,A,knn,combined,False,Hairdryer
+1981,9.878333333333334,OFF,False,Fan,A,knn,combined,True,Fan
+1981,11.595033333333333,OFF,True,Water kettle,A,knn,combined,False,Heater
+1997,2.6320666666666668,ON,False,Coffee maker,A,knn,combined,False,Hairdryer
+1997,4.799766666666667,ON,True,Vacuum,A,knn,combined,True,Vacuum
+1997,12.4532,ON,False,Soldering Iron,A,knn,combined,False,Incandescent Light Bulb
+1997,14.7209,OFF,False,Coffee maker,A,knn,combined,False,Hairdryer
+1997,16.2883,OFF,True,Vacuum,A,knn,combined,True,Vacuum
+1997,16.8052,OFF,False,Soldering Iron,A,knn,combined,False,Fridge
+2000,1.6407,ON,True,Coffee maker,A,knn,combined,False,Hairdryer
+2000,8.274033333333334,ON,True,Hair Iron,A,knn,combined,False,Hairdryer
+2000,11.7405,OFF,True,Coffee maker,A,knn,combined,False,Hairdryer
+2000,14.356933333333334,OFF,False,Fridge,A,knn,combined,True,Fridge
+2000,16.440133333333332,OFF,True,Hair Iron,A,knn,combined,False,Hairdryer
+2013,2.1289,ON,False,Coffee maker,A,knn,combined,False,Hairdryer
+2013,5.062366666666667,ON,False,Compact Fluorescent Lamp,A,knn,combined,True,Compact Fluorescent Lamp
+2013,7.0958,ON,True,Vacuum,A,knn,combined,True,Vacuum
+2013,9.979333333333333,OFF,False,Coffee maker,A,knn,combined,False,Hairdryer
+2013,13.4298,OFF,True,Vacuum,A,knn,combined,True,Vacuum
+2029,1.5042,ON,True,Fan,A,knn,combined,True,Air Conditioner
+2029,3.554333333333333,ON,True,Hair Iron,A,knn,combined,False,Hairdryer
+2029,6.0712,ON,True,Coffee maker,A,knn,combined,False,Hairdryer
+2029,8.454666666666666,OFF,True,Fan,A,knn,combined,True,Fan
+2029,10.371466666666667,OFF,True,Hair Iron,A,knn,combined,False,Hairdryer
+2029,11.854866666666666,OFF,True,Coffee maker,A,knn,combined,False,Hairdryer
+2045,1.1477,ON,True,Fridge,A,knn,combined,True,Fridge
+2045,3.1984666666666666,ON,True,Coffee maker,A,knn,combined,False,Hairdryer
+2045,6.149633333333333,OFF,True,Fridge,A,knn,combined,True,Fridge
+2045,7.967033333333333,OFF,True,Coffee maker,A,knn,combined,False,Hairdryer
+2061,1.2483,ON,True,Incandescent Light Bulb,A,knn,combined,True,Incandescent Light Bulb
+2061,9.046666666666667,ON,True,Soldering Iron,A,knn,combined,False,Fridge
+2061,10.879633333333333,OFF,True,Incandescent Light Bulb,A,knn,combined,True,Fan
+2061,12.829266666666667,OFF,True,Soldering Iron,A,knn,combined,False,Fridge
+2077,1.1887333333333334,ON,True,Water kettle,A,knn,combined,False,Heater
+2077,7.289666666666666,OFF,True,Water kettle,A,knn,combined,False,Heater
+2093,3.7420666666666667,ON,True,Incandescent Light Bulb,A,knn,combined,True,Fan
+2093,7.776166666666667,OFF,True,Incandescent Light Bulb,A,knn,combined,True,Incandescent Light Bulb
+2109,2.4313,ON,True,Hair Iron,A,knn,combined,False,Hairdryer
+2109,4.2478,ON,True,Fan,A,knn,combined,True,Air Conditioner
+2109,7.097533333333334,OFF,True,Fan,A,knn,combined,True,Fan
+2109,8.464033333333333,OFF,True,Hair Iron,A,knn,combined,False,Hairdryer
+2125,1.8185333333333333,ON,True,Hair Iron,A,knn,combined,False,Hairdryer
+2125,3.618133333333333,ON,True,Incandescent Light Bulb,A,knn,combined,True,Fan
+2125,5.934266666666667,OFF,True,Incandescent Light Bulb,A,knn,combined,True,Fan
+2125,7.3173,OFF,True,Hair Iron,A,knn,combined,False,Hairdryer
+2141,1.2067333333333334,ON,False,Air Conditioner,A,knn,combined,True,Air Conditioner
+2141,2.8896333333333333,ON,False,Hair Iron,A,knn,combined,False,Hairdryer
+2141,5.988933333333334,OFF,False,Air Conditioner,A,knn,combined,True,Air Conditioner
+2141,7.521933333333333,OFF,False,Hair Iron,A,knn,combined,False,Hairdryer
+2157,2.0321666666666665,ON,False,Fan,A,knn,combined,True,Air Conditioner
+2157,5.166266666666667,ON,True,Fridge,A,knn,combined,True,Fridge
+2157,12.084566666666667,OFF,True,Fridge,A,knn,combined,True,Fridge
+2157,13.7683,OFF,False,Fan,A,knn,combined,True,Fan
+2173,1.3419333333333334,ON,True,Vacuum,A,knn,combined,True,Vacuum
+2173,6.542033333333333,OFF,True,Vacuum,A,knn,combined,True,Vacuum
+2189,1.2421666666666666,ON,True,Fan,A,knn,combined,True,Air Conditioner
+2189,2.9760666666666666,ON,True,Incandescent Light Bulb,A,knn,combined,True,Fan
+2189,5.627,OFF,True,Fan,A,knn,combined,True,Fan
+2189,6.994166666666667,OFF,True,Incandescent Light Bulb,A,knn,combined,True,Fan
+2200,1.7279666666666667,ON,True,Coffee maker,A,knn,combined,False,Hairdryer
+2200,4.9299333333333335,ON,True,Fan,A,knn,combined,True,Air Conditioner
+2200,8.0819,OFF,True,Fan,A,knn,combined,True,Fan
+2317,3.3872,ON,True,Fan,A,knn,combined,True,Air Conditioner
+2365,1.4073333333333333,ON,False,Air Conditioner,A,knn,combined,True,Air Conditioner
+2365,2.0241333333333333,ON,False,Compact Fluorescent Lamp,A,knn,combined,True,Compact Fluorescent Lamp
+2365,6.8918,OFF,False,Air Conditioner,A,knn,combined,True,Fridge
+2381,1.8843333333333334,ON,False,Air Conditioner,A,knn,combined,True,Fan
+2381,2.3011,ON,False,Fan,A,knn,combined,True,Air Conditioner
+2381,6.4019,OFF,False,Air Conditioner,A,knn,combined,True,Fridge
+2381,8.0689,OFF,False,Fan,A,knn,combined,True,Fan
+2397,0.46596666666666664,ON,True,Hair Iron,A,knn,combined,False,Hairdryer
+2397,4.3503,ON,False,Air Conditioner,A,knn,combined,True,Air Conditioner
+2397,4.833733333333333,OFF,True,Hair Iron,A,knn,combined,False,Hairdryer
+2397,9.218,OFF,False,Air Conditioner,A,knn,combined,True,Air Conditioner
+2413,1.9977,ON,False,Air Conditioner,A,knn,combined,True,Fan
+2413,2.2643333333333335,ON,True,Vacuum,A,knn,combined,True,Vacuum
+2413,5.214,OFF,False,Air Conditioner,A,knn,combined,True,Fridge
+2413,6.7138333333333335,OFF,True,Vacuum,A,knn,combined,True,Vacuum
+2429,0.8022,ON,True,Water kettle,A,knn,combined,False,Heater
+2429,3.5201,ON,False,Air Conditioner,A,knn,combined,True,Fan
+2429,3.9536333333333333,OFF,True,Water kettle,A,knn,combined,False,Heater
+2429,7.321833333333333,OFF,False,Air Conditioner,A,knn,combined,True,Air Conditioner
+2445,8.591066666666666,ON,True,Hair Iron,A,knn,combined,False,Hairdryer
+2445,10.5406,ON,False,Soldering Iron,A,knn,combined,False,Incandescent Light Bulb
+2445,13.6065,OFF,False,Soldering Iron,A,knn,combined,False,Air Conditioner
+2445,15.456066666666667,OFF,True,Hair Iron,A,knn,combined,False,Hairdryer
+2452,1.5408333333333333,ON,True,Water kettle,A,knn,combined,False,Heater
+2452,6.841566666666667,OFF,True,Water kettle,A,knn,combined,False,Heater
+2452,10.9423,ON,True,Soldering Iron,A,knn,combined,False,Fridge
+2452,13.892966666666666,OFF,True,Soldering Iron,A,knn,combined,False,Air Conditioner
+1877,1.3578666666666668,ON,True,Fan,A,rf,pq,True,Fan
+1877,2.9421,ON,False,Air Conditioner,A,rf,pq,True,Air Conditioner
+1877,5.676966666666667,OFF,True,Fan,A,rf,pq,True,Fan
+1877,7.111133333333333,OFF,False,Air Conditioner,A,rf,pq,True,Air Conditioner
+1878,1.2240333333333333,ON,True,Fan,A,rf,pq,True,Fan
+1878,2.9916,ON,True,Vacuum,A,rf,pq,True,Vacuum
+1878,5.642966666666666,OFF,True,Vacuum,A,rf,pq,True,Vacuum
+1878,6.810233333333334,OFF,True,Fan,A,rf,pq,True,Fan
+1885,1.6439,ON,False,Air Conditioner,A,rf,pq,True,Air Conditioner
+1885,3.8606666666666665,ON,False,Water kettle,A,rf,pq,False,Hairdryer
+1885,6.110766666666667,OFF,False,Water kettle,A,rf,pq,False,Hairdryer
+1885,7.5441666666666665,OFF,False,Air Conditioner,A,rf,pq,True,Fan
+1901,2.2127333333333334,ON,True,Water kettle,A,rf,pq,False,Hairdryer
+1901,4.4457,ON,False,Fridge,A,rf,pq,True,Fridge
+1901,9.811366666666666,OFF,True,Water kettle,A,rf,pq,False,Hairdryer
+1901,13.027433333333333,OFF,False,Fridge,A,rf,pq,True,Air Conditioner
+1917,1.8256666666666668,ON,True,Coffee maker,A,rf,pq,False,Heater
+1917,3.325833333333333,ON,True,Vacuum,A,rf,pq,True,Vacuum
+1917,6.1094333333333335,OFF,True,Vacuum,A,rf,pq,True,Vacuum
+1917,7.909633333333334,OFF,True,Coffee maker,A,rf,pq,False,Heater
+1933,1.2734333333333334,ON,True,Fridge,A,rf,pq,True,Fridge
+1933,5.2405,ON,False,Air Conditioner,A,rf,pq,True,Air Conditioner
+1933,12.324666666666667,OFF,False,Air Conditioner,A,rf,pq,True,Fridge
+1933,14.291533333333334,OFF,True,Fridge,A,rf,pq,True,Air Conditioner
+1949,7.4427666666666665,ON,True,Soldering Iron,A,rf,pq,False,Laptop
+1949,16.512566666666668,OFF,True,Laptop,A,rf,pq,True,Laptop
+1949,18.0964,OFF,True,Soldering Iron,A,rf,pq,False,Air Conditioner
+1965,1.2856,ON,False,Air Conditioner,A,rf,pq,True,Fan
+1965,2.9353,ON,True,Incandescent Light Bulb,A,rf,pq,True,Air Conditioner
+1965,4.285066666666666,ON,False,Hair Iron,A,rf,pq,False,Hairdryer
+1965,7.001266666666667,OFF,False,Air Conditioner,A,rf,pq,True,Air Conditioner
+1965,8.434366666666667,OFF,True,Incandescent Light Bulb,A,rf,pq,True,Fan
+1965,9.7175,OFF,False,Hair Iron,A,rf,pq,False,Air Conditioner
+1981,1.5114666666666667,ON,False,Hair Iron,A,rf,pq,False,Air Conditioner
+1981,3.5782,ON,False,Fan,A,rf,pq,True,Fan
+1981,6.261566666666667,ON,True,Water kettle,A,rf,pq,False,Hairdryer
+1981,8.194966666666666,OFF,False,Hair Iron,A,rf,pq,False,Air Conditioner
+1981,9.878333333333334,OFF,False,Fan,A,rf,pq,True,Fridge
+1981,11.595033333333333,OFF,True,Water kettle,A,rf,pq,False,Hairdryer
+1997,2.6320666666666668,ON,False,Coffee maker,A,rf,pq,False,Hairdryer
+1997,4.799766666666667,ON,True,Vacuum,A,rf,pq,True,Vacuum
+1997,12.4532,ON,False,Soldering Iron,A,rf,pq,False,Laptop
+1997,14.7209,OFF,False,Coffee maker,A,rf,pq,False,Hairdryer
+1997,16.2883,OFF,True,Vacuum,A,rf,pq,True,Vacuum
+1997,16.8052,OFF,False,Soldering Iron,A,rf,pq,False,Air Conditioner
+2000,1.6407,ON,True,Coffee maker,A,rf,pq,False,Hairdryer
+2000,8.274033333333334,ON,True,Hair Iron,A,rf,pq,False,Fan
+2000,11.7405,OFF,True,Coffee maker,A,rf,pq,False,Hairdryer
+2000,14.356933333333334,OFF,False,Fridge,A,rf,pq,True,Fan
+2000,16.440133333333332,OFF,True,Hair Iron,A,rf,pq,False,Fan
+2013,2.1289,ON,False,Coffee maker,A,rf,pq,False,Hairdryer
+2013,5.062366666666667,ON,False,Compact Fluorescent Lamp,A,rf,pq,True,Laptop
+2013,7.0958,ON,True,Vacuum,A,rf,pq,True,Vacuum
+2013,9.979333333333333,OFF,False,Coffee maker,A,rf,pq,False,Hairdryer
+2013,13.4298,OFF,True,Vacuum,A,rf,pq,True,Vacuum
+2029,1.5042,ON,True,Fan,A,rf,pq,True,Fan
+2029,3.554333333333333,ON,True,Hair Iron,A,rf,pq,False,Fan
+2029,6.0712,ON,True,Coffee maker,A,rf,pq,False,Hairdryer
+2029,8.454666666666666,OFF,True,Fan,A,rf,pq,True,Fridge
+2029,10.371466666666667,OFF,True,Hair Iron,A,rf,pq,False,Fan
+2029,11.854866666666666,OFF,True,Coffee maker,A,rf,pq,False,Hairdryer
+2045,1.1477,ON,True,Fridge,A,rf,pq,True,Air Conditioner
+2045,3.1984666666666666,ON,True,Coffee maker,A,rf,pq,False,Hairdryer
+2045,6.149633333333333,OFF,True,Fridge,A,rf,pq,True,Air Conditioner
+2045,7.967033333333333,OFF,True,Coffee maker,A,rf,pq,False,Hairdryer
+2061,1.2483,ON,True,Incandescent Light Bulb,A,rf,pq,True,Air Conditioner
+2061,9.046666666666667,ON,True,Soldering Iron,A,rf,pq,False,Laptop
+2061,10.879633333333333,OFF,True,Incandescent Light Bulb,A,rf,pq,True,Fan
+2061,12.829266666666667,OFF,True,Soldering Iron,A,rf,pq,False,Air Conditioner
+2077,1.1887333333333334,ON,True,Water kettle,A,rf,pq,False,Hairdryer
+2077,7.289666666666666,OFF,True,Water kettle,A,rf,pq,False,Hairdryer
+2093,3.7420666666666667,ON,True,Incandescent Light Bulb,A,rf,pq,True,Air Conditioner
+2093,7.776166666666667,OFF,True,Incandescent Light Bulb,A,rf,pq,True,Air Conditioner
+2109,2.4313,ON,True,Hair Iron,A,rf,pq,False,Air Conditioner
+2109,4.2478,ON,True,Fan,A,rf,pq,True,Fan
+2109,7.097533333333334,OFF,True,Fan,A,rf,pq,True,Fan
+2109,8.464033333333333,OFF,True,Hair Iron,A,rf,pq,False,Fan
+2125,1.8185333333333333,ON,True,Hair Iron,A,rf,pq,False,Air Conditioner
+2125,3.618133333333333,ON,True,Incandescent Light Bulb,A,rf,pq,True,Fan
+2125,5.934266666666667,OFF,True,Incandescent Light Bulb,A,rf,pq,True,Fan
+2125,7.3173,OFF,True,Hair Iron,A,rf,pq,False,Fan
+2141,1.2067333333333334,ON,False,Air Conditioner,A,rf,pq,True,Air Conditioner
+2141,2.8896333333333333,ON,False,Hair Iron,A,rf,pq,False,Fan
+2141,5.988933333333334,OFF,False,Air Conditioner,A,rf,pq,True,Air Conditioner
+2141,7.521933333333333,OFF,False,Hair Iron,A,rf,pq,False,Air Conditioner
+2157,2.0321666666666665,ON,False,Fan,A,rf,pq,True,Fan
+2157,5.166266666666667,ON,True,Fridge,A,rf,pq,True,Air Conditioner
+2157,12.084566666666667,OFF,True,Fridge,A,rf,pq,True,Fan
+2157,13.7683,OFF,False,Fan,A,rf,pq,True,Fan
+2173,1.3419333333333334,ON,True,Vacuum,A,rf,pq,True,Vacuum
+2173,6.542033333333333,OFF,True,Vacuum,A,rf,pq,True,Vacuum
+2189,1.2421666666666666,ON,True,Fan,A,rf,pq,True,Fan
+2189,2.9760666666666666,ON,True,Incandescent Light Bulb,A,rf,pq,True,Air Conditioner
+2189,5.627,OFF,True,Fan,A,rf,pq,True,Fan
+2189,6.994166666666667,OFF,True,Incandescent Light Bulb,A,rf,pq,True,Air Conditioner
+2200,1.7279666666666667,ON,True,Coffee maker,A,rf,pq,False,Hairdryer
+2200,4.9299333333333335,ON,True,Fan,A,rf,pq,True,Air Conditioner
+2200,8.0819,OFF,True,Fan,A,rf,pq,True,Fridge
+2317,3.3872,ON,True,Fan,A,rf,pq,True,Air Conditioner
+2365,1.4073333333333333,ON,False,Air Conditioner,A,rf,pq,True,Fan
+2365,2.0241333333333333,ON,False,Compact Fluorescent Lamp,A,rf,pq,True,Compact Fluorescent Lamp
+2365,6.8918,OFF,False,Air Conditioner,A,rf,pq,True,Air Conditioner
+2381,1.8843333333333334,ON,False,Air Conditioner,A,rf,pq,True,Fan
+2381,2.3011,ON,False,Fan,A,rf,pq,True,Fan
+2381,6.4019,OFF,False,Air Conditioner,A,rf,pq,True,Air Conditioner
+2381,8.0689,OFF,False,Fan,A,rf,pq,True,Fan
+2397,0.46596666666666664,ON,True,Hair Iron,A,rf,pq,False,Fan
+2397,4.3503,ON,False,Air Conditioner,A,rf,pq,True,Fan
+2397,4.833733333333333,OFF,True,Hair Iron,A,rf,pq,False,Air Conditioner
+2397,9.218,OFF,False,Air Conditioner,A,rf,pq,True,Air Conditioner
+2413,1.9977,ON,False,Air Conditioner,A,rf,pq,True,Fan
+2413,2.2643333333333335,ON,True,Vacuum,A,rf,pq,True,Vacuum
+2413,5.214,OFF,False,Air Conditioner,A,rf,pq,True,Fridge
+2413,6.7138333333333335,OFF,True,Vacuum,A,rf,pq,True,Vacuum
+2429,0.8022,ON,True,Water kettle,A,rf,pq,False,Hairdryer
+2429,3.5201,ON,False,Air Conditioner,A,rf,pq,True,Fan
+2429,3.9536333333333333,OFF,True,Water kettle,A,rf,pq,False,Hairdryer
+2429,7.321833333333333,OFF,False,Air Conditioner,A,rf,pq,True,Air Conditioner
+2445,8.591066666666666,ON,True,Hair Iron,A,rf,pq,False,Fan
+2445,10.5406,ON,False,Soldering Iron,A,rf,pq,False,Laptop
+2445,13.6065,OFF,False,Soldering Iron,A,rf,pq,False,Air Conditioner
+2445,15.456066666666667,OFF,True,Hair Iron,A,rf,pq,False,Fan
+2452,1.5408333333333333,ON,True,Water kettle,A,rf,pq,False,Hairdryer
+2452,6.841566666666667,OFF,True,Water kettle,A,rf,pq,False,Hairdryer
+2452,10.9423,ON,True,Soldering Iron,A,rf,pq,False,Laptop
+2452,13.892966666666666,OFF,True,Soldering Iron,A,rf,pq,False,Air Conditioner
+1877,1.3578666666666668,ON,True,Fan,A,rf,scale_free,True,Air Conditioner
+1877,2.9421,ON,False,Air Conditioner,A,rf,scale_free,True,Air Conditioner
+1877,5.676966666666667,OFF,True,Fan,A,rf,scale_free,True,Air Conditioner
+1877,7.111133333333333,OFF,False,Air Conditioner,A,rf,scale_free,True,Hairdryer
+1878,1.2240333333333333,ON,True,Fan,A,rf,scale_free,True,Air Conditioner
+1878,2.9916,ON,True,Vacuum,A,rf,scale_free,True,Vacuum
+1878,5.642966666666666,OFF,True,Vacuum,A,rf,scale_free,True,Vacuum
+1878,6.810233333333334,OFF,True,Fan,A,rf,scale_free,True,Air Conditioner
+1885,1.6439,ON,False,Air Conditioner,A,rf,scale_free,True,Air Conditioner
+1885,3.8606666666666665,ON,False,Water kettle,A,rf,scale_free,False,Heater
+1885,6.110766666666667,OFF,False,Water kettle,A,rf,scale_free,False,Hairdryer
+1885,7.5441666666666665,OFF,False,Air Conditioner,A,rf,scale_free,True,Hairdryer
+1901,2.2127333333333334,ON,True,Water kettle,A,rf,scale_free,False,Heater
+1901,4.4457,ON,False,Fridge,A,rf,scale_free,True,Fridge
+1901,9.811366666666666,OFF,True,Water kettle,A,rf,scale_free,False,Heater
+1901,13.027433333333333,OFF,False,Fridge,A,rf,scale_free,True,Fridge
+1917,1.8256666666666668,ON,True,Coffee maker,A,rf,scale_free,False,Hairdryer
+1917,3.325833333333333,ON,True,Vacuum,A,rf,scale_free,True,Vacuum
+1917,6.1094333333333335,OFF,True,Vacuum,A,rf,scale_free,True,Vacuum
+1917,7.909633333333334,OFF,True,Coffee maker,A,rf,scale_free,False,Heater
+1933,1.2734333333333334,ON,True,Fridge,A,rf,scale_free,True,Air Conditioner
+1933,5.2405,ON,False,Air Conditioner,A,rf,scale_free,True,Fridge
+1933,12.324666666666667,OFF,False,Air Conditioner,A,rf,scale_free,True,Hairdryer
+1933,14.291533333333334,OFF,True,Fridge,A,rf,scale_free,True,Fridge
+1949,7.4427666666666665,ON,True,Soldering Iron,A,rf,scale_free,False,Fan
+1949,16.512566666666668,OFF,True,Laptop,A,rf,scale_free,True,Laptop
+1949,18.0964,OFF,True,Soldering Iron,A,rf,scale_free,False,Fridge
+1965,1.2856,ON,False,Air Conditioner,A,rf,scale_free,True,Air Conditioner
+1965,2.9353,ON,True,Incandescent Light Bulb,A,rf,scale_free,True,Incandescent Light Bulb
+1965,4.285066666666666,ON,False,Hair Iron,A,rf,scale_free,False,Hairdryer
+1965,7.001266666666667,OFF,False,Air Conditioner,A,rf,scale_free,True,Hairdryer
+1965,8.434366666666667,OFF,True,Incandescent Light Bulb,A,rf,scale_free,True,Hairdryer
+1965,9.7175,OFF,False,Hair Iron,A,rf,scale_free,False,Hairdryer
+1981,1.5114666666666667,ON,False,Hair Iron,A,rf,scale_free,False,Hairdryer
+1981,3.5782,ON,False,Fan,A,rf,scale_free,True,Air Conditioner
+1981,6.261566666666667,ON,True,Water kettle,A,rf,scale_free,False,Hairdryer
+1981,8.194966666666666,OFF,False,Hair Iron,A,rf,scale_free,False,Hairdryer
+1981,9.878333333333334,OFF,False,Fan,A,rf,scale_free,True,Fridge
+1981,11.595033333333333,OFF,True,Water kettle,A,rf,scale_free,False,Hairdryer
+1997,2.6320666666666668,ON,False,Coffee maker,A,rf,scale_free,False,Hairdryer
+1997,4.799766666666667,ON,True,Vacuum,A,rf,scale_free,True,Vacuum
+1997,12.4532,ON,False,Soldering Iron,A,rf,scale_free,False,Hairdryer
+1997,14.7209,OFF,False,Coffee maker,A,rf,scale_free,False,Heater
+1997,16.2883,OFF,True,Vacuum,A,rf,scale_free,True,Vacuum
+1997,16.8052,OFF,False,Soldering Iron,A,rf,scale_free,False,Fridge
+2000,1.6407,ON,True,Coffee maker,A,rf,scale_free,False,Hairdryer
+2000,8.274033333333334,ON,True,Hair Iron,A,rf,scale_free,False,Hairdryer
+2000,11.7405,OFF,True,Coffee maker,A,rf,scale_free,False,Hairdryer
+2000,14.356933333333334,OFF,False,Fridge,A,rf,scale_free,True,Fridge
+2000,16.440133333333332,OFF,True,Hair Iron,A,rf,scale_free,False,Hairdryer
+2013,2.1289,ON,False,Coffee maker,A,rf,scale_free,False,Heater
+2013,5.062366666666667,ON,False,Compact Fluorescent Lamp,A,rf,scale_free,True,Compact Fluorescent Lamp
+2013,7.0958,ON,True,Vacuum,A,rf,scale_free,True,Vacuum
+2013,9.979333333333333,OFF,False,Coffee maker,A,rf,scale_free,False,Heater
+2013,13.4298,OFF,True,Vacuum,A,rf,scale_free,True,Vacuum
+2029,1.5042,ON,True,Fan,A,rf,scale_free,True,Air Conditioner
+2029,3.554333333333333,ON,True,Hair Iron,A,rf,scale_free,False,Hairdryer
+2029,6.0712,ON,True,Coffee maker,A,rf,scale_free,False,Hairdryer
+2029,8.454666666666666,OFF,True,Fan,A,rf,scale_free,True,Air Conditioner
+2029,10.371466666666667,OFF,True,Hair Iron,A,rf,scale_free,False,Hairdryer
+2029,11.854866666666666,OFF,True,Coffee maker,A,rf,scale_free,False,Hairdryer
+2045,1.1477,ON,True,Fridge,A,rf,scale_free,True,Fridge
+2045,3.1984666666666666,ON,True,Coffee maker,A,rf,scale_free,False,Hairdryer
+2045,6.149633333333333,OFF,True,Fridge,A,rf,scale_free,True,Fridge
+2045,7.967033333333333,OFF,True,Coffee maker,A,rf,scale_free,False,Hairdryer
+2061,1.2483,ON,True,Incandescent Light Bulb,A,rf,scale_free,True,Incandescent Light Bulb
+2061,9.046666666666667,ON,True,Soldering Iron,A,rf,scale_free,False,Incandescent Light Bulb
+2061,10.879633333333333,OFF,True,Incandescent Light Bulb,A,rf,scale_free,True,Hairdryer
+2061,12.829266666666667,OFF,True,Soldering Iron,A,rf,scale_free,False,Fridge
+2077,1.1887333333333334,ON,True,Water kettle,A,rf,scale_free,False,Heater
+2077,7.289666666666666,OFF,True,Water kettle,A,rf,scale_free,False,Heater
+2093,3.7420666666666667,ON,True,Incandescent Light Bulb,A,rf,scale_free,True,Incandescent Light Bulb
+2093,7.776166666666667,OFF,True,Incandescent Light Bulb,A,rf,scale_free,True,Incandescent Light Bulb
+2109,2.4313,ON,True,Hair Iron,A,rf,scale_free,False,Hairdryer
+2109,4.2478,ON,True,Fan,A,rf,scale_free,True,Air Conditioner
+2109,7.097533333333334,OFF,True,Fan,A,rf,scale_free,True,Air Conditioner
+2109,8.464033333333333,OFF,True,Hair Iron,A,rf,scale_free,False,Hairdryer
+2125,1.8185333333333333,ON,True,Hair Iron,A,rf,scale_free,False,Hairdryer
+2125,3.618133333333333,ON,True,Incandescent Light Bulb,A,rf,scale_free,True,Hairdryer
+2125,5.934266666666667,OFF,True,Incandescent Light Bulb,A,rf,scale_free,True,Hairdryer
+2125,7.3173,OFF,True,Hair Iron,A,rf,scale_free,False,Hairdryer
+2141,1.2067333333333334,ON,False,Air Conditioner,A,rf,scale_free,True,Air Conditioner
+2141,2.8896333333333333,ON,False,Hair Iron,A,rf,scale_free,False,Hairdryer
+2141,5.988933333333334,OFF,False,Air Conditioner,A,rf,scale_free,True,Air Conditioner
+2141,7.521933333333333,OFF,False,Hair Iron,A,rf,scale_free,False,Hairdryer
+2157,2.0321666666666665,ON,False,Fan,A,rf,scale_free,True,Air Conditioner
+2157,5.166266666666667,ON,True,Fridge,A,rf,scale_free,True,Fridge
+2157,12.084566666666667,OFF,True,Fridge,A,rf,scale_free,True,Fridge
+2157,13.7683,OFF,False,Fan,A,rf,scale_free,True,Air Conditioner
+2173,1.3419333333333334,ON,True,Vacuum,A,rf,scale_free,True,Vacuum
+2173,6.542033333333333,OFF,True,Vacuum,A,rf,scale_free,True,Vacuum
+2189,1.2421666666666666,ON,True,Fan,A,rf,scale_free,True,Air Conditioner
+2189,2.9760666666666666,ON,True,Incandescent Light Bulb,A,rf,scale_free,True,Hairdryer
+2189,5.627,OFF,True,Fan,A,rf,scale_free,True,Air Conditioner
+2189,6.994166666666667,OFF,True,Incandescent Light Bulb,A,rf,scale_free,True,Incandescent Light Bulb
+2200,1.7279666666666667,ON,True,Coffee maker,A,rf,scale_free,False,Hairdryer
+2200,4.9299333333333335,ON,True,Fan,A,rf,scale_free,True,Air Conditioner
+2200,8.0819,OFF,True,Fan,A,rf,scale_free,True,Air Conditioner
+2317,3.3872,ON,True,Fan,A,rf,scale_free,True,Air Conditioner
+2365,1.4073333333333333,ON,False,Air Conditioner,A,rf,scale_free,True,Air Conditioner
+2365,2.0241333333333333,ON,False,Compact Fluorescent Lamp,A,rf,scale_free,True,Compact Fluorescent Lamp
+2365,6.8918,OFF,False,Air Conditioner,A,rf,scale_free,True,Hairdryer
+2381,1.8843333333333334,ON,False,Air Conditioner,A,rf,scale_free,True,Air Conditioner
+2381,2.3011,ON,False,Fan,A,rf,scale_free,True,Air Conditioner
+2381,6.4019,OFF,False,Air Conditioner,A,rf,scale_free,True,Hairdryer
+2381,8.0689,OFF,False,Fan,A,rf,scale_free,True,Air Conditioner
+2397,0.46596666666666664,ON,True,Hair Iron,A,rf,scale_free,False,Hairdryer
+2397,4.3503,ON,False,Air Conditioner,A,rf,scale_free,True,Air Conditioner
+2397,4.833733333333333,OFF,True,Hair Iron,A,rf,scale_free,False,Hairdryer
+2397,9.218,OFF,False,Air Conditioner,A,rf,scale_free,True,Hairdryer
+2413,1.9977,ON,False,Air Conditioner,A,rf,scale_free,True,Air Conditioner
+2413,2.2643333333333335,ON,True,Vacuum,A,rf,scale_free,True,Vacuum
+2413,5.214,OFF,False,Air Conditioner,A,rf,scale_free,True,Air Conditioner
+2413,6.7138333333333335,OFF,True,Vacuum,A,rf,scale_free,True,Vacuum
+2429,0.8022,ON,True,Water kettle,A,rf,scale_free,False,Heater
+2429,3.5201,ON,False,Air Conditioner,A,rf,scale_free,True,Air Conditioner
+2429,3.9536333333333333,OFF,True,Water kettle,A,rf,scale_free,False,Heater
+2429,7.321833333333333,OFF,False,Air Conditioner,A,rf,scale_free,True,Hairdryer
+2445,8.591066666666666,ON,True,Hair Iron,A,rf,scale_free,False,Hairdryer
+2445,10.5406,ON,False,Soldering Iron,A,rf,scale_free,False,Incandescent Light Bulb
+2445,13.6065,OFF,False,Soldering Iron,A,rf,scale_free,False,Fridge
+2445,15.456066666666667,OFF,True,Hair Iron,A,rf,scale_free,False,Hairdryer
+2452,1.5408333333333333,ON,True,Water kettle,A,rf,scale_free,False,Hairdryer
+2452,6.841566666666667,OFF,True,Water kettle,A,rf,scale_free,False,Hairdryer
+2452,10.9423,ON,True,Soldering Iron,A,rf,scale_free,False,Fan
+2452,13.892966666666666,OFF,True,Soldering Iron,A,rf,scale_free,False,Fridge
+1877,1.3578666666666668,ON,True,Fan,A,rf,scale_free_i1,True,Fan
+1877,2.9421,ON,False,Air Conditioner,A,rf,scale_free_i1,True,Air Conditioner
+1877,5.676966666666667,OFF,True,Fan,A,rf,scale_free_i1,True,Fan
+1877,7.111133333333333,OFF,False,Air Conditioner,A,rf,scale_free_i1,True,Air Conditioner
+1878,1.2240333333333333,ON,True,Fan,A,rf,scale_free_i1,True,Fan
+1878,2.9916,ON,True,Vacuum,A,rf,scale_free_i1,True,Vacuum
+1878,5.642966666666666,OFF,True,Vacuum,A,rf,scale_free_i1,True,Vacuum
+1878,6.810233333333334,OFF,True,Fan,A,rf,scale_free_i1,True,Air Conditioner
+1885,1.6439,ON,False,Air Conditioner,A,rf,scale_free_i1,True,Air Conditioner
+1885,3.8606666666666665,ON,False,Water kettle,A,rf,scale_free_i1,False,Heater
+1885,6.110766666666667,OFF,False,Water kettle,A,rf,scale_free_i1,False,Heater
+1885,7.5441666666666665,OFF,False,Air Conditioner,A,rf,scale_free_i1,True,Air Conditioner
+1901,2.2127333333333334,ON,True,Water kettle,A,rf,scale_free_i1,False,Heater
+1901,4.4457,ON,False,Fridge,A,rf,scale_free_i1,True,Fridge
+1901,9.811366666666666,OFF,True,Water kettle,A,rf,scale_free_i1,False,Heater
+1901,13.027433333333333,OFF,False,Fridge,A,rf,scale_free_i1,True,Fridge
+1917,1.8256666666666668,ON,True,Coffee maker,A,rf,scale_free_i1,False,Heater
+1917,3.325833333333333,ON,True,Vacuum,A,rf,scale_free_i1,True,Vacuum
+1917,6.1094333333333335,OFF,True,Vacuum,A,rf,scale_free_i1,True,Vacuum
+1917,7.909633333333334,OFF,True,Coffee maker,A,rf,scale_free_i1,False,Heater
+1933,1.2734333333333334,ON,True,Fridge,A,rf,scale_free_i1,True,Fridge
+1933,5.2405,ON,False,Air Conditioner,A,rf,scale_free_i1,True,Air Conditioner
+1933,12.324666666666667,OFF,False,Air Conditioner,A,rf,scale_free_i1,True,Fridge
+1933,14.291533333333334,OFF,True,Fridge,A,rf,scale_free_i1,True,Fridge
+1949,7.4427666666666665,ON,True,Soldering Iron,A,rf,scale_free_i1,False,Air Conditioner
+1949,16.512566666666668,OFF,True,Laptop,A,rf,scale_free_i1,True,Laptop
+1949,18.0964,OFF,True,Soldering Iron,A,rf,scale_free_i1,False,Fridge
+1965,1.2856,ON,False,Air Conditioner,A,rf,scale_free_i1,True,Air Conditioner
+1965,2.9353,ON,True,Incandescent Light Bulb,A,rf,scale_free_i1,True,Incandescent Light Bulb
+1965,4.285066666666666,ON,False,Hair Iron,A,rf,scale_free_i1,False,Incandescent Light Bulb
+1965,7.001266666666667,OFF,False,Air Conditioner,A,rf,scale_free_i1,True,Fridge
+1965,8.434366666666667,OFF,True,Incandescent Light Bulb,A,rf,scale_free_i1,True,Fan
+1965,9.7175,OFF,False,Hair Iron,A,rf,scale_free_i1,False,Incandescent Light Bulb
+1981,1.5114666666666667,ON,False,Hair Iron,A,rf,scale_free_i1,False,Incandescent Light Bulb
+1981,3.5782,ON,False,Fan,A,rf,scale_free_i1,True,Fan
+1981,6.261566666666667,ON,True,Water kettle,A,rf,scale_free_i1,False,Heater
+1981,8.194966666666666,OFF,False,Hair Iron,A,rf,scale_free_i1,False,Fan
+1981,9.878333333333334,OFF,False,Fan,A,rf,scale_free_i1,True,Fan
+1981,11.595033333333333,OFF,True,Water kettle,A,rf,scale_free_i1,False,Heater
+1997,2.6320666666666668,ON,False,Coffee maker,A,rf,scale_free_i1,False,Heater
+1997,4.799766666666667,ON,True,Vacuum,A,rf,scale_free_i1,True,Vacuum
+1997,12.4532,ON,False,Soldering Iron,A,rf,scale_free_i1,False,Air Conditioner
+1997,14.7209,OFF,False,Coffee maker,A,rf,scale_free_i1,False,Heater
+1997,16.2883,OFF,True,Vacuum,A,rf,scale_free_i1,True,Vacuum
+1997,16.8052,OFF,False,Soldering Iron,A,rf,scale_free_i1,False,Fridge
+2000,1.6407,ON,True,Coffee maker,A,rf,scale_free_i1,False,Hairdryer
+2000,8.274033333333334,ON,True,Hair Iron,A,rf,scale_free_i1,False,Fan
+2000,11.7405,OFF,True,Coffee maker,A,rf,scale_free_i1,False,Heater
+2000,14.356933333333334,OFF,False,Fridge,A,rf,scale_free_i1,True,Fridge
+2000,16.440133333333332,OFF,True,Hair Iron,A,rf,scale_free_i1,False,Fan
+2013,2.1289,ON,False,Coffee maker,A,rf,scale_free_i1,False,Heater
+2013,5.062366666666667,ON,False,Compact Fluorescent Lamp,A,rf,scale_free_i1,True,Compact Fluorescent Lamp
+2013,7.0958,ON,True,Vacuum,A,rf,scale_free_i1,True,Vacuum
+2013,9.979333333333333,OFF,False,Coffee maker,A,rf,scale_free_i1,False,Heater
+2013,13.4298,OFF,True,Vacuum,A,rf,scale_free_i1,True,Vacuum
+2029,1.5042,ON,True,Fan,A,rf,scale_free_i1,True,Fan
+2029,3.554333333333333,ON,True,Hair Iron,A,rf,scale_free_i1,False,Fan
+2029,6.0712,ON,True,Coffee maker,A,rf,scale_free_i1,False,Heater
+2029,8.454666666666666,OFF,True,Fan,A,rf,scale_free_i1,True,Fan
+2029,10.371466666666667,OFF,True,Hair Iron,A,rf,scale_free_i1,False,Incandescent Light Bulb
+2029,11.854866666666666,OFF,True,Coffee maker,A,rf,scale_free_i1,False,Hairdryer
+2045,1.1477,ON,True,Fridge,A,rf,scale_free_i1,True,Fridge
+2045,3.1984666666666666,ON,True,Coffee maker,A,rf,scale_free_i1,False,Hairdryer
+2045,6.149633333333333,OFF,True,Fridge,A,rf,scale_free_i1,True,Fridge
+2045,7.967033333333333,OFF,True,Coffee maker,A,rf,scale_free_i1,False,Heater
+2061,1.2483,ON,True,Incandescent Light Bulb,A,rf,scale_free_i1,True,Incandescent Light Bulb
+2061,9.046666666666667,ON,True,Soldering Iron,A,rf,scale_free_i1,False,Incandescent Light Bulb
+2061,10.879633333333333,OFF,True,Incandescent Light Bulb,A,rf,scale_free_i1,True,Fan
+2061,12.829266666666667,OFF,True,Soldering Iron,A,rf,scale_free_i1,False,Fridge
+2077,1.1887333333333334,ON,True,Water kettle,A,rf,scale_free_i1,False,Heater
+2077,7.289666666666666,OFF,True,Water kettle,A,rf,scale_free_i1,False,Heater
+2093,3.7420666666666667,ON,True,Incandescent Light Bulb,A,rf,scale_free_i1,True,Incandescent Light Bulb
+2093,7.776166666666667,OFF,True,Incandescent Light Bulb,A,rf,scale_free_i1,True,Incandescent Light Bulb
+2109,2.4313,ON,True,Hair Iron,A,rf,scale_free_i1,False,Incandescent Light Bulb
+2109,4.2478,ON,True,Fan,A,rf,scale_free_i1,True,Fan
+2109,7.097533333333334,OFF,True,Fan,A,rf,scale_free_i1,True,Air Conditioner
+2109,8.464033333333333,OFF,True,Hair Iron,A,rf,scale_free_i1,False,Incandescent Light Bulb
+2125,1.8185333333333333,ON,True,Hair Iron,A,rf,scale_free_i1,False,Incandescent Light Bulb
+2125,3.618133333333333,ON,True,Incandescent Light Bulb,A,rf,scale_free_i1,True,Fan
+2125,5.934266666666667,OFF,True,Incandescent Light Bulb,A,rf,scale_free_i1,True,Fan
+2125,7.3173,OFF,True,Hair Iron,A,rf,scale_free_i1,False,Incandescent Light Bulb
+2141,1.2067333333333334,ON,False,Air Conditioner,A,rf,scale_free_i1,True,Air Conditioner
+2141,2.8896333333333333,ON,False,Hair Iron,A,rf,scale_free_i1,False,Incandescent Light Bulb
+2141,5.988933333333334,OFF,False,Air Conditioner,A,rf,scale_free_i1,True,Air Conditioner
+2141,7.521933333333333,OFF,False,Hair Iron,A,rf,scale_free_i1,False,Incandescent Light Bulb
+2157,2.0321666666666665,ON,False,Fan,A,rf,scale_free_i1,True,Fan
+2157,5.166266666666667,ON,True,Fridge,A,rf,scale_free_i1,True,Fridge
+2157,12.084566666666667,OFF,True,Fridge,A,rf,scale_free_i1,True,Fridge
+2157,13.7683,OFF,False,Fan,A,rf,scale_free_i1,True,Air Conditioner
+2173,1.3419333333333334,ON,True,Vacuum,A,rf,scale_free_i1,True,Vacuum
+2173,6.542033333333333,OFF,True,Vacuum,A,rf,scale_free_i1,True,Vacuum
+2189,1.2421666666666666,ON,True,Fan,A,rf,scale_free_i1,True,Fan
+2189,2.9760666666666666,ON,True,Incandescent Light Bulb,A,rf,scale_free_i1,True,Fan
+2189,5.627,OFF,True,Fan,A,rf,scale_free_i1,True,Air Conditioner
+2189,6.994166666666667,OFF,True,Incandescent Light Bulb,A,rf,scale_free_i1,True,Incandescent Light Bulb
+2200,1.7279666666666667,ON,True,Coffee maker,A,rf,scale_free_i1,False,Hairdryer
+2200,4.9299333333333335,ON,True,Fan,A,rf,scale_free_i1,True,Fan
+2200,8.0819,OFF,True,Fan,A,rf,scale_free_i1,True,Fan
+2317,3.3872,ON,True,Fan,A,rf,scale_free_i1,True,Fan
+2365,1.4073333333333333,ON,False,Air Conditioner,A,rf,scale_free_i1,True,Air Conditioner
+2365,2.0241333333333333,ON,False,Compact Fluorescent Lamp,A,rf,scale_free_i1,True,Compact Fluorescent Lamp
+2365,6.8918,OFF,False,Air Conditioner,A,rf,scale_free_i1,True,Fridge
+2381,1.8843333333333334,ON,False,Air Conditioner,A,rf,scale_free_i1,True,Air Conditioner
+2381,2.3011,ON,False,Fan,A,rf,scale_free_i1,True,Fan
+2381,6.4019,OFF,False,Air Conditioner,A,rf,scale_free_i1,True,Fridge
+2381,8.0689,OFF,False,Fan,A,rf,scale_free_i1,True,Air Conditioner
+2397,0.46596666666666664,ON,True,Hair Iron,A,rf,scale_free_i1,False,Incandescent Light Bulb
+2397,4.3503,ON,False,Air Conditioner,A,rf,scale_free_i1,True,Air Conditioner
+2397,4.833733333333333,OFF,True,Hair Iron,A,rf,scale_free_i1,False,Fan
+2397,9.218,OFF,False,Air Conditioner,A,rf,scale_free_i1,True,Fridge
+2413,1.9977,ON,False,Air Conditioner,A,rf,scale_free_i1,True,Air Conditioner
+2413,2.2643333333333335,ON,True,Vacuum,A,rf,scale_free_i1,True,Vacuum
+2413,5.214,OFF,False,Air Conditioner,A,rf,scale_free_i1,True,Fridge
+2413,6.7138333333333335,OFF,True,Vacuum,A,rf,scale_free_i1,True,Vacuum
+2429,0.8022,ON,True,Water kettle,A,rf,scale_free_i1,False,Heater
+2429,3.5201,ON,False,Air Conditioner,A,rf,scale_free_i1,True,Air Conditioner
+2429,3.9536333333333333,OFF,True,Water kettle,A,rf,scale_free_i1,False,Heater
+2429,7.321833333333333,OFF,False,Air Conditioner,A,rf,scale_free_i1,True,Fridge
+2445,8.591066666666666,ON,True,Hair Iron,A,rf,scale_free_i1,False,Fan
+2445,10.5406,ON,False,Soldering Iron,A,rf,scale_free_i1,False,Incandescent Light Bulb
+2445,13.6065,OFF,False,Soldering Iron,A,rf,scale_free_i1,False,Fridge
+2445,15.456066666666667,OFF,True,Hair Iron,A,rf,scale_free_i1,False,Incandescent Light Bulb
+2452,1.5408333333333333,ON,True,Water kettle,A,rf,scale_free_i1,False,Heater
+2452,6.841566666666667,OFF,True,Water kettle,A,rf,scale_free_i1,False,Heater
+2452,10.9423,ON,True,Soldering Iron,A,rf,scale_free_i1,False,Air Conditioner
+2452,13.892966666666666,OFF,True,Soldering Iron,A,rf,scale_free_i1,False,Fridge
+1877,1.3578666666666668,ON,True,Fan,A,rf,combined,True,Fan
+1877,2.9421,ON,False,Air Conditioner,A,rf,combined,True,Air Conditioner
+1877,5.676966666666667,OFF,True,Fan,A,rf,combined,True,Air Conditioner
+1877,7.111133333333333,OFF,False,Air Conditioner,A,rf,combined,True,Air Conditioner
+1878,1.2240333333333333,ON,True,Fan,A,rf,combined,True,Fan
+1878,2.9916,ON,True,Vacuum,A,rf,combined,True,Vacuum
+1878,5.642966666666666,OFF,True,Vacuum,A,rf,combined,True,Vacuum
+1878,6.810233333333334,OFF,True,Fan,A,rf,combined,True,Air Conditioner
+1885,1.6439,ON,False,Air Conditioner,A,rf,combined,True,Fan
+1885,3.8606666666666665,ON,False,Water kettle,A,rf,combined,False,Heater
+1885,6.110766666666667,OFF,False,Water kettle,A,rf,combined,False,Heater
+1885,7.5441666666666665,OFF,False,Air Conditioner,A,rf,combined,True,Air Conditioner
+1901,2.2127333333333334,ON,True,Water kettle,A,rf,combined,False,Heater
+1901,4.4457,ON,False,Fridge,A,rf,combined,True,Fridge
+1901,9.811366666666666,OFF,True,Water kettle,A,rf,combined,False,Heater
+1901,13.027433333333333,OFF,False,Fridge,A,rf,combined,True,Fridge
+1917,1.8256666666666668,ON,True,Coffee maker,A,rf,combined,False,Heater
+1917,3.325833333333333,ON,True,Vacuum,A,rf,combined,True,Vacuum
+1917,6.1094333333333335,OFF,True,Vacuum,A,rf,combined,True,Vacuum
+1917,7.909633333333334,OFF,True,Coffee maker,A,rf,combined,False,Heater
+1933,1.2734333333333334,ON,True,Fridge,A,rf,combined,True,Fridge
+1933,5.2405,ON,False,Air Conditioner,A,rf,combined,True,Fridge
+1933,12.324666666666667,OFF,False,Air Conditioner,A,rf,combined,True,Fridge
+1933,14.291533333333334,OFF,True,Fridge,A,rf,combined,True,Fridge
+1949,7.4427666666666665,ON,True,Soldering Iron,A,rf,combined,False,Incandescent Light Bulb
+1949,16.512566666666668,OFF,True,Laptop,A,rf,combined,True,Laptop
+1949,18.0964,OFF,True,Soldering Iron,A,rf,combined,False,Fridge
+1965,1.2856,ON,False,Air Conditioner,A,rf,combined,True,Fridge
+1965,2.9353,ON,True,Incandescent Light Bulb,A,rf,combined,True,Incandescent Light Bulb
+1965,4.285066666666666,ON,False,Hair Iron,A,rf,combined,False,Hairdryer
+1965,7.001266666666667,OFF,False,Air Conditioner,A,rf,combined,True,Fridge
+1965,8.434366666666667,OFF,True,Incandescent Light Bulb,A,rf,combined,True,Fridge
+1965,9.7175,OFF,False,Hair Iron,A,rf,combined,False,Hairdryer
+1981,1.5114666666666667,ON,False,Hair Iron,A,rf,combined,False,Hairdryer
+1981,3.5782,ON,False,Fan,A,rf,combined,True,Fan
+1981,6.261566666666667,ON,True,Water kettle,A,rf,combined,False,Heater
+1981,8.194966666666666,OFF,False,Hair Iron,A,rf,combined,False,Hairdryer
+1981,9.878333333333334,OFF,False,Fan,A,rf,combined,True,Fan
+1981,11.595033333333333,OFF,True,Water kettle,A,rf,combined,False,Heater
+1997,2.6320666666666668,ON,False,Coffee maker,A,rf,combined,False,Heater
+1997,4.799766666666667,ON,True,Vacuum,A,rf,combined,True,Vacuum
+1997,12.4532,ON,False,Soldering Iron,A,rf,combined,False,Fridge
+1997,14.7209,OFF,False,Coffee maker,A,rf,combined,False,Heater
+1997,16.2883,OFF,True,Vacuum,A,rf,combined,True,Vacuum
+1997,16.8052,OFF,False,Soldering Iron,A,rf,combined,False,Fridge
+2000,1.6407,ON,True,Coffee maker,A,rf,combined,False,Hairdryer
+2000,8.274033333333334,ON,True,Hair Iron,A,rf,combined,False,Hairdryer
+2000,11.7405,OFF,True,Coffee maker,A,rf,combined,False,Heater
+2000,14.356933333333334,OFF,False,Fridge,A,rf,combined,True,Fridge
+2000,16.440133333333332,OFF,True,Hair Iron,A,rf,combined,False,Hairdryer
+2013,2.1289,ON,False,Coffee maker,A,rf,combined,False,Heater
+2013,5.062366666666667,ON,False,Compact Fluorescent Lamp,A,rf,combined,True,Compact Fluorescent Lamp
+2013,7.0958,ON,True,Vacuum,A,rf,combined,True,Vacuum
+2013,9.979333333333333,OFF,False,Coffee maker,A,rf,combined,False,Heater
+2013,13.4298,OFF,True,Vacuum,A,rf,combined,True,Vacuum
+2029,1.5042,ON,True,Fan,A,rf,combined,True,Fan
+2029,3.554333333333333,ON,True,Hair Iron,A,rf,combined,False,Hairdryer
+2029,6.0712,ON,True,Coffee maker,A,rf,combined,False,Heater
+2029,8.454666666666666,OFF,True,Fan,A,rf,combined,True,Fan
+2029,10.371466666666667,OFF,True,Hair Iron,A,rf,combined,False,Hairdryer
+2029,11.854866666666666,OFF,True,Coffee maker,A,rf,combined,False,Hairdryer
+2045,1.1477,ON,True,Fridge,A,rf,combined,True,Fridge
+2045,3.1984666666666666,ON,True,Coffee maker,A,rf,combined,False,Hairdryer
+2045,6.149633333333333,OFF,True,Fridge,A,rf,combined,True,Fridge
+2045,7.967033333333333,OFF,True,Coffee maker,A,rf,combined,False,Heater
+2061,1.2483,ON,True,Incandescent Light Bulb,A,rf,combined,True,Incandescent Light Bulb
+2061,9.046666666666667,ON,True,Soldering Iron,A,rf,combined,False,Incandescent Light Bulb
+2061,10.879633333333333,OFF,True,Incandescent Light Bulb,A,rf,combined,True,Fridge
+2061,12.829266666666667,OFF,True,Soldering Iron,A,rf,combined,False,Fridge
+2077,1.1887333333333334,ON,True,Water kettle,A,rf,combined,False,Heater
+2077,7.289666666666666,OFF,True,Water kettle,A,rf,combined,False,Heater
+2093,3.7420666666666667,ON,True,Incandescent Light Bulb,A,rf,combined,True,Incandescent Light Bulb
+2093,7.776166666666667,OFF,True,Incandescent Light Bulb,A,rf,combined,True,Incandescent Light Bulb
+2109,2.4313,ON,True,Hair Iron,A,rf,combined,False,Hairdryer
+2109,4.2478,ON,True,Fan,A,rf,combined,True,Fan
+2109,7.097533333333334,OFF,True,Fan,A,rf,combined,True,Air Conditioner
+2109,8.464033333333333,OFF,True,Hair Iron,A,rf,combined,False,Hairdryer
+2125,1.8185333333333333,ON,True,Hair Iron,A,rf,combined,False,Hairdryer
+2125,3.618133333333333,ON,True,Incandescent Light Bulb,A,rf,combined,True,Fridge
+2125,5.934266666666667,OFF,True,Incandescent Light Bulb,A,rf,combined,True,Fridge
+2125,7.3173,OFF,True,Hair Iron,A,rf,combined,False,Hairdryer
+2141,1.2067333333333334,ON,False,Air Conditioner,A,rf,combined,True,Fan
+2141,2.8896333333333333,ON,False,Hair Iron,A,rf,combined,False,Incandescent Light Bulb
+2141,5.988933333333334,OFF,False,Air Conditioner,A,rf,combined,True,Fan
+2141,7.521933333333333,OFF,False,Hair Iron,A,rf,combined,False,Hairdryer
+2157,2.0321666666666665,ON,False,Fan,A,rf,combined,True,Fan
+2157,5.166266666666667,ON,True,Fridge,A,rf,combined,True,Fridge
+2157,12.084566666666667,OFF,True,Fridge,A,rf,combined,True,Fridge
+2157,13.7683,OFF,False,Fan,A,rf,combined,True,Air Conditioner
+2173,1.3419333333333334,ON,True,Vacuum,A,rf,combined,True,Vacuum
+2173,6.542033333333333,OFF,True,Vacuum,A,rf,combined,True,Vacuum
+2189,1.2421666666666666,ON,True,Fan,A,rf,combined,True,Fan
+2189,2.9760666666666666,ON,True,Incandescent Light Bulb,A,rf,combined,True,Fridge
+2189,5.627,OFF,True,Fan,A,rf,combined,True,Air Conditioner
+2189,6.994166666666667,OFF,True,Incandescent Light Bulb,A,rf,combined,True,Incandescent Light Bulb
+2200,1.7279666666666667,ON,True,Coffee maker,A,rf,combined,False,Hairdryer
+2200,4.9299333333333335,ON,True,Fan,A,rf,combined,True,Fan
+2200,8.0819,OFF,True,Fan,A,rf,combined,True,Fan
+2317,3.3872,ON,True,Fan,A,rf,combined,True,Fan
+2365,1.4073333333333333,ON,False,Air Conditioner,A,rf,combined,True,Fridge
+2365,2.0241333333333333,ON,False,Compact Fluorescent Lamp,A,rf,combined,True,Compact Fluorescent Lamp
+2365,6.8918,OFF,False,Air Conditioner,A,rf,combined,True,Fridge
+2381,1.8843333333333334,ON,False,Air Conditioner,A,rf,combined,True,Fridge
+2381,2.3011,ON,False,Fan,A,rf,combined,True,Fan
+2381,6.4019,OFF,False,Air Conditioner,A,rf,combined,True,Fridge
+2381,8.0689,OFF,False,Fan,A,rf,combined,True,Air Conditioner
+2397,0.46596666666666664,ON,True,Hair Iron,A,rf,combined,False,Hairdryer
+2397,4.3503,ON,False,Air Conditioner,A,rf,combined,True,Fridge
+2397,4.833733333333333,OFF,True,Hair Iron,A,rf,combined,False,Hairdryer
+2397,9.218,OFF,False,Air Conditioner,A,rf,combined,True,Fridge
+2413,1.9977,ON,False,Air Conditioner,A,rf,combined,True,Fridge
+2413,2.2643333333333335,ON,True,Vacuum,A,rf,combined,True,Vacuum
+2413,5.214,OFF,False,Air Conditioner,A,rf,combined,True,Fan
+2413,6.7138333333333335,OFF,True,Vacuum,A,rf,combined,True,Vacuum
+2429,0.8022,ON,True,Water kettle,A,rf,combined,False,Heater
+2429,3.5201,ON,False,Air Conditioner,A,rf,combined,True,Fridge
+2429,3.9536333333333333,OFF,True,Water kettle,A,rf,combined,False,Heater
+2429,7.321833333333333,OFF,False,Air Conditioner,A,rf,combined,True,Fridge
+2445,8.591066666666666,ON,True,Hair Iron,A,rf,combined,False,Hairdryer
+2445,10.5406,ON,False,Soldering Iron,A,rf,combined,False,Incandescent Light Bulb
+2445,13.6065,OFF,False,Soldering Iron,A,rf,combined,False,Fridge
+2445,15.456066666666667,OFF,True,Hair Iron,A,rf,combined,False,Hairdryer
+2452,1.5408333333333333,ON,True,Water kettle,A,rf,combined,False,Heater
+2452,6.841566666666667,OFF,True,Water kettle,A,rf,combined,False,Heater
+2452,10.9423,ON,True,Soldering Iron,A,rf,combined,False,Incandescent Light Bulb
+2452,13.892966666666666,OFF,True,Soldering Iron,A,rf,combined,False,Fridge
+1877,1.3578666666666668,ON,True,Fan,B,knn,pq,True,Fan
+1877,2.9421,ON,False,Air Conditioner,B,knn,pq,True,Air Conditioner
+1877,5.676966666666667,OFF,True,Fan,B,knn,pq,True,Fan
+1877,7.111133333333333,OFF,False,Air Conditioner,B,knn,pq,True,Air Conditioner
+1878,1.2240333333333333,ON,True,Fan,B,knn,pq,True,Fan
+1878,2.9916,ON,True,Vacuum,B,knn,pq,True,Vacuum
+1878,5.642966666666666,OFF,True,Vacuum,B,knn,pq,True,Vacuum
+1878,6.810233333333334,OFF,True,Fan,B,knn,pq,True,Fan
+1885,1.6439,ON,False,Air Conditioner,B,knn,pq,True,Air Conditioner
+1885,3.8606666666666665,ON,False,Water kettle,B,knn,pq,True,Water kettle
+1885,6.110766666666667,OFF,False,Water kettle,B,knn,pq,True,Water kettle
+1885,7.5441666666666665,OFF,False,Air Conditioner,B,knn,pq,True,Air Conditioner
+1901,2.2127333333333334,ON,True,Water kettle,B,knn,pq,True,Water kettle
+1901,4.4457,ON,False,Fridge,B,knn,pq,True,Fridge
+1901,9.811366666666666,OFF,True,Water kettle,B,knn,pq,True,Hairdryer
+1901,13.027433333333333,OFF,False,Fridge,B,knn,pq,True,Fan
+1917,1.8256666666666668,ON,True,Coffee maker,B,knn,pq,True,Heater
+1917,3.325833333333333,ON,True,Vacuum,B,knn,pq,True,Vacuum
+1917,6.1094333333333335,OFF,True,Vacuum,B,knn,pq,True,Vacuum
+1917,7.909633333333334,OFF,True,Coffee maker,B,knn,pq,True,Coffee maker
+1933,1.2734333333333334,ON,True,Fridge,B,knn,pq,True,Fridge
+1933,5.2405,ON,False,Air Conditioner,B,knn,pq,True,Air Conditioner
+1933,12.324666666666667,OFF,False,Air Conditioner,B,knn,pq,True,Air Conditioner
+1933,14.291533333333334,OFF,True,Fridge,B,knn,pq,True,Air Conditioner
+1949,7.4427666666666665,ON,True,Soldering Iron,B,knn,pq,True,Laptop
+1949,16.512566666666668,OFF,True,Laptop,B,knn,pq,True,Laptop
+1949,18.0964,OFF,True,Soldering Iron,B,knn,pq,True,Soldering Iron
+1965,1.2856,ON,False,Air Conditioner,B,knn,pq,True,Fan
+1965,2.9353,ON,True,Incandescent Light Bulb,B,knn,pq,True,Incandescent Light Bulb
+1965,4.285066666666666,ON,False,Hair Iron,B,knn,pq,True,Hair Iron
+1965,7.001266666666667,OFF,False,Air Conditioner,B,knn,pq,True,Air Conditioner
+1965,8.434366666666667,OFF,True,Incandescent Light Bulb,B,knn,pq,True,Fan
+1965,9.7175,OFF,False,Hair Iron,B,knn,pq,True,Hair Iron
+1981,1.5114666666666667,ON,False,Hair Iron,B,knn,pq,True,Hair Iron
+1981,3.5782,ON,False,Fan,B,knn,pq,True,Fan
+1981,6.261566666666667,ON,True,Water kettle,B,knn,pq,True,Hairdryer
+1981,8.194966666666666,OFF,False,Hair Iron,B,knn,pq,True,Air Conditioner
+1981,9.878333333333334,OFF,False,Fan,B,knn,pq,True,Fan
+1981,11.595033333333333,OFF,True,Water kettle,B,knn,pq,True,Hairdryer
+1997,2.6320666666666668,ON,False,Coffee maker,B,knn,pq,True,Coffee maker
+1997,4.799766666666667,ON,True,Vacuum,B,knn,pq,True,Vacuum
+1997,12.4532,ON,False,Soldering Iron,B,knn,pq,True,Laptop
+1997,14.7209,OFF,False,Coffee maker,B,knn,pq,True,Hairdryer
+1997,16.2883,OFF,True,Vacuum,B,knn,pq,True,Vacuum
+1997,16.8052,OFF,False,Soldering Iron,B,knn,pq,True,Air Conditioner
+2000,1.6407,ON,True,Coffee maker,B,knn,pq,True,Coffee maker
+2000,8.274033333333334,ON,True,Hair Iron,B,knn,pq,True,Air Conditioner
+2000,11.7405,OFF,True,Coffee maker,B,knn,pq,True,Hairdryer
+2000,14.356933333333334,OFF,False,Fridge,B,knn,pq,True,Air Conditioner
+2000,16.440133333333332,OFF,True,Hair Iron,B,knn,pq,True,Incandescent Light Bulb
+2013,2.1289,ON,False,Coffee maker,B,knn,pq,True,Hairdryer
+2013,5.062366666666667,ON,False,Compact Fluorescent Lamp,B,knn,pq,True,Compact Fluorescent Lamp
+2013,7.0958,ON,True,Vacuum,B,knn,pq,True,Vacuum
+2013,9.979333333333333,OFF,False,Coffee maker,B,knn,pq,True,Hairdryer
+2013,13.4298,OFF,True,Vacuum,B,knn,pq,True,Vacuum
+2029,1.5042,ON,True,Fan,B,knn,pq,True,Fan
+2029,3.554333333333333,ON,True,Hair Iron,B,knn,pq,True,Fan
+2029,6.0712,ON,True,Coffee maker,B,knn,pq,True,Hairdryer
+2029,8.454666666666666,OFF,True,Fan,B,knn,pq,True,Fan
+2029,10.371466666666667,OFF,True,Hair Iron,B,knn,pq,True,Incandescent Light Bulb
+2029,11.854866666666666,OFF,True,Coffee maker,B,knn,pq,True,Hairdryer
+2045,1.1477,ON,True,Fridge,B,knn,pq,True,Air Conditioner
+2045,3.1984666666666666,ON,True,Coffee maker,B,knn,pq,True,Hairdryer
+2045,6.149633333333333,OFF,True,Fridge,B,knn,pq,True,Air Conditioner
+2045,7.967033333333333,OFF,True,Coffee maker,B,knn,pq,True,Hairdryer
+2061,1.2483,ON,True,Incandescent Light Bulb,B,knn,pq,True,Incandescent Light Bulb
+2061,9.046666666666667,ON,True,Soldering Iron,B,knn,pq,True,Incandescent Light Bulb
+2061,10.879633333333333,OFF,True,Incandescent Light Bulb,B,knn,pq,True,Fan
+2061,12.829266666666667,OFF,True,Soldering Iron,B,knn,pq,True,Soldering Iron
+2077,1.1887333333333334,ON,True,Water kettle,B,knn,pq,True,Water kettle
+2077,7.289666666666666,OFF,True,Water kettle,B,knn,pq,True,Water kettle
+2093,3.7420666666666667,ON,True,Incandescent Light Bulb,B,knn,pq,True,Incandescent Light Bulb
+2093,7.776166666666667,OFF,True,Incandescent Light Bulb,B,knn,pq,True,Incandescent Light Bulb
+2109,2.4313,ON,True,Hair Iron,B,knn,pq,True,Hair Iron
+2109,4.2478,ON,True,Fan,B,knn,pq,True,Fan
+2109,7.097533333333334,OFF,True,Fan,B,knn,pq,True,Fan
+2109,8.464033333333333,OFF,True,Hair Iron,B,knn,pq,True,Hair Iron
+2125,1.8185333333333333,ON,True,Hair Iron,B,knn,pq,True,Hair Iron
+2125,3.618133333333333,ON,True,Incandescent Light Bulb,B,knn,pq,True,Fan
+2125,5.934266666666667,OFF,True,Incandescent Light Bulb,B,knn,pq,True,Fan
+2125,7.3173,OFF,True,Hair Iron,B,knn,pq,True,Hair Iron
+2141,1.2067333333333334,ON,False,Air Conditioner,B,knn,pq,True,Air Conditioner
+2141,2.8896333333333333,ON,False,Hair Iron,B,knn,pq,True,Incandescent Light Bulb
+2141,5.988933333333334,OFF,False,Air Conditioner,B,knn,pq,True,Air Conditioner
+2141,7.521933333333333,OFF,False,Hair Iron,B,knn,pq,True,Hair Iron
+2157,2.0321666666666665,ON,False,Fan,B,knn,pq,True,Fan
+2157,5.166266666666667,ON,True,Fridge,B,knn,pq,True,Air Conditioner
+2157,12.084566666666667,OFF,True,Fridge,B,knn,pq,True,Air Conditioner
+2157,13.7683,OFF,False,Fan,B,knn,pq,True,Fan
+2173,1.3419333333333334,ON,True,Vacuum,B,knn,pq,True,Vacuum
+2173,6.542033333333333,OFF,True,Vacuum,B,knn,pq,True,Vacuum
+2189,1.2421666666666666,ON,True,Fan,B,knn,pq,True,Fan
+2189,2.9760666666666666,ON,True,Incandescent Light Bulb,B,knn,pq,True,Air Conditioner
+2189,5.627,OFF,True,Fan,B,knn,pq,True,Fan
+2189,6.994166666666667,OFF,True,Incandescent Light Bulb,B,knn,pq,True,Incandescent Light Bulb
+2200,1.7279666666666667,ON,True,Coffee maker,B,knn,pq,True,Coffee maker
+2200,4.9299333333333335,ON,True,Fan,B,knn,pq,True,Air Conditioner
+2200,8.0819,OFF,True,Fan,B,knn,pq,True,Fan
+2317,3.3872,ON,True,Fan,B,knn,pq,True,Air Conditioner
+2365,1.4073333333333333,ON,False,Air Conditioner,B,knn,pq,True,Air Conditioner
+2365,2.0241333333333333,ON,False,Compact Fluorescent Lamp,B,knn,pq,True,Compact Fluorescent Lamp
+2365,6.8918,OFF,False,Air Conditioner,B,knn,pq,True,Air Conditioner
+2381,1.8843333333333334,ON,False,Air Conditioner,B,knn,pq,True,Fan
+2381,2.3011,ON,False,Fan,B,knn,pq,True,Air Conditioner
+2381,6.4019,OFF,False,Air Conditioner,B,knn,pq,True,Air Conditioner
+2381,8.0689,OFF,False,Fan,B,knn,pq,True,Fan
+2397,0.46596666666666664,ON,True,Hair Iron,B,knn,pq,True,Hair Iron
+2397,4.3503,ON,False,Air Conditioner,B,knn,pq,True,Fan
+2397,4.833733333333333,OFF,True,Hair Iron,B,knn,pq,True,Air Conditioner
+2397,9.218,OFF,False,Air Conditioner,B,knn,pq,True,Air Conditioner
+2413,1.9977,ON,False,Air Conditioner,B,knn,pq,True,Fan
+2413,2.2643333333333335,ON,True,Vacuum,B,knn,pq,True,Vacuum
+2413,5.214,OFF,False,Air Conditioner,B,knn,pq,True,Fridge
+2413,6.7138333333333335,OFF,True,Vacuum,B,knn,pq,True,Vacuum
+2429,0.8022,ON,True,Water kettle,B,knn,pq,True,Water kettle
+2429,3.5201,ON,False,Air Conditioner,B,knn,pq,True,Fan
+2429,3.9536333333333333,OFF,True,Water kettle,B,knn,pq,True,Hairdryer
+2429,7.321833333333333,OFF,False,Air Conditioner,B,knn,pq,True,Air Conditioner
+2445,8.591066666666666,ON,True,Hair Iron,B,knn,pq,True,Fan
+2445,10.5406,ON,False,Soldering Iron,B,knn,pq,True,Laptop
+2445,13.6065,OFF,False,Soldering Iron,B,knn,pq,True,Air Conditioner
+2445,15.456066666666667,OFF,True,Hair Iron,B,knn,pq,True,Hair Iron
+2452,1.5408333333333333,ON,True,Water kettle,B,knn,pq,True,Hairdryer
+2452,6.841566666666667,OFF,True,Water kettle,B,knn,pq,True,Hairdryer
+2452,10.9423,ON,True,Soldering Iron,B,knn,pq,True,Laptop
+2452,13.892966666666666,OFF,True,Soldering Iron,B,knn,pq,True,Soldering Iron
+1877,1.3578666666666668,ON,True,Fan,B,knn,scale_free,True,Fan
+1877,2.9421,ON,False,Air Conditioner,B,knn,scale_free,True,Air Conditioner
+1877,5.676966666666667,OFF,True,Fan,B,knn,scale_free,True,Fan
+1877,7.111133333333333,OFF,False,Air Conditioner,B,knn,scale_free,True,Hairdryer
+1878,1.2240333333333333,ON,True,Fan,B,knn,scale_free,True,Fan
+1878,2.9916,ON,True,Vacuum,B,knn,scale_free,True,Vacuum
+1878,5.642966666666666,OFF,True,Vacuum,B,knn,scale_free,True,Vacuum
+1878,6.810233333333334,OFF,True,Fan,B,knn,scale_free,True,Fan
+1885,1.6439,ON,False,Air Conditioner,B,knn,scale_free,True,Air Conditioner
+1885,3.8606666666666665,ON,False,Water kettle,B,knn,scale_free,True,Coffee maker
+1885,6.110766666666667,OFF,False,Water kettle,B,knn,scale_free,True,Water kettle
+1885,7.5441666666666665,OFF,False,Air Conditioner,B,knn,scale_free,True,Hairdryer
+1901,2.2127333333333334,ON,True,Water kettle,B,knn,scale_free,True,Water kettle
+1901,4.4457,ON,False,Fridge,B,knn,scale_free,True,Fridge
+1901,9.811366666666666,OFF,True,Water kettle,B,knn,scale_free,True,Water kettle
+1901,13.027433333333333,OFF,False,Fridge,B,knn,scale_free,True,Fridge
+1917,1.8256666666666668,ON,True,Coffee maker,B,knn,scale_free,True,Coffee maker
+1917,3.325833333333333,ON,True,Vacuum,B,knn,scale_free,True,Vacuum
+1917,6.1094333333333335,OFF,True,Vacuum,B,knn,scale_free,True,Vacuum
+1917,7.909633333333334,OFF,True,Coffee maker,B,knn,scale_free,True,Coffee maker
+1933,1.2734333333333334,ON,True,Fridge,B,knn,scale_free,True,Fridge
+1933,5.2405,ON,False,Air Conditioner,B,knn,scale_free,True,Fridge
+1933,12.324666666666667,OFF,False,Air Conditioner,B,knn,scale_free,True,Fridge
+1933,14.291533333333334,OFF,True,Fridge,B,knn,scale_free,True,Fridge
+1949,7.4427666666666665,ON,True,Soldering Iron,B,knn,scale_free,True,Incandescent Light Bulb
+1949,16.512566666666668,OFF,True,Laptop,B,knn,scale_free,True,Laptop
+1949,18.0964,OFF,True,Soldering Iron,B,knn,scale_free,True,Soldering Iron
+1965,1.2856,ON,False,Air Conditioner,B,knn,scale_free,True,Air Conditioner
+1965,2.9353,ON,True,Incandescent Light Bulb,B,knn,scale_free,True,Incandescent Light Bulb
+1965,4.285066666666666,ON,False,Hair Iron,B,knn,scale_free,True,Hair Iron
+1965,7.001266666666667,OFF,False,Air Conditioner,B,knn,scale_free,True,Fridge
+1965,8.434366666666667,OFF,True,Incandescent Light Bulb,B,knn,scale_free,True,Incandescent Light Bulb
+1965,9.7175,OFF,False,Hair Iron,B,knn,scale_free,True,Hair Iron
+1981,1.5114666666666667,ON,False,Hair Iron,B,knn,scale_free,True,Hair Iron
+1981,3.5782,ON,False,Fan,B,knn,scale_free,True,Air Conditioner
+1981,6.261566666666667,ON,True,Water kettle,B,knn,scale_free,True,Water kettle
+1981,8.194966666666666,OFF,False,Hair Iron,B,knn,scale_free,True,Hair Iron
+1981,9.878333333333334,OFF,False,Fan,B,knn,scale_free,True,Fan
+1981,11.595033333333333,OFF,True,Water kettle,B,knn,scale_free,True,Water kettle
+1997,2.6320666666666668,ON,False,Coffee maker,B,knn,scale_free,True,Coffee maker
+1997,4.799766666666667,ON,True,Vacuum,B,knn,scale_free,True,Vacuum
+1997,12.4532,ON,False,Soldering Iron,B,knn,scale_free,True,Incandescent Light Bulb
+1997,14.7209,OFF,False,Coffee maker,B,knn,scale_free,True,Water kettle
+1997,16.2883,OFF,True,Vacuum,B,knn,scale_free,True,Vacuum
+1997,16.8052,OFF,False,Soldering Iron,B,knn,scale_free,True,Soldering Iron
+2000,1.6407,ON,True,Coffee maker,B,knn,scale_free,True,Coffee maker
+2000,8.274033333333334,ON,True,Hair Iron,B,knn,scale_free,True,Hairdryer
+2000,11.7405,OFF,True,Coffee maker,B,knn,scale_free,True,Coffee maker
+2000,14.356933333333334,OFF,False,Fridge,B,knn,scale_free,True,Fridge
+2000,16.440133333333332,OFF,True,Hair Iron,B,knn,scale_free,True,Hair Iron
+2013,2.1289,ON,False,Coffee maker,B,knn,scale_free,True,Coffee maker
+2013,5.062366666666667,ON,False,Compact Fluorescent Lamp,B,knn,scale_free,True,Compact Fluorescent Lamp
+2013,7.0958,ON,True,Vacuum,B,knn,scale_free,True,Vacuum
+2013,9.979333333333333,OFF,False,Coffee maker,B,knn,scale_free,True,Water kettle
+2013,13.4298,OFF,True,Vacuum,B,knn,scale_free,True,Vacuum
+2029,1.5042,ON,True,Fan,B,knn,scale_free,True,Fan
+2029,3.554333333333333,ON,True,Hair Iron,B,knn,scale_free,True,Hair Iron
+2029,6.0712,ON,True,Coffee maker,B,knn,scale_free,True,Coffee maker
+2029,8.454666666666666,OFF,True,Fan,B,knn,scale_free,True,Air Conditioner
+2029,10.371466666666667,OFF,True,Hair Iron,B,knn,scale_free,True,Hairdryer
+2029,11.854866666666666,OFF,True,Coffee maker,B,knn,scale_free,True,Coffee maker
+2045,1.1477,ON,True,Fridge,B,knn,scale_free,True,Fridge
+2045,3.1984666666666666,ON,True,Coffee maker,B,knn,scale_free,True,Water kettle
+2045,6.149633333333333,OFF,True,Fridge,B,knn,scale_free,True,Fridge
+2045,7.967033333333333,OFF,True,Coffee maker,B,knn,scale_free,True,Coffee maker
+2061,1.2483,ON,True,Incandescent Light Bulb,B,knn,scale_free,True,Incandescent Light Bulb
+2061,9.046666666666667,ON,True,Soldering Iron,B,knn,scale_free,True,Incandescent Light Bulb
+2061,10.879633333333333,OFF,True,Incandescent Light Bulb,B,knn,scale_free,True,Coffee maker
+2061,12.829266666666667,OFF,True,Soldering Iron,B,knn,scale_free,True,Soldering Iron
+2077,1.1887333333333334,ON,True,Water kettle,B,knn,scale_free,True,Water kettle
+2077,7.289666666666666,OFF,True,Water kettle,B,knn,scale_free,True,Coffee maker
+2093,3.7420666666666667,ON,True,Incandescent Light Bulb,B,knn,scale_free,True,Incandescent Light Bulb
+2093,7.776166666666667,OFF,True,Incandescent Light Bulb,B,knn,scale_free,True,Incandescent Light Bulb
+2109,2.4313,ON,True,Hair Iron,B,knn,scale_free,True,Hair Iron
+2109,4.2478,ON,True,Fan,B,knn,scale_free,True,Air Conditioner
+2109,7.097533333333334,OFF,True,Fan,B,knn,scale_free,True,Fan
+2109,8.464033333333333,OFF,True,Hair Iron,B,knn,scale_free,True,Hair Iron
+2125,1.8185333333333333,ON,True,Hair Iron,B,knn,scale_free,True,Hair Iron
+2125,3.618133333333333,ON,True,Incandescent Light Bulb,B,knn,scale_free,True,Incandescent Light Bulb
+2125,5.934266666666667,OFF,True,Incandescent Light Bulb,B,knn,scale_free,True,Incandescent Light Bulb
+2125,7.3173,OFF,True,Hair Iron,B,knn,scale_free,True,Hair Iron
+2141,1.2067333333333334,ON,False,Air Conditioner,B,knn,scale_free,True,Air Conditioner
+2141,2.8896333333333333,ON,False,Hair Iron,B,knn,scale_free,True,Hairdryer
+2141,5.988933333333334,OFF,False,Air Conditioner,B,knn,scale_free,True,Air Conditioner
+2141,7.521933333333333,OFF,False,Hair Iron,B,knn,scale_free,True,Hair Iron
+2157,2.0321666666666665,ON,False,Fan,B,knn,scale_free,True,Fan
+2157,5.166266666666667,ON,True,Fridge,B,knn,scale_free,True,Fridge
+2157,12.084566666666667,OFF,True,Fridge,B,knn,scale_free,True,Fridge
+2157,13.7683,OFF,False,Fan,B,knn,scale_free,True,Fan
+2173,1.3419333333333334,ON,True,Vacuum,B,knn,scale_free,True,Vacuum
+2173,6.542033333333333,OFF,True,Vacuum,B,knn,scale_free,True,Vacuum
+2189,1.2421666666666666,ON,True,Fan,B,knn,scale_free,True,Fan
+2189,2.9760666666666666,ON,True,Incandescent Light Bulb,B,knn,scale_free,True,Coffee maker
+2189,5.627,OFF,True,Fan,B,knn,scale_free,True,Fan
+2189,6.994166666666667,OFF,True,Incandescent Light Bulb,B,knn,scale_free,True,Incandescent Light Bulb
+2200,1.7279666666666667,ON,True,Coffee maker,B,knn,scale_free,True,Coffee maker
+2200,4.9299333333333335,ON,True,Fan,B,knn,scale_free,True,Air Conditioner
+2200,8.0819,OFF,True,Fan,B,knn,scale_free,True,Fan
+2317,3.3872,ON,True,Fan,B,knn,scale_free,True,Air Conditioner
+2365,1.4073333333333333,ON,False,Air Conditioner,B,knn,scale_free,True,Air Conditioner
+2365,2.0241333333333333,ON,False,Compact Fluorescent Lamp,B,knn,scale_free,True,Compact Fluorescent Lamp
+2365,6.8918,OFF,False,Air Conditioner,B,knn,scale_free,True,Fridge
+2381,1.8843333333333334,ON,False,Air Conditioner,B,knn,scale_free,True,Air Conditioner
+2381,2.3011,ON,False,Fan,B,knn,scale_free,True,Air Conditioner
+2381,6.4019,OFF,False,Air Conditioner,B,knn,scale_free,True,Fridge
+2381,8.0689,OFF,False,Fan,B,knn,scale_free,True,Fan
+2397,0.46596666666666664,ON,True,Hair Iron,B,knn,scale_free,True,Hair Iron
+2397,4.3503,ON,False,Air Conditioner,B,knn,scale_free,True,Air Conditioner
+2397,4.833733333333333,OFF,True,Hair Iron,B,knn,scale_free,True,Hair Iron
+2397,9.218,OFF,False,Air Conditioner,B,knn,scale_free,True,Fridge
+2413,1.9977,ON,False,Air Conditioner,B,knn,scale_free,True,Air Conditioner
+2413,2.2643333333333335,ON,True,Vacuum,B,knn,scale_free,True,Vacuum
+2413,5.214,OFF,False,Air Conditioner,B,knn,scale_free,True,Air Conditioner
+2413,6.7138333333333335,OFF,True,Vacuum,B,knn,scale_free,True,Vacuum
+2429,0.8022,ON,True,Water kettle,B,knn,scale_free,True,Water kettle
+2429,3.5201,ON,False,Air Conditioner,B,knn,scale_free,True,Air Conditioner
+2429,3.9536333333333333,OFF,True,Water kettle,B,knn,scale_free,True,Water kettle
+2429,7.321833333333333,OFF,False,Air Conditioner,B,knn,scale_free,True,Fridge
+2445,8.591066666666666,ON,True,Hair Iron,B,knn,scale_free,True,Hairdryer
+2445,10.5406,ON,False,Soldering Iron,B,knn,scale_free,True,Incandescent Light Bulb
+2445,13.6065,OFF,False,Soldering Iron,B,knn,scale_free,True,Soldering Iron
+2445,15.456066666666667,OFF,True,Hair Iron,B,knn,scale_free,True,Hair Iron
+2452,1.5408333333333333,ON,True,Water kettle,B,knn,scale_free,True,Coffee maker
+2452,6.841566666666667,OFF,True,Water kettle,B,knn,scale_free,True,Coffee maker
+2452,10.9423,ON,True,Soldering Iron,B,knn,scale_free,True,Incandescent Light Bulb
+2452,13.892966666666666,OFF,True,Soldering Iron,B,knn,scale_free,True,Soldering Iron
+1877,1.3578666666666668,ON,True,Fan,B,knn,scale_free_i1,True,Fan
+1877,2.9421,ON,False,Air Conditioner,B,knn,scale_free_i1,True,Air Conditioner
+1877,5.676966666666667,OFF,True,Fan,B,knn,scale_free_i1,True,Fan
+1877,7.111133333333333,OFF,False,Air Conditioner,B,knn,scale_free_i1,True,Air Conditioner
+1878,1.2240333333333333,ON,True,Fan,B,knn,scale_free_i1,True,Fan
+1878,2.9916,ON,True,Vacuum,B,knn,scale_free_i1,True,Vacuum
+1878,5.642966666666666,OFF,True,Vacuum,B,knn,scale_free_i1,True,Vacuum
+1878,6.810233333333334,OFF,True,Fan,B,knn,scale_free_i1,True,Fan
+1885,1.6439,ON,False,Air Conditioner,B,knn,scale_free_i1,True,Air Conditioner
+1885,3.8606666666666665,ON,False,Water kettle,B,knn,scale_free_i1,True,Water kettle
+1885,6.110766666666667,OFF,False,Water kettle,B,knn,scale_free_i1,True,Water kettle
+1885,7.5441666666666665,OFF,False,Air Conditioner,B,knn,scale_free_i1,True,Fan
+1901,2.2127333333333334,ON,True,Water kettle,B,knn,scale_free_i1,True,Water kettle
+1901,4.4457,ON,False,Fridge,B,knn,scale_free_i1,True,Fridge
+1901,9.811366666666666,OFF,True,Water kettle,B,knn,scale_free_i1,True,Water kettle
+1901,13.027433333333333,OFF,False,Fridge,B,knn,scale_free_i1,True,Fridge
+1917,1.8256666666666668,ON,True,Coffee maker,B,knn,scale_free_i1,True,Coffee maker
+1917,3.325833333333333,ON,True,Vacuum,B,knn,scale_free_i1,True,Vacuum
+1917,6.1094333333333335,OFF,True,Vacuum,B,knn,scale_free_i1,True,Vacuum
+1917,7.909633333333334,OFF,True,Coffee maker,B,knn,scale_free_i1,True,Coffee maker
+1933,1.2734333333333334,ON,True,Fridge,B,knn,scale_free_i1,True,Fridge
+1933,5.2405,ON,False,Air Conditioner,B,knn,scale_free_i1,True,Air Conditioner
+1933,12.324666666666667,OFF,False,Air Conditioner,B,knn,scale_free_i1,True,Fridge
+1933,14.291533333333334,OFF,True,Fridge,B,knn,scale_free_i1,True,Fan
+1949,7.4427666666666665,ON,True,Soldering Iron,B,knn,scale_free_i1,True,Fridge
+1949,16.512566666666668,OFF,True,Laptop,B,knn,scale_free_i1,True,Laptop
+1949,18.0964,OFF,True,Soldering Iron,B,knn,scale_free_i1,True,Soldering Iron
+1965,1.2856,ON,False,Air Conditioner,B,knn,scale_free_i1,True,Air Conditioner
+1965,2.9353,ON,True,Incandescent Light Bulb,B,knn,scale_free_i1,True,Incandescent Light Bulb
+1965,4.285066666666666,ON,False,Hair Iron,B,knn,scale_free_i1,True,Hair Iron
+1965,7.001266666666667,OFF,False,Air Conditioner,B,knn,scale_free_i1,True,Fridge
+1965,8.434366666666667,OFF,True,Incandescent Light Bulb,B,knn,scale_free_i1,True,Incandescent Light Bulb
+1965,9.7175,OFF,False,Hair Iron,B,knn,scale_free_i1,True,Hair Iron
+1981,1.5114666666666667,ON,False,Hair Iron,B,knn,scale_free_i1,True,Hair Iron
+1981,3.5782,ON,False,Fan,B,knn,scale_free_i1,True,Fan
+1981,6.261566666666667,ON,True,Water kettle,B,knn,scale_free_i1,True,Water kettle
+1981,8.194966666666666,OFF,False,Hair Iron,B,knn,scale_free_i1,True,Hair Iron
+1981,9.878333333333334,OFF,False,Fan,B,knn,scale_free_i1,True,Fan
+1981,11.595033333333333,OFF,True,Water kettle,B,knn,scale_free_i1,True,Water kettle
+1997,2.6320666666666668,ON,False,Coffee maker,B,knn,scale_free_i1,True,Coffee maker
+1997,4.799766666666667,ON,True,Vacuum,B,knn,scale_free_i1,True,Vacuum
+1997,12.4532,ON,False,Soldering Iron,B,knn,scale_free_i1,True,Incandescent Light Bulb
+1997,14.7209,OFF,False,Coffee maker,B,knn,scale_free_i1,True,Coffee maker
+1997,16.2883,OFF,True,Vacuum,B,knn,scale_free_i1,True,Vacuum
+1997,16.8052,OFF,False,Soldering Iron,B,knn,scale_free_i1,True,Soldering Iron
+2000,1.6407,ON,True,Coffee maker,B,knn,scale_free_i1,True,Coffee maker
+2000,8.274033333333334,ON,True,Hair Iron,B,knn,scale_free_i1,True,Hair Iron
+2000,11.7405,OFF,True,Coffee maker,B,knn,scale_free_i1,True,Coffee maker
+2000,14.356933333333334,OFF,False,Fridge,B,knn,scale_free_i1,True,Fridge
+2000,16.440133333333332,OFF,True,Hair Iron,B,knn,scale_free_i1,True,Hair Iron
+2013,2.1289,ON,False,Coffee maker,B,knn,scale_free_i1,True,Coffee maker
+2013,5.062366666666667,ON,False,Compact Fluorescent Lamp,B,knn,scale_free_i1,True,Compact Fluorescent Lamp
+2013,7.0958,ON,True,Vacuum,B,knn,scale_free_i1,True,Vacuum
+2013,9.979333333333333,OFF,False,Coffee maker,B,knn,scale_free_i1,True,Coffee maker
+2013,13.4298,OFF,True,Vacuum,B,knn,scale_free_i1,True,Vacuum
+2029,1.5042,ON,True,Fan,B,knn,scale_free_i1,True,Fan
+2029,3.554333333333333,ON,True,Hair Iron,B,knn,scale_free_i1,True,Hair Iron
+2029,6.0712,ON,True,Coffee maker,B,knn,scale_free_i1,True,Coffee maker
+2029,8.454666666666666,OFF,True,Fan,B,knn,scale_free_i1,True,Fan
+2029,10.371466666666667,OFF,True,Hair Iron,B,knn,scale_free_i1,True,Hair Iron
+2029,11.854866666666666,OFF,True,Coffee maker,B,knn,scale_free_i1,True,Coffee maker
+2045,1.1477,ON,True,Fridge,B,knn,scale_free_i1,True,Fridge
+2045,3.1984666666666666,ON,True,Coffee maker,B,knn,scale_free_i1,True,Coffee maker
+2045,6.149633333333333,OFF,True,Fridge,B,knn,scale_free_i1,True,Fridge
+2045,7.967033333333333,OFF,True,Coffee maker,B,knn,scale_free_i1,True,Coffee maker
+2061,1.2483,ON,True,Incandescent Light Bulb,B,knn,scale_free_i1,True,Incandescent Light Bulb
+2061,9.046666666666667,ON,True,Soldering Iron,B,knn,scale_free_i1,True,Fridge
+2061,10.879633333333333,OFF,True,Incandescent Light Bulb,B,knn,scale_free_i1,True,Incandescent Light Bulb
+2061,12.829266666666667,OFF,True,Soldering Iron,B,knn,scale_free_i1,True,Soldering Iron
+2077,1.1887333333333334,ON,True,Water kettle,B,knn,scale_free_i1,True,Water kettle
+2077,7.289666666666666,OFF,True,Water kettle,B,knn,scale_free_i1,True,Water kettle
+2093,3.7420666666666667,ON,True,Incandescent Light Bulb,B,knn,scale_free_i1,True,Incandescent Light Bulb
+2093,7.776166666666667,OFF,True,Incandescent Light Bulb,B,knn,scale_free_i1,True,Incandescent Light Bulb
+2109,2.4313,ON,True,Hair Iron,B,knn,scale_free_i1,True,Hair Iron
+2109,4.2478,ON,True,Fan,B,knn,scale_free_i1,True,Fan
+2109,7.097533333333334,OFF,True,Fan,B,knn,scale_free_i1,True,Fan
+2109,8.464033333333333,OFF,True,Hair Iron,B,knn,scale_free_i1,True,Hair Iron
+2125,1.8185333333333333,ON,True,Hair Iron,B,knn,scale_free_i1,True,Hair Iron
+2125,3.618133333333333,ON,True,Incandescent Light Bulb,B,knn,scale_free_i1,True,Incandescent Light Bulb
+2125,5.934266666666667,OFF,True,Incandescent Light Bulb,B,knn,scale_free_i1,True,Incandescent Light Bulb
+2125,7.3173,OFF,True,Hair Iron,B,knn,scale_free_i1,True,Hair Iron
+2141,1.2067333333333334,ON,False,Air Conditioner,B,knn,scale_free_i1,True,Air Conditioner
+2141,2.8896333333333333,ON,False,Hair Iron,B,knn,scale_free_i1,True,Hair Iron
+2141,5.988933333333334,OFF,False,Air Conditioner,B,knn,scale_free_i1,True,Air Conditioner
+2141,7.521933333333333,OFF,False,Hair Iron,B,knn,scale_free_i1,True,Hair Iron
+2157,2.0321666666666665,ON,False,Fan,B,knn,scale_free_i1,True,Fan
+2157,5.166266666666667,ON,True,Fridge,B,knn,scale_free_i1,True,Fridge
+2157,12.084566666666667,OFF,True,Fridge,B,knn,scale_free_i1,True,Fridge
+2157,13.7683,OFF,False,Fan,B,knn,scale_free_i1,True,Fan
+2173,1.3419333333333334,ON,True,Vacuum,B,knn,scale_free_i1,True,Vacuum
+2173,6.542033333333333,OFF,True,Vacuum,B,knn,scale_free_i1,True,Vacuum
+2189,1.2421666666666666,ON,True,Fan,B,knn,scale_free_i1,True,Fan
+2189,2.9760666666666666,ON,True,Incandescent Light Bulb,B,knn,scale_free_i1,True,Incandescent Light Bulb
+2189,5.627,OFF,True,Fan,B,knn,scale_free_i1,True,Fan
+2189,6.994166666666667,OFF,True,Incandescent Light Bulb,B,knn,scale_free_i1,True,Incandescent Light Bulb
+2200,1.7279666666666667,ON,True,Coffee maker,B,knn,scale_free_i1,True,Coffee maker
+2200,4.9299333333333335,ON,True,Fan,B,knn,scale_free_i1,True,Air Conditioner
+2200,8.0819,OFF,True,Fan,B,knn,scale_free_i1,True,Fan
+2317,3.3872,ON,True,Fan,B,knn,scale_free_i1,True,Air Conditioner
+2365,1.4073333333333333,ON,False,Air Conditioner,B,knn,scale_free_i1,True,Air Conditioner
+2365,2.0241333333333333,ON,False,Compact Fluorescent Lamp,B,knn,scale_free_i1,True,Compact Fluorescent Lamp
+2365,6.8918,OFF,False,Air Conditioner,B,knn,scale_free_i1,True,Fridge
+2381,1.8843333333333334,ON,False,Air Conditioner,B,knn,scale_free_i1,True,Fan
+2381,2.3011,ON,False,Fan,B,knn,scale_free_i1,True,Fan
+2381,6.4019,OFF,False,Air Conditioner,B,knn,scale_free_i1,True,Fridge
+2381,8.0689,OFF,False,Fan,B,knn,scale_free_i1,True,Fan
+2397,0.46596666666666664,ON,True,Hair Iron,B,knn,scale_free_i1,True,Hair Iron
+2397,4.3503,ON,False,Air Conditioner,B,knn,scale_free_i1,True,Air Conditioner
+2397,4.833733333333333,OFF,True,Hair Iron,B,knn,scale_free_i1,True,Hair Iron
+2397,9.218,OFF,False,Air Conditioner,B,knn,scale_free_i1,True,Fridge
+2413,1.9977,ON,False,Air Conditioner,B,knn,scale_free_i1,True,Fan
+2413,2.2643333333333335,ON,True,Vacuum,B,knn,scale_free_i1,True,Vacuum
+2413,5.214,OFF,False,Air Conditioner,B,knn,scale_free_i1,True,Fridge
+2413,6.7138333333333335,OFF,True,Vacuum,B,knn,scale_free_i1,True,Vacuum
+2429,0.8022,ON,True,Water kettle,B,knn,scale_free_i1,True,Water kettle
+2429,3.5201,ON,False,Air Conditioner,B,knn,scale_free_i1,True,Air Conditioner
+2429,3.9536333333333333,OFF,True,Water kettle,B,knn,scale_free_i1,True,Water kettle
+2429,7.321833333333333,OFF,False,Air Conditioner,B,knn,scale_free_i1,True,Fridge
+2445,8.591066666666666,ON,True,Hair Iron,B,knn,scale_free_i1,True,Hair Iron
+2445,10.5406,ON,False,Soldering Iron,B,knn,scale_free_i1,True,Incandescent Light Bulb
+2445,13.6065,OFF,False,Soldering Iron,B,knn,scale_free_i1,True,Soldering Iron
+2445,15.456066666666667,OFF,True,Hair Iron,B,knn,scale_free_i1,True,Hair Iron
+2452,1.5408333333333333,ON,True,Water kettle,B,knn,scale_free_i1,True,Water kettle
+2452,6.841566666666667,OFF,True,Water kettle,B,knn,scale_free_i1,True,Water kettle
+2452,10.9423,ON,True,Soldering Iron,B,knn,scale_free_i1,True,Fridge
+2452,13.892966666666666,OFF,True,Soldering Iron,B,knn,scale_free_i1,True,Soldering Iron
+1877,1.3578666666666668,ON,True,Fan,B,knn,combined,True,Fan
+1877,2.9421,ON,False,Air Conditioner,B,knn,combined,True,Air Conditioner
+1877,5.676966666666667,OFF,True,Fan,B,knn,combined,True,Fan
+1877,7.111133333333333,OFF,False,Air Conditioner,B,knn,combined,True,Air Conditioner
+1878,1.2240333333333333,ON,True,Fan,B,knn,combined,True,Fan
+1878,2.9916,ON,True,Vacuum,B,knn,combined,True,Vacuum
+1878,5.642966666666666,OFF,True,Vacuum,B,knn,combined,True,Vacuum
+1878,6.810233333333334,OFF,True,Fan,B,knn,combined,True,Fan
+1885,1.6439,ON,False,Air Conditioner,B,knn,combined,True,Fan
+1885,3.8606666666666665,ON,False,Water kettle,B,knn,combined,True,Water kettle
+1885,6.110766666666667,OFF,False,Water kettle,B,knn,combined,True,Water kettle
+1885,7.5441666666666665,OFF,False,Air Conditioner,B,knn,combined,True,Fan
+1901,2.2127333333333334,ON,True,Water kettle,B,knn,combined,True,Water kettle
+1901,4.4457,ON,False,Fridge,B,knn,combined,True,Fridge
+1901,9.811366666666666,OFF,True,Water kettle,B,knn,combined,True,Water kettle
+1901,13.027433333333333,OFF,False,Fridge,B,knn,combined,True,Fan
+1917,1.8256666666666668,ON,True,Coffee maker,B,knn,combined,True,Coffee maker
+1917,3.325833333333333,ON,True,Vacuum,B,knn,combined,True,Vacuum
+1917,6.1094333333333335,OFF,True,Vacuum,B,knn,combined,True,Vacuum
+1917,7.909633333333334,OFF,True,Coffee maker,B,knn,combined,True,Coffee maker
+1933,1.2734333333333334,ON,True,Fridge,B,knn,combined,True,Fridge
+1933,5.2405,ON,False,Air Conditioner,B,knn,combined,True,Air Conditioner
+1933,12.324666666666667,OFF,False,Air Conditioner,B,knn,combined,True,Fridge
+1933,14.291533333333334,OFF,True,Fridge,B,knn,combined,True,Air Conditioner
+1949,7.4427666666666665,ON,True,Soldering Iron,B,knn,combined,True,Fridge
+1949,16.512566666666668,OFF,True,Laptop,B,knn,combined,True,Laptop
+1949,18.0964,OFF,True,Soldering Iron,B,knn,combined,True,Soldering Iron
+1965,1.2856,ON,False,Air Conditioner,B,knn,combined,True,Fan
+1965,2.9353,ON,True,Incandescent Light Bulb,B,knn,combined,True,Incandescent Light Bulb
+1965,4.285066666666666,ON,False,Hair Iron,B,knn,combined,True,Hair Iron
+1965,7.001266666666667,OFF,False,Air Conditioner,B,knn,combined,True,Fridge
+1965,8.434366666666667,OFF,True,Incandescent Light Bulb,B,knn,combined,True,Incandescent Light Bulb
+1965,9.7175,OFF,False,Hair Iron,B,knn,combined,True,Hair Iron
+1981,1.5114666666666667,ON,False,Hair Iron,B,knn,combined,True,Hair Iron
+1981,3.5782,ON,False,Fan,B,knn,combined,True,Fan
+1981,6.261566666666667,ON,True,Water kettle,B,knn,combined,True,Water kettle
+1981,8.194966666666666,OFF,False,Hair Iron,B,knn,combined,True,Hair Iron
+1981,9.878333333333334,OFF,False,Fan,B,knn,combined,True,Fan
+1981,11.595033333333333,OFF,True,Water kettle,B,knn,combined,True,Water kettle
+1997,2.6320666666666668,ON,False,Coffee maker,B,knn,combined,True,Coffee maker
+1997,4.799766666666667,ON,True,Vacuum,B,knn,combined,True,Vacuum
+1997,12.4532,ON,False,Soldering Iron,B,knn,combined,True,Incandescent Light Bulb
+1997,14.7209,OFF,False,Coffee maker,B,knn,combined,True,Coffee maker
+1997,16.2883,OFF,True,Vacuum,B,knn,combined,True,Vacuum
+1997,16.8052,OFF,False,Soldering Iron,B,knn,combined,True,Soldering Iron
+2000,1.6407,ON,True,Coffee maker,B,knn,combined,True,Coffee maker
+2000,8.274033333333334,ON,True,Hair Iron,B,knn,combined,True,Hair Iron
+2000,11.7405,OFF,True,Coffee maker,B,knn,combined,True,Coffee maker
+2000,14.356933333333334,OFF,False,Fridge,B,knn,combined,True,Fridge
+2000,16.440133333333332,OFF,True,Hair Iron,B,knn,combined,True,Hair Iron
+2013,2.1289,ON,False,Coffee maker,B,knn,combined,True,Coffee maker
+2013,5.062366666666667,ON,False,Compact Fluorescent Lamp,B,knn,combined,True,Compact Fluorescent Lamp
+2013,7.0958,ON,True,Vacuum,B,knn,combined,True,Vacuum
+2013,9.979333333333333,OFF,False,Coffee maker,B,knn,combined,True,Coffee maker
+2013,13.4298,OFF,True,Vacuum,B,knn,combined,True,Vacuum
+2029,1.5042,ON,True,Fan,B,knn,combined,True,Fan
+2029,3.554333333333333,ON,True,Hair Iron,B,knn,combined,True,Hair Iron
+2029,6.0712,ON,True,Coffee maker,B,knn,combined,True,Coffee maker
+2029,8.454666666666666,OFF,True,Fan,B,knn,combined,True,Fan
+2029,10.371466666666667,OFF,True,Hair Iron,B,knn,combined,True,Hair Iron
+2029,11.854866666666666,OFF,True,Coffee maker,B,knn,combined,True,Coffee maker
+2045,1.1477,ON,True,Fridge,B,knn,combined,True,Fridge
+2045,3.1984666666666666,ON,True,Coffee maker,B,knn,combined,True,Coffee maker
+2045,6.149633333333333,OFF,True,Fridge,B,knn,combined,True,Fridge
+2045,7.967033333333333,OFF,True,Coffee maker,B,knn,combined,True,Coffee maker
+2061,1.2483,ON,True,Incandescent Light Bulb,B,knn,combined,True,Incandescent Light Bulb
+2061,9.046666666666667,ON,True,Soldering Iron,B,knn,combined,True,Fridge
+2061,10.879633333333333,OFF,True,Incandescent Light Bulb,B,knn,combined,True,Incandescent Light Bulb
+2061,12.829266666666667,OFF,True,Soldering Iron,B,knn,combined,True,Soldering Iron
+2077,1.1887333333333334,ON,True,Water kettle,B,knn,combined,True,Water kettle
+2077,7.289666666666666,OFF,True,Water kettle,B,knn,combined,True,Water kettle
+2093,3.7420666666666667,ON,True,Incandescent Light Bulb,B,knn,combined,True,Incandescent Light Bulb
+2093,7.776166666666667,OFF,True,Incandescent Light Bulb,B,knn,combined,True,Incandescent Light Bulb
+2109,2.4313,ON,True,Hair Iron,B,knn,combined,True,Hair Iron
+2109,4.2478,ON,True,Fan,B,knn,combined,True,Fan
+2109,7.097533333333334,OFF,True,Fan,B,knn,combined,True,Fan
+2109,8.464033333333333,OFF,True,Hair Iron,B,knn,combined,True,Hair Iron
+2125,1.8185333333333333,ON,True,Hair Iron,B,knn,combined,True,Hair Iron
+2125,3.618133333333333,ON,True,Incandescent Light Bulb,B,knn,combined,True,Incandescent Light Bulb
+2125,5.934266666666667,OFF,True,Incandescent Light Bulb,B,knn,combined,True,Incandescent Light Bulb
+2125,7.3173,OFF,True,Hair Iron,B,knn,combined,True,Hair Iron
+2141,1.2067333333333334,ON,False,Air Conditioner,B,knn,combined,True,Air Conditioner
+2141,2.8896333333333333,ON,False,Hair Iron,B,knn,combined,True,Hair Iron
+2141,5.988933333333334,OFF,False,Air Conditioner,B,knn,combined,True,Air Conditioner
+2141,7.521933333333333,OFF,False,Hair Iron,B,knn,combined,True,Hair Iron
+2157,2.0321666666666665,ON,False,Fan,B,knn,combined,True,Fan
+2157,5.166266666666667,ON,True,Fridge,B,knn,combined,True,Fridge
+2157,12.084566666666667,OFF,True,Fridge,B,knn,combined,True,Fridge
+2157,13.7683,OFF,False,Fan,B,knn,combined,True,Fan
+2173,1.3419333333333334,ON,True,Vacuum,B,knn,combined,True,Vacuum
+2173,6.542033333333333,OFF,True,Vacuum,B,knn,combined,True,Vacuum
+2189,1.2421666666666666,ON,True,Fan,B,knn,combined,True,Fan
+2189,2.9760666666666666,ON,True,Incandescent Light Bulb,B,knn,combined,True,Incandescent Light Bulb
+2189,5.627,OFF,True,Fan,B,knn,combined,True,Fan
+2189,6.994166666666667,OFF,True,Incandescent Light Bulb,B,knn,combined,True,Incandescent Light Bulb
+2200,1.7279666666666667,ON,True,Coffee maker,B,knn,combined,True,Coffee maker
+2200,4.9299333333333335,ON,True,Fan,B,knn,combined,True,Air Conditioner
+2200,8.0819,OFF,True,Fan,B,knn,combined,True,Fan
+2317,3.3872,ON,True,Fan,B,knn,combined,True,Air Conditioner
+2365,1.4073333333333333,ON,False,Air Conditioner,B,knn,combined,True,Air Conditioner
+2365,2.0241333333333333,ON,False,Compact Fluorescent Lamp,B,knn,combined,True,Compact Fluorescent Lamp
+2365,6.8918,OFF,False,Air Conditioner,B,knn,combined,True,Fridge
+2381,1.8843333333333334,ON,False,Air Conditioner,B,knn,combined,True,Fan
+2381,2.3011,ON,False,Fan,B,knn,combined,True,Fan
+2381,6.4019,OFF,False,Air Conditioner,B,knn,combined,True,Fridge
+2381,8.0689,OFF,False,Fan,B,knn,combined,True,Fan
+2397,0.46596666666666664,ON,True,Hair Iron,B,knn,combined,True,Hair Iron
+2397,4.3503,ON,False,Air Conditioner,B,knn,combined,True,Air Conditioner
+2397,4.833733333333333,OFF,True,Hair Iron,B,knn,combined,True,Hair Iron
+2397,9.218,OFF,False,Air Conditioner,B,knn,combined,True,Air Conditioner
+2413,1.9977,ON,False,Air Conditioner,B,knn,combined,True,Fan
+2413,2.2643333333333335,ON,True,Vacuum,B,knn,combined,True,Vacuum
+2413,5.214,OFF,False,Air Conditioner,B,knn,combined,True,Fridge
+2413,6.7138333333333335,OFF,True,Vacuum,B,knn,combined,True,Vacuum
+2429,0.8022,ON,True,Water kettle,B,knn,combined,True,Water kettle
+2429,3.5201,ON,False,Air Conditioner,B,knn,combined,True,Air Conditioner
+2429,3.9536333333333333,OFF,True,Water kettle,B,knn,combined,True,Water kettle
+2429,7.321833333333333,OFF,False,Air Conditioner,B,knn,combined,True,Air Conditioner
+2445,8.591066666666666,ON,True,Hair Iron,B,knn,combined,True,Hair Iron
+2445,10.5406,ON,False,Soldering Iron,B,knn,combined,True,Incandescent Light Bulb
+2445,13.6065,OFF,False,Soldering Iron,B,knn,combined,True,Soldering Iron
+2445,15.456066666666667,OFF,True,Hair Iron,B,knn,combined,True,Hair Iron
+2452,1.5408333333333333,ON,True,Water kettle,B,knn,combined,True,Water kettle
+2452,6.841566666666667,OFF,True,Water kettle,B,knn,combined,True,Water kettle
+2452,10.9423,ON,True,Soldering Iron,B,knn,combined,True,Fridge
+2452,13.892966666666666,OFF,True,Soldering Iron,B,knn,combined,True,Soldering Iron
+1877,1.3578666666666668,ON,True,Fan,B,rf,pq,True,Fan
+1877,2.9421,ON,False,Air Conditioner,B,rf,pq,True,Air Conditioner
+1877,5.676966666666667,OFF,True,Fan,B,rf,pq,True,Fan
+1877,7.111133333333333,OFF,False,Air Conditioner,B,rf,pq,True,Air Conditioner
+1878,1.2240333333333333,ON,True,Fan,B,rf,pq,True,Fan
+1878,2.9916,ON,True,Vacuum,B,rf,pq,True,Vacuum
+1878,5.642966666666666,OFF,True,Vacuum,B,rf,pq,True,Vacuum
+1878,6.810233333333334,OFF,True,Fan,B,rf,pq,True,Fan
+1885,1.6439,ON,False,Air Conditioner,B,rf,pq,True,Air Conditioner
+1885,3.8606666666666665,ON,False,Water kettle,B,rf,pq,True,Hairdryer
+1885,6.110766666666667,OFF,False,Water kettle,B,rf,pq,True,Hairdryer
+1885,7.5441666666666665,OFF,False,Air Conditioner,B,rf,pq,True,Fan
+1901,2.2127333333333334,ON,True,Water kettle,B,rf,pq,True,Water kettle
+1901,4.4457,ON,False,Fridge,B,rf,pq,True,Fridge
+1901,9.811366666666666,OFF,True,Water kettle,B,rf,pq,True,Heater
+1901,13.027433333333333,OFF,False,Fridge,B,rf,pq,True,Air Conditioner
+1917,1.8256666666666668,ON,True,Coffee maker,B,rf,pq,True,Heater
+1917,3.325833333333333,ON,True,Vacuum,B,rf,pq,True,Vacuum
+1917,6.1094333333333335,OFF,True,Vacuum,B,rf,pq,True,Vacuum
+1917,7.909633333333334,OFF,True,Coffee maker,B,rf,pq,True,Coffee maker
+1933,1.2734333333333334,ON,True,Fridge,B,rf,pq,True,Fridge
+1933,5.2405,ON,False,Air Conditioner,B,rf,pq,True,Air Conditioner
+1933,12.324666666666667,OFF,False,Air Conditioner,B,rf,pq,True,Fridge
+1933,14.291533333333334,OFF,True,Fridge,B,rf,pq,True,Air Conditioner
+1949,7.4427666666666665,ON,True,Soldering Iron,B,rf,pq,True,Laptop
+1949,16.512566666666668,OFF,True,Laptop,B,rf,pq,True,Laptop
+1949,18.0964,OFF,True,Soldering Iron,B,rf,pq,True,Soldering Iron
+1965,1.2856,ON,False,Air Conditioner,B,rf,pq,True,Fan
+1965,2.9353,ON,True,Incandescent Light Bulb,B,rf,pq,True,Incandescent Light Bulb
+1965,4.285066666666666,ON,False,Hair Iron,B,rf,pq,True,Hair Iron
+1965,7.001266666666667,OFF,False,Air Conditioner,B,rf,pq,True,Air Conditioner
+1965,8.434366666666667,OFF,True,Incandescent Light Bulb,B,rf,pq,True,Fan
+1965,9.7175,OFF,False,Hair Iron,B,rf,pq,True,Hair Iron
+1981,1.5114666666666667,ON,False,Hair Iron,B,rf,pq,True,Hair Iron
+1981,3.5782,ON,False,Fan,B,rf,pq,True,Fan
+1981,6.261566666666667,ON,True,Water kettle,B,rf,pq,True,Hairdryer
+1981,8.194966666666666,OFF,False,Hair Iron,B,rf,pq,True,Air Conditioner
+1981,9.878333333333334,OFF,False,Fan,B,rf,pq,True,Fan
+1981,11.595033333333333,OFF,True,Water kettle,B,rf,pq,True,Hairdryer
+1997,2.6320666666666668,ON,False,Coffee maker,B,rf,pq,True,Coffee maker
+1997,4.799766666666667,ON,True,Vacuum,B,rf,pq,True,Vacuum
+1997,12.4532,ON,False,Soldering Iron,B,rf,pq,True,Laptop
+1997,14.7209,OFF,False,Coffee maker,B,rf,pq,True,Hairdryer
+1997,16.2883,OFF,True,Vacuum,B,rf,pq,True,Vacuum
+1997,16.8052,OFF,False,Soldering Iron,B,rf,pq,True,Soldering Iron
+2000,1.6407,ON,True,Coffee maker,B,rf,pq,True,Coffee maker
+2000,8.274033333333334,ON,True,Hair Iron,B,rf,pq,True,Air Conditioner
+2000,11.7405,OFF,True,Coffee maker,B,rf,pq,True,Hairdryer
+2000,14.356933333333334,OFF,False,Fridge,B,rf,pq,True,Fan
+2000,16.440133333333332,OFF,True,Hair Iron,B,rf,pq,True,Fan
+2013,2.1289,ON,False,Coffee maker,B,rf,pq,True,Hairdryer
+2013,5.062366666666667,ON,False,Compact Fluorescent Lamp,B,rf,pq,True,Laptop
+2013,7.0958,ON,True,Vacuum,B,rf,pq,True,Vacuum
+2013,9.979333333333333,OFF,False,Coffee maker,B,rf,pq,True,Hairdryer
+2013,13.4298,OFF,True,Vacuum,B,rf,pq,True,Vacuum
+2029,1.5042,ON,True,Fan,B,rf,pq,True,Fan
+2029,3.554333333333333,ON,True,Hair Iron,B,rf,pq,True,Hair Iron
+2029,6.0712,ON,True,Coffee maker,B,rf,pq,True,Hairdryer
+2029,8.454666666666666,OFF,True,Fan,B,rf,pq,True,Fan
+2029,10.371466666666667,OFF,True,Hair Iron,B,rf,pq,True,Fan
+2029,11.854866666666666,OFF,True,Coffee maker,B,rf,pq,True,Hairdryer
+2045,1.1477,ON,True,Fridge,B,rf,pq,True,Air Conditioner
+2045,3.1984666666666666,ON,True,Coffee maker,B,rf,pq,True,Hairdryer
+2045,6.149633333333333,OFF,True,Fridge,B,rf,pq,True,Air Conditioner
+2045,7.967033333333333,OFF,True,Coffee maker,B,rf,pq,True,Hairdryer
+2061,1.2483,ON,True,Incandescent Light Bulb,B,rf,pq,True,Incandescent Light Bulb
+2061,9.046666666666667,ON,True,Soldering Iron,B,rf,pq,True,Laptop
+2061,10.879633333333333,OFF,True,Incandescent Light Bulb,B,rf,pq,True,Fan
+2061,12.829266666666667,OFF,True,Soldering Iron,B,rf,pq,True,Soldering Iron
+2077,1.1887333333333334,ON,True,Water kettle,B,rf,pq,True,Hairdryer
+2077,7.289666666666666,OFF,True,Water kettle,B,rf,pq,True,Hairdryer
+2093,3.7420666666666667,ON,True,Incandescent Light Bulb,B,rf,pq,True,Air Conditioner
+2093,7.776166666666667,OFF,True,Incandescent Light Bulb,B,rf,pq,True,Incandescent Light Bulb
+2109,2.4313,ON,True,Hair Iron,B,rf,pq,True,Hair Iron
+2109,4.2478,ON,True,Fan,B,rf,pq,True,Fan
+2109,7.097533333333334,OFF,True,Fan,B,rf,pq,True,Fan
+2109,8.464033333333333,OFF,True,Hair Iron,B,rf,pq,True,Hair Iron
+2125,1.8185333333333333,ON,True,Hair Iron,B,rf,pq,True,Hair Iron
+2125,3.618133333333333,ON,True,Incandescent Light Bulb,B,rf,pq,True,Air Conditioner
+2125,5.934266666666667,OFF,True,Incandescent Light Bulb,B,rf,pq,True,Fan
+2125,7.3173,OFF,True,Hair Iron,B,rf,pq,True,Hair Iron
+2141,1.2067333333333334,ON,False,Air Conditioner,B,rf,pq,True,Air Conditioner
+2141,2.8896333333333333,ON,False,Hair Iron,B,rf,pq,True,Fan
+2141,5.988933333333334,OFF,False,Air Conditioner,B,rf,pq,True,Air Conditioner
+2141,7.521933333333333,OFF,False,Hair Iron,B,rf,pq,True,Hair Iron
+2157,2.0321666666666665,ON,False,Fan,B,rf,pq,True,Fan
+2157,5.166266666666667,ON,True,Fridge,B,rf,pq,True,Air Conditioner
+2157,12.084566666666667,OFF,True,Fridge,B,rf,pq,True,Fan
+2157,13.7683,OFF,False,Fan,B,rf,pq,True,Fan
+2173,1.3419333333333334,ON,True,Vacuum,B,rf,pq,True,Vacuum
+2173,6.542033333333333,OFF,True,Vacuum,B,rf,pq,True,Vacuum
+2189,1.2421666666666666,ON,True,Fan,B,rf,pq,True,Fan
+2189,2.9760666666666666,ON,True,Incandescent Light Bulb,B,rf,pq,True,Air Conditioner
+2189,5.627,OFF,True,Fan,B,rf,pq,True,Fan
+2189,6.994166666666667,OFF,True,Incandescent Light Bulb,B,rf,pq,True,Incandescent Light Bulb
+2200,1.7279666666666667,ON,True,Coffee maker,B,rf,pq,True,Heater
+2200,4.9299333333333335,ON,True,Fan,B,rf,pq,True,Fan
+2200,8.0819,OFF,True,Fan,B,rf,pq,True,Fan
+2317,3.3872,ON,True,Fan,B,rf,pq,True,Fan
+2365,1.4073333333333333,ON,False,Air Conditioner,B,rf,pq,True,Air Conditioner
+2365,2.0241333333333333,ON,False,Compact Fluorescent Lamp,B,rf,pq,True,Compact Fluorescent Lamp
+2365,6.8918,OFF,False,Air Conditioner,B,rf,pq,True,Air Conditioner
+2381,1.8843333333333334,ON,False,Air Conditioner,B,rf,pq,True,Fan
+2381,2.3011,ON,False,Fan,B,rf,pq,True,Fan
+2381,6.4019,OFF,False,Air Conditioner,B,rf,pq,True,Air Conditioner
+2381,8.0689,OFF,False,Fan,B,rf,pq,True,Fan
+2397,0.46596666666666664,ON,True,Hair Iron,B,rf,pq,True,Hair Iron
+2397,4.3503,ON,False,Air Conditioner,B,rf,pq,True,Fan
+2397,4.833733333333333,OFF,True,Hair Iron,B,rf,pq,True,Fan
+2397,9.218,OFF,False,Air Conditioner,B,rf,pq,True,Air Conditioner
+2413,1.9977,ON,False,Air Conditioner,B,rf,pq,True,Fan
+2413,2.2643333333333335,ON,True,Vacuum,B,rf,pq,True,Vacuum
+2413,5.214,OFF,False,Air Conditioner,B,rf,pq,True,Fridge
+2413,6.7138333333333335,OFF,True,Vacuum,B,rf,pq,True,Vacuum
+2429,0.8022,ON,True,Water kettle,B,rf,pq,True,Hairdryer
+2429,3.5201,ON,False,Air Conditioner,B,rf,pq,True,Fan
+2429,3.9536333333333333,OFF,True,Water kettle,B,rf,pq,True,Hairdryer
+2429,7.321833333333333,OFF,False,Air Conditioner,B,rf,pq,True,Air Conditioner
+2445,8.591066666666666,ON,True,Hair Iron,B,rf,pq,True,Fan
+2445,10.5406,ON,False,Soldering Iron,B,rf,pq,True,Laptop
+2445,13.6065,OFF,False,Soldering Iron,B,rf,pq,True,Air Conditioner
+2445,15.456066666666667,OFF,True,Hair Iron,B,rf,pq,True,Hair Iron
+2452,1.5408333333333333,ON,True,Water kettle,B,rf,pq,True,Hairdryer
+2452,6.841566666666667,OFF,True,Water kettle,B,rf,pq,True,Hairdryer
+2452,10.9423,ON,True,Soldering Iron,B,rf,pq,True,Laptop
+2452,13.892966666666666,OFF,True,Soldering Iron,B,rf,pq,True,Soldering Iron
+1877,1.3578666666666668,ON,True,Fan,B,rf,scale_free,True,Fan
+1877,2.9421,ON,False,Air Conditioner,B,rf,scale_free,True,Air Conditioner
+1877,5.676966666666667,OFF,True,Fan,B,rf,scale_free,True,Fan
+1877,7.111133333333333,OFF,False,Air Conditioner,B,rf,scale_free,True,Air Conditioner
+1878,1.2240333333333333,ON,True,Fan,B,rf,scale_free,True,Fan
+1878,2.9916,ON,True,Vacuum,B,rf,scale_free,True,Vacuum
+1878,5.642966666666666,OFF,True,Vacuum,B,rf,scale_free,True,Vacuum
+1878,6.810233333333334,OFF,True,Fan,B,rf,scale_free,True,Air Conditioner
+1885,1.6439,ON,False,Air Conditioner,B,rf,scale_free,True,Air Conditioner
+1885,3.8606666666666665,ON,False,Water kettle,B,rf,scale_free,True,Water kettle
+1885,6.110766666666667,OFF,False,Water kettle,B,rf,scale_free,True,Water kettle
+1885,7.5441666666666665,OFF,False,Air Conditioner,B,rf,scale_free,True,Hairdryer
+1901,2.2127333333333334,ON,True,Water kettle,B,rf,scale_free,True,Heater
+1901,4.4457,ON,False,Fridge,B,rf,scale_free,True,Fridge
+1901,9.811366666666666,OFF,True,Water kettle,B,rf,scale_free,True,Heater
+1901,13.027433333333333,OFF,False,Fridge,B,rf,scale_free,True,Fridge
+1917,1.8256666666666668,ON,True,Coffee maker,B,rf,scale_free,True,Water kettle
+1917,3.325833333333333,ON,True,Vacuum,B,rf,scale_free,True,Vacuum
+1917,6.1094333333333335,OFF,True,Vacuum,B,rf,scale_free,True,Vacuum
+1917,7.909633333333334,OFF,True,Coffee maker,B,rf,scale_free,True,Heater
+1933,1.2734333333333334,ON,True,Fridge,B,rf,scale_free,True,Fridge
+1933,5.2405,ON,False,Air Conditioner,B,rf,scale_free,True,Air Conditioner
+1933,12.324666666666667,OFF,False,Air Conditioner,B,rf,scale_free,True,Hairdryer
+1933,14.291533333333334,OFF,True,Fridge,B,rf,scale_free,True,Fridge
+1949,7.4427666666666665,ON,True,Soldering Iron,B,rf,scale_free,True,Fan
+1949,16.512566666666668,OFF,True,Laptop,B,rf,scale_free,True,Laptop
+1949,18.0964,OFF,True,Soldering Iron,B,rf,scale_free,True,Soldering Iron
+1965,1.2856,ON,False,Air Conditioner,B,rf,scale_free,True,Air Conditioner
+1965,2.9353,ON,True,Incandescent Light Bulb,B,rf,scale_free,True,Incandescent Light Bulb
+1965,4.285066666666666,ON,False,Hair Iron,B,rf,scale_free,True,Hair Iron
+1965,7.001266666666667,OFF,False,Air Conditioner,B,rf,scale_free,True,Heater
+1965,8.434366666666667,OFF,True,Incandescent Light Bulb,B,rf,scale_free,True,Coffee maker
+1965,9.7175,OFF,False,Hair Iron,B,rf,scale_free,True,Hair Iron
+1981,1.5114666666666667,ON,False,Hair Iron,B,rf,scale_free,True,Hair Iron
+1981,3.5782,ON,False,Fan,B,rf,scale_free,True,Fan
+1981,6.261566666666667,ON,True,Water kettle,B,rf,scale_free,True,Coffee maker
+1981,8.194966666666666,OFF,False,Hair Iron,B,rf,scale_free,True,Hairdryer
+1981,9.878333333333334,OFF,False,Fan,B,rf,scale_free,True,Fan
+1981,11.595033333333333,OFF,True,Water kettle,B,rf,scale_free,True,Water kettle
+1997,2.6320666666666668,ON,False,Coffee maker,B,rf,scale_free,True,Coffee maker
+1997,4.799766666666667,ON,True,Vacuum,B,rf,scale_free,True,Vacuum
+1997,12.4532,ON,False,Soldering Iron,B,rf,scale_free,True,Hairdryer
+1997,14.7209,OFF,False,Coffee maker,B,rf,scale_free,True,Heater
+1997,16.2883,OFF,True,Vacuum,B,rf,scale_free,True,Vacuum
+1997,16.8052,OFF,False,Soldering Iron,B,rf,scale_free,True,Soldering Iron
+2000,1.6407,ON,True,Coffee maker,B,rf,scale_free,True,Coffee maker
+2000,8.274033333333334,ON,True,Hair Iron,B,rf,scale_free,True,Hair Iron
+2000,11.7405,OFF,True,Coffee maker,B,rf,scale_free,True,Water kettle
+2000,14.356933333333334,OFF,False,Fridge,B,rf,scale_free,True,Fridge
+2000,16.440133333333332,OFF,True,Hair Iron,B,rf,scale_free,True,Hair Iron
+2013,2.1289,ON,False,Coffee maker,B,rf,scale_free,True,Water kettle
+2013,5.062366666666667,ON,False,Compact Fluorescent Lamp,B,rf,scale_free,True,Compact Fluorescent Lamp
+2013,7.0958,ON,True,Vacuum,B,rf,scale_free,True,Vacuum
+2013,9.979333333333333,OFF,False,Coffee maker,B,rf,scale_free,True,Heater
+2013,13.4298,OFF,True,Vacuum,B,rf,scale_free,True,Vacuum
+2029,1.5042,ON,True,Fan,B,rf,scale_free,True,Fan
+2029,3.554333333333333,ON,True,Hair Iron,B,rf,scale_free,True,Hair Iron
+2029,6.0712,ON,True,Coffee maker,B,rf,scale_free,True,Coffee maker
+2029,8.454666666666666,OFF,True,Fan,B,rf,scale_free,True,Air Conditioner
+2029,10.371466666666667,OFF,True,Hair Iron,B,rf,scale_free,True,Hair Iron
+2029,11.854866666666666,OFF,True,Coffee maker,B,rf,scale_free,True,Hairdryer
+2045,1.1477,ON,True,Fridge,B,rf,scale_free,True,Fridge
+2045,3.1984666666666666,ON,True,Coffee maker,B,rf,scale_free,True,Coffee maker
+2045,6.149633333333333,OFF,True,Fridge,B,rf,scale_free,True,Fridge
+2045,7.967033333333333,OFF,True,Coffee maker,B,rf,scale_free,True,Coffee maker
+2061,1.2483,ON,True,Incandescent Light Bulb,B,rf,scale_free,True,Incandescent Light Bulb
+2061,9.046666666666667,ON,True,Soldering Iron,B,rf,scale_free,True,Incandescent Light Bulb
+2061,10.879633333333333,OFF,True,Incandescent Light Bulb,B,rf,scale_free,True,Coffee maker
+2061,12.829266666666667,OFF,True,Soldering Iron,B,rf,scale_free,True,Soldering Iron
+2077,1.1887333333333334,ON,True,Water kettle,B,rf,scale_free,True,Water kettle
+2077,7.289666666666666,OFF,True,Water kettle,B,rf,scale_free,True,Water kettle
+2093,3.7420666666666667,ON,True,Incandescent Light Bulb,B,rf,scale_free,True,Incandescent Light Bulb
+2093,7.776166666666667,OFF,True,Incandescent Light Bulb,B,rf,scale_free,True,Incandescent Light Bulb
+2109,2.4313,ON,True,Hair Iron,B,rf,scale_free,True,Hair Iron
+2109,4.2478,ON,True,Fan,B,rf,scale_free,True,Fan
+2109,7.097533333333334,OFF,True,Fan,B,rf,scale_free,True,Fan
+2109,8.464033333333333,OFF,True,Hair Iron,B,rf,scale_free,True,Hair Iron
+2125,1.8185333333333333,ON,True,Hair Iron,B,rf,scale_free,True,Hair Iron
+2125,3.618133333333333,ON,True,Incandescent Light Bulb,B,rf,scale_free,True,Coffee maker
+2125,5.934266666666667,OFF,True,Incandescent Light Bulb,B,rf,scale_free,True,Coffee maker
+2125,7.3173,OFF,True,Hair Iron,B,rf,scale_free,True,Hair Iron
+2141,1.2067333333333334,ON,False,Air Conditioner,B,rf,scale_free,True,Air Conditioner
+2141,2.8896333333333333,ON,False,Hair Iron,B,rf,scale_free,True,Hair Iron
+2141,5.988933333333334,OFF,False,Air Conditioner,B,rf,scale_free,True,Air Conditioner
+2141,7.521933333333333,OFF,False,Hair Iron,B,rf,scale_free,True,Hair Iron
+2157,2.0321666666666665,ON,False,Fan,B,rf,scale_free,True,Fan
+2157,5.166266666666667,ON,True,Fridge,B,rf,scale_free,True,Fridge
+2157,12.084566666666667,OFF,True,Fridge,B,rf,scale_free,True,Fridge
+2157,13.7683,OFF,False,Fan,B,rf,scale_free,True,Air Conditioner
+2173,1.3419333333333334,ON,True,Vacuum,B,rf,scale_free,True,Vacuum
+2173,6.542033333333333,OFF,True,Vacuum,B,rf,scale_free,True,Vacuum
+2189,1.2421666666666666,ON,True,Fan,B,rf,scale_free,True,Fan
+2189,2.9760666666666666,ON,True,Incandescent Light Bulb,B,rf,scale_free,True,Hairdryer
+2189,5.627,OFF,True,Fan,B,rf,scale_free,True,Fan
+2189,6.994166666666667,OFF,True,Incandescent Light Bulb,B,rf,scale_free,True,Incandescent Light Bulb
+2200,1.7279666666666667,ON,True,Coffee maker,B,rf,scale_free,True,Coffee maker
+2200,4.9299333333333335,ON,True,Fan,B,rf,scale_free,True,Air Conditioner
+2200,8.0819,OFF,True,Fan,B,rf,scale_free,True,Fan
+2317,3.3872,ON,True,Fan,B,rf,scale_free,True,Air Conditioner
+2365,1.4073333333333333,ON,False,Air Conditioner,B,rf,scale_free,True,Air Conditioner
+2365,2.0241333333333333,ON,False,Compact Fluorescent Lamp,B,rf,scale_free,True,Compact Fluorescent Lamp
+2365,6.8918,OFF,False,Air Conditioner,B,rf,scale_free,True,Air Conditioner
+2381,1.8843333333333334,ON,False,Air Conditioner,B,rf,scale_free,True,Air Conditioner
+2381,2.3011,ON,False,Fan,B,rf,scale_free,True,Air Conditioner
+2381,6.4019,OFF,False,Air Conditioner,B,rf,scale_free,True,Heater
+2381,8.0689,OFF,False,Fan,B,rf,scale_free,True,Air Conditioner
+2397,0.46596666666666664,ON,True,Hair Iron,B,rf,scale_free,True,Hair Iron
+2397,4.3503,ON,False,Air Conditioner,B,rf,scale_free,True,Air Conditioner
+2397,4.833733333333333,OFF,True,Hair Iron,B,rf,scale_free,True,Hair Iron
+2397,9.218,OFF,False,Air Conditioner,B,rf,scale_free,True,Air Conditioner
+2413,1.9977,ON,False,Air Conditioner,B,rf,scale_free,True,Air Conditioner
+2413,2.2643333333333335,ON,True,Vacuum,B,rf,scale_free,True,Vacuum
+2413,5.214,OFF,False,Air Conditioner,B,rf,scale_free,True,Air Conditioner
+2413,6.7138333333333335,OFF,True,Vacuum,B,rf,scale_free,True,Vacuum
+2429,0.8022,ON,True,Water kettle,B,rf,scale_free,True,Heater
+2429,3.5201,ON,False,Air Conditioner,B,rf,scale_free,True,Air Conditioner
+2429,3.9536333333333333,OFF,True,Water kettle,B,rf,scale_free,True,Water kettle
+2429,7.321833333333333,OFF,False,Air Conditioner,B,rf,scale_free,True,Air Conditioner
+2445,8.591066666666666,ON,True,Hair Iron,B,rf,scale_free,True,Hair Iron
+2445,10.5406,ON,False,Soldering Iron,B,rf,scale_free,True,Incandescent Light Bulb
+2445,13.6065,OFF,False,Soldering Iron,B,rf,scale_free,True,Soldering Iron
+2445,15.456066666666667,OFF,True,Hair Iron,B,rf,scale_free,True,Hair Iron
+2452,1.5408333333333333,ON,True,Water kettle,B,rf,scale_free,True,Water kettle
+2452,6.841566666666667,OFF,True,Water kettle,B,rf,scale_free,True,Water kettle
+2452,10.9423,ON,True,Soldering Iron,B,rf,scale_free,True,Fan
+2452,13.892966666666666,OFF,True,Soldering Iron,B,rf,scale_free,True,Soldering Iron
+1877,1.3578666666666668,ON,True,Fan,B,rf,scale_free_i1,True,Fan
+1877,2.9421,ON,False,Air Conditioner,B,rf,scale_free_i1,True,Air Conditioner
+1877,5.676966666666667,OFF,True,Fan,B,rf,scale_free_i1,True,Fan
+1877,7.111133333333333,OFF,False,Air Conditioner,B,rf,scale_free_i1,True,Air Conditioner
+1878,1.2240333333333333,ON,True,Fan,B,rf,scale_free_i1,True,Fan
+1878,2.9916,ON,True,Vacuum,B,rf,scale_free_i1,True,Vacuum
+1878,5.642966666666666,OFF,True,Vacuum,B,rf,scale_free_i1,True,Vacuum
+1878,6.810233333333334,OFF,True,Fan,B,rf,scale_free_i1,True,Air Conditioner
+1885,1.6439,ON,False,Air Conditioner,B,rf,scale_free_i1,True,Air Conditioner
+1885,3.8606666666666665,ON,False,Water kettle,B,rf,scale_free_i1,True,Water kettle
+1885,6.110766666666667,OFF,False,Water kettle,B,rf,scale_free_i1,True,Water kettle
+1885,7.5441666666666665,OFF,False,Air Conditioner,B,rf,scale_free_i1,True,Air Conditioner
+1901,2.2127333333333334,ON,True,Water kettle,B,rf,scale_free_i1,True,Hairdryer
+1901,4.4457,ON,False,Fridge,B,rf,scale_free_i1,True,Fridge
+1901,9.811366666666666,OFF,True,Water kettle,B,rf,scale_free_i1,True,Heater
+1901,13.027433333333333,OFF,False,Fridge,B,rf,scale_free_i1,True,Fridge
+1917,1.8256666666666668,ON,True,Coffee maker,B,rf,scale_free_i1,True,Hairdryer
+1917,3.325833333333333,ON,True,Vacuum,B,rf,scale_free_i1,True,Vacuum
+1917,6.1094333333333335,OFF,True,Vacuum,B,rf,scale_free_i1,True,Vacuum
+1917,7.909633333333334,OFF,True,Coffee maker,B,rf,scale_free_i1,True,Hairdryer
+1933,1.2734333333333334,ON,True,Fridge,B,rf,scale_free_i1,True,Fridge
+1933,5.2405,ON,False,Air Conditioner,B,rf,scale_free_i1,True,Air Conditioner
+1933,12.324666666666667,OFF,False,Air Conditioner,B,rf,scale_free_i1,True,Air Conditioner
+1933,14.291533333333334,OFF,True,Fridge,B,rf,scale_free_i1,True,Fridge
+1949,7.4427666666666665,ON,True,Soldering Iron,B,rf,scale_free_i1,True,Air Conditioner
+1949,16.512566666666668,OFF,True,Laptop,B,rf,scale_free_i1,True,Laptop
+1949,18.0964,OFF,True,Soldering Iron,B,rf,scale_free_i1,True,Soldering Iron
+1965,1.2856,ON,False,Air Conditioner,B,rf,scale_free_i1,True,Air Conditioner
+1965,2.9353,ON,True,Incandescent Light Bulb,B,rf,scale_free_i1,True,Incandescent Light Bulb
+1965,4.285066666666666,ON,False,Hair Iron,B,rf,scale_free_i1,True,Hair Iron
+1965,7.001266666666667,OFF,False,Air Conditioner,B,rf,scale_free_i1,True,Air Conditioner
+1965,8.434366666666667,OFF,True,Incandescent Light Bulb,B,rf,scale_free_i1,True,Coffee maker
+1965,9.7175,OFF,False,Hair Iron,B,rf,scale_free_i1,True,Hair Iron
+1981,1.5114666666666667,ON,False,Hair Iron,B,rf,scale_free_i1,True,Hair Iron
+1981,3.5782,ON,False,Fan,B,rf,scale_free_i1,True,Fan
+1981,6.261566666666667,ON,True,Water kettle,B,rf,scale_free_i1,True,Coffee maker
+1981,8.194966666666666,OFF,False,Hair Iron,B,rf,scale_free_i1,True,Hair Iron
+1981,9.878333333333334,OFF,False,Fan,B,rf,scale_free_i1,True,Fan
+1981,11.595033333333333,OFF,True,Water kettle,B,rf,scale_free_i1,True,Water kettle
+1997,2.6320666666666668,ON,False,Coffee maker,B,rf,scale_free_i1,True,Coffee maker
+1997,4.799766666666667,ON,True,Vacuum,B,rf,scale_free_i1,True,Vacuum
+1997,12.4532,ON,False,Soldering Iron,B,rf,scale_free_i1,True,Air Conditioner
+1997,14.7209,OFF,False,Coffee maker,B,rf,scale_free_i1,True,Heater
+1997,16.2883,OFF,True,Vacuum,B,rf,scale_free_i1,True,Vacuum
+1997,16.8052,OFF,False,Soldering Iron,B,rf,scale_free_i1,True,Soldering Iron
+2000,1.6407,ON,True,Coffee maker,B,rf,scale_free_i1,True,Coffee maker
+2000,8.274033333333334,ON,True,Hair Iron,B,rf,scale_free_i1,True,Hair Iron
+2000,11.7405,OFF,True,Coffee maker,B,rf,scale_free_i1,True,Water kettle
+2000,14.356933333333334,OFF,False,Fridge,B,rf,scale_free_i1,True,Fridge
+2000,16.440133333333332,OFF,True,Hair Iron,B,rf,scale_free_i1,True,Hair Iron
+2013,2.1289,ON,False,Coffee maker,B,rf,scale_free_i1,True,Hairdryer
+2013,5.062366666666667,ON,False,Compact Fluorescent Lamp,B,rf,scale_free_i1,True,Compact Fluorescent Lamp
+2013,7.0958,ON,True,Vacuum,B,rf,scale_free_i1,True,Vacuum
+2013,9.979333333333333,OFF,False,Coffee maker,B,rf,scale_free_i1,True,Heater
+2013,13.4298,OFF,True,Vacuum,B,rf,scale_free_i1,True,Vacuum
+2029,1.5042,ON,True,Fan,B,rf,scale_free_i1,True,Fan
+2029,3.554333333333333,ON,True,Hair Iron,B,rf,scale_free_i1,True,Hair Iron
+2029,6.0712,ON,True,Coffee maker,B,rf,scale_free_i1,True,Coffee maker
+2029,8.454666666666666,OFF,True,Fan,B,rf,scale_free_i1,True,Fan
+2029,10.371466666666667,OFF,True,Hair Iron,B,rf,scale_free_i1,True,Hair Iron
+2029,11.854866666666666,OFF,True,Coffee maker,B,rf,scale_free_i1,True,Hairdryer
+2045,1.1477,ON,True,Fridge,B,rf,scale_free_i1,True,Fridge
+2045,3.1984666666666666,ON,True,Coffee maker,B,rf,scale_free_i1,True,Coffee maker
+2045,6.149633333333333,OFF,True,Fridge,B,rf,scale_free_i1,True,Fridge
+2045,7.967033333333333,OFF,True,Coffee maker,B,rf,scale_free_i1,True,Coffee maker
+2061,1.2483,ON,True,Incandescent Light Bulb,B,rf,scale_free_i1,True,Incandescent Light Bulb
+2061,9.046666666666667,ON,True,Soldering Iron,B,rf,scale_free_i1,True,Incandescent Light Bulb
+2061,10.879633333333333,OFF,True,Incandescent Light Bulb,B,rf,scale_free_i1,True,Incandescent Light Bulb
+2061,12.829266666666667,OFF,True,Soldering Iron,B,rf,scale_free_i1,True,Soldering Iron
+2077,1.1887333333333334,ON,True,Water kettle,B,rf,scale_free_i1,True,Water kettle
+2077,7.289666666666666,OFF,True,Water kettle,B,rf,scale_free_i1,True,Water kettle
+2093,3.7420666666666667,ON,True,Incandescent Light Bulb,B,rf,scale_free_i1,True,Incandescent Light Bulb
+2093,7.776166666666667,OFF,True,Incandescent Light Bulb,B,rf,scale_free_i1,True,Incandescent Light Bulb
+2109,2.4313,ON,True,Hair Iron,B,rf,scale_free_i1,True,Hair Iron
+2109,4.2478,ON,True,Fan,B,rf,scale_free_i1,True,Fan
+2109,7.097533333333334,OFF,True,Fan,B,rf,scale_free_i1,True,Fan
+2109,8.464033333333333,OFF,True,Hair Iron,B,rf,scale_free_i1,True,Hair Iron
+2125,1.8185333333333333,ON,True,Hair Iron,B,rf,scale_free_i1,True,Hair Iron
+2125,3.618133333333333,ON,True,Incandescent Light Bulb,B,rf,scale_free_i1,True,Coffee maker
+2125,5.934266666666667,OFF,True,Incandescent Light Bulb,B,rf,scale_free_i1,True,Coffee maker
+2125,7.3173,OFF,True,Hair Iron,B,rf,scale_free_i1,True,Hair Iron
+2141,1.2067333333333334,ON,False,Air Conditioner,B,rf,scale_free_i1,True,Air Conditioner
+2141,2.8896333333333333,ON,False,Hair Iron,B,rf,scale_free_i1,True,Hair Iron
+2141,5.988933333333334,OFF,False,Air Conditioner,B,rf,scale_free_i1,True,Air Conditioner
+2141,7.521933333333333,OFF,False,Hair Iron,B,rf,scale_free_i1,True,Hair Iron
+2157,2.0321666666666665,ON,False,Fan,B,rf,scale_free_i1,True,Fan
+2157,5.166266666666667,ON,True,Fridge,B,rf,scale_free_i1,True,Fridge
+2157,12.084566666666667,OFF,True,Fridge,B,rf,scale_free_i1,True,Fridge
+2157,13.7683,OFF,False,Fan,B,rf,scale_free_i1,True,Air Conditioner
+2173,1.3419333333333334,ON,True,Vacuum,B,rf,scale_free_i1,True,Vacuum
+2173,6.542033333333333,OFF,True,Vacuum,B,rf,scale_free_i1,True,Vacuum
+2189,1.2421666666666666,ON,True,Fan,B,rf,scale_free_i1,True,Fan
+2189,2.9760666666666666,ON,True,Incandescent Light Bulb,B,rf,scale_free_i1,True,Fridge
+2189,5.627,OFF,True,Fan,B,rf,scale_free_i1,True,Fan
+2189,6.994166666666667,OFF,True,Incandescent Light Bulb,B,rf,scale_free_i1,True,Incandescent Light Bulb
+2200,1.7279666666666667,ON,True,Coffee maker,B,rf,scale_free_i1,True,Coffee maker
+2200,4.9299333333333335,ON,True,Fan,B,rf,scale_free_i1,True,Fan
+2200,8.0819,OFF,True,Fan,B,rf,scale_free_i1,True,Fan
+2317,3.3872,ON,True,Fan,B,rf,scale_free_i1,True,Fan
+2365,1.4073333333333333,ON,False,Air Conditioner,B,rf,scale_free_i1,True,Air Conditioner
+2365,2.0241333333333333,ON,False,Compact Fluorescent Lamp,B,rf,scale_free_i1,True,Compact Fluorescent Lamp
+2365,6.8918,OFF,False,Air Conditioner,B,rf,scale_free_i1,True,Air Conditioner
+2381,1.8843333333333334,ON,False,Air Conditioner,B,rf,scale_free_i1,True,Air Conditioner
+2381,2.3011,ON,False,Fan,B,rf,scale_free_i1,True,Fan
+2381,6.4019,OFF,False,Air Conditioner,B,rf,scale_free_i1,True,Air Conditioner
+2381,8.0689,OFF,False,Fan,B,rf,scale_free_i1,True,Air Conditioner
+2397,0.46596666666666664,ON,True,Hair Iron,B,rf,scale_free_i1,True,Hair Iron
+2397,4.3503,ON,False,Air Conditioner,B,rf,scale_free_i1,True,Air Conditioner
+2397,4.833733333333333,OFF,True,Hair Iron,B,rf,scale_free_i1,True,Hair Iron
+2397,9.218,OFF,False,Air Conditioner,B,rf,scale_free_i1,True,Air Conditioner
+2413,1.9977,ON,False,Air Conditioner,B,rf,scale_free_i1,True,Air Conditioner
+2413,2.2643333333333335,ON,True,Vacuum,B,rf,scale_free_i1,True,Vacuum
+2413,5.214,OFF,False,Air Conditioner,B,rf,scale_free_i1,True,Air Conditioner
+2413,6.7138333333333335,OFF,True,Vacuum,B,rf,scale_free_i1,True,Vacuum
+2429,0.8022,ON,True,Water kettle,B,rf,scale_free_i1,True,Water kettle
+2429,3.5201,ON,False,Air Conditioner,B,rf,scale_free_i1,True,Air Conditioner
+2429,3.9536333333333333,OFF,True,Water kettle,B,rf,scale_free_i1,True,Water kettle
+2429,7.321833333333333,OFF,False,Air Conditioner,B,rf,scale_free_i1,True,Air Conditioner
+2445,8.591066666666666,ON,True,Hair Iron,B,rf,scale_free_i1,True,Hair Iron
+2445,10.5406,ON,False,Soldering Iron,B,rf,scale_free_i1,True,Incandescent Light Bulb
+2445,13.6065,OFF,False,Soldering Iron,B,rf,scale_free_i1,True,Soldering Iron
+2445,15.456066666666667,OFF,True,Hair Iron,B,rf,scale_free_i1,True,Hair Iron
+2452,1.5408333333333333,ON,True,Water kettle,B,rf,scale_free_i1,True,Water kettle
+2452,6.841566666666667,OFF,True,Water kettle,B,rf,scale_free_i1,True,Water kettle
+2452,10.9423,ON,True,Soldering Iron,B,rf,scale_free_i1,True,Air Conditioner
+2452,13.892966666666666,OFF,True,Soldering Iron,B,rf,scale_free_i1,True,Soldering Iron
+1877,1.3578666666666668,ON,True,Fan,B,rf,combined,True,Fan
+1877,2.9421,ON,False,Air Conditioner,B,rf,combined,True,Air Conditioner
+1877,5.676966666666667,OFF,True,Fan,B,rf,combined,True,Fan
+1877,7.111133333333333,OFF,False,Air Conditioner,B,rf,combined,True,Air Conditioner
+1878,1.2240333333333333,ON,True,Fan,B,rf,combined,True,Fan
+1878,2.9916,ON,True,Vacuum,B,rf,combined,True,Vacuum
+1878,5.642966666666666,OFF,True,Vacuum,B,rf,combined,True,Vacuum
+1878,6.810233333333334,OFF,True,Fan,B,rf,combined,True,Air Conditioner
+1885,1.6439,ON,False,Air Conditioner,B,rf,combined,True,Air Conditioner
+1885,3.8606666666666665,ON,False,Water kettle,B,rf,combined,True,Water kettle
+1885,6.110766666666667,OFF,False,Water kettle,B,rf,combined,True,Water kettle
+1885,7.5441666666666665,OFF,False,Air Conditioner,B,rf,combined,True,Air Conditioner
+1901,2.2127333333333334,ON,True,Water kettle,B,rf,combined,True,Water kettle
+1901,4.4457,ON,False,Fridge,B,rf,combined,True,Fridge
+1901,9.811366666666666,OFF,True,Water kettle,B,rf,combined,True,Water kettle
+1901,13.027433333333333,OFF,False,Fridge,B,rf,combined,True,Fridge
+1917,1.8256666666666668,ON,True,Coffee maker,B,rf,combined,True,Coffee maker
+1917,3.325833333333333,ON,True,Vacuum,B,rf,combined,True,Vacuum
+1917,6.1094333333333335,OFF,True,Vacuum,B,rf,combined,True,Vacuum
+1917,7.909633333333334,OFF,True,Coffee maker,B,rf,combined,True,Coffee maker
+1933,1.2734333333333334,ON,True,Fridge,B,rf,combined,True,Fridge
+1933,5.2405,ON,False,Air Conditioner,B,rf,combined,True,Air Conditioner
+1933,12.324666666666667,OFF,False,Air Conditioner,B,rf,combined,True,Air Conditioner
+1933,14.291533333333334,OFF,True,Fridge,B,rf,combined,True,Fridge
+1949,7.4427666666666665,ON,True,Soldering Iron,B,rf,combined,True,Air Conditioner
+1949,16.512566666666668,OFF,True,Laptop,B,rf,combined,True,Laptop
+1949,18.0964,OFF,True,Soldering Iron,B,rf,combined,True,Soldering Iron
+1965,1.2856,ON,False,Air Conditioner,B,rf,combined,True,Air Conditioner
+1965,2.9353,ON,True,Incandescent Light Bulb,B,rf,combined,True,Incandescent Light Bulb
+1965,4.285066666666666,ON,False,Hair Iron,B,rf,combined,True,Hair Iron
+1965,7.001266666666667,OFF,False,Air Conditioner,B,rf,combined,True,Air Conditioner
+1965,8.434366666666667,OFF,True,Incandescent Light Bulb,B,rf,combined,True,Incandescent Light Bulb
+1965,9.7175,OFF,False,Hair Iron,B,rf,combined,True,Hair Iron
+1981,1.5114666666666667,ON,False,Hair Iron,B,rf,combined,True,Hair Iron
+1981,3.5782,ON,False,Fan,B,rf,combined,True,Fan
+1981,6.261566666666667,ON,True,Water kettle,B,rf,combined,True,Water kettle
+1981,8.194966666666666,OFF,False,Hair Iron,B,rf,combined,True,Hair Iron
+1981,9.878333333333334,OFF,False,Fan,B,rf,combined,True,Fan
+1981,11.595033333333333,OFF,True,Water kettle,B,rf,combined,True,Water kettle
+1997,2.6320666666666668,ON,False,Coffee maker,B,rf,combined,True,Coffee maker
+1997,4.799766666666667,ON,True,Vacuum,B,rf,combined,True,Vacuum
+1997,12.4532,ON,False,Soldering Iron,B,rf,combined,True,Air Conditioner
+1997,14.7209,OFF,False,Coffee maker,B,rf,combined,True,Heater
+1997,16.2883,OFF,True,Vacuum,B,rf,combined,True,Vacuum
+1997,16.8052,OFF,False,Soldering Iron,B,rf,combined,True,Soldering Iron
+2000,1.6407,ON,True,Coffee maker,B,rf,combined,True,Hairdryer
+2000,8.274033333333334,ON,True,Hair Iron,B,rf,combined,True,Hair Iron
+2000,11.7405,OFF,True,Coffee maker,B,rf,combined,True,Coffee maker
+2000,14.356933333333334,OFF,False,Fridge,B,rf,combined,True,Fridge
+2000,16.440133333333332,OFF,True,Hair Iron,B,rf,combined,True,Hair Iron
+2013,2.1289,ON,False,Coffee maker,B,rf,combined,True,Coffee maker
+2013,5.062366666666667,ON,False,Compact Fluorescent Lamp,B,rf,combined,True,Compact Fluorescent Lamp
+2013,7.0958,ON,True,Vacuum,B,rf,combined,True,Vacuum
+2013,9.979333333333333,OFF,False,Coffee maker,B,rf,combined,True,Heater
+2013,13.4298,OFF,True,Vacuum,B,rf,combined,True,Vacuum
+2029,1.5042,ON,True,Fan,B,rf,combined,True,Fan
+2029,3.554333333333333,ON,True,Hair Iron,B,rf,combined,True,Hair Iron
+2029,6.0712,ON,True,Coffee maker,B,rf,combined,True,Coffee maker
+2029,8.454666666666666,OFF,True,Fan,B,rf,combined,True,Fan
+2029,10.371466666666667,OFF,True,Hair Iron,B,rf,combined,True,Hair Iron
+2029,11.854866666666666,OFF,True,Coffee maker,B,rf,combined,True,Hairdryer
+2045,1.1477,ON,True,Fridge,B,rf,combined,True,Fridge
+2045,3.1984666666666666,ON,True,Coffee maker,B,rf,combined,True,Hairdryer
+2045,6.149633333333333,OFF,True,Fridge,B,rf,combined,True,Fridge
+2045,7.967033333333333,OFF,True,Coffee maker,B,rf,combined,True,Coffee maker
+2061,1.2483,ON,True,Incandescent Light Bulb,B,rf,combined,True,Incandescent Light Bulb
+2061,9.046666666666667,ON,True,Soldering Iron,B,rf,combined,True,Incandescent Light Bulb
+2061,10.879633333333333,OFF,True,Incandescent Light Bulb,B,rf,combined,True,Incandescent Light Bulb
+2061,12.829266666666667,OFF,True,Soldering Iron,B,rf,combined,True,Soldering Iron
+2077,1.1887333333333334,ON,True,Water kettle,B,rf,combined,True,Water kettle
+2077,7.289666666666666,OFF,True,Water kettle,B,rf,combined,True,Water kettle
+2093,3.7420666666666667,ON,True,Incandescent Light Bulb,B,rf,combined,True,Incandescent Light Bulb
+2093,7.776166666666667,OFF,True,Incandescent Light Bulb,B,rf,combined,True,Incandescent Light Bulb
+2109,2.4313,ON,True,Hair Iron,B,rf,combined,True,Hair Iron
+2109,4.2478,ON,True,Fan,B,rf,combined,True,Fan
+2109,7.097533333333334,OFF,True,Fan,B,rf,combined,True,Air Conditioner
+2109,8.464033333333333,OFF,True,Hair Iron,B,rf,combined,True,Hair Iron
+2125,1.8185333333333333,ON,True,Hair Iron,B,rf,combined,True,Hair Iron
+2125,3.618133333333333,ON,True,Incandescent Light Bulb,B,rf,combined,True,Incandescent Light Bulb
+2125,5.934266666666667,OFF,True,Incandescent Light Bulb,B,rf,combined,True,Incandescent Light Bulb
+2125,7.3173,OFF,True,Hair Iron,B,rf,combined,True,Hair Iron
+2141,1.2067333333333334,ON,False,Air Conditioner,B,rf,combined,True,Air Conditioner
+2141,2.8896333333333333,ON,False,Hair Iron,B,rf,combined,True,Hair Iron
+2141,5.988933333333334,OFF,False,Air Conditioner,B,rf,combined,True,Air Conditioner
+2141,7.521933333333333,OFF,False,Hair Iron,B,rf,combined,True,Hair Iron
+2157,2.0321666666666665,ON,False,Fan,B,rf,combined,True,Fan
+2157,5.166266666666667,ON,True,Fridge,B,rf,combined,True,Fridge
+2157,12.084566666666667,OFF,True,Fridge,B,rf,combined,True,Fridge
+2157,13.7683,OFF,False,Fan,B,rf,combined,True,Air Conditioner
+2173,1.3419333333333334,ON,True,Vacuum,B,rf,combined,True,Vacuum
+2173,6.542033333333333,OFF,True,Vacuum,B,rf,combined,True,Vacuum
+2189,1.2421666666666666,ON,True,Fan,B,rf,combined,True,Fan
+2189,2.9760666666666666,ON,True,Incandescent Light Bulb,B,rf,combined,True,Fridge
+2189,5.627,OFF,True,Fan,B,rf,combined,True,Air Conditioner
+2189,6.994166666666667,OFF,True,Incandescent Light Bulb,B,rf,combined,True,Incandescent Light Bulb
+2200,1.7279666666666667,ON,True,Coffee maker,B,rf,combined,True,Hairdryer
+2200,4.9299333333333335,ON,True,Fan,B,rf,combined,True,Fan
+2200,8.0819,OFF,True,Fan,B,rf,combined,True,Fan
+2317,3.3872,ON,True,Fan,B,rf,combined,True,Fan
+2365,1.4073333333333333,ON,False,Air Conditioner,B,rf,combined,True,Air Conditioner
+2365,2.0241333333333333,ON,False,Compact Fluorescent Lamp,B,rf,combined,True,Compact Fluorescent Lamp
+2365,6.8918,OFF,False,Air Conditioner,B,rf,combined,True,Fan
+2381,1.8843333333333334,ON,False,Air Conditioner,B,rf,combined,True,Air Conditioner
+2381,2.3011,ON,False,Fan,B,rf,combined,True,Fan
+2381,6.4019,OFF,False,Air Conditioner,B,rf,combined,True,Air Conditioner
+2381,8.0689,OFF,False,Fan,B,rf,combined,True,Air Conditioner
+2397,0.46596666666666664,ON,True,Hair Iron,B,rf,combined,True,Hair Iron
+2397,4.3503,ON,False,Air Conditioner,B,rf,combined,True,Air Conditioner
+2397,4.833733333333333,OFF,True,Hair Iron,B,rf,combined,True,Hair Iron
+2397,9.218,OFF,False,Air Conditioner,B,rf,combined,True,Air Conditioner
+2413,1.9977,ON,False,Air Conditioner,B,rf,combined,True,Air Conditioner
+2413,2.2643333333333335,ON,True,Vacuum,B,rf,combined,True,Vacuum
+2413,5.214,OFF,False,Air Conditioner,B,rf,combined,True,Fan
+2413,6.7138333333333335,OFF,True,Vacuum,B,rf,combined,True,Vacuum
+2429,0.8022,ON,True,Water kettle,B,rf,combined,True,Water kettle
+2429,3.5201,ON,False,Air Conditioner,B,rf,combined,True,Air Conditioner
+2429,3.9536333333333333,OFF,True,Water kettle,B,rf,combined,True,Water kettle
+2429,7.321833333333333,OFF,False,Air Conditioner,B,rf,combined,True,Air Conditioner
+2445,8.591066666666666,ON,True,Hair Iron,B,rf,combined,True,Hair Iron
+2445,10.5406,ON,False,Soldering Iron,B,rf,combined,True,Incandescent Light Bulb
+2445,13.6065,OFF,False,Soldering Iron,B,rf,combined,True,Soldering Iron
+2445,15.456066666666667,OFF,True,Hair Iron,B,rf,combined,True,Hair Iron
+2452,1.5408333333333333,ON,True,Water kettle,B,rf,combined,True,Water kettle
+2452,6.841566666666667,OFF,True,Water kettle,B,rf,combined,True,Water kettle
+2452,10.9423,ON,True,Soldering Iron,B,rf,combined,True,Air Conditioner
+2452,13.892966666666666,OFF,True,Soldering Iron,B,rf,combined,True,Soldering Iron

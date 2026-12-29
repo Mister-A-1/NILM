@@ -1,0 +1,817 @@
+model,test,known,category,units,signatures,rejected,rejected_unit_weighted,correct,wrong,accepted_as,level,score,budget
+A,external,False,Blender,1,2,0.0,0.0,0.0,1.0,"Compact Fluorescent Lamp 1, Vacuum 1",signature,probability,0.05
+A,external,False,Coffee maker,1,10,0.0,0.0,0.0,1.0,Hairdryer 10,signature,probability,0.05
+A,external,False,Hair Iron,1,10,0.0,0.0,0.0,1.0,Hairdryer 10,signature,probability,0.05
+A,external,False,Soldering Iron,1,10,1.0,1.0,0.0,0.0,,signature,probability,0.05
+A,external,False,Water kettle,1,10,0.0,0.0,0.0,1.0,"Heater 7, Hairdryer 3",signature,probability,0.05
+A,known,True,Air Conditioner,21,388,0.1108,0.0868,0.5464,0.3428,"Air Conditioner 212, Fan 102, Fridge 21",signature,probability,0.05
+A,known,True,Compact Fluorescent Lamp,39,410,0.0024,0.0026,0.9244,0.0732,"Compact Fluorescent Lamp 379, Laptop 30",signature,probability,0.05
+A,known,True,Fan,30,420,0.0405,0.0322,0.4881,0.4714,"Fan 205, Air Conditioner 133, Incandescent Light Bulb 34",signature,probability,0.05
+A,known,True,Fridge,30,175,0.0686,0.0574,0.7714,0.16,"Fridge 135, Incandescent Light Bulb 13, Air Conditioner 10",signature,probability,0.05
+A,known,True,Hairdryer,37,492,0.0427,0.0148,0.876,0.0813,"Hairdryer 431, Heater 35, Air Conditioner 5",signature,probability,0.05
+A,known,True,Heater,13,170,0.0118,0.0077,0.4824,0.5059,"Heater 82, Hairdryer 66, Air Conditioner 20",signature,probability,0.05
+A,known,True,Incandescent Light Bulb,30,294,0.0,0.0,0.7755,0.2245,"Incandescent Light Bulb 228, Fan 53, Hairdryer 10",signature,probability,0.05
+A,known,True,Laptop,40,365,0.0247,0.0242,0.9123,0.063,"Laptop 333, Compact Fluorescent Lamp 12, Washing Machine 6",signature,probability,0.05
+A,known,True,Microwave,32,400,0.0325,0.0469,0.94,0.0275,"Microwave 376, Hairdryer 5, Fridge 4",signature,probability,0.05
+A,known,True,Vacuum,15,146,0.0,0.0,0.9932,0.0068,"Vacuum 145, Air Conditioner 1",signature,probability,0.05
+A,known,True,Washing Machine,18,147,0.0136,0.0062,0.585,0.4014,"Washing Machine 86, Fridge 27, Laptop 17",signature,probability,0.05
+A,withheld,False,Air Conditioner,21,388,0.2165,0.1897,0.0,0.7835,"Fan 196, Fridge 92, Hairdryer 6",signature,probability,0.05
+A,withheld,False,Compact Fluorescent Lamp,39,410,0.0,0.0,0.0,1.0,Laptop 410,signature,probability,0.05
+A,withheld,False,Fan,30,420,0.2,0.2044,0.0,0.8,"Air Conditioner 164, Incandescent Light Bulb 105, Fridge 42",signature,probability,0.05
+A,withheld,False,Fridge,30,175,0.1314,0.1156,0.0,0.8686,"Air Conditioner 103, Washing Machine 22, Incandescent Light Bulb 13",signature,probability,0.05
+A,withheld,False,Hairdryer,37,492,0.4553,0.5174,0.0,0.5447,"Heater 173, Air Conditioner 49, Fan 35",signature,probability,0.05
+A,withheld,False,Heater,13,170,0.0353,0.0385,0.0,0.9647,"Hairdryer 106, Air Conditioner 28, Fan 20",signature,probability,0.05
+A,withheld,False,Incandescent Light Bulb,30,294,0.0136,0.0133,0.0,0.9864,"Fan 180, Fridge 74, Air Conditioner 26",signature,probability,0.05
+A,withheld,False,Laptop,40,365,0.0986,0.09,0.0,0.9014,"Compact Fluorescent Lamp 154, Washing Machine 115, Microwave 60",signature,probability,0.05
+A,withheld,False,Microwave,32,400,0.5975,0.6352,0.0,0.4025,"Laptop 71, Compact Fluorescent Lamp 36, Washing Machine 32",signature,probability,0.05
+A,withheld,False,Vacuum,15,146,0.0411,0.0667,0.0,0.9589,Air Conditioner 140,signature,probability,0.05
+A,withheld,False,Washing Machine,18,147,0.0408,0.071,0.0,0.9592,"Fridge 108, Laptop 17, Air Conditioner 10",signature,probability,0.05
+B,external,False,Blender,1,2,0.0,0.0,0.0,1.0,"Compact Fluorescent Lamp 1, Vacuum 1",signature,probability,0.05
+B,known,False,Coffee maker,1,10,0.0,0.0,0.0,1.0,Hairdryer 10,signature,probability,0.05
+B,known,False,Hair Iron,1,10,0.0,0.0,0.0,1.0,Hairdryer 10,signature,probability,0.05
+B,known,False,Soldering Iron,1,10,1.0,1.0,0.0,0.0,,signature,probability,0.05
+B,known,False,Water kettle,1,10,0.0,0.0,0.0,1.0,"Hairdryer 9, Heater 1",signature,probability,0.05
+B,known,True,Air Conditioner,22,398,0.0427,0.0805,0.7161,0.2412,"Air Conditioner 285, Fan 66, Fridge 23",signature,probability,0.05
+B,known,True,Compact Fluorescent Lamp,40,420,0.0,0.0,0.9262,0.0738,"Compact Fluorescent Lamp 389, Laptop 31",signature,probability,0.05
+B,known,True,Fan,31,430,0.0233,0.0323,0.6372,0.3395,"Fan 274, Air Conditioner 115, Incandescent Light Bulb 31",signature,probability,0.05
+B,known,True,Fridge,31,195,0.0821,0.1145,0.841,0.0769,"Fridge 164, Incandescent Light Bulb 13, Fan 2",signature,probability,0.05
+B,known,True,Hairdryer,37,492,0.0813,0.031,0.8659,0.0528,"Hairdryer 426, Heater 16, Air Conditioner 10",signature,probability,0.05
+B,known,True,Heater,13,170,0.0,0.0,0.4647,0.5353,"Hairdryer 91, Heater 79",signature,probability,0.05
+B,known,True,Incandescent Light Bulb,31,304,0.0132,0.0129,0.8586,0.1283,"Incandescent Light Bulb 261, Air Conditioner 14, Hairdryer 10",signature,probability,0.05
+B,known,True,Laptop,40,365,0.0384,0.035,0.9534,0.0082,"Laptop 348, Washing Machine 2, Compact Fluorescent Lamp 1",signature,probability,0.05
+B,known,True,Microwave,32,400,0.025,0.0367,0.9475,0.0275,"Microwave 379, Hairdryer 5, Fan 4",signature,probability,0.05
+B,known,True,Vacuum,16,156,0.0,0.0,1.0,0.0,Vacuum 156,signature,probability,0.05
+B,known,True,Washing Machine,18,147,0.034,0.0895,0.6803,0.2857,"Washing Machine 100, Laptop 17, Fridge 16",signature,probability,0.05
+B,lab,False,Air Conditioner,1,10,1.0,1.0,0.0,0.0,,signature,probability,0.05
+B,lab,False,Coffee maker,1,10,0.0,0.0,0.0,1.0,Water kettle 10,signature,probability,0.05
+B,lab,False,Compact Fluorescent Lamp,1,10,0.0,0.0,0.0,1.0,Laptop 10,signature,probability,0.05
+B,lab,False,Fan,1,10,0.0,0.0,0.0,1.0,Air Conditioner 10,signature,probability,0.05
+B,lab,False,Fridge,1,20,0.0,0.0,0.0,1.0,Air Conditioner 20,signature,probability,0.05
+B,lab,False,Hair Iron,1,10,0.2,0.2,0.0,0.8,Incandescent Light Bulb 8,signature,probability,0.05
+B,lab,False,Incandescent Light Bulb,1,10,0.0,0.0,0.0,1.0,Fridge 10,signature,probability,0.05
+B,lab,False,Soldering Iron,1,10,1.0,1.0,0.0,0.0,,signature,probability,0.05
+B,lab,False,Vacuum,1,10,1.0,1.0,0.0,0.0,,signature,probability,0.05
+B,lab,False,Water kettle,1,10,0.0,0.0,0.0,1.0,Coffee maker 10,signature,probability,0.05
+B,withheld,False,Air Conditioner,22,398,0.1583,0.2224,0.0,0.8417,"Fan 257, Fridge 68, Washing Machine 5",signature,probability,0.05
+B,withheld,False,Coffee maker,1,10,0.0,0.0,0.0,1.0,Hairdryer 10,signature,probability,0.05
+B,withheld,False,Compact Fluorescent Lamp,40,420,0.0,0.0,0.0,1.0,Laptop 420,signature,probability,0.05
+B,withheld,False,Fan,31,430,0.2,0.2215,0.0,0.8,"Air Conditioner 191, Incandescent Light Bulb 84, Fridge 52",signature,probability,0.05
+B,withheld,False,Fridge,31,195,0.0923,0.0887,0.0,0.9077,"Air Conditioner 113, Washing Machine 44, Incandescent Light Bulb 13",signature,probability,0.05
+B,withheld,False,Hair Iron,1,10,0.0,0.0,0.0,1.0,Hairdryer 10,signature,probability,0.05
+B,withheld,False,Hairdryer,37,492,0.3943,0.4937,0.0,0.6057,"Heater 187, Air Conditioner 77, Hair Iron 34",signature,probability,0.05
+B,withheld,False,Heater,13,170,0.0,0.0,0.0,1.0,"Hairdryer 154, Microwave 16",signature,probability,0.05
+B,withheld,False,Incandescent Light Bulb,31,304,0.0066,0.0065,0.0,0.9934,"Fan 204, Fridge 66, Air Conditioner 22",signature,probability,0.05
+B,withheld,False,Laptop,40,365,0.1753,0.1579,0.0,0.8247,"Compact Fluorescent Lamp 156, Washing Machine 113, Microwave 32",signature,probability,0.05
+B,withheld,False,Microwave,32,400,0.475,0.4875,0.0,0.525,"Washing Machine 141, Compact Fluorescent Lamp 37, Vacuum 10",signature,probability,0.05
+B,withheld,False,Soldering Iron,1,10,1.0,1.0,0.0,0.0,,signature,probability,0.05
+B,withheld,False,Vacuum,16,156,0.5385,0.5417,0.0,0.4615,"Air Conditioner 70, Microwave 2",signature,probability,0.05
+B,withheld,False,Washing Machine,18,147,0.1905,0.2037,0.0,0.8095,"Fridge 89, Laptop 17, Air Conditioner 8",signature,probability,0.05
+B,withheld,False,Water kettle,1,10,0.0,0.0,0.0,1.0,"Hairdryer 9, Heater 1",signature,probability,0.05
+A,external,False,Blender,1,2,0.0,0.0,0.0,1.0,"Compact Fluorescent Lamp 1, Vacuum 1",signature,probability,0.1
+A,external,False,Coffee maker,1,10,0.0,0.0,0.0,1.0,Hairdryer 10,signature,probability,0.1
+A,external,False,Hair Iron,1,10,0.0,0.0,0.0,1.0,Hairdryer 10,signature,probability,0.1
+A,external,False,Soldering Iron,1,10,1.0,1.0,0.0,0.0,,signature,probability,0.1
+A,external,False,Water kettle,1,10,0.1,0.1,0.0,0.9,"Heater 6, Hairdryer 3",signature,probability,0.1
+A,known,True,Air Conditioner,21,388,0.2758,0.274,0.4562,0.268,"Air Conditioner 177, Fan 76, Fridge 19",signature,probability,0.1
+A,known,True,Compact Fluorescent Lamp,39,410,0.0024,0.0026,0.9244,0.0732,"Compact Fluorescent Lamp 379, Laptop 30",signature,probability,0.1
+A,known,True,Fan,30,420,0.1095,0.1022,0.4667,0.4238,"Fan 196, Air Conditioner 122, Incandescent Light Bulb 34",signature,probability,0.1
+A,known,True,Fridge,30,175,0.16,0.1437,0.7029,0.1371,"Fridge 123, Incandescent Light Bulb 13, Air Conditioner 6",signature,probability,0.1
+A,known,True,Hairdryer,37,492,0.0813,0.0449,0.8598,0.0589,"Hairdryer 423, Heater 29",signature,probability,0.1
+A,known,True,Heater,13,170,0.1647,0.1423,0.3765,0.4588,"Heater 64, Hairdryer 58, Air Conditioner 20",signature,probability,0.1
+A,known,True,Incandescent Light Bulb,30,294,0.0544,0.0558,0.7585,0.1871,"Incandescent Light Bulb 223, Fan 43, Hairdryer 10",signature,probability,0.1
+A,known,True,Laptop,40,365,0.0575,0.0625,0.9041,0.0384,"Laptop 330, Compact Fluorescent Lamp 12, Washing Machine 2",signature,probability,0.1
+A,known,True,Microwave,32,400,0.04,0.0531,0.9375,0.0225,"Microwave 375, Hairdryer 5, Fan 2",signature,probability,0.1
+A,known,True,Vacuum,15,146,0.0411,0.04,0.9589,0.0,Vacuum 140,signature,probability,0.1
+A,known,True,Washing Machine,18,147,0.0476,0.0784,0.5782,0.3741,"Washing Machine 85, Fridge 25, Laptop 17",signature,probability,0.1
+A,withheld,False,Air Conditioner,21,388,0.3969,0.4505,0.0,0.6031,"Fan 161, Fridge 64, Hairdryer 4",signature,probability,0.1
+A,withheld,False,Compact Fluorescent Lamp,39,410,0.0,0.0,0.0,1.0,Laptop 410,signature,probability,0.1
+A,withheld,False,Fan,30,420,0.3476,0.3422,0.0,0.6524,"Air Conditioner 144, Incandescent Light Bulb 93, Hairdryer 21",signature,probability,0.1
+A,withheld,False,Fridge,30,175,0.2914,0.2944,0.0,0.7086,"Air Conditioner 86, Washing Machine 20, Incandescent Light Bulb 13",signature,probability,0.1
+A,withheld,False,Hairdryer,37,492,0.5467,0.5745,0.0,0.4533,"Heater 168, Air Conditioner 30, Fan 25",signature,probability,0.1
+A,withheld,False,Heater,13,170,0.1118,0.0987,0.0,0.8882,"Hairdryer 99, Air Conditioner 22, Fan 20",signature,probability,0.1
+A,withheld,False,Incandescent Light Bulb,30,294,0.1088,0.1067,0.0,0.8912,"Fan 179, Fridge 61, Air Conditioner 12",signature,probability,0.1
+A,withheld,False,Laptop,40,365,0.137,0.1236,0.0,0.863,"Compact Fluorescent Lamp 152, Washing Machine 115, Microwave 48",signature,probability,0.1
+A,withheld,False,Microwave,32,400,0.8925,0.9172,0.0,0.1075,"Laptop 21, Compact Fluorescent Lamp 13, Hairdryer 5",signature,probability,0.1
+A,withheld,False,Vacuum,15,146,0.1781,0.2,0.0,0.8219,Air Conditioner 120,signature,probability,0.1
+A,withheld,False,Washing Machine,18,147,0.1361,0.1914,0.0,0.8639,"Fridge 95, Laptop 17, Air Conditioner 10",signature,probability,0.1
+B,external,False,Blender,1,2,0.0,0.0,0.0,1.0,"Compact Fluorescent Lamp 1, Vacuum 1",signature,probability,0.1
+B,known,False,Coffee maker,1,10,0.0,0.0,0.0,1.0,Hairdryer 10,signature,probability,0.1
+B,known,False,Hair Iron,1,10,0.0,0.0,0.0,1.0,Hairdryer 10,signature,probability,0.1
+B,known,False,Soldering Iron,1,10,1.0,1.0,0.0,0.0,,signature,probability,0.1
+B,known,False,Water kettle,1,10,0.0,0.0,0.0,1.0,"Hairdryer 9, Heater 1",signature,probability,0.1
+B,known,True,Air Conditioner,22,398,0.1683,0.2095,0.6231,0.2085,"Air Conditioner 248, Fan 63, Fridge 16",signature,probability,0.1
+B,known,True,Compact Fluorescent Lamp,40,420,0.0024,0.0025,0.9262,0.0714,"Compact Fluorescent Lamp 389, Laptop 30",signature,probability,0.1
+B,known,True,Fan,31,430,0.0651,0.0839,0.6023,0.3326,"Fan 259, Air Conditioner 113, Incandescent Light Bulb 30",signature,probability,0.1
+B,known,True,Fridge,31,195,0.1436,0.1554,0.7795,0.0769,"Fridge 152, Incandescent Light Bulb 13, Fan 2",signature,probability,0.1
+B,known,True,Hairdryer,37,492,0.1016,0.0393,0.8496,0.0488,"Hairdryer 418, Heater 14, Air Conditioner 10",signature,probability,0.1
+B,known,True,Heater,13,170,0.0176,0.0231,0.4647,0.5176,"Hairdryer 88, Heater 79",signature,probability,0.1
+B,known,True,Incandescent Light Bulb,31,304,0.0789,0.0798,0.8421,0.0789,"Incandescent Light Bulb 256, Air Conditioner 14, Hairdryer 6",signature,probability,0.1
+B,known,True,Laptop,40,365,0.0438,0.04,0.9479,0.0082,"Laptop 346, Washing Machine 2, Compact Fluorescent Lamp 1",signature,probability,0.1
+B,known,True,Microwave,32,400,0.0675,0.0766,0.9125,0.02,"Microwave 365, Hairdryer 5, Fan 2",signature,probability,0.1
+B,known,True,Vacuum,16,156,0.0,0.0,1.0,0.0,Vacuum 156,signature,probability,0.1
+B,known,True,Washing Machine,18,147,0.0476,0.1228,0.6803,0.2721,"Washing Machine 100, Laptop 17, Fridge 15",signature,probability,0.1
+B,lab,False,Air Conditioner,1,10,1.0,1.0,0.0,0.0,,signature,probability,0.1
+B,lab,False,Coffee maker,1,10,0.0,0.0,0.0,1.0,Water kettle 10,signature,probability,0.1
+B,lab,False,Compact Fluorescent Lamp,1,10,0.0,0.0,0.0,1.0,Laptop 10,signature,probability,0.1
+B,lab,False,Fan,1,10,0.0,0.0,0.0,1.0,Air Conditioner 10,signature,probability,0.1
+B,lab,False,Fridge,1,20,0.0,0.0,0.0,1.0,Air Conditioner 20,signature,probability,0.1
+B,lab,False,Hair Iron,1,10,0.5,0.5,0.0,0.5,Incandescent Light Bulb 5,signature,probability,0.1
+B,lab,False,Incandescent Light Bulb,1,10,0.0,0.0,0.0,1.0,Fridge 10,signature,probability,0.1
+B,lab,False,Soldering Iron,1,10,1.0,1.0,0.0,0.0,,signature,probability,0.1
+B,lab,False,Vacuum,1,10,1.0,1.0,0.0,0.0,,signature,probability,0.1
+B,lab,False,Water kettle,1,10,0.0,0.0,0.0,1.0,Coffee maker 10,signature,probability,0.1
+B,withheld,False,Air Conditioner,22,398,0.2663,0.3733,0.0,0.7337,"Fan 238, Fridge 50, Hairdryer 2",signature,probability,0.1
+B,withheld,False,Coffee maker,1,10,0.0,0.0,0.0,1.0,Hairdryer 10,signature,probability,0.1
+B,withheld,False,Compact Fluorescent Lamp,40,420,0.0095,0.01,0.0,0.9905,Laptop 416,signature,probability,0.1
+B,withheld,False,Fan,31,430,0.3302,0.3376,0.0,0.6698,"Air Conditioner 167, Incandescent Light Bulb 82, Fridge 39",signature,probability,0.1
+B,withheld,False,Fridge,31,195,0.2154,0.2583,0.0,0.7846,"Air Conditioner 95, Washing Machine 42, Incandescent Light Bulb 13",signature,probability,0.1
+B,withheld,False,Hair Iron,1,10,0.0,0.0,0.0,1.0,Hairdryer 10,signature,probability,0.1
+B,withheld,False,Hairdryer,37,492,0.5061,0.5919,0.0,0.4939,"Heater 152, Air Conditioner 57, Hair Iron 34",signature,probability,0.1
+B,withheld,False,Heater,13,170,0.0471,0.0462,0.0,0.9529,"Hairdryer 152, Microwave 10",signature,probability,0.1
+B,withheld,False,Incandescent Light Bulb,31,304,0.0855,0.0871,0.0,0.9145,"Fan 189, Fridge 57, Air Conditioner 22",signature,probability,0.1
+B,withheld,False,Laptop,40,365,0.2055,0.1839,0.0,0.7945,"Compact Fluorescent Lamp 156, Washing Machine 113, Microwave 21",signature,probability,0.1
+B,withheld,False,Microwave,32,400,0.7725,0.7906,0.0,0.2275,"Washing Machine 67, Laptop 8, Hairdryer 7",signature,probability,0.1
+B,withheld,False,Soldering Iron,1,10,1.0,1.0,0.0,0.0,,signature,probability,0.1
+B,withheld,False,Vacuum,16,156,0.8397,0.8396,0.0,0.1603,"Air Conditioner 24, Microwave 1",signature,probability,0.1
+B,withheld,False,Washing Machine,18,147,0.2245,0.2315,0.0,0.7755,"Fridge 89, Laptop 17, Air Conditioner 8",signature,probability,0.1
+B,withheld,False,Water kettle,1,10,0.0,0.0,0.0,1.0,"Hairdryer 9, Heater 1",signature,probability,0.1
+A,external,False,Blender,1,2,0.0,0.0,0.0,1.0,"Compact Fluorescent Lamp 1, Vacuum 1",signature,probability,0.2
+A,external,False,Coffee maker,1,10,1.0,1.0,0.0,0.0,,signature,probability,0.2
+A,external,False,Hair Iron,1,10,0.0,0.0,0.0,1.0,Hairdryer 10,signature,probability,0.2
+A,external,False,Soldering Iron,1,10,1.0,1.0,0.0,0.0,,signature,probability,0.2
+A,external,False,Water kettle,1,10,1.0,1.0,0.0,0.0,,signature,probability,0.2
+A,known,True,Air Conditioner,21,388,0.4845,0.4779,0.3608,0.1546,"Air Conditioner 140, Fan 38, Fridge 16",signature,probability,0.2
+A,known,True,Compact Fluorescent Lamp,39,410,0.0024,0.0026,0.9244,0.0732,"Compact Fluorescent Lamp 379, Laptop 30",signature,probability,0.2
+A,known,True,Fan,30,420,0.281,0.2733,0.4357,0.2833,"Fan 183, Air Conditioner 82, Incandescent Light Bulb 33",signature,probability,0.2
+A,known,True,Fridge,30,175,0.3543,0.3118,0.5371,0.1086,"Fridge 94, Incandescent Light Bulb 13, Air Conditioner 4",signature,probability,0.2
+A,known,True,Hairdryer,37,492,0.2276,0.1685,0.748,0.0244,"Hairdryer 368, Heater 12",signature,probability,0.2
+A,known,True,Heater,13,170,0.3294,0.3538,0.3059,0.3647,"Hairdryer 52, Heater 52, Air Conditioner 10",signature,probability,0.2
+A,known,True,Incandescent Light Bulb,30,294,0.1259,0.13,0.7313,0.1429,"Incandescent Light Bulb 215, Fan 30, Hairdryer 10",signature,probability,0.2
+A,known,True,Laptop,40,365,0.0603,0.065,0.9014,0.0384,"Laptop 329, Compact Fluorescent Lamp 12, Washing Machine 2",signature,probability,0.2
+A,known,True,Microwave,32,400,0.0625,0.0734,0.92,0.0175,"Microwave 368, Hairdryer 5, Fan 1",signature,probability,0.2
+A,known,True,Vacuum,15,146,0.0548,0.0533,0.9452,0.0,Vacuum 138,signature,probability,0.2
+A,known,True,Washing Machine,18,147,0.102,0.1417,0.5782,0.3197,"Washing Machine 85, Fridge 20, Laptop 17",signature,probability,0.2
+A,withheld,False,Air Conditioner,21,388,0.567,0.6728,0.0,0.433,"Fan 111, Fridge 52, Heater 2",signature,probability,0.2
+A,withheld,False,Compact Fluorescent Lamp,39,410,0.022,0.0231,0.0,0.978,Laptop 401,signature,probability,0.2
+A,withheld,False,Fan,30,420,0.5024,0.4811,0.0,0.4976,"Air Conditioner 128, Incandescent Light Bulb 64, Hairdryer 17",signature,probability,0.2
+A,withheld,False,Fridge,30,175,0.4971,0.5066,0.0,0.5029,"Air Conditioner 60, Incandescent Light Bulb 13, Washing Machine 13",signature,probability,0.2
+A,withheld,False,Hairdryer,37,492,0.6606,0.6613,0.0,0.3394,"Heater 144, Fan 20, Air Conditioner 3",signature,probability,0.2
+A,withheld,False,Heater,13,170,0.3294,0.2692,0.0,0.6706,"Hairdryer 98, Air Conditioner 14, Microwave 2",signature,probability,0.2
+A,withheld,False,Incandescent Light Bulb,30,294,0.2687,0.2667,0.0,0.7313,"Fan 155, Fridge 50, Hairdryer 10",signature,probability,0.2
+A,withheld,False,Laptop,40,365,0.2274,0.2056,0.0,0.7726,"Compact Fluorescent Lamp 149, Washing Machine 110, Microwave 23",signature,probability,0.2
+A,withheld,False,Microwave,32,400,0.9675,0.975,0.0,0.0325,"Laptop 6, Hairdryer 5, Fridge 2",signature,probability,0.2
+A,withheld,False,Vacuum,15,146,0.4384,0.4533,0.0,0.5616,Air Conditioner 82,signature,probability,0.2
+A,withheld,False,Washing Machine,18,147,0.3401,0.4599,0.0,0.6599,"Fridge 73, Laptop 17, Air Conditioner 6",signature,probability,0.2
+B,external,False,Blender,1,2,0.0,0.0,0.0,1.0,"Compact Fluorescent Lamp 1, Vacuum 1",signature,probability,0.2
+B,known,False,Coffee maker,1,10,0.8,0.8,0.0,0.2,Hairdryer 2,signature,probability,0.2
+B,known,False,Hair Iron,1,10,1.0,1.0,0.0,0.0,,signature,probability,0.2
+B,known,False,Soldering Iron,1,10,1.0,1.0,0.0,0.0,,signature,probability,0.2
+B,known,False,Water kettle,1,10,1.0,1.0,0.0,0.0,,signature,probability,0.2
+B,known,True,Air Conditioner,22,398,0.4171,0.408,0.4472,0.1357,"Air Conditioner 178, Fan 43, Fridge 8",signature,probability,0.2
+B,known,True,Compact Fluorescent Lamp,40,420,0.0024,0.0025,0.9262,0.0714,"Compact Fluorescent Lamp 389, Laptop 30",signature,probability,0.2
+B,known,True,Fan,31,430,0.2209,0.2247,0.514,0.2651,"Fan 221, Air Conditioner 84, Incandescent Light Bulb 30",signature,probability,0.2
+B,known,True,Fridge,31,195,0.2462,0.2182,0.6769,0.0769,"Fridge 132, Incandescent Light Bulb 13, Fan 2",signature,probability,0.2
+B,known,True,Hairdryer,37,492,0.1768,0.0921,0.7988,0.0244,"Hairdryer 393, Air Conditioner 10, Heater 2",signature,probability,0.2
+B,known,True,Heater,13,170,0.3412,0.4077,0.3118,0.3471,"Hairdryer 59, Heater 53",signature,probability,0.2
+B,known,True,Incandescent Light Bulb,31,304,0.1678,0.1726,0.7763,0.0559,"Incandescent Light Bulb 236, Air Conditioner 11, Hairdryer 4",signature,probability,0.2
+B,known,True,Laptop,40,365,0.0712,0.0646,0.9233,0.0055,"Laptop 337, Washing Machine 2",signature,probability,0.2
+B,known,True,Microwave,32,400,0.1,0.1047,0.8825,0.0175,"Microwave 353, Hairdryer 5, Fan 2",signature,probability,0.2
+B,known,True,Vacuum,16,156,0.0064,0.0063,0.9936,0.0,Vacuum 155,signature,probability,0.2
+B,known,True,Washing Machine,18,147,0.1429,0.1948,0.6599,0.1973,"Washing Machine 97, Laptop 17, Air Conditioner 7",signature,probability,0.2
+B,lab,False,Air Conditioner,1,10,1.0,1.0,0.0,0.0,,signature,probability,0.2
+B,lab,False,Coffee maker,1,10,0.0,0.0,0.0,1.0,Water kettle 10,signature,probability,0.2
+B,lab,False,Compact Fluorescent Lamp,1,10,0.0,0.0,0.0,1.0,Laptop 10,signature,probability,0.2
+B,lab,False,Fan,1,10,0.0,0.0,0.0,1.0,Air Conditioner 10,signature,probability,0.2
+B,lab,False,Fridge,1,20,0.55,0.55,0.0,0.45,Air Conditioner 9,signature,probability,0.2
+B,lab,False,Hair Iron,1,10,1.0,1.0,0.0,0.0,,signature,probability,0.2
+B,lab,False,Incandescent Light Bulb,1,10,1.0,1.0,0.0,0.0,,signature,probability,0.2
+B,lab,False,Soldering Iron,1,10,1.0,1.0,0.0,0.0,,signature,probability,0.2
+B,lab,False,Vacuum,1,10,1.0,1.0,0.0,0.0,,signature,probability,0.2
+B,lab,False,Water kettle,1,10,0.1,0.1,0.0,0.9,Coffee maker 9,signature,probability,0.2
+B,withheld,False,Air Conditioner,22,398,0.4397,0.5638,0.0,0.5603,"Fan 186, Fridge 34, Hairdryer 2",signature,probability,0.2
+B,withheld,False,Coffee maker,1,10,0.8,0.8,0.0,0.2,Hairdryer 2,signature,probability,0.2
+B,withheld,False,Compact Fluorescent Lamp,40,420,0.0429,0.0438,0.0,0.9571,Laptop 402,signature,probability,0.2
+B,withheld,False,Fan,31,430,0.4837,0.4688,0.0,0.5163,"Air Conditioner 158, Incandescent Light Bulb 63, Fridge 1",signature,probability,0.2
+B,withheld,False,Fridge,31,195,0.4667,0.482,0.0,0.5333,"Air Conditioner 79, Incandescent Light Bulb 13, Washing Machine 10",signature,probability,0.2
+B,withheld,False,Hair Iron,1,10,1.0,1.0,0.0,0.0,,signature,probability,0.2
+B,withheld,False,Hairdryer,37,492,0.6057,0.6524,0.0,0.3943,"Heater 148, Air Conditioner 36, Hair Iron 10",signature,probability,0.2
+B,withheld,False,Heater,13,170,0.2,0.1462,0.0,0.8,Hairdryer 136,signature,probability,0.2
+B,withheld,False,Incandescent Light Bulb,31,304,0.4211,0.4298,0.0,0.5789,"Fan 130, Fridge 27, Air Conditioner 14",signature,probability,0.2
+B,withheld,False,Laptop,40,365,0.3178,0.2907,0.0,0.6822,"Compact Fluorescent Lamp 146, Washing Machine 103",signature,probability,0.2
+B,withheld,False,Microwave,32,400,0.875,0.8812,0.0,0.125,"Washing Machine 39, Vacuum 5, Hairdryer 5",signature,probability,0.2
+B,withheld,False,Soldering Iron,1,10,1.0,1.0,0.0,0.0,,signature,probability,0.2
+B,withheld,False,Vacuum,16,156,0.9744,0.975,0.0,0.0256,Air Conditioner 4,signature,probability,0.2
+B,withheld,False,Washing Machine,18,147,0.2993,0.3265,0.0,0.7007,"Fridge 85, Laptop 16, Air Conditioner 2",signature,probability,0.2
+B,withheld,False,Water kettle,1,10,1.0,1.0,0.0,0.0,,signature,probability,0.2
+A,external,False,Blender,1,2,0.0,0.0,0.0,1.0,"Compact Fluorescent Lamp 1, Vacuum 1",signature,margin,0.05
+A,external,False,Coffee maker,1,10,0.0,0.0,0.0,1.0,Hairdryer 10,signature,margin,0.05
+A,external,False,Hair Iron,1,10,0.0,0.0,0.0,1.0,Hairdryer 10,signature,margin,0.05
+A,external,False,Soldering Iron,1,10,1.0,1.0,0.0,0.0,,signature,margin,0.05
+A,external,False,Water kettle,1,10,0.8,0.8,0.0,0.2,"Heater 1, Hairdryer 1",signature,margin,0.05
+A,known,True,Air Conditioner,21,388,0.116,0.1097,0.5644,0.3196,"Air Conditioner 219, Fan 92, Fridge 21",signature,margin,0.05
+A,known,True,Compact Fluorescent Lamp,39,410,0.0,0.0,0.9244,0.0756,"Compact Fluorescent Lamp 379, Laptop 31",signature,margin,0.05
+A,known,True,Fan,30,420,0.081,0.06,0.4833,0.4357,"Fan 203, Air Conditioner 125, Incandescent Light Bulb 34",signature,margin,0.05
+A,known,True,Fridge,30,175,0.0743,0.0545,0.7714,0.1543,"Fridge 135, Incandescent Light Bulb 13, Air Conditioner 7",signature,margin,0.05
+A,known,True,Hairdryer,37,492,0.0488,0.0243,0.8801,0.0711,"Hairdryer 433, Heater 25, Air Conditioner 10",signature,margin,0.05
+A,known,True,Heater,13,170,0.0353,0.0462,0.4824,0.4824,"Heater 82, Hairdryer 62, Air Conditioner 20",signature,margin,0.05
+A,known,True,Incandescent Light Bulb,30,294,0.0238,0.0233,0.7653,0.2109,"Incandescent Light Bulb 225, Fan 49, Hairdryer 10",signature,margin,0.05
+A,known,True,Laptop,40,365,0.0164,0.0233,0.9151,0.0685,"Laptop 334, Compact Fluorescent Lamp 12, Air Conditioner 10",signature,margin,0.05
+A,known,True,Microwave,32,400,0.01,0.0133,0.9525,0.0375,"Microwave 381, Air Conditioner 5, Hairdryer 5",signature,margin,0.05
+A,known,True,Vacuum,15,146,0.0411,0.04,0.9589,0.0,Vacuum 140,signature,margin,0.05
+A,known,True,Washing Machine,18,147,0.0136,0.0086,0.5782,0.4082,"Washing Machine 85, Fridge 27, Laptop 18",signature,margin,0.05
+A,withheld,False,Air Conditioner,21,388,0.1392,0.1416,0.0,0.8608,"Fan 219, Fridge 93, Hairdryer 9",signature,margin,0.05
+A,withheld,False,Compact Fluorescent Lamp,39,410,0.0,0.0,0.0,1.0,Laptop 410,signature,margin,0.05
+A,withheld,False,Fan,30,420,0.2476,0.2422,0.0,0.7524,"Air Conditioner 154, Incandescent Light Bulb 113, Fridge 24",signature,margin,0.05
+A,withheld,False,Fridge,30,175,0.1143,0.0789,0.0,0.8857,"Air Conditioner 107, Washing Machine 21, Incandescent Light Bulb 13",signature,margin,0.05
+A,withheld,False,Hairdryer,37,492,0.3252,0.3828,0.0,0.6748,"Heater 173, Air Conditioner 70, Fan 62",signature,margin,0.05
+A,withheld,False,Heater,13,170,0.1,0.0885,0.0,0.9,"Hairdryer 100, Air Conditioner 23, Fan 20",signature,margin,0.05
+A,withheld,False,Incandescent Light Bulb,30,294,0.0816,0.08,0.0,0.9184,"Fan 175, Fridge 65, Air Conditioner 20",signature,margin,0.05
+A,withheld,False,Laptop,40,365,0.0932,0.0853,0.0,0.9068,"Compact Fluorescent Lamp 152, Washing Machine 108, Microwave 71",signature,margin,0.05
+A,withheld,False,Microwave,32,400,0.1125,0.1516,0.0,0.8875,"Laptop 178, Washing Machine 93, Compact Fluorescent Lamp 42",signature,margin,0.05
+A,withheld,False,Vacuum,15,146,0.0137,0.0222,0.0,0.9863,Air Conditioner 144,signature,margin,0.05
+A,withheld,False,Washing Machine,18,147,0.0884,0.0654,0.0,0.9116,"Fridge 99, Laptop 17, Air Conditioner 10",signature,margin,0.05
+B,external,False,Blender,1,2,0.0,0.0,0.0,1.0,"Compact Fluorescent Lamp 1, Vacuum 1",signature,margin,0.05
+B,known,False,Coffee maker,1,10,0.0,0.0,0.0,1.0,Hairdryer 10,signature,margin,0.05
+B,known,False,Hair Iron,1,10,0.0,0.0,0.0,1.0,Hairdryer 10,signature,margin,0.05
+B,known,False,Soldering Iron,1,10,0.0,0.0,0.0,1.0,Fridge 10,signature,margin,0.05
+B,known,False,Water kettle,1,10,0.5,0.5,0.0,0.5,Hairdryer 5,signature,margin,0.05
+B,known,True,Air Conditioner,22,398,0.098,0.1237,0.6834,0.2186,"Air Conditioner 272, Fan 64, Fridge 18",signature,margin,0.05
+B,known,True,Compact Fluorescent Lamp,40,420,0.0,0.0,0.9262,0.0738,"Compact Fluorescent Lamp 389, Laptop 31",signature,margin,0.05
+B,known,True,Fan,31,430,0.0326,0.0366,0.6326,0.3349,"Fan 272, Air Conditioner 114, Incandescent Light Bulb 30",signature,margin,0.05
+B,known,True,Fridge,31,195,0.0513,0.0435,0.8564,0.0923,"Fridge 167, Incandescent Light Bulb 13, Fan 2",signature,margin,0.05
+B,known,True,Hairdryer,37,492,0.0732,0.039,0.872,0.0549,"Hairdryer 429, Air Conditioner 20, Heater 7",signature,margin,0.05
+B,known,True,Heater,13,170,0.1,0.1308,0.4471,0.4529,"Hairdryer 77, Heater 76",signature,margin,0.05
+B,known,True,Incandescent Light Bulb,31,304,0.0329,0.0323,0.8487,0.1184,"Incandescent Light Bulb 258, Air Conditioner 12, Hairdryer 10",signature,margin,0.05
+B,known,True,Laptop,40,365,0.0219,0.02,0.9425,0.0356,"Laptop 344, Air Conditioner 10, Washing Machine 2",signature,margin,0.05
+B,known,True,Microwave,32,400,0.0125,0.0195,0.96,0.0275,"Microwave 384, Hairdryer 5, Fan 4",signature,margin,0.05
+B,known,True,Vacuum,16,156,0.0,0.0,1.0,0.0,Vacuum 156,signature,margin,0.05
+B,known,True,Washing Machine,18,147,0.0544,0.1062,0.6735,0.2721,"Washing Machine 99, Laptop 17, Fridge 14",signature,margin,0.05
+B,lab,False,Air Conditioner,1,10,1.0,1.0,0.0,0.0,,signature,margin,0.05
+B,lab,False,Coffee maker,1,10,0.0,0.0,0.0,1.0,Water kettle 10,signature,margin,0.05
+B,lab,False,Compact Fluorescent Lamp,1,10,0.0,0.0,0.0,1.0,Laptop 10,signature,margin,0.05
+B,lab,False,Fan,1,10,0.0,0.0,0.0,1.0,Air Conditioner 10,signature,margin,0.05
+B,lab,False,Fridge,1,20,0.0,0.0,0.0,1.0,Air Conditioner 20,signature,margin,0.05
+B,lab,False,Hair Iron,1,10,0.0,0.0,0.0,1.0,Incandescent Light Bulb 10,signature,margin,0.05
+B,lab,False,Incandescent Light Bulb,1,10,0.0,0.0,0.0,1.0,Fridge 10,signature,margin,0.05
+B,lab,False,Soldering Iron,1,10,0.0,0.0,0.0,1.0,Fridge 10,signature,margin,0.05
+B,lab,False,Vacuum,1,10,1.0,1.0,0.0,0.0,,signature,margin,0.05
+B,lab,False,Water kettle,1,10,0.0,0.0,0.0,1.0,Coffee maker 10,signature,margin,0.05
+B,withheld,False,Air Conditioner,22,398,0.1558,0.1877,0.0,0.8442,"Fan 250, Fridge 70, Washing Machine 8",signature,margin,0.05
+B,withheld,False,Coffee maker,1,10,0.0,0.0,0.0,1.0,Hairdryer 10,signature,margin,0.05
+B,withheld,False,Compact Fluorescent Lamp,40,420,0.0,0.0,0.0,1.0,Laptop 420,signature,margin,0.05
+B,withheld,False,Fan,31,430,0.1674,0.172,0.0,0.8326,"Air Conditioner 211, Incandescent Light Bulb 89, Fridge 51",signature,margin,0.05
+B,withheld,False,Fridge,31,195,0.0923,0.0739,0.0,0.9077,"Air Conditioner 115, Washing Machine 42, Incandescent Light Bulb 13",signature,margin,0.05
+B,withheld,False,Hair Iron,1,10,0.0,0.0,0.0,1.0,Hairdryer 10,signature,margin,0.05
+B,withheld,False,Hairdryer,37,492,0.1748,0.2302,0.0,0.8252,"Heater 187, Air Conditioner 111, Hair Iron 56",signature,margin,0.05
+B,withheld,False,Heater,13,170,0.0,0.0,0.0,1.0,"Hairdryer 154, Microwave 16",signature,margin,0.05
+B,withheld,False,Incandescent Light Bulb,31,304,0.0855,0.0887,0.0,0.9145,"Fan 190, Fridge 56, Air Conditioner 22",signature,margin,0.05
+B,withheld,False,Laptop,40,365,0.1233,0.1229,0.0,0.8767,"Compact Fluorescent Lamp 147, Washing Machine 110, Microwave 56",signature,margin,0.05
+B,withheld,False,Microwave,32,400,0.2175,0.2375,0.0,0.7825,"Washing Machine 195, Compact Fluorescent Lamp 37, Laptop 33",signature,margin,0.05
+B,withheld,False,Soldering Iron,1,10,0.0,0.0,0.0,1.0,Fridge 10,signature,margin,0.05
+B,withheld,False,Vacuum,16,156,0.1667,0.175,0.0,0.8333,"Air Conditioner 115, Fridge 8, Microwave 7",signature,margin,0.05
+B,withheld,False,Washing Machine,18,147,0.1293,0.0731,0.0,0.8707,"Fridge 90, Laptop 19, Air Conditioner 12",signature,margin,0.05
+B,withheld,False,Water kettle,1,10,0.5,0.5,0.0,0.5,Hairdryer 5,signature,margin,0.05
+A,external,False,Blender,1,2,0.0,0.0,0.0,1.0,"Compact Fluorescent Lamp 1, Vacuum 1",signature,margin,0.1
+A,external,False,Coffee maker,1,10,0.0,0.0,0.0,1.0,Hairdryer 10,signature,margin,0.1
+A,external,False,Hair Iron,1,10,0.0,0.0,0.0,1.0,Hairdryer 10,signature,margin,0.1
+A,external,False,Soldering Iron,1,10,1.0,1.0,0.0,0.0,,signature,margin,0.1
+A,external,False,Water kettle,1,10,1.0,1.0,0.0,0.0,,signature,margin,0.1
+A,known,True,Air Conditioner,21,388,0.2732,0.2529,0.4948,0.232,"Air Conditioner 192, Fan 63, Fridge 19",signature,margin,0.1
+A,known,True,Compact Fluorescent Lamp,39,410,0.0024,0.0026,0.9244,0.0732,"Compact Fluorescent Lamp 379, Laptop 30",signature,margin,0.1
+A,known,True,Fan,30,420,0.1738,0.1411,0.4548,0.3714,"Fan 191, Air Conditioner 111, Incandescent Light Bulb 33",signature,margin,0.1
+A,known,True,Fridge,30,175,0.1829,0.1211,0.6857,0.1314,"Fridge 120, Incandescent Light Bulb 13, Air Conditioner 6",signature,margin,0.1
+A,known,True,Hairdryer,37,492,0.1159,0.0638,0.8455,0.0386,"Hairdryer 416, Heater 17, Air Conditioner 2",signature,margin,0.1
+A,known,True,Heater,13,170,0.0706,0.0846,0.4706,0.4588,"Heater 80, Hairdryer 58, Air Conditioner 20",signature,margin,0.1
+A,known,True,Incandescent Light Bulb,30,294,0.0714,0.0717,0.7551,0.1735,"Incandescent Light Bulb 222, Fan 39, Hairdryer 10",signature,margin,0.1
+A,known,True,Laptop,40,365,0.0247,0.0325,0.9123,0.063,"Laptop 333, Compact Fluorescent Lamp 12, Air Conditioner 9",signature,margin,0.1
+A,known,True,Microwave,32,400,0.035,0.0437,0.94,0.025,"Microwave 376, Hairdryer 5, Air Conditioner 2",signature,margin,0.1
+A,known,True,Vacuum,15,146,0.0479,0.0467,0.9521,0.0,Vacuum 139,signature,margin,0.1
+A,known,True,Washing Machine,18,147,0.0204,0.0142,0.5782,0.4014,"Washing Machine 85, Fridge 26, Laptop 18",signature,margin,0.1
+A,withheld,False,Air Conditioner,21,388,0.3144,0.31,0.0,0.6856,"Fan 176, Fridge 77, Heater 4",signature,margin,0.1
+A,withheld,False,Compact Fluorescent Lamp,39,410,0.0,0.0,0.0,1.0,Laptop 410,signature,margin,0.1
+A,withheld,False,Fan,30,420,0.3738,0.3611,0.0,0.6262,"Air Conditioner 141, Incandescent Light Bulb 97, Hairdryer 20",signature,margin,0.1
+A,withheld,False,Fridge,30,175,0.2114,0.174,0.0,0.7886,"Air Conditioner 98, Washing Machine 20, Incandescent Light Bulb 13",signature,margin,0.1
+A,withheld,False,Hairdryer,37,492,0.4553,0.5344,0.0,0.5447,"Heater 170, Air Conditioner 48, Fan 30",signature,margin,0.1
+A,withheld,False,Heater,13,170,0.1294,0.1154,0.0,0.8706,"Hairdryer 99, Air Conditioner 20, Fan 19",signature,margin,0.1
+A,withheld,False,Incandescent Light Bulb,30,294,0.1667,0.165,0.0,0.8333,"Fan 168, Fridge 57, Air Conditioner 10",signature,margin,0.1
+A,withheld,False,Laptop,40,365,0.1178,0.1087,0.0,0.8822,"Compact Fluorescent Lamp 151, Washing Machine 100, Microwave 71",signature,margin,0.1
+A,withheld,False,Microwave,32,400,0.42,0.4578,0.0,0.58,"Laptop 121, Washing Machine 44, Compact Fluorescent Lamp 40",signature,margin,0.1
+A,withheld,False,Vacuum,15,146,0.0685,0.0933,0.0,0.9315,Air Conditioner 136,signature,margin,0.1
+A,withheld,False,Washing Machine,18,147,0.1088,0.0802,0.0,0.8912,"Fridge 97, Laptop 17, Air Conditioner 10",signature,margin,0.1
+B,external,False,Blender,1,2,0.0,0.0,0.0,1.0,"Compact Fluorescent Lamp 1, Vacuum 1",signature,margin,0.1
+B,known,False,Coffee maker,1,10,0.0,0.0,0.0,1.0,Hairdryer 10,signature,margin,0.1
+B,known,False,Hair Iron,1,10,0.0,0.0,0.0,1.0,Hairdryer 10,signature,margin,0.1
+B,known,False,Soldering Iron,1,10,0.3,0.3,0.0,0.7,Fridge 7,signature,margin,0.1
+B,known,False,Water kettle,1,10,1.0,1.0,0.0,0.0,,signature,margin,0.1
+B,known,True,Air Conditioner,22,398,0.2035,0.2056,0.6005,0.196,"Air Conditioner 239, Fan 57, Fridge 16",signature,margin,0.1
+B,known,True,Compact Fluorescent Lamp,40,420,0.0024,0.0025,0.9262,0.0714,"Compact Fluorescent Lamp 389, Laptop 30",signature,margin,0.1
+B,known,True,Fan,31,430,0.114,0.1215,0.5698,0.3163,"Fan 245, Air Conditioner 106, Incandescent Light Bulb 30",signature,margin,0.1
+B,known,True,Fridge,31,195,0.0923,0.0952,0.8154,0.0923,"Fridge 159, Incandescent Light Bulb 13, Fan 2",signature,margin,0.1
+B,known,True,Hairdryer,37,492,0.126,0.0687,0.8394,0.0346,"Hairdryer 413, Air Conditioner 13, Heater 4",signature,margin,0.1
+B,known,True,Heater,13,170,0.1412,0.1846,0.4176,0.4412,"Hairdryer 75, Heater 71",signature,margin,0.1
+B,known,True,Incandescent Light Bulb,31,304,0.0757,0.0766,0.8092,0.1151,"Incandescent Light Bulb 246, Air Conditioner 12, Hairdryer 10",signature,margin,0.1
+B,known,True,Laptop,40,365,0.0521,0.0475,0.9288,0.0192,"Laptop 339, Air Conditioner 5, Washing Machine 2",signature,margin,0.1
+B,known,True,Microwave,32,400,0.02,0.0266,0.9525,0.0275,"Microwave 381, Hairdryer 5, Fan 4",signature,margin,0.1
+B,known,True,Vacuum,16,156,0.0,0.0,1.0,0.0,Vacuum 156,signature,margin,0.1
+B,known,True,Washing Machine,18,147,0.1088,0.1506,0.6735,0.2177,"Washing Machine 99, Laptop 17, Air Conditioner 8",signature,margin,0.1
+B,lab,False,Air Conditioner,1,10,1.0,1.0,0.0,0.0,,signature,margin,0.1
+B,lab,False,Coffee maker,1,10,0.0,0.0,0.0,1.0,Water kettle 10,signature,margin,0.1
+B,lab,False,Compact Fluorescent Lamp,1,10,0.0,0.0,0.0,1.0,Laptop 10,signature,margin,0.1
+B,lab,False,Fan,1,10,0.0,0.0,0.0,1.0,Air Conditioner 10,signature,margin,0.1
+B,lab,False,Fridge,1,20,0.0,0.0,0.0,1.0,Air Conditioner 20,signature,margin,0.1
+B,lab,False,Hair Iron,1,10,0.0,0.0,0.0,1.0,Incandescent Light Bulb 10,signature,margin,0.1
+B,lab,False,Incandescent Light Bulb,1,10,0.0,0.0,0.0,1.0,Fridge 10,signature,margin,0.1
+B,lab,False,Soldering Iron,1,10,1.0,1.0,0.0,0.0,,signature,margin,0.1
+B,lab,False,Vacuum,1,10,1.0,1.0,0.0,0.0,,signature,margin,0.1
+B,lab,False,Water kettle,1,10,0.0,0.0,0.0,1.0,Coffee maker 10,signature,margin,0.1
+B,withheld,False,Air Conditioner,22,398,0.206,0.278,0.0,0.794,"Fan 242, Fridge 64, Microwave 3",signature,margin,0.1
+B,withheld,False,Coffee maker,1,10,0.0,0.0,0.0,1.0,Hairdryer 10,signature,margin,0.1
+B,withheld,False,Compact Fluorescent Lamp,40,420,0.0,0.0,0.0,1.0,Laptop 420,signature,margin,0.1
+B,withheld,False,Fan,31,430,0.2767,0.2849,0.0,0.7233,"Air Conditioner 183, Incandescent Light Bulb 82, Fridge 46",signature,margin,0.1
+B,withheld,False,Fridge,31,195,0.1487,0.1648,0.0,0.8513,"Air Conditioner 109, Washing Machine 40, Incandescent Light Bulb 13",signature,margin,0.1
+B,withheld,False,Hair Iron,1,10,0.0,0.0,0.0,1.0,Hairdryer 10,signature,margin,0.1
+B,withheld,False,Hairdryer,37,492,0.3659,0.4509,0.0,0.6341,"Heater 183, Air Conditioner 79, Hair Iron 38",signature,margin,0.1
+B,withheld,False,Heater,13,170,0.0059,0.0038,0.0,0.9941,"Hairdryer 153, Microwave 16",signature,margin,0.1
+B,withheld,False,Incandescent Light Bulb,31,304,0.2072,0.2169,0.0,0.7928,"Fan 165, Fridge 45, Air Conditioner 21",signature,margin,0.1
+B,withheld,False,Laptop,40,365,0.2301,0.2281,0.0,0.7699,"Compact Fluorescent Lamp 143, Washing Machine 94, Microwave 44",signature,margin,0.1
+B,withheld,False,Microwave,32,400,0.3875,0.4094,0.0,0.6125,"Washing Machine 152, Compact Fluorescent Lamp 37, Laptop 25",signature,margin,0.1
+B,withheld,False,Soldering Iron,1,10,0.3,0.3,0.0,0.7,Fridge 7,signature,margin,0.1
+B,withheld,False,Vacuum,16,156,0.3974,0.4042,0.0,0.6026,"Air Conditioner 92, Microwave 2",signature,margin,0.1
+B,withheld,False,Washing Machine,18,147,0.1905,0.2037,0.0,0.8095,"Fridge 89, Laptop 17, Air Conditioner 8",signature,margin,0.1
+B,withheld,False,Water kettle,1,10,1.0,1.0,0.0,0.0,,signature,margin,0.1
+A,external,False,Blender,1,2,0.0,0.0,0.0,1.0,"Compact Fluorescent Lamp 1, Vacuum 1",signature,margin,0.2
+A,external,False,Coffee maker,1,10,1.0,1.0,0.0,0.0,,signature,margin,0.2
+A,external,False,Hair Iron,1,10,0.0,0.0,0.0,1.0,Hairdryer 10,signature,margin,0.2
+A,external,False,Soldering Iron,1,10,1.0,1.0,0.0,0.0,,signature,margin,0.2
+A,external,False,Water kettle,1,10,1.0,1.0,0.0,0.0,,signature,margin,0.2
+A,known,True,Air Conditioner,21,388,0.4897,0.4488,0.3634,0.1469,"Air Conditioner 141, Fan 33, Fridge 18",signature,margin,0.2
+A,known,True,Compact Fluorescent Lamp,39,410,0.0024,0.0026,0.9244,0.0732,"Compact Fluorescent Lamp 379, Laptop 30",signature,margin,0.2
+A,known,True,Fan,30,420,0.3286,0.3022,0.4095,0.2619,"Fan 172, Air Conditioner 75, Incandescent Light Bulb 32",signature,margin,0.2
+A,known,True,Fridge,30,175,0.4,0.3247,0.5143,0.0857,"Fridge 90, Incandescent Light Bulb 13, Fan 2",signature,margin,0.2
+A,known,True,Hairdryer,37,492,0.2297,0.1784,0.7561,0.0142,"Hairdryer 372, Heater 7",signature,margin,0.2
+A,known,True,Heater,13,170,0.3,0.3154,0.3059,0.3941,"Hairdryer 58, Heater 52, Air Conditioner 9",signature,margin,0.2
+A,known,True,Incandescent Light Bulb,30,294,0.1361,0.14,0.7211,0.1429,"Incandescent Light Bulb 212, Fan 32, Hairdryer 10",signature,margin,0.2
+A,known,True,Laptop,40,365,0.0795,0.0831,0.8877,0.0329,"Laptop 324, Compact Fluorescent Lamp 11, Washing Machine 1",signature,margin,0.2
+A,known,True,Microwave,32,400,0.045,0.0562,0.9375,0.0175,"Microwave 375, Hairdryer 5, Fridge 2",signature,margin,0.2
+A,known,True,Vacuum,15,146,0.0959,0.0933,0.9041,0.0,Vacuum 132,signature,margin,0.2
+A,known,True,Washing Machine,18,147,0.0952,0.1173,0.5782,0.3265,"Washing Machine 85, Fridge 21, Laptop 14",signature,margin,0.2
+A,withheld,False,Air Conditioner,21,388,0.5155,0.6352,0.0,0.4845,"Fan 130, Fridge 53, Heater 2",signature,margin,0.2
+A,withheld,False,Compact Fluorescent Lamp,39,410,0.0171,0.0179,0.0,0.9829,Laptop 403,signature,margin,0.2
+A,withheld,False,Fan,30,420,0.4833,0.4744,0.0,0.5167,"Air Conditioner 129, Incandescent Light Bulb 73, Hairdryer 15",signature,margin,0.2
+A,withheld,False,Fridge,30,175,0.4571,0.441,0.0,0.5429,"Air Conditioner 65, Washing Machine 15, Incandescent Light Bulb 13",signature,margin,0.2
+A,withheld,False,Hairdryer,37,492,0.6524,0.6532,0.0,0.3476,"Heater 137, Fan 20, Air Conditioner 14",signature,margin,0.2
+A,withheld,False,Heater,13,170,0.2647,0.2154,0.0,0.7353,"Hairdryer 98, Air Conditioner 17, Microwave 10",signature,margin,0.2
+A,withheld,False,Incandescent Light Bulb,30,294,0.2857,0.2842,0.0,0.7143,"Fan 150, Fridge 50, Hairdryer 10",signature,margin,0.2
+A,withheld,False,Laptop,40,365,0.2658,0.2573,0.0,0.7342,"Compact Fluorescent Lamp 135, Washing Machine 86, Microwave 47",signature,margin,0.2
+A,withheld,False,Microwave,32,400,0.905,0.9266,0.0,0.095,"Laptop 21, Compact Fluorescent Lamp 9, Hairdryer 5",signature,margin,0.2
+A,withheld,False,Vacuum,15,146,0.1918,0.2133,0.0,0.8082,Air Conditioner 118,signature,margin,0.2
+A,withheld,False,Washing Machine,18,147,0.2449,0.3593,0.0,0.7551,"Fridge 82, Laptop 17, Air Conditioner 9",signature,margin,0.2
+B,external,False,Blender,1,2,0.0,0.0,0.0,1.0,"Compact Fluorescent Lamp 1, Vacuum 1",signature,margin,0.2
+B,known,False,Coffee maker,1,10,1.0,1.0,0.0,0.0,,signature,margin,0.2
+B,known,False,Hair Iron,1,10,0.7,0.7,0.0,0.3,Hairdryer 3,signature,margin,0.2
+B,known,False,Soldering Iron,1,10,1.0,1.0,0.0,0.0,,signature,margin,0.2
+B,known,False,Water kettle,1,10,1.0,1.0,0.0,0.0,,signature,margin,0.2
+B,known,True,Air Conditioner,22,398,0.4648,0.4044,0.4246,0.1106,"Air Conditioner 169, Fan 33, Fridge 7",signature,margin,0.2
+B,known,True,Compact Fluorescent Lamp,40,420,0.0024,0.0025,0.9262,0.0714,"Compact Fluorescent Lamp 389, Laptop 30",signature,margin,0.2
+B,known,True,Fan,31,430,0.293,0.3011,0.5023,0.2047,"Fan 216, Air Conditioner 58, Incandescent Light Bulb 30",signature,margin,0.2
+B,known,True,Fridge,31,195,0.2359,0.2175,0.6872,0.0769,"Fridge 134, Incandescent Light Bulb 13, Fan 2",signature,margin,0.2
+B,known,True,Hairdryer,37,492,0.2154,0.1443,0.7642,0.0203,"Hairdryer 376, Air Conditioner 10",signature,margin,0.2
+B,known,True,Heater,13,170,0.4176,0.5103,0.2588,0.3235,"Hairdryer 55, Heater 44",signature,margin,0.2
+B,known,True,Incandescent Light Bulb,31,304,0.25,0.2589,0.7336,0.0164,"Incandescent Light Bulb 223, Hairdryer 4, Air Conditioner 1",signature,margin,0.2
+B,known,True,Laptop,40,365,0.1205,0.1301,0.8767,0.0027,"Laptop 320, Washing Machine 1",signature,margin,0.2
+B,known,True,Microwave,32,400,0.0775,0.0828,0.9075,0.015,"Microwave 363, Hairdryer 5, Fridge 1",signature,margin,0.2
+B,known,True,Vacuum,16,156,0.0,0.0,1.0,0.0,Vacuum 156,signature,margin,0.2
+B,known,True,Washing Machine,18,147,0.1361,0.1951,0.6667,0.1973,"Washing Machine 98, Laptop 16, Air Conditioner 8",signature,margin,0.2
+B,lab,False,Air Conditioner,1,10,1.0,1.0,0.0,0.0,,signature,margin,0.2
+B,lab,False,Coffee maker,1,10,0.0,0.0,0.0,1.0,Water kettle 10,signature,margin,0.2
+B,lab,False,Compact Fluorescent Lamp,1,10,0.0,0.0,0.0,1.0,Laptop 10,signature,margin,0.2
+B,lab,False,Fan,1,10,0.0,0.0,0.0,1.0,Air Conditioner 10,signature,margin,0.2
+B,lab,False,Fridge,1,20,0.55,0.55,0.0,0.45,Air Conditioner 9,signature,margin,0.2
+B,lab,False,Hair Iron,1,10,0.6,0.6,0.0,0.4,Incandescent Light Bulb 4,signature,margin,0.2
+B,lab,False,Incandescent Light Bulb,1,10,0.5,0.5,0.0,0.5,Fridge 5,signature,margin,0.2
+B,lab,False,Soldering Iron,1,10,1.0,1.0,0.0,0.0,,signature,margin,0.2
+B,lab,False,Vacuum,1,10,1.0,1.0,0.0,0.0,,signature,margin,0.2
+B,lab,False,Water kettle,1,10,0.0,0.0,0.0,1.0,Coffee maker 10,signature,margin,0.2
+B,withheld,False,Air Conditioner,22,398,0.392,0.5071,0.0,0.608,"Fan 202, Fridge 37, Hairdryer 2",signature,margin,0.2
+B,withheld,False,Coffee maker,1,10,1.0,1.0,0.0,0.0,,signature,margin,0.2
+B,withheld,False,Compact Fluorescent Lamp,40,420,0.0238,0.025,0.0,0.9762,Laptop 410,signature,margin,0.2
+B,withheld,False,Fan,31,430,0.4651,0.4473,0.0,0.5349,"Air Conditioner 158, Incandescent Light Bulb 69, Fridge 3",signature,margin,0.2
+B,withheld,False,Fridge,31,195,0.4872,0.4841,0.0,0.5128,"Air Conditioner 75, Incandescent Light Bulb 13, Washing Machine 9",signature,margin,0.2
+B,withheld,False,Hair Iron,1,10,0.7,0.7,0.0,0.3,Hairdryer 3,signature,margin,0.2
+B,withheld,False,Hairdryer,37,492,0.5325,0.6212,0.0,0.4675,"Heater 147, Air Conditioner 49, Hair Iron 34",signature,margin,0.2
+B,withheld,False,Heater,13,170,0.1059,0.0846,0.0,0.8941,"Hairdryer 142, Microwave 10",signature,margin,0.2
+B,withheld,False,Incandescent Light Bulb,31,304,0.4638,0.4726,0.0,0.5362,"Fan 121, Fridge 24, Air Conditioner 13",signature,margin,0.2
+B,withheld,False,Laptop,40,365,0.3507,0.3384,0.0,0.6493,"Compact Fluorescent Lamp 138, Washing Machine 79, Microwave 20",signature,margin,0.2
+B,withheld,False,Microwave,32,400,0.83,0.8422,0.0,0.17,"Washing Machine 48, Laptop 8, Hairdryer 7",signature,margin,0.2
+B,withheld,False,Soldering Iron,1,10,1.0,1.0,0.0,0.0,,signature,margin,0.2
+B,withheld,False,Vacuum,16,156,0.9167,0.9146,0.0,0.0833,"Air Conditioner 12, Microwave 1",signature,margin,0.2
+B,withheld,False,Washing Machine,18,147,0.2993,0.312,0.0,0.7007,"Fridge 82, Laptop 16, Air Conditioner 5",signature,margin,0.2
+B,withheld,False,Water kettle,1,10,1.0,1.0,0.0,0.0,,signature,margin,0.2
+A,external,False,Blender,1,2,0.0,0.0,0.0,1.0,"Compact Fluorescent Lamp 1, Vacuum 1",signature,distance,0.05
+A,external,False,Coffee maker,1,10,0.0,0.0,0.0,1.0,Hairdryer 10,signature,distance,0.05
+A,external,False,Hair Iron,1,10,0.0,0.0,0.0,1.0,Hairdryer 10,signature,distance,0.05
+A,external,False,Soldering Iron,1,10,0.0,0.0,0.0,1.0,"Fridge 8, Hairdryer 2",signature,distance,0.05
+A,external,False,Water kettle,1,10,0.0,0.0,0.0,1.0,"Heater 7, Hairdryer 3",signature,distance,0.05
+A,known,True,Air Conditioner,21,388,0.0,0.0,0.616,0.384,"Air Conditioner 239, Fan 113, Fridge 21",signature,distance,0.05
+A,known,True,Compact Fluorescent Lamp,39,410,0.0341,0.0359,0.9171,0.0488,"Compact Fluorescent Lamp 376, Laptop 20",signature,distance,0.05
+A,known,True,Fan,30,420,0.0048,0.0022,0.4952,0.5,"Fan 208, Air Conditioner 142, Incandescent Light Bulb 34",signature,distance,0.05
+A,known,True,Fridge,30,175,0.0,0.0,0.8171,0.1829,"Fridge 143, Incandescent Light Bulb 13, Air Conditioner 12",signature,distance,0.05
+A,known,True,Hairdryer,37,492,0.065,0.0445,0.8598,0.0752,"Hairdryer 423, Heater 35, Air Conditioner 2",signature,distance,0.05
+A,known,True,Heater,13,170,0.0,0.0,0.4941,0.5059,"Heater 84, Hairdryer 66, Air Conditioner 20",signature,distance,0.05
+A,known,True,Incandescent Light Bulb,30,294,0.0,0.0,0.7755,0.2245,"Incandescent Light Bulb 228, Fan 53, Hairdryer 10",signature,distance,0.05
+A,known,True,Laptop,40,365,0.189,0.1968,0.7616,0.0493,"Laptop 278, Air Conditioner 10, Washing Machine 6",signature,distance,0.05
+A,known,True,Microwave,32,400,0.0025,0.0016,0.95,0.0475,"Microwave 380, Air Conditioner 8, Hairdryer 5",signature,distance,0.05
+A,known,True,Vacuum,15,146,0.0,0.0,0.9932,0.0068,"Vacuum 145, Air Conditioner 1",signature,distance,0.05
+A,known,True,Washing Machine,18,147,0.0408,0.0308,0.585,0.3741,"Washing Machine 86, Fridge 27, Laptop 13",signature,distance,0.05
+A,withheld,False,Air Conditioner,21,388,0.0232,0.0144,0.0,0.9768,"Fan 241, Fridge 99, Hairdryer 18",signature,distance,0.05
+A,withheld,False,Compact Fluorescent Lamp,39,410,0.9512,0.9615,0.0,0.0488,Laptop 20,signature,distance,0.05
+A,withheld,False,Fan,30,420,0.0643,0.0411,0.0,0.9357,"Air Conditioner 171, Incandescent Light Bulb 103, Fridge 70",signature,distance,0.05
+A,withheld,False,Fridge,30,175,0.0,0.0,0.0,1.0,"Air Conditioner 118, Washing Machine 23, Fan 20",signature,distance,0.05
+A,withheld,False,Hairdryer,37,492,0.3333,0.3378,0.0,0.6667,"Heater 173, Air Conditioner 72, Fan 72",signature,distance,0.05
+A,withheld,False,Heater,13,170,0.0,0.0,0.0,1.0,"Hairdryer 106, Air Conditioner 30, Fan 20",signature,distance,0.05
+A,withheld,False,Incandescent Light Bulb,30,294,0.0,0.0,0.0,1.0,"Fan 181, Fridge 75, Air Conditioner 28",signature,distance,0.05
+A,withheld,False,Laptop,40,365,0.611,0.6409,0.0,0.389,"Microwave 75, Compact Fluorescent Lamp 62, Washing Machine 4",signature,distance,0.05
+A,withheld,False,Microwave,32,400,0.725,0.7031,0.0,0.275,"Laptop 59, Vacuum 32, Hairdryer 7",signature,distance,0.05
+A,withheld,False,Vacuum,15,146,0.0,0.0,0.0,1.0,"Air Conditioner 144, Microwave 2",signature,distance,0.05
+A,withheld,False,Washing Machine,18,147,0.0748,0.0493,0.0,0.9252,"Fridge 106, Laptop 13, Air Conditioner 10",signature,distance,0.05
+B,external,False,Blender,1,2,0.0,0.0,0.0,1.0,"Compact Fluorescent Lamp 1, Vacuum 1",signature,distance,0.05
+B,known,False,Coffee maker,1,10,0.0,0.0,0.0,1.0,Hairdryer 10,signature,distance,0.05
+B,known,False,Hair Iron,1,10,0.0,0.0,0.0,1.0,Hairdryer 10,signature,distance,0.05
+B,known,False,Soldering Iron,1,10,0.0,0.0,0.0,1.0,Fridge 10,signature,distance,0.05
+B,known,False,Water kettle,1,10,0.0,0.0,0.0,1.0,"Hairdryer 9, Heater 1",signature,distance,0.05
+B,known,True,Air Conditioner,22,398,0.0,0.0,0.7261,0.2739,"Air Conditioner 289, Fan 70, Fridge 31",signature,distance,0.05
+B,known,True,Compact Fluorescent Lamp,40,420,0.0286,0.03,0.9238,0.0476,"Compact Fluorescent Lamp 388, Laptop 20",signature,distance,0.05
+B,known,True,Fan,31,430,0.0,0.0,0.6605,0.3395,"Fan 284, Air Conditioner 115, Incandescent Light Bulb 31",signature,distance,0.05
+B,known,True,Fridge,31,195,0.0,0.0,0.8718,0.1282,"Fridge 170, Incandescent Light Bulb 13, Air Conditioner 5",signature,distance,0.05
+B,known,True,Hairdryer,37,492,0.065,0.0445,0.8821,0.0528,"Hairdryer 434, Heater 16, Air Conditioner 10",signature,distance,0.05
+B,known,True,Heater,13,170,0.0,0.0,0.4647,0.5353,"Hairdryer 91, Heater 79",signature,distance,0.05
+B,known,True,Incandescent Light Bulb,31,304,0.0,0.0,0.8586,0.1414,"Incandescent Light Bulb 261, Air Conditioner 14, Hairdryer 10",signature,distance,0.05
+B,known,True,Laptop,40,365,0.137,0.1468,0.8274,0.0356,"Laptop 302, Air Conditioner 10, Washing Machine 2",signature,distance,0.05
+B,known,True,Microwave,32,400,0.0025,0.0016,0.9675,0.03,"Microwave 387, Hairdryer 5, Fan 4",signature,distance,0.05
+B,known,True,Vacuum,16,156,0.0,0.0,1.0,0.0,Vacuum 156,signature,distance,0.05
+B,known,True,Washing Machine,18,147,0.0476,0.0363,0.6803,0.2721,"Washing Machine 100, Fridge 16, Laptop 14",signature,distance,0.05
+B,lab,False,Air Conditioner,1,10,0.0,0.0,0.0,1.0,"Fridge 5, Incandescent Light Bulb 5",signature,distance,0.05
+B,lab,False,Coffee maker,1,10,0.0,0.0,0.0,1.0,Water kettle 10,signature,distance,0.05
+B,lab,False,Compact Fluorescent Lamp,1,10,1.0,1.0,0.0,0.0,,signature,distance,0.05
+B,lab,False,Fan,1,10,0.0,0.0,0.0,1.0,Air Conditioner 10,signature,distance,0.05
+B,lab,False,Fridge,1,20,0.0,0.0,0.0,1.0,Air Conditioner 20,signature,distance,0.05
+B,lab,False,Hair Iron,1,10,0.0,0.0,0.0,1.0,Incandescent Light Bulb 10,signature,distance,0.05
+B,lab,False,Incandescent Light Bulb,1,10,0.0,0.0,0.0,1.0,Fridge 10,signature,distance,0.05
+B,lab,False,Soldering Iron,1,10,0.0,0.0,0.0,1.0,Fridge 10,signature,distance,0.05
+B,lab,False,Vacuum,1,10,0.0,0.0,0.0,1.0,Air Conditioner 10,signature,distance,0.05
+B,lab,False,Water kettle,1,10,0.0,0.0,0.0,1.0,Coffee maker 10,signature,distance,0.05
+B,withheld,False,Air Conditioner,22,398,0.0151,0.0315,0.0,0.9849,"Fan 264, Fridge 97, Washing Machine 12",signature,distance,0.05
+B,withheld,False,Coffee maker,1,10,0.0,0.0,0.0,1.0,Hairdryer 10,signature,distance,0.05
+B,withheld,False,Compact Fluorescent Lamp,40,420,0.9524,0.9625,0.0,0.0476,Laptop 20,signature,distance,0.05
+B,withheld,False,Fan,31,430,0.0163,0.0183,0.0,0.9837,"Air Conditioner 228, Incandescent Light Bulb 94, Fridge 73",signature,distance,0.05
+B,withheld,False,Fridge,31,195,0.0,0.0,0.0,1.0,"Air Conditioner 122, Washing Machine 44, Fan 13",signature,distance,0.05
+B,withheld,False,Hair Iron,1,10,0.0,0.0,0.0,1.0,Hairdryer 10,signature,distance,0.05
+B,withheld,False,Hairdryer,37,492,0.2317,0.2148,0.0,0.7683,"Heater 216, Air Conditioner 112, Fridge 32",signature,distance,0.05
+B,withheld,False,Heater,13,170,0.0,0.0,0.0,1.0,"Hairdryer 154, Microwave 16",signature,distance,0.05
+B,withheld,False,Incandescent Light Bulb,31,304,0.0,0.0,0.0,1.0,"Fan 206, Fridge 66, Air Conditioner 22",signature,distance,0.05
+B,withheld,False,Laptop,40,365,0.6904,0.7138,0.0,0.3096,"Compact Fluorescent Lamp 56, Microwave 34, Washing Machine 13",signature,distance,0.05
+B,withheld,False,Microwave,32,400,0.8125,0.8156,0.0,0.1875,"Vacuum 29, Washing Machine 24, Hairdryer 9",signature,distance,0.05
+B,withheld,False,Soldering Iron,1,10,0.0,0.0,0.0,1.0,Fridge 10,signature,distance,0.05
+B,withheld,False,Vacuum,16,156,0.0,0.0,0.0,1.0,"Air Conditioner 134, Microwave 12, Fridge 10",signature,distance,0.05
+B,withheld,False,Washing Machine,18,147,0.0884,0.0795,0.0,0.9116,"Fridge 93, Air Conditioner 19, Laptop 14",signature,distance,0.05
+B,withheld,False,Water kettle,1,10,0.0,0.0,0.0,1.0,"Hairdryer 9, Heater 1",signature,distance,0.05
+A,external,False,Blender,1,2,0.0,0.0,0.0,1.0,"Compact Fluorescent Lamp 1, Vacuum 1",signature,distance,0.1
+A,external,False,Coffee maker,1,10,0.0,0.0,0.0,1.0,Hairdryer 10,signature,distance,0.1
+A,external,False,Hair Iron,1,10,0.0,0.0,0.0,1.0,Hairdryer 10,signature,distance,0.1
+A,external,False,Soldering Iron,1,10,0.0,0.0,0.0,1.0,"Fridge 8, Hairdryer 2",signature,distance,0.1
+A,external,False,Water kettle,1,10,0.0,0.0,0.0,1.0,"Heater 7, Hairdryer 3",signature,distance,0.1
+A,known,True,Air Conditioner,21,388,0.0103,0.0043,0.6082,0.3814,"Air Conditioner 236, Fan 113, Fridge 21",signature,distance,0.1
+A,known,True,Compact Fluorescent Lamp,39,410,0.1561,0.1577,0.8098,0.0341,"Compact Fluorescent Lamp 332, Laptop 14",signature,distance,0.1
+A,known,True,Fan,30,420,0.0048,0.0022,0.4952,0.5,"Fan 208, Air Conditioner 142, Incandescent Light Bulb 34",signature,distance,0.1
+A,known,True,Fridge,30,175,0.0,0.0,0.8171,0.1829,"Fridge 143, Incandescent Light Bulb 13, Air Conditioner 12",signature,distance,0.1
+A,known,True,Hairdryer,37,492,0.0752,0.0479,0.8496,0.0752,"Hairdryer 418, Heater 35, Air Conditioner 2",signature,distance,0.1
+A,known,True,Heater,13,170,0.0,0.0,0.4941,0.5059,"Heater 84, Hairdryer 66, Air Conditioner 20",signature,distance,0.1
+A,known,True,Incandescent Light Bulb,30,294,0.0,0.0,0.7755,0.2245,"Incandescent Light Bulb 228, Fan 53, Hairdryer 10",signature,distance,0.1
+A,known,True,Laptop,40,365,0.3699,0.3838,0.5836,0.0466,"Laptop 213, Air Conditioner 10, Washing Machine 6",signature,distance,0.1
+A,known,True,Microwave,32,400,0.015,0.0094,0.9375,0.0475,"Microwave 375, Air Conditioner 8, Hairdryer 5",signature,distance,0.1
+A,known,True,Vacuum,15,146,0.0,0.0,0.9932,0.0068,"Vacuum 145, Air Conditioner 1",signature,distance,0.1
+A,known,True,Washing Machine,18,147,0.0816,0.1109,0.585,0.3333,"Washing Machine 86, Fridge 27, Air Conditioner 10",signature,distance,0.1
+A,withheld,False,Air Conditioner,21,388,0.0747,0.1418,0.0,0.9253,"Fan 241, Fridge 91, Hairdryer 18",signature,distance,0.1
+A,withheld,False,Compact Fluorescent Lamp,39,410,0.9756,0.9744,0.0,0.0244,Laptop 10,signature,distance,0.1
+A,withheld,False,Fan,30,420,0.0714,0.0444,0.0,0.9286,"Air Conditioner 171, Incandescent Light Bulb 100, Fridge 70",signature,distance,0.1
+A,withheld,False,Fridge,30,175,0.0057,0.0167,0.0,0.9943,"Air Conditioner 117, Washing Machine 23, Fan 20",signature,distance,0.1
+A,withheld,False,Hairdryer,37,492,0.3333,0.3378,0.0,0.6667,"Heater 173, Air Conditioner 72, Fan 72",signature,distance,0.1
+A,withheld,False,Heater,13,170,0.0941,0.0769,0.0,0.9059,"Hairdryer 106, Air Conditioner 28, Fan 20",signature,distance,0.1
+A,withheld,False,Incandescent Light Bulb,30,294,0.0,0.0,0.0,1.0,"Fan 181, Fridge 75, Air Conditioner 28",signature,distance,0.1
+A,withheld,False,Laptop,40,365,0.7452,0.7601,0.0,0.2548,"Microwave 60, Compact Fluorescent Lamp 31, Air Conditioner 1",signature,distance,0.1
+A,withheld,False,Microwave,32,400,0.8725,0.8625,0.0,0.1275,"Vacuum 17, Laptop 15, Hairdryer 7",signature,distance,0.1
+A,withheld,False,Vacuum,15,146,0.0,0.0,0.0,1.0,"Air Conditioner 144, Microwave 2",signature,distance,0.1
+A,withheld,False,Washing Machine,18,147,0.1701,0.1912,0.0,0.8299,"Fridge 98, Air Conditioner 10, Laptop 9",signature,distance,0.1
+B,external,False,Blender,1,2,0.0,0.0,0.0,1.0,"Compact Fluorescent Lamp 1, Vacuum 1",signature,distance,0.1
+B,known,False,Coffee maker,1,10,0.0,0.0,0.0,1.0,Hairdryer 10,signature,distance,0.1
+B,known,False,Hair Iron,1,10,0.0,0.0,0.0,1.0,Hairdryer 10,signature,distance,0.1
+B,known,False,Soldering Iron,1,10,0.0,0.0,0.0,1.0,Fridge 10,signature,distance,0.1
+B,known,False,Water kettle,1,10,0.0,0.0,0.0,1.0,"Hairdryer 9, Heater 1",signature,distance,0.1
+B,known,True,Air Conditioner,22,398,0.0151,0.0125,0.7111,0.2739,"Air Conditioner 283, Fan 70, Fridge 31",signature,distance,0.1
+B,known,True,Compact Fluorescent Lamp,40,420,0.0762,0.0762,0.8857,0.0381,"Compact Fluorescent Lamp 372, Laptop 16",signature,distance,0.1
+B,known,True,Fan,31,430,0.0,0.0,0.6605,0.3395,"Fan 284, Air Conditioner 115, Incandescent Light Bulb 31",signature,distance,0.1
+B,known,True,Fridge,31,195,0.0,0.0,0.8718,0.1282,"Fridge 170, Incandescent Light Bulb 13, Air Conditioner 5",signature,distance,0.1
+B,known,True,Hairdryer,37,492,0.0752,0.0479,0.872,0.0528,"Hairdryer 429, Heater 16, Air Conditioner 10",signature,distance,0.1
+B,known,True,Heater,13,170,0.0,0.0,0.4647,0.5353,"Hairdryer 91, Heater 79",signature,distance,0.1
+B,known,True,Incandescent Light Bulb,31,304,0.0,0.0,0.8586,0.1414,"Incandescent Light Bulb 261, Air Conditioner 14, Hairdryer 10",signature,distance,0.1
+B,known,True,Laptop,40,365,0.3151,0.3227,0.6521,0.0329,"Laptop 238, Air Conditioner 10, Washing Machine 2",signature,distance,0.1
+B,known,True,Microwave,32,400,0.0175,0.025,0.9525,0.03,"Microwave 381, Hairdryer 5, Fan 4",signature,distance,0.1
+B,known,True,Vacuum,16,156,0.0,0.0,1.0,0.0,Vacuum 156,signature,distance,0.1
+B,known,True,Washing Machine,18,147,0.102,0.1347,0.6803,0.2177,"Washing Machine 100, Fridge 16, Air Conditioner 9",signature,distance,0.1
+B,lab,False,Air Conditioner,1,10,0.0,0.0,0.0,1.0,"Fridge 5, Incandescent Light Bulb 5",signature,distance,0.1
+B,lab,False,Coffee maker,1,10,0.0,0.0,0.0,1.0,Water kettle 10,signature,distance,0.1
+B,lab,False,Compact Fluorescent Lamp,1,10,1.0,1.0,0.0,0.0,,signature,distance,0.1
+B,lab,False,Fan,1,10,0.0,0.0,0.0,1.0,Air Conditioner 10,signature,distance,0.1
+B,lab,False,Fridge,1,20,0.0,0.0,0.0,1.0,Air Conditioner 20,signature,distance,0.1
+B,lab,False,Hair Iron,1,10,0.0,0.0,0.0,1.0,Incandescent Light Bulb 10,signature,distance,0.1
+B,lab,False,Incandescent Light Bulb,1,10,0.0,0.0,0.0,1.0,Fridge 10,signature,distance,0.1
+B,lab,False,Soldering Iron,1,10,0.0,0.0,0.0,1.0,Fridge 10,signature,distance,0.1
+B,lab,False,Vacuum,1,10,0.0,0.0,0.0,1.0,Air Conditioner 10,signature,distance,0.1
+B,lab,False,Water kettle,1,10,0.0,0.0,0.0,1.0,Coffee maker 10,signature,distance,0.1
+B,withheld,False,Air Conditioner,22,398,0.0729,0.1285,0.0,0.9271,"Fan 264, Fridge 90, Vacuum 8",signature,distance,0.1
+B,withheld,False,Coffee maker,1,10,0.0,0.0,0.0,1.0,Hairdryer 10,signature,distance,0.1
+B,withheld,False,Compact Fluorescent Lamp,40,420,0.969,0.9712,0.0,0.031,Laptop 13,signature,distance,0.1
+B,withheld,False,Fan,31,430,0.0581,0.0398,0.0,0.9419,"Air Conditioner 210, Incandescent Light Bulb 94, Fridge 73",signature,distance,0.1
+B,withheld,False,Fridge,31,195,0.0103,0.0048,0.0,0.9897,"Air Conditioner 121, Washing Machine 44, Incandescent Light Bulb 13",signature,distance,0.1
+B,withheld,False,Hair Iron,1,10,0.0,0.0,0.0,1.0,Hairdryer 10,signature,distance,0.1
+B,withheld,False,Hairdryer,37,492,0.3313,0.3333,0.0,0.6687,"Heater 212, Air Conditioner 112, Hair Iron 5",signature,distance,0.1
+B,withheld,False,Heater,13,170,0.0353,0.0385,0.0,0.9647,"Hairdryer 154, Microwave 10",signature,distance,0.1
+B,withheld,False,Incandescent Light Bulb,31,304,0.0,0.0,0.0,1.0,"Fan 206, Fridge 66, Air Conditioner 22",signature,distance,0.1
+B,withheld,False,Laptop,40,365,0.8685,0.8781,0.0,0.1315,"Compact Fluorescent Lamp 26, Air Conditioner 10, Microwave 6",signature,distance,0.1
+B,withheld,False,Microwave,32,400,0.8775,0.8812,0.0,0.1225,"Vacuum 29, Hairdryer 9, Air Conditioner 4",signature,distance,0.1
+B,withheld,False,Soldering Iron,1,10,0.0,0.0,0.0,1.0,Fridge 10,signature,distance,0.1
+B,withheld,False,Vacuum,16,156,0.0,0.0,0.0,1.0,"Air Conditioner 134, Microwave 12, Fridge 10",signature,distance,0.1
+B,withheld,False,Washing Machine,18,147,0.3469,0.4586,0.0,0.6531,"Fridge 70, Air Conditioner 19, Laptop 4",signature,distance,0.1
+B,withheld,False,Water kettle,1,10,0.0,0.0,0.0,1.0,"Hairdryer 9, Heater 1",signature,distance,0.1
+A,external,False,Blender,1,2,0.0,0.0,0.0,1.0,"Compact Fluorescent Lamp 1, Vacuum 1",signature,distance,0.2
+A,external,False,Coffee maker,1,10,0.0,0.0,0.0,1.0,Hairdryer 10,signature,distance,0.2
+A,external,False,Hair Iron,1,10,0.0,0.0,0.0,1.0,Hairdryer 10,signature,distance,0.2
+A,external,False,Soldering Iron,1,10,0.0,0.0,0.0,1.0,"Fridge 8, Hairdryer 2",signature,distance,0.2
+A,external,False,Water kettle,1,10,0.0,0.0,0.0,1.0,"Heater 7, Hairdryer 3",signature,distance,0.2
+A,known,True,Air Conditioner,21,388,0.0619,0.1098,0.5696,0.3686,"Air Conditioner 221, Fan 113, Fridge 20",signature,distance,0.2
+A,known,True,Compact Fluorescent Lamp,39,410,0.3537,0.3359,0.6244,0.022,"Compact Fluorescent Lamp 256, Laptop 9",signature,distance,0.2
+A,known,True,Fan,30,420,0.0667,0.0556,0.4476,0.4857,"Fan 188, Air Conditioner 136, Incandescent Light Bulb 34",signature,distance,0.2
+A,known,True,Fridge,30,175,0.0171,0.0113,0.8,0.1829,"Fridge 140, Incandescent Light Bulb 13, Air Conditioner 12",signature,distance,0.2
+A,known,True,Hairdryer,37,492,0.1362,0.0923,0.7886,0.0752,"Hairdryer 388, Heater 35, Air Conditioner 2",signature,distance,0.2
+A,known,True,Heater,13,170,0.0,0.0,0.4941,0.5059,"Heater 84, Hairdryer 66, Air Conditioner 20",signature,distance,0.2
+A,known,True,Incandescent Light Bulb,30,294,0.0,0.0,0.7755,0.2245,"Incandescent Light Bulb 228, Fan 53, Hairdryer 10",signature,distance,0.2
+A,known,True,Laptop,40,365,0.5507,0.561,0.4082,0.0411,"Laptop 149, Air Conditioner 10, Washing Machine 4",signature,distance,0.2
+A,known,True,Microwave,32,400,0.115,0.1203,0.8425,0.0425,"Microwave 337, Air Conditioner 6, Hairdryer 5",signature,distance,0.2
+A,known,True,Vacuum,15,146,0.0,0.0,0.9932,0.0068,"Vacuum 145, Air Conditioner 1",signature,distance,0.2
+A,known,True,Washing Machine,18,147,0.1429,0.1728,0.585,0.2721,"Washing Machine 86, Fridge 27, Air Conditioner 10",signature,distance,0.2
+A,withheld,False,Air Conditioner,21,388,0.1031,0.2069,0.0,0.8969,"Fan 241, Fridge 84, Hairdryer 18",signature,distance,0.2
+A,withheld,False,Compact Fluorescent Lamp,39,410,0.978,0.9769,0.0,0.022,Laptop 9,signature,distance,0.2
+A,withheld,False,Fan,30,420,0.1214,0.1033,0.0,0.8786,"Air Conditioner 165, Incandescent Light Bulb 95, Fridge 60",signature,distance,0.2
+A,withheld,False,Fridge,30,175,0.0971,0.1428,0.0,0.9029,"Air Conditioner 102, Washing Machine 22, Fan 20",signature,distance,0.2
+A,withheld,False,Hairdryer,37,492,0.3496,0.3559,0.0,0.6504,"Heater 173, Fan 72, Air Conditioner 64",signature,distance,0.2
+A,withheld,False,Heater,13,170,0.0941,0.0769,0.0,0.9059,"Hairdryer 106, Air Conditioner 28, Fan 20",signature,distance,0.2
+A,withheld,False,Incandescent Light Bulb,30,294,0.0068,0.0075,0.0,0.9932,"Fan 179, Fridge 75, Air Conditioner 28",signature,distance,0.2
+A,withheld,False,Laptop,40,365,0.9041,0.9125,0.0,0.0959,"Microwave 22, Compact Fluorescent Lamp 12, Air Conditioner 1",signature,distance,0.2
+A,withheld,False,Microwave,32,400,0.9075,0.9203,0.0,0.0925,"Vacuum 10, Laptop 10, Hairdryer 6",signature,distance,0.2
+A,withheld,False,Vacuum,15,146,0.0548,0.0667,0.0,0.9452,Air Conditioner 138,signature,distance,0.2
+A,withheld,False,Washing Machine,18,147,0.3129,0.3642,0.0,0.6871,"Fridge 87, Air Conditioner 10, Fan 4",signature,distance,0.2
+B,external,False,Blender,1,2,0.0,0.0,0.0,1.0,"Compact Fluorescent Lamp 1, Vacuum 1",signature,distance,0.2
+B,known,False,Coffee maker,1,10,0.0,0.0,0.0,1.0,Hairdryer 10,signature,distance,0.2
+B,known,False,Hair Iron,1,10,0.3,0.3,0.0,0.7,Hairdryer 7,signature,distance,0.2
+B,known,False,Soldering Iron,1,10,0.0,0.0,0.0,1.0,Fridge 10,signature,distance,0.2
+B,known,False,Water kettle,1,10,0.0,0.0,0.0,1.0,"Hairdryer 9, Heater 1",signature,distance,0.2
+B,known,True,Air Conditioner,22,398,0.0653,0.1122,0.6658,0.2688,"Air Conditioner 265, Fan 70, Fridge 31",signature,distance,0.2
+B,known,True,Compact Fluorescent Lamp,40,420,0.3452,0.3162,0.6333,0.0214,"Compact Fluorescent Lamp 266, Laptop 9",signature,distance,0.2
+B,known,True,Fan,31,430,0.0,0.0,0.6605,0.3395,"Fan 284, Air Conditioner 115, Incandescent Light Bulb 31",signature,distance,0.2
+B,known,True,Fridge,31,195,0.0256,0.0394,0.8462,0.1282,"Fridge 165, Incandescent Light Bulb 13, Air Conditioner 5",signature,distance,0.2
+B,known,True,Hairdryer,37,492,0.126,0.0788,0.8211,0.0528,"Hairdryer 404, Heater 16, Air Conditioner 10",signature,distance,0.2
+B,known,True,Heater,13,170,0.0,0.0,0.4647,0.5353,"Hairdryer 91, Heater 79",signature,distance,0.2
+B,known,True,Incandescent Light Bulb,31,304,0.0,0.0,0.8586,0.1414,"Incandescent Light Bulb 261, Air Conditioner 14, Hairdryer 10",signature,distance,0.2
+B,known,True,Laptop,40,365,0.5151,0.5331,0.4575,0.0274,"Laptop 167, Air Conditioner 10",signature,distance,0.2
+B,known,True,Microwave,32,400,0.11,0.107,0.86,0.03,"Microwave 344, Hairdryer 5, Fan 4",signature,distance,0.2
+B,known,True,Vacuum,16,156,0.0,0.0,1.0,0.0,Vacuum 156,signature,distance,0.2
+B,known,True,Washing Machine,18,147,0.1224,0.1562,0.6803,0.1973,"Washing Machine 100, Fridge 16, Air Conditioner 9",signature,distance,0.2
+B,lab,False,Air Conditioner,1,10,0.0,0.0,0.0,1.0,"Fridge 5, Incandescent Light Bulb 5",signature,distance,0.2
+B,lab,False,Coffee maker,1,10,0.0,0.0,0.0,1.0,Water kettle 10,signature,distance,0.2
+B,lab,False,Compact Fluorescent Lamp,1,10,1.0,1.0,0.0,0.0,,signature,distance,0.2
+B,lab,False,Fan,1,10,0.0,0.0,0.0,1.0,Air Conditioner 10,signature,distance,0.2
+B,lab,False,Fridge,1,20,0.0,0.0,0.0,1.0,Air Conditioner 20,signature,distance,0.2
+B,lab,False,Hair Iron,1,10,1.0,1.0,0.0,0.0,,signature,distance,0.2
+B,lab,False,Incandescent Light Bulb,1,10,0.0,0.0,0.0,1.0,Fridge 10,signature,distance,0.2
+B,lab,False,Soldering Iron,1,10,0.0,0.0,0.0,1.0,Fridge 10,signature,distance,0.2
+B,lab,False,Vacuum,1,10,0.0,0.0,0.0,1.0,Air Conditioner 10,signature,distance,0.2
+B,lab,False,Water kettle,1,10,0.0,0.0,0.0,1.0,Coffee maker 10,signature,distance,0.2
+B,withheld,False,Air Conditioner,22,398,0.1005,0.1975,0.0,0.8995,"Fan 264, Fridge 84, Vacuum 7",signature,distance,0.2
+B,withheld,False,Coffee maker,1,10,0.0,0.0,0.0,1.0,Hairdryer 10,signature,distance,0.2
+B,withheld,False,Compact Fluorescent Lamp,40,420,0.9833,0.9825,0.0,0.0167,Laptop 7,signature,distance,0.2
+B,withheld,False,Fan,31,430,0.1233,0.1172,0.0,0.8767,"Air Conditioner 192, Incandescent Light Bulb 94, Fridge 63",signature,distance,0.2
+B,withheld,False,Fridge,31,195,0.159,0.1943,0.0,0.841,"Air Conditioner 103, Washing Machine 36, Incandescent Light Bulb 13",signature,distance,0.2
+B,withheld,False,Hair Iron,1,10,0.3,0.3,0.0,0.7,Hairdryer 7,signature,distance,0.2
+B,withheld,False,Hairdryer,37,492,0.3496,0.3559,0.0,0.6504,"Heater 208, Air Conditioner 112",signature,distance,0.2
+B,withheld,False,Heater,13,170,0.0941,0.0769,0.0,0.9059,Hairdryer 154,signature,distance,0.2
+B,withheld,False,Incandescent Light Bulb,31,304,0.0033,0.0032,0.0,0.9967,"Fan 206, Fridge 65, Air Conditioner 22",signature,distance,0.2
+B,withheld,False,Laptop,40,365,0.9397,0.9433,0.0,0.0603,"Compact Fluorescent Lamp 11, Air Conditioner 10, Washing Machine 1",signature,distance,0.2
+B,withheld,False,Microwave,32,400,0.905,0.9164,0.0,0.095,"Vacuum 20, Hairdryer 8, Air Conditioner 4",signature,distance,0.2
+B,withheld,False,Soldering Iron,1,10,0.0,0.0,0.0,1.0,Fridge 10,signature,distance,0.2
+B,withheld,False,Vacuum,16,156,0.2115,0.2188,0.0,0.7885,"Air Conditioner 113, Fridge 10",signature,distance,0.2
+B,withheld,False,Washing Machine,18,147,0.3946,0.5188,0.0,0.6054,"Fridge 65, Air Conditioner 19, Laptop 3",signature,distance,0.2
+B,withheld,False,Water kettle,1,10,0.0,0.0,0.0,1.0,"Hairdryer 9, Heater 1",signature,distance,0.2
+A,external,False,Blender,1,2,0.0,0.0,0.0,1.0,"Compact Fluorescent Lamp 1, Vacuum 1",recording,probability,0.05
+A,external,False,Coffee maker,1,10,0.0,0.0,0.0,1.0,Hairdryer 10,recording,probability,0.05
+A,external,False,Hair Iron,1,10,0.0,0.0,0.0,1.0,Hairdryer 10,recording,probability,0.05
+A,external,False,Soldering Iron,1,10,1.0,1.0,0.0,0.0,,recording,probability,0.05
+A,external,False,Water kettle,1,10,0.0,0.0,0.0,1.0,"Heater 7, Hairdryer 3",recording,probability,0.05
+A,known,True,Air Conditioner,21,194,0.0773,0.0791,0.634,0.2887,"Air Conditioner 123, Fan 39, Fridge 14",recording,probability,0.05
+A,known,True,Compact Fluorescent Lamp,39,205,0.0,0.0,0.9268,0.0732,"Compact Fluorescent Lamp 190, Laptop 15",recording,probability,0.05
+A,known,True,Fan,30,210,0.0333,0.0244,0.5,0.4667,"Fan 105, Air Conditioner 67, Incandescent Light Bulb 15",recording,probability,0.05
+A,known,True,Fridge,30,88,0.0227,0.0233,0.8182,0.1591,"Fridge 72, Incandescent Light Bulb 9, Fan 2",recording,probability,0.05
+A,known,True,Hairdryer,37,246,0.0569,0.0199,0.8659,0.0772,"Hairdryer 213, Heater 18, Air Conditioner 1",recording,probability,0.05
+A,known,True,Heater,13,85,0.0118,0.0077,0.4824,0.5059,"Heater 41, Hairdryer 33, Air Conditioner 10",recording,probability,0.05
+A,known,True,Incandescent Light Bulb,30,147,0.0068,0.0067,0.7959,0.1973,"Incandescent Light Bulb 117, Fan 23, Hairdryer 5",recording,probability,0.05
+A,known,True,Laptop,40,196,0.0255,0.025,0.9235,0.051,"Laptop 181, Compact Fluorescent Lamp 5, Washing Machine 3",recording,probability,0.05
+A,known,True,Microwave,32,200,0.05,0.0531,0.935,0.015,"Microwave 187, Fridge 2, Fan 1",recording,probability,0.05
+A,known,True,Vacuum,15,73,0.0,0.0,1.0,0.0,Vacuum 73,recording,probability,0.05
+A,known,True,Washing Machine,18,75,0.0133,0.0062,0.5733,0.4133,"Washing Machine 43, Fridge 14, Laptop 10",recording,probability,0.05
+A,withheld,False,Air Conditioner,21,194,0.232,0.3432,0.0,0.768,"Fan 103, Fridge 43, Vacuum 1",recording,probability,0.05
+A,withheld,False,Compact Fluorescent Lamp,39,205,0.0,0.0,0.0,1.0,Laptop 205,recording,probability,0.05
+A,withheld,False,Fan,30,210,0.1905,0.1867,0.0,0.8095,"Air Conditioner 89, Incandescent Light Bulb 50, Fridge 20",recording,probability,0.05
+A,withheld,False,Fridge,30,88,0.1477,0.1544,0.0,0.8523,"Air Conditioner 55, Incandescent Light Bulb 10, Washing Machine 6",recording,probability,0.05
+A,withheld,False,Hairdryer,37,246,0.4675,0.5261,0.0,0.5325,"Heater 86, Air Conditioner 23, Fan 17",recording,probability,0.05
+A,withheld,False,Heater,13,85,0.0353,0.0385,0.0,0.9647,"Hairdryer 53, Air Conditioner 14, Fan 10",recording,probability,0.05
+A,withheld,False,Incandescent Light Bulb,30,147,0.0136,0.0133,0.0,0.9864,"Fan 91, Fridge 35, Air Conditioner 14",recording,probability,0.05
+A,withheld,False,Laptop,40,196,0.0918,0.0886,0.0,0.9082,"Compact Fluorescent Lamp 86, Washing Machine 61, Microwave 31",recording,probability,0.05
+A,withheld,False,Microwave,32,200,0.92,0.9375,0.0,0.08,"Laptop 9, Hairdryer 5, Fridge 2",recording,probability,0.05
+A,withheld,False,Vacuum,15,73,0.0411,0.0667,0.0,0.9589,Air Conditioner 70,recording,probability,0.05
+A,withheld,False,Washing Machine,18,75,0.08,0.0926,0.0,0.92,"Fridge 52, Laptop 10, Air Conditioner 5",recording,probability,0.05
+B,external,False,Blender,1,2,0.0,0.0,0.0,1.0,"Compact Fluorescent Lamp 1, Vacuum 1",recording,probability,0.05
+B,known,False,Coffee maker,1,10,0.0,0.0,0.0,1.0,Hairdryer 10,recording,probability,0.05
+B,known,False,Hair Iron,1,10,0.0,0.0,0.0,1.0,Hairdryer 10,recording,probability,0.05
+B,known,False,Soldering Iron,1,10,1.0,1.0,0.0,0.0,,recording,probability,0.05
+B,known,False,Water kettle,1,10,0.0,0.0,0.0,1.0,"Hairdryer 9, Heater 1",recording,probability,0.05
+B,known,True,Air Conditioner,22,204,0.0784,0.0773,0.7745,0.1471,"Air Conditioner 158, Fan 23, Fridge 5",recording,probability,0.05
+B,known,True,Compact Fluorescent Lamp,40,215,0.0,0.0,0.9302,0.0698,"Compact Fluorescent Lamp 200, Laptop 15",recording,probability,0.05
+B,known,True,Fan,31,220,0.0227,0.0323,0.6227,0.3545,"Fan 137, Air Conditioner 63, Incandescent Light Bulb 15",recording,probability,0.05
+B,known,True,Fridge,31,108,0.0556,0.1016,0.8426,0.1019,"Fridge 91, Incandescent Light Bulb 10, Fan 1",recording,probability,0.05
+B,known,True,Hairdryer,37,246,0.0894,0.0338,0.8659,0.0447,"Hairdryer 213, Heater 6, Air Conditioner 5",recording,probability,0.05
+B,known,True,Heater,13,85,0.0,0.0,0.4706,0.5294,"Hairdryer 45, Heater 40",recording,probability,0.05
+B,known,True,Incandescent Light Bulb,31,157,0.0191,0.0097,0.8344,0.1465,"Incandescent Light Bulb 131, Fridge 7, Air Conditioner 7",recording,probability,0.05
+B,known,True,Laptop,40,196,0.0306,0.03,0.9694,0.0,Laptop 190,recording,probability,0.05
+B,known,True,Microwave,32,200,0.02,0.0312,0.94,0.04,"Microwave 188, Hairdryer 5, Fan 2",recording,probability,0.05
+B,known,True,Vacuum,16,83,0.0,0.0,1.0,0.0,Vacuum 83,recording,probability,0.05
+B,known,True,Washing Machine,18,75,0.04,0.1173,0.68,0.28,"Washing Machine 51, Laptop 10, Fridge 7",recording,probability,0.05
+B,lab,False,Air Conditioner,1,10,1.0,1.0,0.0,0.0,,recording,probability,0.05
+B,lab,False,Coffee maker,1,10,0.0,0.0,0.0,1.0,Water kettle 10,recording,probability,0.05
+B,lab,False,Compact Fluorescent Lamp,1,10,0.0,0.0,0.0,1.0,Laptop 10,recording,probability,0.05
+B,lab,False,Fan,1,10,0.0,0.0,0.0,1.0,Air Conditioner 10,recording,probability,0.05
+B,lab,False,Fridge,1,20,0.0,0.0,0.0,1.0,Air Conditioner 20,recording,probability,0.05
+B,lab,False,Hair Iron,1,10,0.2,0.2,0.0,0.8,Incandescent Light Bulb 8,recording,probability,0.05
+B,lab,False,Incandescent Light Bulb,1,10,0.0,0.0,0.0,1.0,Fridge 10,recording,probability,0.05
+B,lab,False,Soldering Iron,1,10,1.0,1.0,0.0,0.0,,recording,probability,0.05
+B,lab,False,Vacuum,1,10,1.0,1.0,0.0,0.0,,recording,probability,0.05
+B,lab,False,Water kettle,1,10,0.0,0.0,0.0,1.0,Coffee maker 10,recording,probability,0.05
+B,withheld,False,Air Conditioner,22,204,0.1667,0.2323,0.0,0.8333,"Fan 132, Fridge 36, Hairdryer 1",recording,probability,0.05
+B,withheld,False,Coffee maker,1,10,0.0,0.0,0.0,1.0,Hairdryer 10,recording,probability,0.05
+B,withheld,False,Compact Fluorescent Lamp,40,215,0.0,0.0,0.0,1.0,Laptop 215,recording,probability,0.05
+B,withheld,False,Fan,31,220,0.1909,0.228,0.0,0.8091,"Air Conditioner 99, Incandescent Light Bulb 44, Fridge 25",recording,probability,0.05
+B,withheld,False,Fridge,31,108,0.0463,0.0823,0.0,0.9537,"Air Conditioner 67, Washing Machine 23, Incandescent Light Bulb 10",recording,probability,0.05
+B,withheld,False,Hair Iron,1,10,0.0,0.0,0.0,1.0,Hairdryer 10,recording,probability,0.05
+B,withheld,False,Hairdryer,37,246,0.3984,0.5072,0.0,0.6016,"Heater 94, Air Conditioner 37, Hair Iron 17",recording,probability,0.05
+B,withheld,False,Heater,13,85,0.0,0.0,0.0,1.0,"Hairdryer 77, Microwave 8",recording,probability,0.05
+B,withheld,False,Incandescent Light Bulb,31,157,0.0064,0.0065,0.0,0.9936,"Fan 98, Fridge 42, Air Conditioner 11",recording,probability,0.05
+B,withheld,False,Laptop,40,196,0.1786,0.1721,0.0,0.8214,"Compact Fluorescent Lamp 89, Washing Machine 58, Microwave 14",recording,probability,0.05
+B,withheld,False,Microwave,32,200,0.655,0.6813,0.0,0.345,"Washing Machine 62, Fridge 2, Laptop 2",recording,probability,0.05
+B,withheld,False,Soldering Iron,1,10,1.0,1.0,0.0,0.0,,recording,probability,0.05
+B,withheld,False,Vacuum,16,83,0.6024,0.5875,0.0,0.3976,Air Conditioner 33,recording,probability,0.05
+B,withheld,False,Washing Machine,18,75,0.2133,0.2284,0.0,0.7867,"Fridge 45, Laptop 10, Air Conditioner 4",recording,probability,0.05
+B,withheld,False,Water kettle,1,10,0.0,0.0,0.0,1.0,"Hairdryer 9, Heater 1",recording,probability,0.05
+A,external,False,Blender,1,2,0.0,0.0,0.0,1.0,"Compact Fluorescent Lamp 1, Vacuum 1",recording,probability,0.1
+A,external,False,Coffee maker,1,10,0.0,0.0,0.0,1.0,Hairdryer 10,recording,probability,0.1
+A,external,False,Hair Iron,1,10,0.0,0.0,0.0,1.0,Hairdryer 10,recording,probability,0.1
+A,external,False,Soldering Iron,1,10,1.0,1.0,0.0,0.0,,recording,probability,0.1
+A,external,False,Water kettle,1,10,0.1,0.1,0.0,0.9,"Heater 6, Hairdryer 3",recording,probability,0.1
+A,known,True,Air Conditioner,21,194,0.3557,0.3101,0.4639,0.1804,"Air Conditioner 90, Fan 20, Fridge 13",recording,probability,0.1
+A,known,True,Compact Fluorescent Lamp,39,205,0.0,0.0,0.9268,0.0732,"Compact Fluorescent Lamp 190, Laptop 15",recording,probability,0.1
+A,known,True,Fan,30,210,0.081,0.0911,0.4857,0.4333,"Fan 102, Air Conditioner 65, Incandescent Light Bulb 15",recording,probability,0.1
+A,known,True,Fridge,30,88,0.1932,0.1345,0.7045,0.1023,"Fridge 62, Incandescent Light Bulb 4, Fan 2",recording,probability,0.1
+A,known,True,Hairdryer,37,246,0.0772,0.0431,0.8659,0.0569,"Hairdryer 213, Heater 14",recording,probability,0.1
+A,known,True,Heater,13,85,0.1765,0.1538,0.3647,0.4588,"Heater 31, Hairdryer 29, Air Conditioner 10",recording,probability,0.1
+A,known,True,Incandescent Light Bulb,30,147,0.0544,0.055,0.7891,0.1565,"Incandescent Light Bulb 116, Fan 17, Hairdryer 5",recording,probability,0.1
+A,known,True,Laptop,40,196,0.0561,0.055,0.9184,0.0255,"Laptop 180, Compact Fluorescent Lamp 5",recording,probability,0.1
+A,known,True,Microwave,32,200,0.075,0.0812,0.915,0.01,"Microwave 183, Fan 1, Fridge 1",recording,probability,0.1
+A,known,True,Vacuum,15,73,0.0,0.0,1.0,0.0,Vacuum 73,recording,probability,0.1
+A,known,True,Washing Machine,18,75,0.0667,0.0901,0.56,0.3733,"Washing Machine 42, Fridge 12, Laptop 10",recording,probability,0.1
+A,withheld,False,Air Conditioner,21,194,0.4175,0.5714,0.0,0.5825,"Fan 83, Fridge 28, Vacuum 1",recording,probability,0.1
+A,withheld,False,Compact Fluorescent Lamp,39,205,0.0,0.0,0.0,1.0,Laptop 205,recording,probability,0.1
+A,withheld,False,Fan,30,210,0.3286,0.3222,0.0,0.6714,"Air Conditioner 77, Incandescent Light Bulb 48, Hairdryer 10",recording,probability,0.1
+A,withheld,False,Fridge,30,88,0.3409,0.3206,0.0,0.6591,"Air Conditioner 47, Washing Machine 6, Incandescent Light Bulb 3",recording,probability,0.1
+A,withheld,False,Hairdryer,37,246,0.5488,0.5815,0.0,0.4512,"Heater 85, Air Conditioner 15, Fan 11",recording,probability,0.1
+A,withheld,False,Heater,13,85,0.1059,0.0949,0.0,0.8941,"Hairdryer 50, Air Conditioner 11, Fan 10",recording,probability,0.1
+A,withheld,False,Incandescent Light Bulb,30,147,0.1088,0.1067,0.0,0.8912,"Fan 91, Fridge 30, Air Conditioner 5",recording,probability,0.1
+A,withheld,False,Laptop,40,196,0.1276,0.1221,0.0,0.8724,"Compact Fluorescent Lamp 86, Washing Machine 61, Microwave 24",recording,probability,0.1
+A,withheld,False,Microwave,32,200,0.995,0.9969,0.0,0.005,Fridge 1,recording,probability,0.1
+A,withheld,False,Vacuum,15,73,0.1507,0.1733,0.0,0.8493,Air Conditioner 62,recording,probability,0.1
+A,withheld,False,Washing Machine,18,75,0.16,0.2037,0.0,0.84,"Fridge 46, Laptop 10, Air Conditioner 5",recording,probability,0.1
+B,external,False,Blender,1,2,0.0,0.0,0.0,1.0,"Compact Fluorescent Lamp 1, Vacuum 1",recording,probability,0.1
+B,known,False,Coffee maker,1,10,0.0,0.0,0.0,1.0,Hairdryer 10,recording,probability,0.1
+B,known,False,Hair Iron,1,10,0.0,0.0,0.0,1.0,Hairdryer 10,recording,probability,0.1
+B,known,False,Soldering Iron,1,10,1.0,1.0,0.0,0.0,,recording,probability,0.1
+B,known,False,Water kettle,1,10,0.0,0.0,0.0,1.0,"Hairdryer 9, Heater 1",recording,probability,0.1
+B,known,True,Air Conditioner,22,204,0.2598,0.2435,0.6275,0.1127,"Air Conditioner 128, Fan 16, Fridge 5",recording,probability,0.1
+B,known,True,Compact Fluorescent Lamp,40,215,0.0,0.0,0.9302,0.0698,"Compact Fluorescent Lamp 200, Laptop 15",recording,probability,0.1
+B,known,True,Fan,31,220,0.0591,0.0731,0.5864,0.3545,"Fan 129, Air Conditioner 63, Incandescent Light Bulb 15",recording,probability,0.1
+B,known,True,Fridge,31,108,0.1019,0.1581,0.8241,0.0741,"Fridge 89, Incandescent Light Bulb 8",recording,probability,0.1
+B,known,True,Hairdryer,37,246,0.1098,0.0464,0.8455,0.0447,"Hairdryer 208, Heater 6, Air Conditioner 5",recording,probability,0.1
+B,known,True,Heater,13,85,0.0118,0.0154,0.4706,0.5176,"Hairdryer 44, Heater 40",recording,probability,0.1
+B,known,True,Incandescent Light Bulb,31,157,0.0955,0.0661,0.828,0.0764,"Incandescent Light Bulb 130, Air Conditioner 6, Hairdryer 4",recording,probability,0.1
+B,known,True,Laptop,40,196,0.0408,0.04,0.9592,0.0,Laptop 188,recording,probability,0.1
+B,known,True,Microwave,32,200,0.035,0.0406,0.94,0.025,"Microwave 188, Hairdryer 4, Fan 1",recording,probability,0.1
+B,known,True,Vacuum,16,83,0.0,0.0,1.0,0.0,Vacuum 83,recording,probability,0.1
+B,known,True,Washing Machine,18,75,0.08,0.1407,0.6533,0.2667,"Washing Machine 49, Laptop 10, Fridge 6",recording,probability,0.1
+B,lab,False,Air Conditioner,1,10,1.0,1.0,0.0,0.0,,recording,probability,0.1
+B,lab,False,Coffee maker,1,10,0.0,0.0,0.0,1.0,Water kettle 10,recording,probability,0.1
+B,lab,False,Compact Fluorescent Lamp,1,10,0.0,0.0,0.0,1.0,Laptop 10,recording,probability,0.1
+B,lab,False,Fan,1,10,0.0,0.0,0.0,1.0,Air Conditioner 10,recording,probability,0.1
+B,lab,False,Fridge,1,20,0.0,0.0,0.0,1.0,Air Conditioner 20,recording,probability,0.1
+B,lab,False,Hair Iron,1,10,0.5,0.5,0.0,0.5,Incandescent Light Bulb 5,recording,probability,0.1
+B,lab,False,Incandescent Light Bulb,1,10,0.0,0.0,0.0,1.0,Fridge 10,recording,probability,0.1
+B,lab,False,Soldering Iron,1,10,1.0,1.0,0.0,0.0,,recording,probability,0.1
+B,lab,False,Vacuum,1,10,1.0,1.0,0.0,0.0,,recording,probability,0.1
+B,lab,False,Water kettle,1,10,0.0,0.0,0.0,1.0,Coffee maker 10,recording,probability,0.1
+B,withheld,False,Air Conditioner,22,204,0.3284,0.4166,0.0,0.6716,"Fan 121, Fridge 14, Hairdryer 1",recording,probability,0.1
+B,withheld,False,Coffee maker,1,10,0.0,0.0,0.0,1.0,Hairdryer 10,recording,probability,0.1
+B,withheld,False,Compact Fluorescent Lamp,40,215,0.0093,0.01,0.0,0.9907,Laptop 213,recording,probability,0.1
+B,withheld,False,Fan,31,220,0.3136,0.3247,0.0,0.6864,"Air Conditioner 90, Incandescent Light Bulb 39, Fridge 22",recording,probability,0.1
+B,withheld,False,Fridge,31,108,0.213,0.2909,0.0,0.787,"Air Conditioner 53, Washing Machine 23, Incandescent Light Bulb 8",recording,probability,0.1
+B,withheld,False,Hair Iron,1,10,0.0,0.0,0.0,1.0,Hairdryer 10,recording,probability,0.1
+B,withheld,False,Hairdryer,37,246,0.5041,0.5892,0.0,0.4959,"Heater 75, Air Conditioner 30, Hair Iron 17",recording,probability,0.1
+B,withheld,False,Heater,13,85,0.0471,0.0462,0.0,0.9529,"Hairdryer 76, Microwave 5",recording,probability,0.1
+B,withheld,False,Incandescent Light Bulb,31,157,0.0892,0.0935,0.0,0.9108,"Fan 91, Fridge 36, Air Conditioner 11",recording,probability,0.1
+B,withheld,False,Laptop,40,196,0.2143,0.2057,0.0,0.7857,"Compact Fluorescent Lamp 89, Washing Machine 58, Microwave 7",recording,probability,0.1
+B,withheld,False,Microwave,32,200,0.855,0.8531,0.0,0.145,"Washing Machine 27, Fridge 1, Fan 1",recording,probability,0.1
+B,withheld,False,Soldering Iron,1,10,1.0,1.0,0.0,0.0,,recording,probability,0.1
+B,withheld,False,Vacuum,16,83,0.8313,0.825,0.0,0.1687,Air Conditioner 14,recording,probability,0.1
+B,withheld,False,Washing Machine,18,75,0.2267,0.2346,0.0,0.7733,"Fridge 44, Laptop 10, Air Conditioner 4",recording,probability,0.1
+B,withheld,False,Water kettle,1,10,0.0,0.0,0.0,1.0,"Hairdryer 9, Heater 1",recording,probability,0.1
+A,external,False,Blender,1,2,0.0,0.0,0.0,1.0,"Compact Fluorescent Lamp 1, Vacuum 1",recording,probability,0.2
+A,external,False,Coffee maker,1,10,1.0,1.0,0.0,0.0,,recording,probability,0.2
+A,external,False,Hair Iron,1,10,0.0,0.0,0.0,1.0,Hairdryer 10,recording,probability,0.2
+A,external,False,Soldering Iron,1,10,1.0,1.0,0.0,0.0,,recording,probability,0.2
+A,external,False,Water kettle,1,10,1.0,1.0,0.0,0.0,,recording,probability,0.2
+A,known,True,Air Conditioner,21,194,0.6443,0.6081,0.2938,0.0619,"Air Conditioner 57, Fan 10, Fridge 1",recording,probability,0.2
+A,known,True,Compact Fluorescent Lamp,39,205,0.0,0.0,0.9268,0.0732,"Compact Fluorescent Lamp 190, Laptop 15",recording,probability,0.2
+A,known,True,Fan,30,210,0.2667,0.2533,0.4619,0.2714,"Fan 97, Air Conditioner 41, Incandescent Light Bulb 15",recording,probability,0.2
+A,known,True,Fridge,30,88,0.3864,0.3152,0.5682,0.0455,"Fridge 50, Incandescent Light Bulb 3, Air Conditioner 1",recording,probability,0.2
+A,known,True,Hairdryer,37,246,0.2154,0.1506,0.7561,0.0285,"Hairdryer 186, Heater 7",recording,probability,0.2
+A,known,True,Heater,13,85,0.3412,0.3692,0.3059,0.3529,"Heater 26, Hairdryer 25, Air Conditioner 5",recording,probability,0.2
+A,known,True,Incandescent Light Bulb,30,147,0.1088,0.1117,0.7483,0.1429,"Incandescent Light Bulb 110, Fan 16, Hairdryer 5",recording,probability,0.2
+A,known,True,Laptop,40,196,0.0765,0.075,0.898,0.0255,"Laptop 176, Compact Fluorescent Lamp 5",recording,probability,0.2
+A,known,True,Microwave,32,200,0.08,0.0844,0.915,0.005,"Microwave 183, Fridge 1",recording,probability,0.2
+A,known,True,Vacuum,15,73,0.0685,0.0667,0.9315,0.0,Vacuum 68,recording,probability,0.2
+A,known,True,Washing Machine,18,75,0.1467,0.1944,0.5333,0.32,"Washing Machine 40, Fridge 10, Laptop 10",recording,probability,0.2
+A,withheld,False,Air Conditioner,21,194,0.8196,0.8749,0.0,0.1804,"Fan 32, Fridge 2, Hairdryer 1",recording,probability,0.2
+A,withheld,False,Compact Fluorescent Lamp,39,205,0.0098,0.0103,0.0,0.9902,Laptop 203,recording,probability,0.2
+A,withheld,False,Fan,30,210,0.481,0.4733,0.0,0.519,"Air Conditioner 61, Incandescent Light Bulb 39, Hairdryer 9",recording,probability,0.2
+A,withheld,False,Fridge,30,88,0.6364,0.6022,0.0,0.3636,"Air Conditioner 24, Washing Machine 5, Incandescent Light Bulb 3",recording,probability,0.2
+A,withheld,False,Hairdryer,37,246,0.6707,0.6689,0.0,0.3293,"Heater 71, Fan 10",recording,probability,0.2
+A,withheld,False,Heater,13,85,0.3529,0.2923,0.0,0.6471,"Hairdryer 49, Air Conditioner 6",recording,probability,0.2
+A,withheld,False,Incandescent Light Bulb,30,147,0.2585,0.2567,0.0,0.7415,"Fan 78, Fridge 26, Hairdryer 5",recording,probability,0.2
+A,withheld,False,Laptop,40,196,0.2398,0.2307,0.0,0.7602,"Compact Fluorescent Lamp 83, Washing Machine 57, Microwave 9",recording,probability,0.2
+A,withheld,False,Microwave,32,200,0.995,0.9969,0.0,0.005,Fridge 1,recording,probability,0.2
+A,withheld,False,Vacuum,15,73,0.4795,0.4933,0.0,0.5205,Air Conditioner 38,recording,probability,0.2
+A,withheld,False,Washing Machine,18,75,0.32,0.4537,0.0,0.68,"Fridge 38, Laptop 10, Air Conditioner 3",recording,probability,0.2
+B,external,False,Blender,1,2,0.0,0.0,0.0,1.0,"Compact Fluorescent Lamp 1, Vacuum 1",recording,probability,0.2
+B,known,False,Coffee maker,1,10,0.8,0.8,0.0,0.2,Hairdryer 2,recording,probability,0.2
+B,known,False,Hair Iron,1,10,1.0,1.0,0.0,0.0,,recording,probability,0.2
+B,known,False,Soldering Iron,1,10,1.0,1.0,0.0,0.0,,recording,probability,0.2
+B,known,False,Water kettle,1,10,1.0,1.0,0.0,0.0,,recording,probability,0.2
+B,known,True,Air Conditioner,22,204,0.5441,0.4554,0.3873,0.0686,"Air Conditioner 79, Fan 11, Hairdryer 1",recording,probability,0.2
+B,known,True,Compact Fluorescent Lamp,40,215,0.0,0.0,0.9302,0.0698,"Compact Fluorescent Lamp 200, Laptop 15",recording,probability,0.2
+B,known,True,Fan,31,220,0.2818,0.2774,0.4955,0.2227,"Fan 109, Air Conditioner 34, Incandescent Light Bulb 15",recording,probability,0.2
+B,known,True,Fridge,31,108,0.2407,0.2419,0.7222,0.037,"Fridge 78, Incandescent Light Bulb 4",recording,probability,0.2
+B,known,True,Hairdryer,37,246,0.187,0.0991,0.7927,0.0203,"Hairdryer 195, Air Conditioner 5",recording,probability,0.2
+B,known,True,Heater,13,85,0.3529,0.4231,0.3176,0.3294,"Hairdryer 28, Heater 27",recording,probability,0.2
+B,known,True,Incandescent Light Bulb,31,157,0.2102,0.1887,0.7516,0.0382,"Incandescent Light Bulb 118, Air Conditioner 5, Fan 1",recording,probability,0.2
+B,known,True,Laptop,40,196,0.0765,0.075,0.9235,0.0,Laptop 181,recording,probability,0.2
+B,known,True,Microwave,32,200,0.08,0.0844,0.915,0.005,"Microwave 183, Fan 1",recording,probability,0.2
+B,known,True,Vacuum,16,83,0.0,0.0,1.0,0.0,Vacuum 83,recording,probability,0.2
+B,known,True,Washing Machine,18,75,0.16,0.2074,0.6267,0.2133,"Washing Machine 47, Laptop 10, Air Conditioner 4",recording,probability,0.2
+B,lab,False,Air Conditioner,1,10,1.0,1.0,0.0,0.0,,recording,probability,0.2
+B,lab,False,Coffee maker,1,10,0.0,0.0,0.0,1.0,Water kettle 10,recording,probability,0.2
+B,lab,False,Compact Fluorescent Lamp,1,10,0.0,0.0,0.0,1.0,Laptop 10,recording,probability,0.2
+B,lab,False,Fan,1,10,0.0,0.0,0.0,1.0,Air Conditioner 10,recording,probability,0.2
+B,lab,False,Fridge,1,20,0.55,0.55,0.0,0.45,Air Conditioner 9,recording,probability,0.2
+B,lab,False,Hair Iron,1,10,1.0,1.0,0.0,0.0,,recording,probability,0.2
+B,lab,False,Incandescent Light Bulb,1,10,1.0,1.0,0.0,0.0,,recording,probability,0.2
+B,lab,False,Soldering Iron,1,10,1.0,1.0,0.0,0.0,,recording,probability,0.2
+B,lab,False,Vacuum,1,10,1.0,1.0,0.0,0.0,,recording,probability,0.2
+B,lab,False,Water kettle,1,10,0.1,0.1,0.0,0.9,Coffee maker 9,recording,probability,0.2
+B,withheld,False,Air Conditioner,22,204,0.5343,0.6875,0.0,0.4657,"Fan 89, Fridge 5, Hairdryer 1",recording,probability,0.2
+B,withheld,False,Coffee maker,1,10,0.8,0.8,0.0,0.2,Hairdryer 2,recording,probability,0.2
+B,withheld,False,Compact Fluorescent Lamp,40,215,0.0419,0.045,0.0,0.9581,Laptop 206,recording,probability,0.2
+B,withheld,False,Fan,31,220,0.4773,0.4624,0.0,0.5227,"Air Conditioner 83, Incandescent Light Bulb 32",recording,probability,0.2
+B,withheld,False,Fridge,31,108,0.5741,0.5855,0.0,0.4259,"Air Conditioner 38, Washing Machine 4, Incandescent Light Bulb 3",recording,probability,0.2
+B,withheld,False,Hair Iron,1,10,1.0,1.0,0.0,0.0,,recording,probability,0.2
+B,withheld,False,Hairdryer,37,246,0.6057,0.6524,0.0,0.3943,"Heater 74, Air Conditioner 18, Hair Iron 5",recording,probability,0.2
+B,withheld,False,Heater,13,85,0.2118,0.1538,0.0,0.7882,Hairdryer 67,recording,probability,0.2
+B,withheld,False,Incandescent Light Bulb,31,157,0.4204,0.4435,0.0,0.5796,"Fan 62, Fridge 18, Air Conditioner 7",recording,probability,0.2
+B,withheld,False,Laptop,40,196,0.2857,0.2729,0.0,0.7143,"Compact Fluorescent Lamp 86, Washing Machine 54",recording,probability,0.2
+B,withheld,False,Microwave,32,200,0.885,0.8812,0.0,0.115,Washing Machine 23,recording,probability,0.2
+B,withheld,False,Soldering Iron,1,10,1.0,1.0,0.0,0.0,,recording,probability,0.2
+B,withheld,False,Vacuum,16,83,1.0,1.0,0.0,0.0,,recording,probability,0.2
+B,withheld,False,Washing Machine,18,75,0.2933,0.3241,0.0,0.7067,"Fridge 42, Laptop 10, Air Conditioner 1",recording,probability,0.2
+B,withheld,False,Water kettle,1,10,1.0,1.0,0.0,0.0,,recording,probability,0.2

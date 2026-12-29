@@ -1,0 +1,28 @@
+{
+  "models": {
+    "A": {
+      "kind": "rf",
+      "features": "scale_free",
+      "params": {
+        "min_samples_leaf": 4,
+        "max_features": "sqrt",
+        "balance": true
+      },
+      "threshold": 0.44837770151516326
+    },
+    "B": {
+      "kind": "rf",
+      "features": "scale_free_i1",
+      "params": {
+        "min_samples_leaf": 1,
+        "max_features": "sqrt",
+        "balance": true
+      },
+      "threshold": 0.48333333333333334
+    }
+  },
+  "trees": 300,
+  "false_rejection_budget": 0.1,
+  "training_table_sha256": "1d2fce1f0d526b81e20ab8d8838192f1c88e56f02642502451b605882f43f988",
+  "scikit_learn": "1.6.1"
+}

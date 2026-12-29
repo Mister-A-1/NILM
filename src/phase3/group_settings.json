@@ -1,0 +1,141 @@
+{
+  "models": {
+    "A": {
+      "rf": {
+        "features": "scale_free",
+        "params": {
+          "min_samples_leaf": 4,
+          "max_features": "sqrt",
+          "balance": true
+        },
+        "calibration": {
+          "one_direction": {
+            "threshold": 0.448315913,
+            "stand_ins": 3407,
+            "recordings": 1719,
+            "inferred_units": 305,
+            "houses": 64,
+            "categories": 11,
+            "unknown_share": 0.12239506897563839,
+            "unknown_share_unit_weighted": 0.09996879558615909,
+            "uncertain_share": 0.0
+          },
+          "two_directions": {
+            "threshold": 0.442984087,
+            "stand_ins": 1688,
+            "recordings": 1688,
+            "inferred_units": 301,
+            "houses": 64,
+            "categories": 11,
+            "unknown_share": 0.129739336492891,
+            "unknown_share_unit_weighted": 0.09992669126969965,
+            "uncertain_share": 0.027843601895734597
+          }
+        }
+      },
+      "knn": {
+        "features": "scale_free",
+        "params": {
+          "k": 3,
+          "distance_votes": true,
+          "balance": false
+        },
+        "calibration": {
+          "one_direction": {
+            "threshold": 0.632860986,
+            "stand_ins": 3407,
+            "recordings": 1719,
+            "inferred_units": 305,
+            "houses": 64,
+            "categories": 11,
+            "unknown_share": 0.11652480187848548,
+            "unknown_share_unit_weighted": 0.09991604432096832,
+            "uncertain_share": 0.0
+          },
+          "two_directions": {
+            "threshold": 0.548867222,
+            "stand_ins": 1688,
+            "recordings": 1688,
+            "inferred_units": 301,
+            "houses": 64,
+            "categories": 11,
+            "unknown_share": 0.11907582938388625,
+            "unknown_share_unit_weighted": 0.09963326753013305,
+            "uncertain_share": 0.026066350710900472
+          }
+        }
+      }
+    },
+    "B": {
+      "rf": {
+        "features": "scale_free_i1",
+        "params": {
+          "min_samples_leaf": 1,
+          "max_features": "sqrt",
+          "balance": true
+        },
+        "calibration": {
+          "one_direction": {
+            "threshold": 0.483333333,
+            "stand_ins": 3477,
+            "recordings": 1789,
+            "inferred_units": 311,
+            "houses": 65,
+            "categories": 11,
+            "unknown_share": 0.10612597066436583,
+            "unknown_share_unit_weighted": 0.09809391166779155,
+            "uncertain_share": 0.0
+          },
+          "two_directions": {
+            "threshold": 0.481666666,
+            "stand_ins": 1688,
+            "recordings": 1688,
+            "inferred_units": 301,
+            "houses": 64,
+            "categories": 11,
+            "unknown_share": 0.11907582938388625,
+            "unknown_share_unit_weighted": 0.09958601821868655,
+            "uncertain_share": 0.02428909952606635
+          }
+        }
+      },
+      "knn": {
+        "features": "scale_free_i1",
+        "params": {
+          "k": 1,
+          "distance_votes": false,
+          "balance": false
+        },
+        "calibration": {
+          "one_direction": {
+            "threshold": 1.0,
+            "stand_ins": 3477,
+            "recordings": 1789,
+            "inferred_units": 311,
+            "houses": 65,
+            "categories": 11,
+            "unknown_share": 0.0,
+            "unknown_share_unit_weighted": 0.0,
+            "uncertain_share": 0.0
+          },
+          "two_directions": {
+            "threshold": 1.0,
+            "stand_ins": 1688,
+            "recordings": 1688,
+            "inferred_units": 301,
+            "houses": 64,
+            "categories": 11,
+            "unknown_share": 0.09360189573459715,
+            "unknown_share_unit_weighted": 0.09537392520735612,
+            "uncertain_share": 0.0
+          }
+        }
+      }
+    }
+  },
+  "trees": 300,
+  "false_rejection_budget": 0.1,
+  "training_table_sha256": "1d2fce1f0d526b81e20ab8d8838192f1c88e56f02642502451b605882f43f988",
+  "checkpoint4_settings_sha256": "70143d11411ce16a17ad91fbc1aa0bb1e8b8c4ec09b71b35a4176fb88611becf",
+  "scikit_learn": "1.6.1"
+}

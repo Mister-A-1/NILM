@@ -1,0 +1,22 @@
+{
+  "note": "SHA-256 of the Phase 3 files that define the group decision of Checkpoint 4b and of the Phase 2 and 2.1 modules that they use. Not checked automatically.",
+  "python": "3.9.25",
+  "numpy": "2.0.2",
+  "pandas": "2.3.3",
+  "scikit_learn": "1.6.1",
+  "sha256": {
+    "src/phase3/signatures.py": "b74b4cc607786f0150b4b12ac3d60d2131d795b940bcf6be364f25c41f833e42",
+    "src/phase3/training_data.py": "e3ef1e38f82a1c001a13e179b61a1304835f45421fb66572ab4777474eb77b94",
+    "src/phase3/models.py": "8d77fe9292ee04652ee06f4a97711922ea7602280e64c2b41a60220624557d4c",
+    "src/phase3/unknown.py": "86a6a56e6260521900f24e31e12f7d2f3b76a12e29c9acf01718cc37b628f390",
+    "src/phase3/group_identification.py": "c71fb09b6dc05c0ea0a717e8b28c2a43107dce3dff748713c53d861de736df5b",
+    "src/phase3/frozen_settings.json": "70143d11411ce16a17ad91fbc1aa0bb1e8b8c4ec09b71b35a4176fb88611becf",
+    "src/phase3/group_settings.json": "98dd64763104b29f4fd204d87c7847aaa92a87d5d410f9927202122e35c9ae78",
+    "src/phase2_1/grouping.py": "012fb15ae13f270ab9b01cfc2f23c72b54dd315bd2f43bd546a100d184178795",
+    "src/phase2/events.py": "b3c625ebe11441d07a50df48bf3e2116cb7f19425e09a0a7ebbcc1f1475fc82e",
+    "src/phase2/features.py": "af9ade91e6d0c1022f192eff2b843c965faff88559ed65ace7dc18182625ff61",
+    "src/phase2/validation.py": "bbd950cb813a2c54cfa81b33eafe5577f5bace3ce4221bd36c36b0cbde7ca7f1",
+    "src/phase2/dataset_loader.py": "b75fccf952087f9eaf3fe043192878980c2cd39f6e8389d9be53f5a951ee28db",
+    "reports/phase3/training_table.csv": "1d2fce1f0d526b81e20ab8d8838192f1c88e56f02642502451b605882f43f988"
+  }
+}

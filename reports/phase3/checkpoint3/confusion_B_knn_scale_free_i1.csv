@@ -1,0 +1,16 @@
+true \ predicted,Air Conditioner,Coffee maker,Compact Fluorescent Lamp,Fan,Fridge,Hair Iron,Hairdryer,Heater,Incandescent Light Bulb,Laptop,Microwave,Soldering Iron,Vacuum,Washing Machine,Water kettle
+Air Conditioner,296,0,0,61,8,0,6,0,22,0,0,0,3,2,0
+Coffee maker,0,0,0,0,0,0,10,0,0,0,0,0,0,0,0
+Compact Fluorescent Lamp,0,0,396,0,0,0,0,0,0,24,0,0,0,0,0
+Fan,118,0,0,241,10,0,0,0,33,0,28,0,0,0,0
+Fridge,6,0,0,12,157,0,0,1,13,0,3,0,0,3,0
+Hair Iron,0,0,0,0,0,0,10,0,0,0,0,0,0,0,0
+Hairdryer,14,0,0,0,0,0,420,38,10,10,0,0,0,0,0
+Heater,0,0,0,0,0,0,93,77,0,0,0,0,0,0,0
+Incandescent Light Bulb,10,0,0,21,7,0,0,0,266,0,0,0,0,0,0
+Laptop,3,0,24,0,0,0,12,0,0,314,0,0,0,12,0
+Microwave,0,0,0,4,2,0,0,6,0,0,373,0,15,0,0
+Soldering Iron,0,0,0,0,0,0,0,0,10,0,0,0,0,0,0
+Vacuum,0,0,0,0,0,0,0,0,0,0,0,0,156,0,0
+Washing Machine,3,0,0,1,16,0,0,1,0,17,1,0,1,107,0
+Water kettle,0,0,0,0,0,0,0,10,0,0,0,0,0,0,0
