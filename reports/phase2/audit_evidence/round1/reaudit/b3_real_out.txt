@@ -1,0 +1,246 @@
+MASTER_PATH C:\Users\Lenovo\Documents\uni\fyp\NILM\datasets\processed\nilm_master.h5 True
+1877 bitexact True True float64 30000.0 300000 accessed: [('/', 'recordings'), ('/recordings', 'recording_1877'), ('/recordings/recording_1877', 'current'), ('/recordings/recording_1877', 'metadata'), ('/recordings/recording_1877', 'voltage')]
+1878 bitexact True True float64 30000.0 300000 accessed: [('/', 'recordings'), ('/recordings', 'recording_1878'), ('/recordings/recording_1878', 'current'), ('/recordings/recording_1878', 'metadata'), ('/recordings/recording_1878', 'voltage')]
+2000 bitexact True True float64 30000.0 600000 accessed: [('/', 'recordings'), ('/recordings', 'recording_2000'), ('/recordings/recording_2000', 'current'), ('/recordings/recording_2000', 'metadata'), ('/recordings/recording_2000', 'voltage')]
+2200 bitexact True True float64 30000.0 300000 accessed: [('/', 'recordings'), ('/recordings', 'recording_2200'), ('/recordings/recording_2200', 'current'), ('/recordings/recording_2200', 'metadata'), ('/recordings/recording_2200', 'voltage')]
+2452 bitexact True True float64 30000.0 600000 accessed: [('/', 'recordings'), ('/recordings', 'recording_2452'), ('/recordings/recording_2452', 'current'), ('/recordings/recording_2452', 'metadata'), ('/recordings/recording_2452', 'voltage')]
+rejected 1876 recording 1876 is not an aggregate recording (1877-2452)
+rejected 2453 recording 2453 is not an aggregate recording (1877-2452)
+rejected 1 recording 1 is not an aggregate recording (1877-2452)
+leakage runtime check: disaggregate ran with h5py.File disabled; open() calls: []
+
+== 1877 sheets=['Input Summary', 'Appliance Events'] identical_summary=True identical_events=True
+  header ('Appliance ID', 'Timestamp (s)', 'Event', 'ΔP (W)', 'ΔQ (var)', 'ΔIrms (A)', 'Status')
+    ('Recording ID', 1877, None)
+    ('Number of samples', 300000, None)
+    ('Sampling rate', 30000, 'Hz')
+    ('Duration', 10, 's')
+    ('Voltage RMS', 121.25, 'V')
+    ('Voltage min / max', '-173.45 / 174.75', 'V')
+    ('Current RMS', 0.524, 'A')
+    ('Current min / max', '-1.509 / 1.494', 'A')
+    ('Mean active power P', 43.88, 'W')
+    ('Mean reactive power Q (fundamental)', 6.97, 'var')
+    ('Estimated mains frequency (zero crossings)', 59.966, 'Hz')
+    ('Median cycle length', 500.28, 'samples')
+    ('Complete cycles analysed', 599, None)
+    ('Irregular cycles (>5% from median)', 0, None)
+    ('Cycle windowing check', 'PASS', None)
+    ('P noise sigma (robust) / CUSUM k / h', '0.043 / 2.00 / 10.00', 'W')
+    ('Initial reference start', 'cycle 0 (0.000 s)', None)
+    ('Cycles not monitored (settling after alarms)', 0, 'cycles')
+    ('CUSUM candidates', 7, None)
+    ('Detected events', 4, None)
+    ('Verified / Uncertain events', '4 / 0', None)
+    ('Rejected candidates (not listed)', 3, None)
+    ('ΔQ reliability', 'Reported (windowing PASS)', None)
+    ('Anonymous appliance groups', 'Not computed (grouping not implemented yet)', None)
+   ('Unassigned', 1.3579, 'ON', 51.5, 12.06, 0.4336, 'Verified')
+   ('Unassigned', 2.9421, 'ON', 67.93, 16.7, 0.5823, 'Verified')
+   ('Unassigned', 5.6603, 'OFF', -48.61, -11.63, -0.4096, 'Verified')
+   ('Unassigned', 7.1111, 'OFF', -43.67, 1, -0.3582, 'Verified')
+  ids={'Unassigned'} sign_ok=True rows=4 DetectedEvents=4 V/U=4 / 0 counted=4/0 rejected=3 cands=7 events_tbl_total=7 merged_n=7
+
+   change_cycle  alarm_cycle  direction  backward
+0            81           82          1         0
+1           176          177          1         0
+2           225          243         -1         0
+3           266          278         -1         0
+4           295          307         -1         0
+5           333          340         -1         0
+6           426          427         -1         0
+   change_cycle  cusum_change_cycle  last_change_cycle  n_merged    time_s event       dp_w   dirms_a  abrupt_dp_w  pre_start  pre_end  post_start  post_end                      status
+0            81                  81                 81         1  1.357867    ON  51.500583  0.433619    51.567395         68       78          84        94                    Verified
+1           176                 176                176         1  2.942100    ON  67.925444  0.582272    68.295219        163      173         179       189                    Verified
+2           225                 225                225         1  3.759200   OFF  -1.604250 -0.015195    -0.470520        212      222         228       238  Rejected: below minimum ΔP
+3           266                 266                266         1  4.442933   OFF  -3.491026 -0.032800    -1.019695        253      263         270       280  Rejected: below minimum ΔP
+4           295                 295                295         1  4.926533   OFF  -7.663338 -0.067783    -1.098404        282      292         316       326    Rejected: gradual change
+5           339                 333                339         1  5.660300   OFF -48.609502 -0.409557   -47.278969        326      336         342       352                    Verified
+6           426                 426                426         1  7.111133   OFF -43.666516 -0.358230   -43.518150        413      423         429       439                    Verified
+
+== 1878 sheets=['Input Summary', 'Appliance Events'] identical_summary=True identical_events=True
+  header ('Appliance ID', 'Timestamp (s)', 'Event', 'ΔP (W)', 'ΔQ (var)', 'ΔIrms (A)', 'Status')
+    ('Recording ID', 1878, None)
+    ('Number of samples', 300000, None)
+    ('Sampling rate', 30000, 'Hz')
+    ('Duration', 10, 's')
+    ('Voltage RMS', 120.01, 'V')
+    ('Voltage min / max', '-173.26 / 174.62', 'V')
+    ('Current RMS', 2.8698, 'A')
+    ('Current min / max', '-27.928 / 27.970', 'A')
+    ('Mean active power P', 170.35, 'W')
+    ('Mean reactive power Q (fundamental)', 14.14, 'var')
+    ('Estimated mains frequency (zero crossings)', 59.968, 'Hz')
+    ('Median cycle length', 500.26, 'samples')
+    ('Complete cycles analysed', 599, None)
+    ('Irregular cycles (>5% from median)', 0, None)
+    ('Cycle windowing check', 'PASS', None)
+    ('P noise sigma (robust) / CUSUM k / h', '0.029 / 2.00 / 10.00', 'W')
+    ('Initial reference start', 'cycle 0 (0.000 s)', None)
+    ('Cycles not monitored (settling after alarms)', 51, 'cycles')
+    ('CUSUM candidates', 5, None)
+    ('Detected events', 4, None)
+    ('Verified / Uncertain events', '3 / 1', None)
+    ('Rejected candidates (not listed)', 1, None)
+    ('ΔQ reliability', 'Reported (windowing PASS)', None)
+    ('Anonymous appliance groups', 'Not computed (grouping not implemented yet)', None)
+   ('Unassigned', 1.224, 'ON', 51.12, 11.62, 0.4297, 'Verified')
+   ('Unassigned', 2.9916, 'ON', 482.12, 17.31, 4.1961, 'Uncertain: unsteady post-window')
+   ('Unassigned', 5.643, 'OFF', -472.43, -15.24, -4.1043, 'Verified')
+   ('Unassigned', 6.8102, 'OFF', -46.38, -9.42, -0.3878, 'Verified')
+  ids={'Unassigned'} sign_ok=True rows=4 DetectedEvents=4 V/U=3 / 1 counted=3/1 rejected=1 cands=5 events_tbl_total=5 merged_n=5
+
+   change_cycle  alarm_cycle  direction  backward
+0            73           73          1         0
+1           179          179          1         0
+2           241          248         -1         0
+3           338          338         -1         0
+4           408          408         -1         0
+   change_cycle  cusum_change_cycle  last_change_cycle  n_merged    time_s event        dp_w   dirms_a  abrupt_dp_w  pre_start  pre_end  post_start  post_end                           status
+0            73                  73                 73         1  1.224033    ON   51.117187  0.429677    51.138919         60       70          76        86                         Verified
+1           179                 179                179         1  2.991600    ON  482.124320  4.196104  1595.381873        166      176         228       238  Uncertain: unsteady post-window
+2           241                 241                241         1  4.025467   OFF   -7.164615 -0.066934    -1.922603        228      238         244       254         Rejected: gradual change
+3           338                 338                338         1  5.642967   OFF -472.431636 -4.104316  -473.137591        325      335         341       351                         Verified
+4           408                 408                408         1  6.810233   OFF  -46.378962 -0.387836   -46.289345        395      405         411       421                         Verified
+
+== 2000 sheets=['Input Summary', 'Appliance Events'] identical_summary=True identical_events=True
+  header ('Appliance ID', 'Timestamp (s)', 'Event', 'ΔP (W)', 'ΔQ (var)', 'ΔIrms (A)', 'Status')
+    ('Recording ID', 2000, None)
+    ('Number of samples', 600000, None)
+    ('Sampling rate', 30000, 'Hz')
+    ('Duration', 20, 's')
+    ('Voltage RMS', 118.4, 'V')
+    ('Voltage min / max', '-172.24 / 173.60', 'V')
+    ('Current RMS', 2.934, 'A')
+    ('Current min / max', '-12.240 / 12.576', 'A')
+    ('Mean active power P', 253.9, 'W')
+    ('Mean reactive power Q (fundamental)', -8.63, 'var')
+    ('Estimated mains frequency (zero crossings)', 60.002, 'Hz')
+    ('Median cycle length', 499.98, 'samples')
+    ('Complete cycles analysed', 1199, None)
+    ('Irregular cycles (>5% from median)', 0, None)
+    ('Cycle windowing check', 'PASS', None)
+    ('P noise sigma (robust) / CUSUM k / h', '0.040 / 2.00 / 10.00', 'W')
+    ('Initial reference start', 'cycle 0 (0.000 s)', None)
+    ('Cycles not monitored (settling after alarms)', 55, 'cycles')
+    ('CUSUM candidates', 8, None)
+    ('Detected events', 6, None)
+    ('Verified / Uncertain events', '4 / 2', None)
+    ('Rejected candidates (not listed)', 1, None)
+    ('ΔQ reliability', 'Reported (windowing PASS)', None)
+    ('Anonymous appliance groups', 'Not computed (grouping not implemented yet)', None)
+   ('Unassigned', 1.6407, 'ON', 373.46, -33.85, 3.1945, 'Verified')
+   ('Unassigned', 4.3741, 'ON', 61.18, 11.48, 0.5342, 'Uncertain: unsteady post-window; 2 overlapping candidates merged')
+   ('Unassigned', 8.274, 'ON', 62.93, -6.73, 0.5712, 'Verified')
+   ('Unassigned', 11.7238, 'OFF', -356.8, 30.82, -3.0913, 'Uncertain: unsettled transition (possible multiple steps)')
+   ('Unassigned', 14.3569, 'OFF', -57.84, -8.06, -0.4605, 'Verified')
+   ('Unassigned', 16.4401, 'OFF', -61.05, 7.67, -0.5506, 'Verified')
+  ids={'Unassigned'} sign_ok=True rows=6 DetectedEvents=6 V/U=4 / 2 counted=4/2 rejected=1 cands=8 events_tbl_total=7 merged_n=8
+
+   change_cycle  alarm_cycle  direction  backward
+0            98           98          1         0
+1           262          262          1         0
+2           273          273         -1         0
+3           335          352         -1         0
+4           496          496          1         0
+5           703          704         -1         0
+6           861          861         -1         0
+7           986          986         -1         0
+   change_cycle  cusum_change_cycle  last_change_cycle  n_merged     time_s event        dp_w   dirms_a  abrupt_dp_w  pre_start  pre_end  post_start  post_end                                                            status
+0            98                  98                 98         1   1.640700    ON  373.460206  3.194479   375.640637         85       95         101       111                                                          Verified
+1           262                 262                273         2   4.374067    ON   61.177979  0.534207   528.024539        249      259         322       332  Uncertain: unsteady post-window; 2 overlapping candidates merged
+2           335                 335                335         1   5.590767   OFF   -5.284162 -0.045587    -1.534272        322      332         338       348                                          Rejected: gradual change
+3           496                 496                496         1   8.274033    ON   62.934210  0.571164    61.530456        483      493         499       509                                                          Verified
+4           703                 703                703         1  11.723833   OFF -356.796936 -3.091285  -355.968960        690      700         708       718         Uncertain: unsettled transition (possible multiple steps)
+5           861                 861                861         1  14.356933   OFF  -57.838020 -0.460549   -58.185171        848      858         864       874                                                          Verified
+6           986                 986                986         1  16.440133   OFF  -61.052992 -0.550622   -60.031100        973      983         989       999                                                          Verified
+
+== 2200 sheets=['Input Summary', 'Appliance Events'] identical_summary=True identical_events=True
+  header ('Appliance ID', 'Timestamp (s)', 'Event', 'ΔP (W)', 'ΔQ (var)', 'ΔIrms (A)', 'Status')
+    ('Recording ID', 2200, None)
+    ('Number of samples', 300000, None)
+    ('Sampling rate', 30000, 'Hz')
+    ('Duration', 10, 's')
+    ('Voltage RMS', 118.28, 'V')
+    ('Voltage min / max', '-172.84 / 174.24', 'V')
+    ('Current RMS', 2.9952, 'A')
+    ('Current min / max', '-5.160 / 5.101', 'A')
+    ('Mean active power P', 317.07, 'W')
+    ('Mean reactive power Q (fundamental)', -23.61, 'var')
+    ('Estimated mains frequency (zero crossings)', 59.962, 'Hz')
+    ('Median cycle length', 500.31, 'samples')
+    ('Complete cycles analysed', 599, None)
+    ('Irregular cycles (>5% from median)', 0, None)
+    ('Cycle windowing check', 'PASS', None)
+    ('P noise sigma (robust) / CUSUM k / h', '0.667 / 2.00 / 10.00', 'W')
+    ('Initial reference start', 'cycle 0 (0.000 s)', None)
+    ('Cycles not monitored (settling after alarms)', 0, 'cycles')
+    ('CUSUM candidates', 5, None)
+    ('Detected events', 4, None)
+    ('Verified / Uncertain events', '3 / 1', None)
+    ('Rejected candidates (not listed)', 1, None)
+    ('ΔQ reliability', 'Reported (windowing PASS)', None)
+    ('Anonymous appliance groups', 'Not computed (grouping not implemented yet)', None)
+   ('Unassigned', 1.728, 'ON', 375.67, -34.13, 3.1991, 'Verified')
+   ('Unassigned', 4.9299, 'ON', 45.53, 13.47, 0.3917, 'Verified')
+   ('Unassigned', 8.0819, 'OFF', -42.58, -11.06, -0.3658, 'Verified')
+   ('Unassigned', 9.8831, 'OFF', -368.74, 34.27, -3.1333, 'Uncertain: near boundary')
+  ids={'Unassigned'} sign_ok=True rows=4 DetectedEvents=4 V/U=3 / 1 counted=3/1 rejected=1 cands=5 events_tbl_total=5 merged_n=5
+
+   change_cycle  alarm_cycle  direction  backward
+0           103          103          1         0
+1           295          295          1         0
+2           402          433         -1         0
+3           484          484         -1         0
+4           592          592         -1         0
+   change_cycle  cusum_change_cycle  last_change_cycle  n_merged    time_s event        dp_w   dirms_a  abrupt_dp_w  pre_start  pre_end  post_start  post_end                      status
+0           103                 103                103         1  1.727967    ON  375.668778  3.199054   377.972465         90      100         106       116                    Verified
+1           295                 295                295         1  4.929933    ON   45.525259  0.391725    45.970153        282      292         298       308                    Verified
+2           402                 402                402         1  6.714367   OFF   -0.626109 -0.005214    -0.360087        389      399         405       415  Rejected: below minimum ΔP
+3           484                 484                484         1  8.081900   OFF  -42.579289 -0.365766   -42.150831        471      481         487       497                    Verified
+4           592                 592                592         1  9.883067   OFF -368.737437 -3.133340  -369.754653        579      589         595       599    Uncertain: near boundary
+
+== 2452 sheets=['Input Summary', 'Appliance Events'] identical_summary=True identical_events=True
+  header ('Appliance ID', 'Timestamp (s)', 'Event', 'ΔP (W)', 'ΔQ (var)', 'ΔIrms (A)', 'Status')
+    ('Recording ID', 2452, None)
+    ('Number of samples', 600000, None)
+    ('Sampling rate', 30000, 'Hz')
+    ('Duration', 20, 's')
+    ('Voltage RMS', 119.64, 'V')
+    ('Voltage min / max', '-172.33 / 173.79', 'V')
+    ('Current RMS', 2.3387, 'A')
+    ('Current min / max', '-7.331 / 6.633', 'A')
+    ('Mean active power P', 142.1, 'W')
+    ('Mean reactive power Q (fundamental)', -11.58, 'var')
+    ('Estimated mains frequency (zero crossings)', 59.988, 'Hz')
+    ('Median cycle length', 500.1, 'samples')
+    ('Complete cycles analysed', 1199, None)
+    ('Irregular cycles (>5% from median)', 0, None)
+    ('Cycle windowing check', 'PASS', None)
+    ('P noise sigma (robust) / CUSUM k / h', '0.013 / 2.00 / 10.00', 'W')
+    ('Initial reference start', 'cycle 0 (0.000 s)', None)
+    ('Cycles not monitored (settling after alarms)', 1, 'cycles')
+    ('CUSUM candidates', 5, None)
+    ('Detected events', 4, None)
+    ('Verified / Uncertain events', '4 / 0', None)
+    ('Rejected candidates (not listed)', 1, None)
+    ('ΔQ reliability', 'Reported (windowing PASS)', None)
+    ('Anonymous appliance groups', 'Not computed (grouping not implemented yet)', None)
+   ('Unassigned', 1.5408, 'ON', 523.6, -45.75, 4.5311, 'Verified')
+   ('Unassigned', 6.8416, 'OFF', -523.07, 45.76, -4.5165, 'Verified')
+   ('Unassigned', 10.9423, 'ON', 16.09, -2.7, 0.1251, 'Verified')
+   ('Unassigned', 13.893, 'OFF', -17.26, 0.78, -0.1395, 'Verified')
+  ids={'Unassigned'} sign_ok=True rows=4 DetectedEvents=4 V/U=4 / 0 counted=4/0 rejected=1 cands=5 events_tbl_total=5 merged_n=5
+
+   change_cycle  alarm_cycle  direction  backward
+0            92           92          1         0
+1           282          282          1         0
+2           410          410         -1         0
+3           656          656          1         0
+4           833          834         -1         0
+   change_cycle  cusum_change_cycle  last_change_cycle  n_merged     time_s event        dp_w   dirms_a  abrupt_dp_w  pre_start  pre_end  post_start  post_end                      status
+0            92                  92                 92         1   1.540833    ON  523.595769  4.531060   522.342133         79       89          95       105                    Verified
+1           282                 282                282         1   4.707933    ON    1.827742  0.013693     3.020471        269      279         285       295  Rejected: below minimum ΔP
+2           410                 410                410         1   6.841567   OFF -523.072613 -4.516542  -521.527147        397      407         413       423                    Verified
+3           656                 656                656         1  10.942300    ON   16.094799  0.125110    16.167651        643      653         659       669                    Verified
+4           833                 833                833         1  13.892967   OFF  -17.262440 -0.139500   -17.266211        820      830         836       846                    Verified

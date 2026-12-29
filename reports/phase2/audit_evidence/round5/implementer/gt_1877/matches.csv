@@ -1,0 +1,25 @@
+recording,set,tol_cycles,marker_flags,kind,gt_time_s,gt_event,gt_appliance,gt_label,det_time_s,det_event,det_dp_w,det_status,dt_ms
+1877,verified,3,,TP,1.371633,ON,0,Fan,1.3579,ON,51.5,Verified,-13.733
+1877,verified,3,,TP,2.956667,ON,1,Air Conditioner,2.9421,ON,67.93,Verified,-14.567
+1877,verified,3,,TP,5.676533,OFF,0,Fan,5.677,OFF,-48.63,Verified,0.467
+1877,verified,3,,TP,7.1218,OFF,1,Air Conditioner,7.1111,OFF,-43.69,Verified,-10.7
+1877,verified,6,,TP,1.371633,ON,0,Fan,1.3579,ON,51.5,Verified,-13.733
+1877,verified,6,,TP,2.956667,ON,1,Air Conditioner,2.9421,ON,67.93,Verified,-14.567
+1877,verified,6,,TP,5.676533,OFF,0,Fan,5.677,OFF,-48.63,Verified,0.467
+1877,verified,6,,TP,7.1218,OFF,1,Air Conditioner,7.1111,OFF,-43.69,Verified,-10.7
+1877,verified,12,,TP,1.371633,ON,0,Fan,1.3579,ON,51.5,Verified,-13.733
+1877,verified,12,,TP,2.956667,ON,1,Air Conditioner,2.9421,ON,67.93,Verified,-14.567
+1877,verified,12,,TP,5.676533,OFF,0,Fan,5.677,OFF,-48.63,Verified,0.467
+1877,verified,12,,TP,7.1218,OFF,1,Air Conditioner,7.1111,OFF,-43.69,Verified,-10.7
+1877,listed,3,,TP,1.371633,ON,0,Fan,1.3579,ON,51.5,Verified,-13.733
+1877,listed,3,,TP,2.956667,ON,1,Air Conditioner,2.9421,ON,67.93,Verified,-14.567
+1877,listed,3,,TP,5.676533,OFF,0,Fan,5.677,OFF,-48.63,Verified,0.467
+1877,listed,3,,TP,7.1218,OFF,1,Air Conditioner,7.1111,OFF,-43.69,Verified,-10.7
+1877,listed,6,,TP,1.371633,ON,0,Fan,1.3579,ON,51.5,Verified,-13.733
+1877,listed,6,,TP,2.956667,ON,1,Air Conditioner,2.9421,ON,67.93,Verified,-14.567
+1877,listed,6,,TP,5.676533,OFF,0,Fan,5.677,OFF,-48.63,Verified,0.467
+1877,listed,6,,TP,7.1218,OFF,1,Air Conditioner,7.1111,OFF,-43.69,Verified,-10.7
+1877,listed,12,,TP,1.371633,ON,0,Fan,1.3579,ON,51.5,Verified,-13.733
+1877,listed,12,,TP,2.956667,ON,1,Air Conditioner,2.9421,ON,67.93,Verified,-14.567
+1877,listed,12,,TP,5.676533,OFF,0,Fan,5.677,OFF,-48.63,Verified,0.467
+1877,listed,12,,TP,7.1218,OFF,1,Air Conditioner,7.1111,OFF,-43.69,Verified,-10.7

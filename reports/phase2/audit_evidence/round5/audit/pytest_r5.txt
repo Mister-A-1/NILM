@@ -1,0 +1,2 @@
+1012 passed in 247.76s (0:04:07)
+1077 passed, 9 deselected in 160.13s (0:02:40)

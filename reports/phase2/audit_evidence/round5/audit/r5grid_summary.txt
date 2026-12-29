@@ -1,0 +1,24 @@
+
+######## ABS: runs=192 truths=192
+truth outcomes: {'found': 191, 'lost': 1}
+found status: {'Verified': 188, 'Uncertain': 3} wrong sign: 0
+bad Verified rows: 0 of Verified 376
+extras: 0 {}
+
+######## FLOOR: runs=768 truths=768
+truth outcomes: {'lost': 509, 'found': 259}
+found status: {'Verified': 172, 'Uncertain': 87} wrong sign: 0
+bad Verified rows: 0 of Verified 344
+extras: 0 {}
+
+######## MILDW: runs=192 truths=192
+truth outcomes: {'found': 191, 'late': 1}
+found status: {'Verified': 154, 'Uncertain': 38} wrong sign: 0
+bad Verified rows: 0 of Verified 308
+extras: 7 {'Uncertain': 7}
+
+######## VSCENE: runs=300 truths=896
+truth outcomes: {'found': 896}
+found status: {'Verified': 513, 'Uncertain': 383} wrong sign: 0
+bad Verified rows: 0 of Verified 1026
+extras: 0 {}

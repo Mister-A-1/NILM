@@ -1,0 +1,233 @@
+== truth outcomes by family
+outcome  found  lost_flagged  lost_silent
+family                                   
+H1p        287             0            1
+H1p50       12             0            0
+M3p        292            68            0
+M4p         54             0            0
+PAIR        93            22            5
+SOFT       103             0            5
+== found status by family
+st      Uncertain  Verified
+family                     
+H1p           287         0
+H1p50          12         0
+M3p           280        12
+M4p            54         0
+PAIR           93         0
+SOFT          103         0
+== wrong dir
+                        case            dp                                                                                                                                                               status
+1449  PAIR 20/-20 gap=3 nz=0 -2.000000e+01  Uncertain: possible multiple switches within the transition; level change below minimum ΔP (spike, cancelling switches, or a jump at the noise limit); ΔP from jump
+1452  PAIR 20/-20 gap=3 nz=1 -2.090776e+01  Uncertain: possible multiple switches within the transition; level change below minimum ΔP (spike, cancelling switches, or a jump at the noise limit); ΔP from jump
+1455  PAIR 20/-20 gap=4 nz=0 -5.684342e-14                                                      Uncertain: possible cancelling ON/OFF pair (not an appliance signature; ΔP = net change) (excursion about 20 W)
+1458  PAIR 20/-20 gap=4 nz=1 -4.422718e-02                                                      Uncertain: possible cancelling ON/OFF pair (not an appliance signature; ΔP = net change) (excursion about 20 W)
+1461  PAIR 20/-20 gap=5 nz=0 -5.684342e-14                                                      Uncertain: possible cancelling ON/OFF pair (not an appliance signature; ΔP = net change) (excursion about 20 W)
+1464  PAIR 20/-20 gap=5 nz=1 -1.515595e-02                                                      Uncertain: possible cancelling ON/OFF pair (not an appliance signature; ΔP = net change) (excursion about 20 W)
+1471  PAIR 20/-20 gap=6 nz=1 -1.337695e-01                                                      Uncertain: possible cancelling ON/OFF pair (not an appliance signature; ΔP = net change) (excursion about 20 W)
+== |t_err|>2
+                                      case  t_err_cyc                                                                                                                                                               status
+1449                PAIR 20/-20 gap=3 nz=0      2.482  Uncertain: possible multiple switches within the transition; level change below minimum ΔP (spike, cancelling switches, or a jump at the noise limit); ΔP from jump
+1452                PAIR 20/-20 gap=3 nz=1      2.482  Uncertain: possible multiple switches within the transition; level change below minimum ΔP (spike, cancelling switches, or a jump at the noise limit); ΔP from jump
+1620   SOFT P=20 dur=0.35 base=30 cos nz=1      2.482                                                                                                                            Uncertain: soft transition over 15 cycles
+1642    SOFT P=20 dur=0.5 base=30 cos nz=0      2.482                                                                                                                            Uncertain: soft transition over 25 cycles
+1650   SOFT P=20 dur=0.5 base=800 cos nz=0      2.482                                                                                                                            Uncertain: soft transition over 25 cycles
+1658  SOFT P=20 dur=0.5 base=2000 cos nz=0      2.482                                                                                                                            Uncertain: soft transition over 25 cycles
+1716    SOFT P=80 dur=0.5 base=30 cos nz=1      2.482                                                                                                                            Uncertain: soft transition over 25 cycles
+1724   SOFT P=80 dur=0.5 base=800 cos nz=1      2.482                                                                                                                            Uncertain: soft transition over 25 cycles
+1732  SOFT P=80 dur=0.5 base=2000 cos nz=1      2.482                                                                                                                            Uncertain: soft transition over 25 cycles
+== dP err > 3W+10% (found) 75
+                                                 case  true_dp            dp                                                                                                                                                               status
+599            M3p P=150 x3 tau=0.05 D2=20 gap=6 nz=0    150.0  1.709001e+02                                                                                    Uncertain: transient after switch (inrush or another switch; ΔP = settled change)
+602            M3p P=150 x3 tau=0.05 D2=20 gap=6 nz=1    150.0  1.709622e+02                                                                                    Uncertain: transient after switch (inrush or another switch; ΔP = settled change)
+637           M3p P=150 x3 tau=0.05 D2=-20 gap=6 nz=0    150.0  1.309001e+02                                                                                    Uncertain: transient after switch (inrush or another switch; ΔP = settled change)
+640           M3p P=150 x3 tau=0.05 D2=-20 gap=6 nz=1    150.0  1.309585e+02                                                                                    Uncertain: transient after switch (inrush or another switch; ΔP = settled change)
+675            M3p P=150 x3 tau=0.05 D2=50 gap=6 nz=0    150.0  2.009001e+02                                                                                    Uncertain: transient after switch (inrush or another switch; ΔP = settled change)
+678            M3p P=150 x3 tau=0.05 D2=50 gap=6 nz=1    150.0  2.009636e+02                                                                                    Uncertain: transient after switch (inrush or another switch; ΔP = settled change)
+713           M3p P=150 x3 tau=0.05 D2=-50 gap=6 nz=0    150.0  1.009001e+02                                                                                    Uncertain: transient after switch (inrush or another switch; ΔP = settled change)
+716           M3p P=150 x3 tau=0.05 D2=-50 gap=6 nz=1    150.0  1.009544e+02                                                                                    Uncertain: transient after switch (inrush or another switch; ΔP = settled change)
+959           M3p P=1000 x8 tau=0.2 D2=200 gap=6 nz=0   1000.0  1.249308e+03                                                              Uncertain: transient after switch (inrush or another switch; ΔP = settled change); unsteady post-window
+962           M3p P=1000 x8 tau=0.2 D2=200 gap=6 nz=1   1000.0  1.249308e+03                                                              Uncertain: transient after switch (inrush or another switch; ΔP = settled change); unsteady post-window
+965          M3p P=1000 x8 tau=0.2 D2=200 gap=12 nz=0   1000.0  1.249308e+03                                                              Uncertain: transient after switch (inrush or another switch; ΔP = settled change); unsteady post-window
+968          M3p P=1000 x8 tau=0.2 D2=200 gap=12 nz=1   1000.0  1.249308e+03                                                              Uncertain: transient after switch (inrush or another switch; ΔP = settled change); unsteady post-window
+995          M3p P=1000 x8 tau=0.2 D2=-200 gap=6 nz=0   1000.0  8.417385e+02                                                              Uncertain: transient after switch (inrush or another switch; ΔP = settled change); unsteady post-window
+998          M3p P=1000 x8 tau=0.2 D2=-200 gap=6 nz=1   1000.0  8.413059e+02                                                              Uncertain: transient after switch (inrush or another switch; ΔP = settled change); unsteady post-window
+1001        M3p P=1000 x8 tau=0.2 D2=-200 gap=12 nz=0   1000.0  8.417385e+02                                                              Uncertain: transient after switch (inrush or another switch; ΔP = settled change); unsteady post-window
+1004        M3p P=1000 x8 tau=0.2 D2=-200 gap=12 nz=1   1000.0  8.413059e+02                                                              Uncertain: transient after switch (inrush or another switch; ΔP = settled change); unsteady post-window
+1099           M3p P=500 x4 tau=0.15 D2=50 gap=6 nz=0    500.0  5.596007e+02                                                              Uncertain: transient after switch (inrush or another switch; ΔP = settled change); unsteady post-window
+1102           M3p P=500 x4 tau=0.15 D2=50 gap=6 nz=1    500.0  5.584206e+02                                                              Uncertain: transient after switch (inrush or another switch; ΔP = settled change); unsteady post-window
+1105          M3p P=500 x4 tau=0.15 D2=50 gap=12 nz=0    500.0  5.596007e+02                                                              Uncertain: transient after switch (inrush or another switch; ΔP = settled change); unsteady post-window
+1108          M3p P=500 x4 tau=0.15 D2=50 gap=12 nz=1    500.0  5.584206e+02                                                              Uncertain: transient after switch (inrush or another switch; ΔP = settled change); unsteady post-window
+1255  M4p P=300 tau=0.25 same-load OFF at +0.15s nz=0    300.0  7.884518e+02                                   Uncertain: transient after switch (inrush or another switch; ΔP = settled change); contains another switch during settling (split)
+1262  M4p P=300 tau=0.25 same-load OFF at +0.15s nz=1    300.0  7.886278e+02                                   Uncertain: transient after switch (inrush or another switch; ΔP = settled change); contains another switch during settling (split)
+1269   M4p P=300 tau=0.25 same-load OFF at +0.5s nz=0    300.0  4.204507e+02                                   Uncertain: transient after switch (inrush or another switch; ΔP = settled change); contains another switch during settling (split)
+1276   M4p P=300 tau=0.25 same-load OFF at +0.5s nz=1    300.0  4.208459e+02                                   Uncertain: transient after switch (inrush or another switch; ΔP = settled change); contains another switch during settling (split)
+1293          M4p P=800 tau=0.35 OFF60 at +0.15s nz=0    800.0  9.210036e+02             Uncertain: transient after switch (inrush or another switch; ΔP = settled change); unsteady post-window; contains another switch during settling (split)
+1297  M4p P=800 tau=0.35 same-load OFF at +0.15s nz=0    800.0  2.355376e+03                                   Uncertain: transient after switch (inrush or another switch; ΔP = settled change); contains another switch during settling (split)
+1300          M4p P=800 tau=0.35 OFF60 at +0.15s nz=1    800.0  9.213342e+02             Uncertain: transient after switch (inrush or another switch; ΔP = settled change); unsteady post-window; contains another switch during settling (split)
+1304  M4p P=800 tau=0.35 same-load OFF at +0.15s nz=1    800.0  2.355824e+03                                   Uncertain: transient after switch (inrush or another switch; ΔP = settled change); contains another switch during settling (split)
+1307           M4p P=800 tau=0.35 OFF60 at +0.5s nz=0    800.0  9.219670e+02             Uncertain: transient after switch (inrush or another switch; ΔP = settled change); unsteady post-window; contains another switch during settling (split)
+1311   M4p P=800 tau=0.35 same-load OFF at +0.5s nz=0    800.0  1.372191e+03                                   Uncertain: transient after switch (inrush or another switch; ΔP = settled change); contains another switch during settling (split)
+1314           M4p P=800 tau=0.35 OFF60 at +0.5s nz=1    800.0  9.226039e+02             Uncertain: transient after switch (inrush or another switch; ΔP = settled change); unsteady post-window; contains another switch during settling (split)
+1318   M4p P=800 tau=0.35 same-load OFF at +0.5s nz=1    800.0  1.372683e+03                                   Uncertain: transient after switch (inrush or another switch; ΔP = settled change); contains another switch during settling (split)
+1321           M4p P=800 tau=0.35 OFF60 at +0.9s nz=0    800.0  9.223489e+02             Uncertain: transient after switch (inrush or another switch; ΔP = settled change); unsteady post-window; contains another switch during settling (split)
+1325   M4p P=800 tau=0.35 same-load OFF at +0.9s nz=0    800.0  9.824754e+02                                   Uncertain: transient after switch (inrush or another switch; ΔP = settled change); contains another switch during settling (split)
+1328           M4p P=800 tau=0.35 OFF60 at +0.9s nz=1    800.0  9.227139e+02             Uncertain: transient after switch (inrush or another switch; ΔP = settled change); unsteady post-window; contains another switch during settling (split)
+1332   M4p P=800 tau=0.35 same-load OFF at +0.9s nz=1    800.0  9.827954e+02                                   Uncertain: transient after switch (inrush or another switch; ΔP = settled change); contains another switch during settling (split)
+1335           M4p P=150 tau=0.4 OFF60 at +0.15s nz=0    150.0  1.831190e+02             Uncertain: transient after switch (inrush or another switch; ΔP = settled change); unsteady post-window; contains another switch during settling (split)
+1339   M4p P=150 tau=0.4 same-load OFF at +0.15s nz=0    150.0  4.581046e+02                                   Uncertain: transient after switch (inrush or another switch; ΔP = settled change); contains another switch during settling (split)
+1342           M4p P=150 tau=0.4 OFF60 at +0.15s nz=1    150.0  1.833123e+02             Uncertain: transient after switch (inrush or another switch; ΔP = settled change); unsteady post-window; contains another switch during settling (split)
+1346   M4p P=150 tau=0.4 same-load OFF at +0.15s nz=1    150.0  4.582207e+02                                   Uncertain: transient after switch (inrush or another switch; ΔP = settled change); contains another switch during settling (split)
+1349            M4p P=150 tau=0.4 OFF60 at +0.5s nz=0    150.0  1.832367e+02             Uncertain: transient after switch (inrush or another switch; ΔP = settled change); unsteady post-window; contains another switch during settling (split)
+1353    M4p P=150 tau=0.4 same-load OFF at +0.5s nz=0    150.0  2.784371e+02                                   Uncertain: transient after switch (inrush or another switch; ΔP = settled change); contains another switch during settling (split)
+1356            M4p P=150 tau=0.4 OFF60 at +0.5s nz=1    150.0  1.838042e+02             Uncertain: transient after switch (inrush or another switch; ΔP = settled change); unsteady post-window; contains another switch during settling (split)
+1360    M4p P=150 tau=0.4 same-load OFF at +0.5s nz=1    150.0  2.788177e+02                                   Uncertain: transient after switch (inrush or another switch; ΔP = settled change); contains another switch during settling (split)
+1363            M4p P=150 tau=0.4 OFF60 at +0.9s nz=0    150.0  1.832899e+02             Uncertain: transient after switch (inrush or another switch; ΔP = settled change); unsteady post-window; contains another switch during settling (split)
+1367    M4p P=150 tau=0.4 same-load OFF at +0.9s nz=0    150.0  1.972494e+02                                   Uncertain: transient after switch (inrush or another switch; ΔP = settled change); contains another switch during settling (split)
+1370            M4p P=150 tau=0.4 OFF60 at +0.9s nz=1    150.0  1.837826e+02             Uncertain: transient after switch (inrush or another switch; ΔP = settled change); unsteady post-window; contains another switch during settling (split)
+1374    M4p P=150 tau=0.4 same-load OFF at +0.9s nz=1    150.0  1.977844e+02                                   Uncertain: transient after switch (inrush or another switch; ΔP = settled change); contains another switch during settling (split)
+1377                            PAIR 50/30 gap=3 nz=0     50.0  8.000000e+01                                                                            Uncertain: possible multiple switches within the transition; gradual or multi-step change
+1380                            PAIR 50/30 gap=3 nz=1     50.0  7.993627e+01                          Uncertain: possible multiple switches within the transition; gradual or multi-step change; possible multiple switches within the transition
+1383                            PAIR 50/30 gap=4 nz=0     50.0  8.000000e+01                                                                            Uncertain: gradual or multi-step change; possible multiple switches within the transition
+1386                            PAIR 50/30 gap=4 nz=1     50.0  7.995560e+01                                                                            Uncertain: gradual or multi-step change; possible multiple switches within the transition
+1413                          PAIR 200/-50 gap=3 nz=0    200.0  1.500000e+02                                  Uncertain: possible multiple switches within the transition; transient after switch (inrush or another switch; ΔP = settled change)
+1416                          PAIR 200/-50 gap=3 nz=1    200.0  1.499376e+02                                  Uncertain: possible multiple switches within the transition; transient after switch (inrush or another switch; ΔP = settled change)
+1419                          PAIR 200/-50 gap=4 nz=0    200.0  1.500000e+02                                                                                    Uncertain: transient after switch (inrush or another switch; ΔP = settled change)
+1422                          PAIR 200/-50 gap=4 nz=1    200.0  1.499572e+02                                  Uncertain: possible multiple switches within the transition; transient after switch (inrush or another switch; ΔP = settled change)
+1449                           PAIR 20/-20 gap=3 nz=0     20.0 -2.000000e+01  Uncertain: possible multiple switches within the transition; level change below minimum ΔP (spike, cancelling switches, or a jump at the noise limit); ΔP from jump
+1452                           PAIR 20/-20 gap=3 nz=1     20.0 -2.090776e+01  Uncertain: possible multiple switches within the transition; level change below minimum ΔP (spike, cancelling switches, or a jump at the noise limit); ΔP from jump
+1455                           PAIR 20/-20 gap=4 nz=0     20.0 -5.684342e-14                                                      Uncertain: possible cancelling ON/OFF pair (not an appliance signature; ΔP = net change) (excursion about 20 W)
+1458                           PAIR 20/-20 gap=4 nz=1     20.0 -4.422718e-02                                                      Uncertain: possible cancelling ON/OFF pair (not an appliance signature; ΔP = net change) (excursion about 20 W)
+1461                           PAIR 20/-20 gap=5 nz=0     20.0 -5.684342e-14                                                      Uncertain: possible cancelling ON/OFF pair (not an appliance signature; ΔP = net change) (excursion about 20 W)
+1464                           PAIR 20/-20 gap=5 nz=1     20.0 -1.515595e-02                                                      Uncertain: possible cancelling ON/OFF pair (not an appliance signature; ΔP = net change) (excursion about 20 W)
+1471                           PAIR 20/-20 gap=6 nz=1     20.0 -1.337695e-01                                                      Uncertain: possible cancelling ON/OFF pair (not an appliance signature; ΔP = net change) (excursion about 20 W)
+1482                          PAIR 100/100 gap=3 nz=0    100.0  2.000000e+02                                                                                                          Uncertain: possible multiple switches within the transition
+1485                          PAIR 100/100 gap=3 nz=1    100.0  1.999556e+02                                                                                                          Uncertain: possible multiple switches within the transition
+1488                          PAIR 100/100 gap=4 nz=0    100.0  2.000000e+02                                                                            Uncertain: gradual or multi-step change; possible multiple switches within the transition
+1491                          PAIR 100/100 gap=4 nz=1    100.0  1.999561e+02                                                                            Uncertain: gradual or multi-step change; possible multiple switches within the transition
+1518                          PAIR -150/60 gap=3 nz=0   -150.0 -9.000000e+01                                  Uncertain: possible multiple switches within the transition; transient after switch (inrush or another switch; ΔP = settled change)
+1521                          PAIR -150/60 gap=3 nz=1   -150.0 -9.007006e+01                                  Uncertain: possible multiple switches within the transition; transient after switch (inrush or another switch; ΔP = settled change)
+1524                          PAIR -150/60 gap=4 nz=0   -150.0 -9.000000e+01                                  Uncertain: possible multiple switches within the transition; transient after switch (inrush or another switch; ΔP = settled change)
+1527                          PAIR -150/60 gap=4 nz=1   -150.0 -9.005077e+01                                  Uncertain: possible multiple switches within the transition; transient after switch (inrush or another switch; ΔP = settled change)
+1554                            PAIR 40/40 gap=3 nz=0     40.0  8.000000e+01                                                                                                          Uncertain: possible multiple switches within the transition
+1557                            PAIR 40/40 gap=3 nz=1     40.0  7.995540e+01                                                                                                          Uncertain: possible multiple switches within the transition
+1560                            PAIR 40/40 gap=4 nz=0     40.0  8.000000e+01                                                                            Uncertain: gradual or multi-step change; possible multiple switches within the transition
+1563                            PAIR 40/40 gap=4 nz=1     40.0  7.995560e+01                                                                            Uncertain: gradual or multi-step change; possible multiple switches within the transition
+== lost truths 101
+                                                 case         t  true_dp       outcome
+44    H1p D=15 slope=-0.75 base=800 q=0 ts=2.152 nz=n  2.151920     15.0   lost_silent
+600            M3p P=150 x3 tau=0.05 D2=20 gap=6 nz=0  1.903700     20.0  lost_flagged
+603            M3p P=150 x3 tau=0.05 D2=20 gap=6 nz=1  1.903700     20.0  lost_flagged
+638           M3p P=150 x3 tau=0.05 D2=-20 gap=6 nz=0  1.903700    -20.0  lost_flagged
+641           M3p P=150 x3 tau=0.05 D2=-20 gap=6 nz=1  1.903700    -20.0  lost_flagged
+676            M3p P=150 x3 tau=0.05 D2=50 gap=6 nz=0  1.903700     50.0  lost_flagged
+679            M3p P=150 x3 tau=0.05 D2=50 gap=6 nz=1  1.903700     50.0  lost_flagged
+714           M3p P=150 x3 tau=0.05 D2=-50 gap=6 nz=0  1.903700    -50.0  lost_flagged
+717           M3p P=150 x3 tau=0.05 D2=-50 gap=6 nz=1  1.903700    -50.0  lost_flagged
+832            M3p P=1000 x8 tau=0.2 D2=20 gap=6 nz=0  1.903700     20.0  lost_flagged
+835            M3p P=1000 x8 tau=0.2 D2=20 gap=6 nz=1  1.903700     20.0  lost_flagged
+838           M3p P=1000 x8 tau=0.2 D2=20 gap=12 nz=0  2.003700     20.0  lost_flagged
+841           M3p P=1000 x8 tau=0.2 D2=20 gap=12 nz=1  2.003700     20.0  lost_flagged
+844           M3p P=1000 x8 tau=0.2 D2=20 gap=20 nz=0  2.137033     20.0  lost_flagged
+847           M3p P=1000 x8 tau=0.2 D2=20 gap=20 nz=1  2.137033     20.0  lost_flagged
+850           M3p P=1000 x8 tau=0.2 D2=20 gap=30 nz=0  2.303700     20.0  lost_flagged
+853           M3p P=1000 x8 tau=0.2 D2=20 gap=30 nz=1  2.303700     20.0  lost_flagged
+864           M3p P=1000 x8 tau=0.2 D2=-20 gap=6 nz=0  1.903700    -20.0  lost_flagged
+867           M3p P=1000 x8 tau=0.2 D2=-20 gap=6 nz=1  1.903700    -20.0  lost_flagged
+870          M3p P=1000 x8 tau=0.2 D2=-20 gap=12 nz=0  2.003700    -20.0  lost_flagged
+873          M3p P=1000 x8 tau=0.2 D2=-20 gap=12 nz=1  2.003700    -20.0  lost_flagged
+876          M3p P=1000 x8 tau=0.2 D2=-20 gap=20 nz=0  2.137033    -20.0  lost_flagged
+879          M3p P=1000 x8 tau=0.2 D2=-20 gap=20 nz=1  2.137033    -20.0  lost_flagged
+882          M3p P=1000 x8 tau=0.2 D2=-20 gap=30 nz=0  2.303700    -20.0  lost_flagged
+885          M3p P=1000 x8 tau=0.2 D2=-20 gap=30 nz=1  2.303700    -20.0  lost_flagged
+896            M3p P=1000 x8 tau=0.2 D2=50 gap=6 nz=0  1.903700     50.0  lost_flagged
+899            M3p P=1000 x8 tau=0.2 D2=50 gap=6 nz=1  1.903700     50.0  lost_flagged
+902           M3p P=1000 x8 tau=0.2 D2=50 gap=12 nz=0  2.003700     50.0  lost_flagged
+905           M3p P=1000 x8 tau=0.2 D2=50 gap=12 nz=1  2.003700     50.0  lost_flagged
+908           M3p P=1000 x8 tau=0.2 D2=50 gap=20 nz=0  2.137033     50.0  lost_flagged
+911           M3p P=1000 x8 tau=0.2 D2=50 gap=20 nz=1  2.137033     50.0  lost_flagged
+914           M3p P=1000 x8 tau=0.2 D2=50 gap=30 nz=0  2.303700     50.0  lost_flagged
+917           M3p P=1000 x8 tau=0.2 D2=50 gap=30 nz=1  2.303700     50.0  lost_flagged
+928           M3p P=1000 x8 tau=0.2 D2=-50 gap=6 nz=0  1.903700    -50.0  lost_flagged
+931           M3p P=1000 x8 tau=0.2 D2=-50 gap=6 nz=1  1.903700    -50.0  lost_flagged
+934          M3p P=1000 x8 tau=0.2 D2=-50 gap=12 nz=0  2.003700    -50.0  lost_flagged
+937          M3p P=1000 x8 tau=0.2 D2=-50 gap=12 nz=1  2.003700    -50.0  lost_flagged
+940          M3p P=1000 x8 tau=0.2 D2=-50 gap=20 nz=0  2.137033    -50.0  lost_flagged
+943          M3p P=1000 x8 tau=0.2 D2=-50 gap=20 nz=1  2.137033    -50.0  lost_flagged
+946          M3p P=1000 x8 tau=0.2 D2=-50 gap=30 nz=0  2.303700    -50.0  lost_flagged
+949          M3p P=1000 x8 tau=0.2 D2=-50 gap=30 nz=1  2.303700    -50.0  lost_flagged
+960           M3p P=1000 x8 tau=0.2 D2=200 gap=6 nz=0  1.903700    200.0  lost_flagged
+963           M3p P=1000 x8 tau=0.2 D2=200 gap=6 nz=1  1.903700    200.0  lost_flagged
+966          M3p P=1000 x8 tau=0.2 D2=200 gap=12 nz=0  2.003700    200.0  lost_flagged
+969          M3p P=1000 x8 tau=0.2 D2=200 gap=12 nz=1  2.003700    200.0  lost_flagged
+996          M3p P=1000 x8 tau=0.2 D2=-200 gap=6 nz=0  1.903700   -200.0  lost_flagged
+999          M3p P=1000 x8 tau=0.2 D2=-200 gap=6 nz=1  1.903700   -200.0  lost_flagged
+1002        M3p P=1000 x8 tau=0.2 D2=-200 gap=12 nz=0  2.003700   -200.0  lost_flagged
+1005        M3p P=1000 x8 tau=0.2 D2=-200 gap=12 nz=1  2.003700   -200.0  lost_flagged
+1032           M3p P=500 x4 tau=0.15 D2=20 gap=6 nz=0  1.903700     20.0  lost_flagged
+1035           M3p P=500 x4 tau=0.15 D2=20 gap=6 nz=1  1.903700     20.0  lost_flagged
+1038          M3p P=500 x4 tau=0.15 D2=20 gap=12 nz=0  2.003700     20.0  lost_flagged
+1041          M3p P=500 x4 tau=0.15 D2=20 gap=12 nz=1  2.003700     20.0  lost_flagged
+1044          M3p P=500 x4 tau=0.15 D2=20 gap=20 nz=0  2.137033     20.0  lost_flagged
+1047          M3p P=500 x4 tau=0.15 D2=20 gap=20 nz=1  2.137033     20.0  lost_flagged
+1066          M3p P=500 x4 tau=0.15 D2=-20 gap=6 nz=0  1.903700    -20.0  lost_flagged
+1069          M3p P=500 x4 tau=0.15 D2=-20 gap=6 nz=1  1.903700    -20.0  lost_flagged
+1072         M3p P=500 x4 tau=0.15 D2=-20 gap=12 nz=0  2.003700    -20.0  lost_flagged
+1075         M3p P=500 x4 tau=0.15 D2=-20 gap=12 nz=1  2.003700    -20.0  lost_flagged
+1078         M3p P=500 x4 tau=0.15 D2=-20 gap=20 nz=0  2.137033    -20.0  lost_flagged
+1081         M3p P=500 x4 tau=0.15 D2=-20 gap=20 nz=1  2.137033    -20.0  lost_flagged
+1100           M3p P=500 x4 tau=0.15 D2=50 gap=6 nz=0  1.903700     50.0  lost_flagged
+1103           M3p P=500 x4 tau=0.15 D2=50 gap=6 nz=1  1.903700     50.0  lost_flagged
+1106          M3p P=500 x4 tau=0.15 D2=50 gap=12 nz=0  2.003700     50.0  lost_flagged
+1109          M3p P=500 x4 tau=0.15 D2=50 gap=12 nz=1  2.003700     50.0  lost_flagged
+1136          M3p P=500 x4 tau=0.15 D2=-50 gap=6 nz=0  1.903700    -50.0  lost_flagged
+1139          M3p P=500 x4 tau=0.15 D2=-50 gap=6 nz=1  1.903700    -50.0  lost_flagged
+1142         M3p P=500 x4 tau=0.15 D2=-50 gap=12 nz=0  2.003700    -50.0  lost_flagged
+1145         M3p P=500 x4 tau=0.15 D2=-50 gap=12 nz=1  2.003700    -50.0  lost_flagged
+1378                            PAIR 50/30 gap=3 nz=0  2.253700     30.0  lost_flagged
+1381                            PAIR 50/30 gap=3 nz=1  2.253700     30.0  lost_flagged
+1384                            PAIR 50/30 gap=4 nz=0  2.270367     30.0  lost_flagged
+1387                            PAIR 50/30 gap=4 nz=1  2.270367     30.0  lost_flagged
+1414                          PAIR 200/-50 gap=3 nz=0  2.253700    -50.0  lost_flagged
+1417                          PAIR 200/-50 gap=3 nz=1  2.253700    -50.0  lost_flagged
+1420                          PAIR 200/-50 gap=4 nz=0  2.270367    -50.0  lost_flagged
+1423                          PAIR 200/-50 gap=4 nz=1  2.270367    -50.0  lost_flagged
+1450                           PAIR 20/-20 gap=3 nz=0  2.253700    -20.0  lost_flagged
+1453                           PAIR 20/-20 gap=3 nz=1  2.253700    -20.0  lost_flagged
+1456                           PAIR 20/-20 gap=4 nz=0  2.270367    -20.0   lost_silent
+1459                           PAIR 20/-20 gap=4 nz=1  2.270367    -20.0   lost_silent
+1462                           PAIR 20/-20 gap=5 nz=0  2.287033    -20.0   lost_silent
+1465                           PAIR 20/-20 gap=5 nz=1  2.287033    -20.0   lost_silent
+1472                           PAIR 20/-20 gap=6 nz=1  2.303700    -20.0   lost_silent
+1483                          PAIR 100/100 gap=3 nz=0  2.253700    100.0  lost_flagged
+1486                          PAIR 100/100 gap=3 nz=1  2.253700    100.0  lost_flagged
+1489                          PAIR 100/100 gap=4 nz=0  2.270367    100.0  lost_flagged
+1492                          PAIR 100/100 gap=4 nz=1  2.270367    100.0  lost_flagged
+1519                          PAIR -150/60 gap=3 nz=0  2.253700     60.0  lost_flagged
+1522                          PAIR -150/60 gap=3 nz=1  2.253700     60.0  lost_flagged
+1525                          PAIR -150/60 gap=4 nz=0  2.270367     60.0  lost_flagged
+1528                          PAIR -150/60 gap=4 nz=1  2.270367     60.0  lost_flagged
+1555                            PAIR 40/40 gap=3 nz=0  2.253700     40.0  lost_flagged
+1558                            PAIR 40/40 gap=3 nz=1  2.253700     40.0  lost_flagged
+1561                            PAIR 40/40 gap=4 nz=0  2.270367     40.0  lost_flagged
+1564                            PAIR 40/40 gap=4 nz=1  2.270367     40.0  lost_flagged
+1628             SOFT P=20 dur=0.35 base=800 cos nz=1  2.003700     20.0   lost_silent
+1636            SOFT P=20 dur=0.35 base=2000 cos nz=1  2.003700     20.0   lost_silent
+1644               SOFT P=20 dur=0.5 base=30 cos nz=1  2.003700     20.0   lost_silent
+1652              SOFT P=20 dur=0.5 base=800 cos nz=1  2.003700     20.0   lost_silent
+1660             SOFT P=20 dur=0.5 base=2000 cos nz=1  2.003700     20.0   lost_silent
+== bad Verified rows
+Empty DataFrame
+Columns: [case, t, dp, outcome, status]
+Index: []
+== extras by family/status
+st      Uncertain
+family           
+EXPO           15
+M4p            18
+OSC            12
+SOFT            5
+== Verified extras
+Empty DataFrame
+Columns: [case, t, dp, status]
+Index: []

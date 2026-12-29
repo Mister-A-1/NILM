@@ -1,0 +1,104 @@
+fam,case,kind,t,true_dp,outcome,dp,sign_ok,status
+SLOWN,SLOWN base=300 lev=0.5 nz=flicker D=40,truth,3.84209708348603,40,found,39.48711753957218,True,Verified
+SLOWN,SLOWN base=300 lev=0.5 nz=flicker D=40,row,3.842766666666667,nan,ok,39.48711753957218,nan,Verified
+SLOWN,SLOWN base=300 lev=0.5 nz=flicker D=-150,truth,3.063238644483602,-150,found,-149.81665253825594,True,Verified
+SLOWN,SLOWN base=300 lev=0.5 nz=flicker D=-150,row,3.0633333333333335,nan,ok,-149.81665253825594,nan,Verified
+SLOWN,SLOWN base=300 lev=0.5 nz=lf D=40,truth,3.565710428176354,40,found,40.20434235082263,True,Verified
+SLOWN,SLOWN base=300 lev=0.5 nz=lf D=40,row,3.5521666666666665,nan,ok,40.20434235082263,nan,Verified
+SLOWN,SLOWN base=300 lev=0.5 nz=lf D=-150,truth,2.1732875931573243,-150,found,-149.35931227498662,True,Verified
+SLOWN,SLOWN base=300 lev=0.5 nz=lf D=-150,row,2.1706666666666665,nan,ok,-149.35931227498662,nan,Verified
+SLOWN,SLOWN base=300 lev=0.5 nz=flicker+white D=40,truth,2.0057458372436354,40,found,39.301410998899996,True,Verified
+SLOWN,SLOWN base=300 lev=0.5 nz=flicker+white D=40,row,2.0069333333333335,nan,ok,39.301410998899996,nan,Verified
+SLOWN,SLOWN base=300 lev=0.5 nz=flicker+white D=-150,truth,3.9404451720708904,-150,found,-149.60435472693229,True,Verified
+SLOWN,SLOWN base=300 lev=0.5 nz=flicker+white D=-150,row,3.9292,nan,ok,-149.60435472693229,nan,Verified
+SLOWN,SLOWN base=300 lev=1.0 nz=flicker D=40,truth,3.4313822955022983,40,found,40.295824047313886,True,Uncertain: background ramp; ΔP from jump
+SLOWN,SLOWN base=300 lev=1.0 nz=flicker D=40,row,3.4185666666666665,nan,ok,40.295824047313886,nan,Uncertain: background ramp; ΔP from jump
+SLOWN,SLOWN base=300 lev=1.0 nz=flicker D=-150,truth,2.245373990004687,-150,found,-150.67107365378934,True,Verified
+SLOWN,SLOWN base=300 lev=1.0 nz=flicker D=-150,row,2.2319666666666667,nan,ok,-150.67107365378934,nan,Verified
+SLOWN,SLOWN base=300 lev=1.0 nz=lf D=40,truth,2.2281837542653626,40,found,41.0336570552235,True,Verified
+SLOWN,SLOWN base=300 lev=1.0 nz=lf D=40,row,2.2196666666666665,nan,ok,41.0336570552235,nan,Verified
+SLOWN,SLOWN base=300 lev=1.0 nz=lf D=-150,truth,2.8930565826572847,-150,found,-150.7087062978793,True,Verified
+SLOWN,SLOWN base=300 lev=1.0 nz=lf D=-150,row,2.8871333333333333,nan,ok,-150.7087062978793,nan,Verified
+SLOWN,SLOWN base=300 lev=1.0 nz=flicker+white D=40,truth,3.488235134515306,40,found,39.04400793108783,True,Uncertain: background ramp; ΔP from jump
+SLOWN,SLOWN base=300 lev=1.0 nz=flicker+white D=40,row,3.4750666666666667,nan,ok,39.04400793108783,nan,Uncertain: background ramp; ΔP from jump
+SLOWN,SLOWN base=300 lev=1.0 nz=flicker+white D=-150,truth,3.137447450450893,-150,found,-150.22321600780657,True,Verified
+SLOWN,SLOWN base=300 lev=1.0 nz=flicker+white D=-150,row,3.1369666666666665,nan,ok,-150.22321600780657,nan,Verified
+SLOWN,SLOWN base=300 lev=2.0 nz=flicker D=40,truth,3.9703964464797554,40,found,39.24799343167979,True,Verified
+SLOWN,SLOWN base=300 lev=2.0 nz=flicker D=40,row,3.961,nan,ok,39.24799343167979,nan,Verified
+SLOWN,SLOWN base=300 lev=2.0 nz=flicker D=-150,truth,2.7841527055883235,-150,found,-150.39503693548454,True,Verified
+SLOWN,SLOWN base=300 lev=2.0 nz=flicker D=-150,row,2.7796,nan,ok,-150.39503693548454,nan,Verified
+SLOWN,SLOWN base=300 lev=2.0 nz=lf D=40,truth,3.385227608268371,40,found,40.04872236949916,True,Uncertain: background ramp; unsteady pre-window; ΔP from jump
+SLOWN,SLOWN base=300 lev=2.0 nz=lf D=40,row,3.3783666666666665,nan,ok,40.04872236949916,nan,Uncertain: background ramp; unsteady pre-window; ΔP from jump
+SLOWN,SLOWN base=300 lev=2.0 nz=lf D=-150,truth,2.572967116342395,-150,found,-149.79953321359972,True,Uncertain: background ramp; ΔP from jump
+SLOWN,SLOWN base=300 lev=2.0 nz=lf D=-150,row,2.5726333333333335,nan,ok,-149.79953321359972,nan,Uncertain: background ramp; ΔP from jump
+SLOWN,SLOWN base=300 lev=2.0 nz=flicker+white D=40,truth,3.811873415790642,40,found,39.78339288827766,True,Verified
+SLOWN,SLOWN base=300 lev=2.0 nz=flicker+white D=40,row,3.7986,nan,ok,39.78339288827766,nan,Verified
+SLOWN,SLOWN base=300 lev=2.0 nz=flicker+white D=-150,truth,3.5703624736127386,-150,found,-149.7380615149657,True,Verified
+SLOWN,SLOWN base=300 lev=2.0 nz=flicker+white D=-150,row,3.5596666666666668,nan,ok,-149.7380615149657,nan,Verified
+SLOWN,SLOWN base=1500 lev=0.5 nz=flicker D=40,truth,3.6929937662393266,40,found,41.225984271282414,True,Verified
+SLOWN,SLOWN base=1500 lev=0.5 nz=flicker D=40,row,3.6870333333333334,nan,ok,41.225984271282414,nan,Verified
+SLOWN,SLOWN base=1500 lev=0.5 nz=flicker D=-150,truth,2.0133533617411183,-150,found,-152.60461799851828,True,Verified
+SLOWN,SLOWN base=1500 lev=0.5 nz=flicker D=-150,row,1.9998333333333334,nan,ok,-152.60461799851828,nan,Verified
+SLOWN,SLOWN base=1500 lev=0.5 nz=lf D=40,truth,2.6157390781021554,40,found,40.272528489434535,True,Uncertain: measurement scatter too large for the tolerance (noise or load wander); background ramp; ΔP from jump
+SLOWN,SLOWN base=1500 lev=0.5 nz=lf D=40,row,2.6025,nan,ok,40.272528489434535,nan,Uncertain: measurement scatter too large for the tolerance (noise or load wander); background ramp; ΔP from jump
+SLOWN,SLOWN base=1500 lev=0.5 nz=lf D=-150,truth,3.337782306853665,-150,found,-153.66157409807306,True,Verified
+SLOWN,SLOWN base=1500 lev=0.5 nz=lf D=-150,row,3.3318,nan,ok,-153.66157409807306,nan,Verified
+SLOWN,SLOWN base=1500 lev=0.5 nz=flicker+white D=40,truth,3.8084590079715257,40,found,42.19842370921515,True,Uncertain: measurement scatter too large for the tolerance (noise or load wander); background ramp; ΔP from jump
+SLOWN,SLOWN base=1500 lev=0.5 nz=flicker+white D=40,row,3.8012,nan,ok,42.19842370921515,nan,Uncertain: measurement scatter too large for the tolerance (noise or load wander); background ramp; ΔP from jump
+SLOWN,SLOWN base=1500 lev=0.5 nz=flicker+white D=-150,truth,2.7619288286002392,-150,found,-148.0138188893602,True,Verified
+SLOWN,SLOWN base=1500 lev=0.5 nz=flicker+white D=-150,row,2.7619666666666665,nan,ok,-148.0138188893602,nan,Verified
+SLOWN,SLOWN base=1500 lev=1.0 nz=flicker D=40,truth,3.4002119428301842,40,found,34.8774186002654,True,Uncertain: measurement scatter too large for the tolerance (noise or load wander); background ramp; ΔP from jump
+SLOWN,SLOWN base=1500 lev=1.0 nz=flicker D=40,row,3.3894,nan,ok,34.8774186002654,nan,Uncertain: measurement scatter too large for the tolerance (noise or load wander); background ramp; ΔP from jump
+SLOWN,SLOWN base=1500 lev=1.0 nz=flicker D=-150,truth,3.4978145172074955,-150,found,-149.50482396851157,True,Uncertain: background ramp; ΔP from jump
+SLOWN,SLOWN base=1500 lev=1.0 nz=flicker D=-150,row,3.4931,nan,ok,-149.50482396851157,nan,Uncertain: background ramp; ΔP from jump
+SLOWN,SLOWN base=1500 lev=1.0 nz=lf D=40,truth,3.54620752755885,40,found,40.284426789103236,True,Uncertain: measurement scatter too large for the tolerance (noise or load wander); background ramp; possible multiple switches within the transition; ΔP from jump
+SLOWN,SLOWN base=1500 lev=1.0 nz=lf D=40,row,3.5390333333333333,nan,ok,40.284426789103236,nan,Uncertain: measurement scatter too large for the tolerance (noise or load wander); background ramp; possible multiple switches within the transition; ΔP from jump
+SLOWN,SLOWN base=1500 lev=1.0 nz=lf D=-150,truth,2.9868891862593268,-150,found,-149.59849915843984,True,Uncertain: background ramp; ΔP from jump
+SLOWN,SLOWN base=1500 lev=1.0 nz=lf D=-150,row,2.9851,nan,ok,-149.59849915843984,nan,Uncertain: background ramp; ΔP from jump
+SLOWN,SLOWN base=1500 lev=1.0 nz=flicker+white D=40,truth,3.5301736808216364,40,found,38.918081718388294,True,Uncertain: measurement scatter too large for the tolerance (noise or load wander); background ramp; ΔP from jump
+SLOWN,SLOWN base=1500 lev=1.0 nz=flicker+white D=40,row,3.5236666666666667,nan,ok,38.918081718388294,nan,Uncertain: measurement scatter too large for the tolerance (noise or load wander); background ramp; ΔP from jump
+SLOWN,SLOWN base=1500 lev=1.0 nz=flicker+white D=-150,truth,2.055979275547742,-150,found,-150.1924554537443,True,Uncertain: background ramp; ΔP from jump
+SLOWN,SLOWN base=1500 lev=1.0 nz=flicker+white D=-150,row,2.0486666666666666,nan,ok,-150.1924554537443,nan,Uncertain: background ramp; ΔP from jump
+SLOWN,SLOWN base=1500 lev=2.0 nz=flicker D=40,truth,2.113952900213488,40,lost,nan,nan,
+SLOWN,SLOWN base=1500 lev=2.0 nz=flicker D=-150,truth,2.300443782422321,-150,found,-155.87056745891118,True,Uncertain: measurement scatter too large for the tolerance (noise or load wander); background ramp; ΔP from jump
+SLOWN,SLOWN base=1500 lev=2.0 nz=flicker D=-150,row,2.2884333333333333,nan,ok,-155.87056745891118,nan,Uncertain: measurement scatter too large for the tolerance (noise or load wander); background ramp; ΔP from jump
+SLOWN,SLOWN base=1500 lev=2.0 nz=lf D=40,truth,2.4027483901687186,40,found,38.95403024838288,True,Uncertain: measurement scatter too large for the tolerance (noise or load wander); background ramp; post-switch level not sustained (inrush plateau or continuing change); ΔP from jump
+SLOWN,SLOWN base=1500 lev=2.0 nz=lf D=40,row,2.3947666666666665,nan,ok,38.95403024838288,nan,Uncertain: measurement scatter too large for the tolerance (noise or load wander); background ramp; post-switch level not sustained (inrush plateau or continuing change); ΔP from jump
+SLOWN,SLOWN base=1500 lev=2.0 nz=lf D=-150,truth,3.0259255326106933,-150,found,-148.95335219719072,True,Uncertain: next candidate too close; measurement scatter too large for the tolerance (noise or load wander); background ramp; ΔP from jump
+SLOWN,SLOWN base=1500 lev=2.0 nz=lf D=-150,row,3.0212333333333334,nan,ok,-148.95335219719072,nan,Uncertain: next candidate too close; measurement scatter too large for the tolerance (noise or load wander); background ramp; ΔP from jump
+SLOWN,SLOWN base=1500 lev=2.0 nz=flicker+white D=40,truth,2.1566378855094186,40,found,40.663652006531265,True,Uncertain: next candidate too close; measurement scatter too large for the tolerance (noise or load wander); background ramp; unsteady pre-window; ΔP from jump
+SLOWN,SLOWN base=1500 lev=2.0 nz=flicker+white D=40,row,2.1571333333333333,nan,ok,40.663652006531265,nan,Uncertain: next candidate too close; measurement scatter too large for the tolerance (noise or load wander); background ramp; unsteady pre-window; ΔP from jump
+SLOWN,SLOWN base=1500 lev=2.0 nz=flicker+white D=-150,truth,2.8722733790154855,-150,found,-158.17005845860785,True,Uncertain: background ramp; ΔP from jump
+SLOWN,SLOWN base=1500 lev=2.0 nz=flicker+white D=-150,row,2.8674333333333335,nan,ok,-158.17005845860785,nan,Uncertain: background ramp; ΔP from jump
+SLOWN,SLOWN base=3000 lev=0.5 nz=flicker D=40,truth,3.3758511576253842,40,found,31.103126412933307,True,Uncertain: measurement scatter too large for the tolerance (noise or load wander); background ramp; transient after switch (inrush or another switch; ΔP = settled change)
+SLOWN,SLOWN base=3000 lev=0.5 nz=flicker D=40,row,3.3706,nan,ok,31.103126412933307,nan,Uncertain: measurement scatter too large for the tolerance (noise or load wander); background ramp; transient after switch (inrush or another switch; ΔP = settled change)
+SLOWN,SLOWN base=3000 lev=0.5 nz=flicker D=-150,truth,2.677153751492652,-150,found,-146.65992944484515,True,Uncertain: next candidate too close; background ramp; ΔP from jump
+SLOWN,SLOWN base=3000 lev=0.5 nz=flicker D=-150,row,2.6721333333333335,nan,ok,-146.65992944484515,nan,Uncertain: next candidate too close; background ramp; ΔP from jump
+SLOWN,SLOWN base=3000 lev=0.5 nz=lf D=40,truth,2.9475763372927277,40,found,40.149530067428714,True,Uncertain: measurement scatter too large for the tolerance (noise or load wander); background ramp; possible multiple switches within the transition; ΔP from jump
+SLOWN,SLOWN base=3000 lev=0.5 nz=lf D=40,row,2.9458333333333333,nan,ok,40.149530067428714,nan,Uncertain: measurement scatter too large for the tolerance (noise or load wander); background ramp; possible multiple switches within the transition; ΔP from jump
+SLOWN,SLOWN base=3000 lev=0.5 nz=lf D=-150,truth,3.479515636996696,-150,found,-149.473126385883,True,Uncertain: next candidate too close; background ramp; ΔP from jump
+SLOWN,SLOWN base=3000 lev=0.5 nz=lf D=-150,row,3.4747,nan,ok,-149.473126385883,nan,Uncertain: next candidate too close; background ramp; ΔP from jump
+SLOWN,SLOWN base=3000 lev=0.5 nz=flicker+white D=40,truth,3.574127412962563,40,found,44.42519915306684,True,Uncertain: measurement scatter too large for the tolerance (noise or load wander); background ramp; ΔP from jump
+SLOWN,SLOWN base=3000 lev=0.5 nz=flicker+white D=40,row,3.5783,nan,ok,44.42519915306684,nan,Uncertain: measurement scatter too large for the tolerance (noise or load wander); background ramp; ΔP from jump
+SLOWN,SLOWN base=3000 lev=0.5 nz=flicker+white D=-150,truth,3.9127881052761984,-150,found,-150.66520691540427,True,Uncertain: background ramp; ΔP from jump
+SLOWN,SLOWN base=3000 lev=0.5 nz=flicker+white D=-150,row,3.9078333333333335,nan,ok,-150.66520691540427,nan,Uncertain: background ramp; ΔP from jump
+SLOWN,SLOWN base=3000 lev=1.0 nz=flicker D=40,truth,3.861178129828299,40,lost,nan,nan,
+SLOWN,SLOWN base=3000 lev=1.0 nz=flicker D=-150,truth,3.619251887230442,-150,found,-151.62297449158132,True,Uncertain: measurement scatter too large for the tolerance (noise or load wander); background ramp; ΔP from jump
+SLOWN,SLOWN base=3000 lev=1.0 nz=flicker D=-150,row,3.600433333333333,nan,ok,-151.62297449158132,nan,Uncertain: measurement scatter too large for the tolerance (noise or load wander); background ramp; ΔP from jump
+SLOWN,SLOWN base=3000 lev=1.0 nz=lf D=40,truth,3.8202418141117738,40,found,40.240266303714634,True,Uncertain: next candidate too close; measurement scatter too large for the tolerance (noise or load wander); background ramp; possible multiple switches within the transition; ΔP from jump
+SLOWN,SLOWN base=3000 lev=1.0 nz=lf D=40,row,3.8110333333333335,nan,ok,40.240266303714634,nan,Uncertain: next candidate too close; measurement scatter too large for the tolerance (noise or load wander); background ramp; possible multiple switches within the transition; ΔP from jump
+SLOWN,SLOWN base=3000 lev=1.0 nz=lf D=-150,truth,2.920117470717324,-150,found,-150.25309943779394,True,Uncertain: measurement scatter too large for the tolerance (noise or load wander); background ramp; possible multiple switches within the transition; ΔP from jump
+SLOWN,SLOWN base=3000 lev=1.0 nz=lf D=-150,row,2.8929,nan,ok,-150.25309943779394,nan,Uncertain: measurement scatter too large for the tolerance (noise or load wander); background ramp; possible multiple switches within the transition; ΔP from jump
+SLOWN,SLOWN base=3000 lev=1.0 nz=flicker+white D=40,truth,3.306026594186971,40,lost,nan,nan,
+SLOWN,SLOWN base=3000 lev=1.0 nz=flicker+white D=-150,truth,3.9663567837481897,-150,found,-145.82975876677574,True,Uncertain: possible multiple switches within the transition
+SLOWN,SLOWN base=3000 lev=1.0 nz=flicker+white D=-150,row,3.9804666666666666,nan,ok,-145.82975876677574,nan,Uncertain: possible multiple switches within the transition
+SLOWN,SLOWN base=3000 lev=2.0 nz=flicker D=40,truth,3.1880508493311392,40,lost,nan,nan,
+SLOWN,SLOWN base=3000 lev=2.0 nz=flicker D=-150,truth,2.2853815911713906,-150,found,-136.47917502228074,True,Uncertain: background ramp; transient after switch (inrush or another switch; ΔP = settled change)
+SLOWN,SLOWN base=3000 lev=2.0 nz=flicker D=-150,row,2.2858666666666667,nan,ok,-136.47917502228074,nan,Uncertain: background ramp; transient after switch (inrush or another switch; ΔP = settled change)
+SLOWN,SLOWN base=3000 lev=2.0 nz=lf D=40,truth,2.111026722179984,40,found,44.80311659206245,True,Uncertain: measurement scatter too large for the tolerance (noise or load wander); background ramp; unsteady pre-window; ΔP from jump
+SLOWN,SLOWN base=3000 lev=2.0 nz=lf D=40,row,2.1373,nan,ok,44.80311659206245,nan,Uncertain: measurement scatter too large for the tolerance (noise or load wander); background ramp; unsteady pre-window; ΔP from jump
+SLOWN,SLOWN base=3000 lev=2.0 nz=lf D=-150,truth,3.117790398904078,-150,found,-148.8692921534266,True,Uncertain: measurement scatter too large for the tolerance (noise or load wander); background ramp; possible multiple switches within the transition; ΔP from jump
+SLOWN,SLOWN base=3000 lev=2.0 nz=lf D=-150,row,3.1213,nan,ok,-148.8692921534266,nan,Uncertain: measurement scatter too large for the tolerance (noise or load wander); background ramp; possible multiple switches within the transition; ΔP from jump
+SLOWN,SLOWN base=3000 lev=2.0 nz=flicker+white D=40,truth,2.1989769756725748,40,lost,nan,nan,
+SLOWN,SLOWN base=3000 lev=2.0 nz=flicker+white D=-150,truth,2.0092503462822084,-150,found,-121.08279986293837,True,Uncertain: measurement scatter too large for the tolerance (noise or load wander); background ramp; possible multiple switches within the transition; transient after switch (inrush or another switch; ΔP = settled change)
+SLOWN,SLOWN base=3000 lev=2.0 nz=flicker+white D=-150,row,2.0050666666666666,nan,ok,-121.08279986293837,nan,Uncertain: measurement scatter too large for the tolerance (noise or load wander); background ramp; possible multiple switches within the transition; transient after switch (inrush or another switch; ΔP = settled change)

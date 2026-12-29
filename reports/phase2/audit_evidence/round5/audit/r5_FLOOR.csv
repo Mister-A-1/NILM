@@ -1,0 +1,1028 @@
+fam,case,kind,t,true_dp,outcome,dp,sign_ok,status
+FLOOR,FLOOR base=50 nl=1.0 f=60.05 sigma=0.231 mult=6 D=1.38 rep=0,truth,4.32732358881125,1.384227165434491,lost,nan,nan,
+FLOOR,FLOOR base=50 nl=1.0 f=60.05 sigma=0.231 mult=6 D=1.38 rep=1,truth,2.42141508236622,1.384227165434491,lost,nan,nan,
+FLOOR,FLOOR base=50 nl=1.0 f=60.05 sigma=0.231 mult=6 D=1.38 rep=2,truth,2.2647199032430736,1.384227165434491,lost,nan,nan,
+FLOOR,FLOOR base=50 nl=1.0 f=60.05 sigma=0.231 mult=6 D=-1.38 rep=0,truth,2.167855574970663,-1.384227165434491,lost,nan,nan,
+FLOOR,FLOOR base=50 nl=1.0 f=60.05 sigma=0.231 mult=6 D=-1.38 rep=1,truth,3.8586126620576264,-1.384227165434491,lost,nan,nan,
+FLOOR,FLOOR base=50 nl=1.0 f=60.05 sigma=0.231 mult=6 D=-1.38 rep=2,truth,2.150124134181147,-1.384227165434491,lost,nan,nan,
+FLOOR,FLOOR base=50 nl=1.0 f=60.05 sigma=0.231 mult=8 D=1.85 rep=0,truth,3.9171795114332997,1.8456362205793215,lost,nan,nan,
+FLOOR,FLOOR base=50 nl=1.0 f=60.05 sigma=0.231 mult=8 D=1.85 rep=1,truth,3.6979744395140557,1.8456362205793215,lost,nan,nan,
+FLOOR,FLOOR base=50 nl=1.0 f=60.05 sigma=0.231 mult=8 D=1.85 rep=2,truth,2.765324200063255,1.8456362205793215,lost,nan,nan,
+FLOOR,FLOOR base=50 nl=1.0 f=60.05 sigma=0.231 mult=8 D=-1.85 rep=0,truth,2.975500647107113,-1.8456362205793215,lost,nan,nan,
+FLOOR,FLOOR base=50 nl=1.0 f=60.05 sigma=0.231 mult=8 D=-1.85 rep=1,truth,4.22772243004058,-1.8456362205793215,lost,nan,nan,
+FLOOR,FLOOR base=50 nl=1.0 f=60.05 sigma=0.231 mult=8 D=-1.85 rep=2,truth,3.8729163977350023,-1.8456362205793215,lost,nan,nan,
+FLOOR,FLOOR base=50 nl=1.0 f=60.05 sigma=0.231 mult=9 D=2.08 rep=0,truth,1.961421863422521,2.0763407481517366,lost,nan,nan,
+FLOOR,FLOOR base=50 nl=1.0 f=60.05 sigma=0.231 mult=9 D=2.08 rep=1,truth,3.746975135846076,2.0763407481517366,lost,nan,nan,
+FLOOR,FLOOR base=50 nl=1.0 f=60.05 sigma=0.231 mult=9 D=2.08 rep=2,truth,2.7090258682296215,2.0763407481517366,lost,nan,nan,
+FLOOR,FLOOR base=50 nl=1.0 f=60.05 sigma=0.231 mult=9 D=-2.08 rep=0,truth,4.4742214822171835,-2.0763407481517366,lost,nan,nan,
+FLOOR,FLOOR base=50 nl=1.0 f=60.05 sigma=0.231 mult=9 D=-2.08 rep=1,truth,2.1348231791837486,-2.0763407481517366,lost,nan,nan,
+FLOOR,FLOOR base=50 nl=1.0 f=60.05 sigma=0.231 mult=9 D=-2.08 rep=2,truth,2.7314267484571504,-2.0763407481517366,lost,nan,nan,
+FLOOR,FLOOR base=50 nl=1.0 f=60.05 sigma=0.231 mult=10 D=2.31 rep=0,truth,4.329862725316605,2.307045275724152,lost,nan,nan,
+FLOOR,FLOOR base=50 nl=1.0 f=60.05 sigma=0.231 mult=10 D=2.31 rep=1,truth,3.2406097340117275,2.307045275724152,lost,nan,nan,
+FLOOR,FLOOR base=50 nl=1.0 f=60.05 sigma=0.231 mult=10 D=2.31 rep=2,truth,3.7072520203786237,2.307045275724152,lost,nan,nan,
+FLOOR,FLOOR base=50 nl=1.0 f=60.05 sigma=0.231 mult=10 D=-2.31 rep=0,truth,3.314253007828686,-2.307045275724152,lost,nan,nan,
+FLOOR,FLOOR base=50 nl=1.0 f=60.05 sigma=0.231 mult=10 D=-2.31 rep=1,truth,2.1940206581111177,-2.307045275724152,lost,nan,nan,
+FLOOR,FLOOR base=50 nl=1.0 f=60.05 sigma=0.231 mult=10 D=-2.31 rep=2,truth,1.663633709289906,-2.307045275724152,lost,nan,nan,
+FLOOR,FLOOR base=50 nl=1.0 f=60.05 sigma=0.231 mult=11 D=2.54 rep=0,truth,1.7851387064000175,2.5377498032965673,lost,nan,nan,
+FLOOR,FLOOR base=50 nl=1.0 f=60.05 sigma=0.231 mult=11 D=2.54 rep=1,truth,2.580393901911205,2.5377498032965673,lost,nan,nan,
+FLOOR,FLOOR base=50 nl=1.0 f=60.05 sigma=0.231 mult=11 D=2.54 rep=2,truth,1.7762289875571304,2.5377498032965673,lost,nan,nan,
+FLOOR,FLOOR base=50 nl=1.0 f=60.05 sigma=0.231 mult=11 D=-2.54 rep=0,truth,2.009735721207931,-2.5377498032965673,lost,nan,nan,
+FLOOR,FLOOR base=50 nl=1.0 f=60.05 sigma=0.231 mult=11 D=-2.54 rep=1,truth,2.957673935261338,-2.5377498032965673,lost,nan,nan,
+FLOOR,FLOOR base=50 nl=1.0 f=60.05 sigma=0.231 mult=11 D=-2.54 rep=2,truth,2.565544988725775,-2.5377498032965673,lost,nan,nan,
+FLOOR,FLOOR base=50 nl=1.0 f=60.05 sigma=0.231 mult=12 D=2.77 rep=0,truth,3.186429099888957,2.768454330868982,lost,nan,nan,
+FLOOR,FLOOR base=50 nl=1.0 f=60.05 sigma=0.231 mult=12 D=2.77 rep=1,truth,2.5298905309386948,2.768454330868982,lost,nan,nan,
+FLOOR,FLOOR base=50 nl=1.0 f=60.05 sigma=0.231 mult=12 D=2.77 rep=2,truth,3.168172700472996,2.768454330868982,lost,nan,nan,
+FLOOR,FLOOR base=50 nl=1.0 f=60.05 sigma=0.231 mult=12 D=-2.77 rep=0,truth,3.428895215606127,-2.768454330868982,lost,nan,nan,
+FLOOR,FLOOR base=50 nl=1.0 f=60.05 sigma=0.231 mult=12 D=-2.77 rep=1,truth,4.062985611904187,-2.768454330868982,lost,nan,nan,
+FLOOR,FLOOR base=50 nl=1.0 f=60.05 sigma=0.231 mult=12 D=-2.77 rep=2,truth,1.600548369937619,-2.768454330868982,lost,nan,nan,
+FLOOR,FLOOR base=50 nl=1.0 f=60.05 sigma=0.231 mult=14 D=3.23 rep=0,truth,3.7522943265914703,3.229863386013813,lost,nan,nan,
+FLOOR,FLOOR base=50 nl=1.0 f=60.05 sigma=0.231 mult=14 D=3.23 rep=1,truth,2.621067732426397,3.229863386013813,lost,nan,nan,
+FLOOR,FLOOR base=50 nl=1.0 f=60.05 sigma=0.231 mult=14 D=3.23 rep=2,truth,2.247660466327158,3.229863386013813,lost,nan,nan,
+FLOOR,FLOOR base=50 nl=1.0 f=60.05 sigma=0.231 mult=14 D=-3.23 rep=0,truth,1.8345827032532136,-3.229863386013813,lost,nan,nan,
+FLOOR,FLOOR base=50 nl=1.0 f=60.05 sigma=0.231 mult=14 D=-3.23 rep=1,truth,3.1163171157998484,-3.229863386013813,lost,nan,nan,
+FLOOR,FLOOR base=50 nl=1.0 f=60.05 sigma=0.231 mult=14 D=-3.23 rep=2,truth,3.618305932720954,-3.229863386013813,lost,nan,nan,
+FLOOR,FLOOR base=50 nl=1.0 f=60.05 sigma=0.231 mult=16 D=3.69 rep=0,truth,4.499115371456985,3.691272441158643,lost,nan,nan,
+FLOOR,FLOOR base=50 nl=1.0 f=60.05 sigma=0.231 mult=16 D=3.69 rep=1,truth,2.4315754071744355,3.691272441158643,lost,nan,nan,
+FLOOR,FLOOR base=50 nl=1.0 f=60.05 sigma=0.231 mult=16 D=3.69 rep=2,truth,4.447100631256355,3.691272441158643,lost,nan,nan,
+FLOOR,FLOOR base=50 nl=1.0 f=60.05 sigma=0.231 mult=16 D=-3.69 rep=0,truth,3.080878527980989,-3.691272441158643,lost,nan,nan,
+FLOOR,FLOOR base=50 nl=1.0 f=60.05 sigma=0.231 mult=16 D=-3.69 rep=1,truth,4.18472467601206,-3.691272441158643,lost,nan,nan,
+FLOOR,FLOOR base=50 nl=1.0 f=60.05 sigma=0.231 mult=16 D=-3.69 rep=2,truth,1.7714826330369604,-3.691272441158643,lost,nan,nan,
+FLOOR,FLOOR base=50 nl=1.0 f=49.97 sigma=0.194 mult=6 D=1.16 rep=0,truth,1.6695808990245071,1.1639194908480501,lost,nan,nan,
+FLOOR,FLOOR base=50 nl=1.0 f=49.97 sigma=0.194 mult=6 D=1.16 rep=1,truth,2.8170400237356574,1.1639194908480501,lost,nan,nan,
+FLOOR,FLOOR base=50 nl=1.0 f=49.97 sigma=0.194 mult=6 D=1.16 rep=2,truth,1.567411051027802,1.1639194908480501,lost,nan,nan,
+FLOOR,FLOOR base=50 nl=1.0 f=49.97 sigma=0.194 mult=6 D=-1.16 rep=0,truth,2.4213677429957206,-1.1639194908480501,lost,nan,nan,
+FLOOR,FLOOR base=50 nl=1.0 f=49.97 sigma=0.194 mult=6 D=-1.16 rep=1,truth,1.5901104657872536,-1.1639194908480501,lost,nan,nan,
+FLOOR,FLOOR base=50 nl=1.0 f=49.97 sigma=0.194 mult=6 D=-1.16 rep=2,truth,3.9557338808131703,-1.1639194908480501,lost,nan,nan,
+FLOOR,FLOOR base=50 nl=1.0 f=49.97 sigma=0.194 mult=8 D=1.55 rep=0,truth,1.7426632023321953,1.551892654464067,lost,nan,nan,
+FLOOR,FLOOR base=50 nl=1.0 f=49.97 sigma=0.194 mult=8 D=1.55 rep=1,truth,3.159928571941283,1.551892654464067,lost,nan,nan,
+FLOOR,FLOOR base=50 nl=1.0 f=49.97 sigma=0.194 mult=8 D=1.55 rep=2,truth,4.4055637778889265,1.551892654464067,lost,nan,nan,
+FLOOR,FLOOR base=50 nl=1.0 f=49.97 sigma=0.194 mult=8 D=-1.55 rep=0,truth,2.9116124566882196,-1.551892654464067,lost,nan,nan,
+FLOOR,FLOOR base=50 nl=1.0 f=49.97 sigma=0.194 mult=8 D=-1.55 rep=1,truth,2.4308294272888773,-1.551892654464067,lost,nan,nan,
+FLOOR,FLOOR base=50 nl=1.0 f=49.97 sigma=0.194 mult=8 D=-1.55 rep=2,truth,4.069308158727072,-1.551892654464067,lost,nan,nan,
+FLOOR,FLOOR base=50 nl=1.0 f=49.97 sigma=0.194 mult=9 D=1.75 rep=0,truth,3.718336236059118,1.7458792362720754,lost,nan,nan,
+FLOOR,FLOOR base=50 nl=1.0 f=49.97 sigma=0.194 mult=9 D=1.75 rep=1,truth,1.9124814996753,1.7458792362720754,lost,nan,nan,
+FLOOR,FLOOR base=50 nl=1.0 f=49.97 sigma=0.194 mult=9 D=1.75 rep=2,truth,2.793366551913967,1.7458792362720754,lost,nan,nan,
+FLOOR,FLOOR base=50 nl=1.0 f=49.97 sigma=0.194 mult=9 D=-1.75 rep=0,truth,2.5698732879246795,-1.7458792362720754,lost,nan,nan,
+FLOOR,FLOOR base=50 nl=1.0 f=49.97 sigma=0.194 mult=9 D=-1.75 rep=1,truth,3.9111292307045966,-1.7458792362720754,lost,nan,nan,
+FLOOR,FLOOR base=50 nl=1.0 f=49.97 sigma=0.194 mult=9 D=-1.75 rep=2,truth,2.9719861724157464,-1.7458792362720754,lost,nan,nan,
+FLOOR,FLOOR base=50 nl=1.0 f=49.97 sigma=0.194 mult=10 D=1.94 rep=0,truth,2.7593527136586093,1.9398658180800838,lost,nan,nan,
+FLOOR,FLOOR base=50 nl=1.0 f=49.97 sigma=0.194 mult=10 D=1.94 rep=1,truth,2.7605252988714137,1.9398658180800838,lost,nan,nan,
+FLOOR,FLOOR base=50 nl=1.0 f=49.97 sigma=0.194 mult=10 D=1.94 rep=2,truth,3.6682153846711265,1.9398658180800838,lost,nan,nan,
+FLOOR,FLOOR base=50 nl=1.0 f=49.97 sigma=0.194 mult=10 D=-1.94 rep=0,truth,4.423902421901198,-1.9398658180800838,lost,nan,nan,
+FLOOR,FLOOR base=50 nl=1.0 f=49.97 sigma=0.194 mult=10 D=-1.94 rep=1,truth,3.4092657638903843,-1.9398658180800838,lost,nan,nan,
+FLOOR,FLOOR base=50 nl=1.0 f=49.97 sigma=0.194 mult=10 D=-1.94 rep=2,truth,2.7771947746600727,-1.9398658180800838,lost,nan,nan,
+FLOOR,FLOOR base=50 nl=1.0 f=49.97 sigma=0.194 mult=11 D=2.13 rep=0,truth,3.356851880742074,2.133852399888092,lost,nan,nan,
+FLOOR,FLOOR base=50 nl=1.0 f=49.97 sigma=0.194 mult=11 D=2.13 rep=1,truth,4.49578610439677,2.133852399888092,lost,nan,nan,
+FLOOR,FLOOR base=50 nl=1.0 f=49.97 sigma=0.194 mult=11 D=2.13 rep=2,truth,4.2009814274551385,2.133852399888092,lost,nan,nan,
+FLOOR,FLOOR base=50 nl=1.0 f=49.97 sigma=0.194 mult=11 D=-2.13 rep=0,truth,1.7813679523365267,-2.133852399888092,lost,nan,nan,
+FLOOR,FLOOR base=50 nl=1.0 f=49.97 sigma=0.194 mult=11 D=-2.13 rep=1,truth,2.2249148491422575,-2.133852399888092,lost,nan,nan,
+FLOOR,FLOOR base=50 nl=1.0 f=49.97 sigma=0.194 mult=11 D=-2.13 rep=2,truth,3.1309647470622224,-2.133852399888092,lost,nan,nan,
+FLOOR,FLOOR base=50 nl=1.0 f=49.97 sigma=0.194 mult=12 D=2.33 rep=0,truth,2.9322385308276746,2.3278389816961003,lost,nan,nan,
+FLOOR,FLOOR base=50 nl=1.0 f=49.97 sigma=0.194 mult=12 D=2.33 rep=1,truth,2.7838421990148325,2.3278389816961003,lost,nan,nan,
+FLOOR,FLOOR base=50 nl=1.0 f=49.97 sigma=0.194 mult=12 D=2.33 rep=2,truth,2.4830714794556226,2.3278389816961003,lost,nan,nan,
+FLOOR,FLOOR base=50 nl=1.0 f=49.97 sigma=0.194 mult=12 D=-2.33 rep=0,truth,3.976657040635529,-2.3278389816961003,lost,nan,nan,
+FLOOR,FLOOR base=50 nl=1.0 f=49.97 sigma=0.194 mult=12 D=-2.33 rep=1,truth,3.0684905158858835,-2.3278389816961003,lost,nan,nan,
+FLOOR,FLOOR base=50 nl=1.0 f=49.97 sigma=0.194 mult=12 D=-2.33 rep=2,truth,1.6403106376427505,-2.3278389816961003,lost,nan,nan,
+FLOOR,FLOOR base=50 nl=1.0 f=49.97 sigma=0.194 mult=14 D=2.72 rep=0,truth,3.220764490092357,2.715812145312117,lost,nan,nan,
+FLOOR,FLOOR base=50 nl=1.0 f=49.97 sigma=0.194 mult=14 D=2.72 rep=1,truth,4.455682430664822,2.715812145312117,lost,nan,nan,
+FLOOR,FLOOR base=50 nl=1.0 f=49.97 sigma=0.194 mult=14 D=2.72 rep=2,truth,2.6219821533255576,2.715812145312117,lost,nan,nan,
+FLOOR,FLOOR base=50 nl=1.0 f=49.97 sigma=0.194 mult=14 D=-2.72 rep=0,truth,2.6457648655918047,-2.715812145312117,lost,nan,nan,
+FLOOR,FLOOR base=50 nl=1.0 f=49.97 sigma=0.194 mult=14 D=-2.72 rep=1,truth,4.03914360128776,-2.715812145312117,lost,nan,nan,
+FLOOR,FLOOR base=50 nl=1.0 f=49.97 sigma=0.194 mult=14 D=-2.72 rep=2,truth,3.273728491041962,-2.715812145312117,lost,nan,nan,
+FLOOR,FLOOR base=50 nl=1.0 f=49.97 sigma=0.194 mult=16 D=3.10 rep=0,truth,3.1009984283260756,3.103785308928134,lost,nan,nan,
+FLOOR,FLOOR base=50 nl=1.0 f=49.97 sigma=0.194 mult=16 D=3.10 rep=1,truth,2.0567611998931787,3.103785308928134,lost,nan,nan,
+FLOOR,FLOOR base=50 nl=1.0 f=49.97 sigma=0.194 mult=16 D=3.10 rep=2,truth,3.1698081669531146,3.103785308928134,lost,nan,nan,
+FLOOR,FLOOR base=50 nl=1.0 f=49.97 sigma=0.194 mult=16 D=-3.10 rep=0,truth,1.9881942315612249,-3.103785308928134,lost,nan,nan,
+FLOOR,FLOOR base=50 nl=1.0 f=49.97 sigma=0.194 mult=16 D=-3.10 rep=1,truth,3.20885577325009,-3.103785308928134,lost,nan,nan,
+FLOOR,FLOOR base=50 nl=1.0 f=49.97 sigma=0.194 mult=16 D=-3.10 rep=2,truth,3.842230415829208,-3.103785308928134,lost,nan,nan,
+FLOOR,FLOOR base=50 nl=3.0 f=60.05 sigma=0.647 mult=6 D=3.88 rep=0,truth,1.738798290860887,3.8821428787113526,lost,nan,nan,
+FLOOR,FLOOR base=50 nl=3.0 f=60.05 sigma=0.647 mult=6 D=3.88 rep=1,truth,3.798884604603977,3.8821428787113526,lost,nan,nan,
+FLOOR,FLOOR base=50 nl=3.0 f=60.05 sigma=0.647 mult=6 D=3.88 rep=2,truth,3.9520189819880414,3.8821428787113526,lost,nan,nan,
+FLOOR,FLOOR base=50 nl=3.0 f=60.05 sigma=0.647 mult=6 D=-3.88 rep=0,truth,1.7364728906160973,-3.8821428787113526,lost,nan,nan,
+FLOOR,FLOOR base=50 nl=3.0 f=60.05 sigma=0.647 mult=6 D=-3.88 rep=1,truth,3.9889057284602787,-3.8821428787113526,lost,nan,nan,
+FLOOR,FLOOR base=50 nl=3.0 f=60.05 sigma=0.647 mult=6 D=-3.88 rep=2,truth,1.6693172088767732,-3.8821428787113526,lost,nan,nan,
+FLOOR,FLOOR base=50 nl=3.0 f=60.05 sigma=0.647 mult=8 D=5.18 rep=0,truth,4.31772070368875,5.17619050494847,lost,nan,nan,
+FLOOR,FLOOR base=50 nl=3.0 f=60.05 sigma=0.647 mult=8 D=5.18 rep=1,truth,2.4836767666763193,5.17619050494847,found,5.042177504095932,True,Verified
+FLOOR,FLOOR base=50 nl=3.0 f=60.05 sigma=0.647 mult=8 D=5.18 rep=1,row,2.4903333333333335,nan,ok,5.042177504095932,nan,Verified
+FLOOR,FLOOR base=50 nl=3.0 f=60.05 sigma=0.647 mult=8 D=5.18 rep=2,truth,2.5214393773368835,5.17619050494847,lost,nan,nan,
+FLOOR,FLOOR base=50 nl=3.0 f=60.05 sigma=0.647 mult=8 D=-5.18 rep=0,truth,2.6024461628051228,-5.17619050494847,lost,nan,nan,
+FLOOR,FLOOR base=50 nl=3.0 f=60.05 sigma=0.647 mult=8 D=-5.18 rep=1,truth,2.3521807166477133,-5.17619050494847,found,-7.586731702385357,True,"Uncertain: level change below minimum ΔP (spike, cancelling switches, or a jump at the noise limit); ΔP from jump"
+FLOOR,FLOOR base=50 nl=3.0 f=60.05 sigma=0.647 mult=8 D=-5.18 rep=1,row,2.3422,nan,ok,-7.586731702385357,nan,"Uncertain: level change below minimum ΔP (spike, cancelling switches, or a jump at the noise limit); ΔP from jump"
+FLOOR,FLOOR base=50 nl=3.0 f=60.05 sigma=0.647 mult=8 D=-5.18 rep=2,truth,1.7638806123051616,-5.17619050494847,lost,nan,nan,
+FLOOR,FLOOR base=50 nl=3.0 f=60.05 sigma=0.647 mult=9 D=5.82 rep=0,truth,3.199428266942288,5.823214318067029,found,5.7259767959189745,True,Uncertain: possible multiple switches within the transition
+FLOOR,FLOOR base=50 nl=3.0 f=60.05 sigma=0.647 mult=9 D=5.82 rep=0,row,3.1944666666666666,nan,ok,5.7259767959189745,nan,Uncertain: possible multiple switches within the transition
+FLOOR,FLOOR base=50 nl=3.0 f=60.05 sigma=0.647 mult=9 D=5.82 rep=1,truth,1.752801106550402,5.823214318067029,lost,nan,nan,
+FLOOR,FLOOR base=50 nl=3.0 f=60.05 sigma=0.647 mult=9 D=5.82 rep=2,truth,2.6913107829055907,5.823214318067029,lost,nan,nan,
+FLOOR,FLOOR base=50 nl=3.0 f=60.05 sigma=0.647 mult=9 D=-5.82 rep=0,truth,1.9155697921550465,-5.823214318067029,found,-6.481037133405714,True,Verified
+FLOOR,FLOOR base=50 nl=3.0 f=60.05 sigma=0.647 mult=9 D=-5.82 rep=0,row,1.9067666666666667,nan,ok,-6.481037133405714,nan,Verified
+FLOOR,FLOOR base=50 nl=3.0 f=60.05 sigma=0.647 mult=9 D=-5.82 rep=1,truth,3.364382216749409,-5.823214318067029,lost,nan,nan,
+FLOOR,FLOOR base=50 nl=3.0 f=60.05 sigma=0.647 mult=9 D=-5.82 rep=2,truth,2.2163932056336444,-5.823214318067029,lost,nan,nan,
+FLOOR,FLOOR base=50 nl=3.0 f=60.05 sigma=0.647 mult=10 D=6.47 rep=0,truth,1.7571423405916498,6.470238131185587,lost,nan,nan,
+FLOOR,FLOOR base=50 nl=3.0 f=60.05 sigma=0.647 mult=10 D=6.47 rep=1,truth,1.5507132022334966,6.470238131185587,found,6.418973181572859,True,Uncertain: transient after switch (inrush or another switch; ΔP = settled change)
+FLOOR,FLOOR base=50 nl=3.0 f=60.05 sigma=0.647 mult=10 D=6.47 rep=1,row,1.5463,nan,ok,6.418973181572859,nan,Uncertain: transient after switch (inrush or another switch; ΔP = settled change)
+FLOOR,FLOOR base=50 nl=3.0 f=60.05 sigma=0.647 mult=10 D=6.47 rep=2,truth,3.9445297797229832,6.470238131185587,lost,nan,nan,
+FLOOR,FLOOR base=50 nl=3.0 f=60.05 sigma=0.647 mult=10 D=-6.47 rep=0,truth,2.493058385169464,-6.470238131185587,lost,nan,nan,
+FLOOR,FLOOR base=50 nl=3.0 f=60.05 sigma=0.647 mult=10 D=-6.47 rep=1,truth,3.969817100782246,-6.470238131185587,lost,nan,nan,
+FLOOR,FLOOR base=50 nl=3.0 f=60.05 sigma=0.647 mult=10 D=-6.47 rep=2,truth,4.20446539465291,-6.470238131185587,found,-5.8617760927317235,True,Uncertain: unsettled transition (possible multiple steps)
+FLOOR,FLOOR base=50 nl=3.0 f=60.05 sigma=0.647 mult=10 D=-6.47 rep=2,row,4.1941,nan,ok,-5.8617760927317235,nan,Uncertain: unsettled transition (possible multiple steps)
+FLOOR,FLOOR base=50 nl=3.0 f=60.05 sigma=0.647 mult=11 D=7.12 rep=0,truth,1.6557209252839562,7.117261944304146,found,7.198465971096482,True,Verified
+FLOOR,FLOOR base=50 nl=3.0 f=60.05 sigma=0.647 mult=11 D=7.12 rep=0,row,1.6541,nan,ok,7.198465971096482,nan,Verified
+FLOOR,FLOOR base=50 nl=3.0 f=60.05 sigma=0.647 mult=11 D=7.12 rep=1,truth,1.992605717523549,7.117261944304146,found,7.1151577305849685,True,Verified
+FLOOR,FLOOR base=50 nl=3.0 f=60.05 sigma=0.647 mult=11 D=7.12 rep=1,row,1.9969666666666666,nan,ok,7.1151577305849685,nan,Verified
+FLOOR,FLOOR base=50 nl=3.0 f=60.05 sigma=0.647 mult=11 D=7.12 rep=2,truth,1.7889000247180076,7.117261944304146,found,7.88504976070562,True,Uncertain: transient after switch (inrush or another switch; ΔP = settled change)
+FLOOR,FLOOR base=50 nl=3.0 f=60.05 sigma=0.647 mult=11 D=7.12 rep=2,row,1.7917,nan,ok,7.88504976070562,nan,Uncertain: transient after switch (inrush or another switch; ΔP = settled change)
+FLOOR,FLOOR base=50 nl=3.0 f=60.05 sigma=0.647 mult=11 D=-7.12 rep=0,truth,2.0190837703784226,-7.117261944304146,found,-7.660507322579221,True,Verified
+FLOOR,FLOOR base=50 nl=3.0 f=60.05 sigma=0.647 mult=11 D=-7.12 rep=0,row,2.0074,nan,ok,-7.660507322579221,nan,Verified
+FLOOR,FLOOR base=50 nl=3.0 f=60.05 sigma=0.647 mult=11 D=-7.12 rep=1,truth,2.2593362973837,-7.117261944304146,found,-6.9664891363793515,True,Verified
+FLOOR,FLOOR base=50 nl=3.0 f=60.05 sigma=0.647 mult=11 D=-7.12 rep=1,row,2.253633333333333,nan,ok,-6.9664891363793515,nan,Verified
+FLOOR,FLOOR base=50 nl=3.0 f=60.05 sigma=0.647 mult=11 D=-7.12 rep=2,truth,2.098693067765514,-7.117261944304146,lost,nan,nan,
+FLOOR,FLOOR base=50 nl=3.0 f=60.05 sigma=0.647 mult=12 D=7.76 rep=0,truth,2.0026444540971795,7.764285757422705,found,7.466649241154201,True,Uncertain: transient after switch (inrush or another switch; ΔP = settled change)
+FLOOR,FLOOR base=50 nl=3.0 f=60.05 sigma=0.647 mult=12 D=7.76 rep=0,row,1.9903666666666666,nan,ok,7.466649241154201,nan,Uncertain: transient after switch (inrush or another switch; ΔP = settled change)
+FLOOR,FLOOR base=50 nl=3.0 f=60.05 sigma=0.647 mult=12 D=7.76 rep=1,truth,4.012996016142035,7.764285757422705,found,7.520235113649925,True,Verified
+FLOOR,FLOOR base=50 nl=3.0 f=60.05 sigma=0.647 mult=12 D=7.76 rep=1,row,4.019033333333334,nan,ok,7.520235113649925,nan,Verified
+FLOOR,FLOOR base=50 nl=3.0 f=60.05 sigma=0.647 mult=12 D=7.76 rep=2,truth,4.187288498900072,7.764285757422705,found,7.4004129429171215,True,Verified
+FLOOR,FLOOR base=50 nl=3.0 f=60.05 sigma=0.647 mult=12 D=7.76 rep=2,row,4.176,nan,ok,7.4004129429171215,nan,Verified
+FLOOR,FLOOR base=50 nl=3.0 f=60.05 sigma=0.647 mult=12 D=-7.76 rep=0,truth,3.9197211994862133,-7.764285757422705,lost,nan,nan,
+FLOOR,FLOOR base=50 nl=3.0 f=60.05 sigma=0.647 mult=12 D=-7.76 rep=1,truth,4.125271957400095,-7.764285757422705,found,-8.071041625732398,True,Verified
+FLOOR,FLOOR base=50 nl=3.0 f=60.05 sigma=0.647 mult=12 D=-7.76 rep=1,row,4.121933333333334,nan,ok,-8.071041625732398,nan,Verified
+FLOOR,FLOOR base=50 nl=3.0 f=60.05 sigma=0.647 mult=12 D=-7.76 rep=2,truth,3.06597223387652,-7.764285757422705,found,-8.019330696385879,True,Verified
+FLOOR,FLOOR base=50 nl=3.0 f=60.05 sigma=0.647 mult=12 D=-7.76 rep=2,row,3.0698666666666665,nan,ok,-8.019330696385879,nan,Verified
+FLOOR,FLOOR base=50 nl=3.0 f=60.05 sigma=0.647 mult=14 D=9.06 rep=0,truth,1.9075183873687838,9.058333383659821,found,9.010753594084512,True,Verified
+FLOOR,FLOOR base=50 nl=3.0 f=60.05 sigma=0.647 mult=14 D=9.06 rep=0,row,1.8962,nan,ok,9.010753594084512,nan,Verified
+FLOOR,FLOOR base=50 nl=3.0 f=60.05 sigma=0.647 mult=14 D=9.06 rep=1,truth,1.919514485329191,9.058333383659821,found,9.00021190709694,True,Verified
+FLOOR,FLOOR base=50 nl=3.0 f=60.05 sigma=0.647 mult=14 D=9.06 rep=1,row,1.9142666666666666,nan,ok,9.00021190709694,nan,Verified
+FLOOR,FLOOR base=50 nl=3.0 f=60.05 sigma=0.647 mult=14 D=9.06 rep=2,truth,2.5893190199087726,9.058333383659821,found,9.10553222620863,True,Verified
+FLOOR,FLOOR base=50 nl=3.0 f=60.05 sigma=0.647 mult=14 D=9.06 rep=2,row,2.587833333333333,nan,ok,9.10553222620863,nan,Verified
+FLOOR,FLOOR base=50 nl=3.0 f=60.05 sigma=0.647 mult=14 D=-9.06 rep=0,truth,1.6540976427770342,-9.058333383659821,found,-9.43237765469069,True,Verified
+FLOOR,FLOOR base=50 nl=3.0 f=60.05 sigma=0.647 mult=14 D=-9.06 rep=0,row,1.6428333333333334,nan,ok,-9.43237765469069,nan,Verified
+FLOOR,FLOOR base=50 nl=3.0 f=60.05 sigma=0.647 mult=14 D=-9.06 rep=1,truth,2.636570419182345,-9.058333383659821,found,-9.017258658527844,True,Verified
+FLOOR,FLOOR base=50 nl=3.0 f=60.05 sigma=0.647 mult=14 D=-9.06 rep=1,row,2.6289333333333333,nan,ok,-9.017258658527844,nan,Verified
+FLOOR,FLOOR base=50 nl=3.0 f=60.05 sigma=0.647 mult=14 D=-9.06 rep=2,truth,2.5478904069149726,-9.058333383659821,found,-9.054618629152287,True,Verified
+FLOOR,FLOOR base=50 nl=3.0 f=60.05 sigma=0.647 mult=14 D=-9.06 rep=2,row,2.547066666666667,nan,ok,-9.054618629152287,nan,Verified
+FLOOR,FLOOR base=50 nl=3.0 f=60.05 sigma=0.647 mult=16 D=10.35 rep=0,truth,2.4063637359556957,10.35238100989694,found,10.144360685225891,True,Verified
+FLOOR,FLOOR base=50 nl=3.0 f=60.05 sigma=0.647 mult=16 D=10.35 rep=0,row,2.3985666666666665,nan,ok,10.144360685225891,nan,Verified
+FLOOR,FLOOR base=50 nl=3.0 f=60.05 sigma=0.647 mult=16 D=10.35 rep=1,truth,2.65324383026439,10.35238100989694,found,9.729196194701203,True,Uncertain: background ramp
+FLOOR,FLOOR base=50 nl=3.0 f=60.05 sigma=0.647 mult=16 D=10.35 rep=1,row,2.6414333333333335,nan,ok,9.729196194701203,nan,Uncertain: background ramp
+FLOOR,FLOOR base=50 nl=3.0 f=60.05 sigma=0.647 mult=16 D=10.35 rep=2,truth,4.299293122542301,10.35238100989694,found,10.972614978658001,True,Verified
+FLOOR,FLOOR base=50 nl=3.0 f=60.05 sigma=0.647 mult=16 D=10.35 rep=2,row,4.2998,nan,ok,10.972614978658001,nan,Verified
+FLOOR,FLOOR base=50 nl=3.0 f=60.05 sigma=0.647 mult=16 D=-10.35 rep=0,truth,1.6565319305818904,-10.35238100989694,found,-11.032998507185454,True,Uncertain: unsteady pre-window; ΔP from jump
+FLOOR,FLOOR base=50 nl=3.0 f=60.05 sigma=0.647 mult=16 D=-10.35 rep=0,row,1.656,nan,ok,-11.032998507185454,nan,Uncertain: unsteady pre-window; ΔP from jump
+FLOOR,FLOOR base=50 nl=3.0 f=60.05 sigma=0.647 mult=16 D=-10.35 rep=1,truth,3.2644230783350916,-10.35238100989694,found,-10.46828315111788,True,Verified
+FLOOR,FLOOR base=50 nl=3.0 f=60.05 sigma=0.647 mult=16 D=-10.35 rep=1,row,3.2645,nan,ok,-10.46828315111788,nan,Verified
+FLOOR,FLOOR base=50 nl=3.0 f=60.05 sigma=0.647 mult=16 D=-10.35 rep=2,truth,3.9706554404197005,-10.35238100989694,found,-12.370672037839299,True,Uncertain: unsteady pre-window; ΔP from jump
+FLOOR,FLOOR base=50 nl=3.0 f=60.05 sigma=0.647 mult=16 D=-10.35 rep=2,row,3.9737,nan,ok,-12.370672037839299,nan,Uncertain: unsteady pre-window; ΔP from jump
+FLOOR,FLOOR base=50 nl=3.0 f=49.97 sigma=0.584 mult=6 D=3.50 rep=0,truth,4.057397902591604,3.5043014221671296,lost,nan,nan,
+FLOOR,FLOOR base=50 nl=3.0 f=49.97 sigma=0.584 mult=6 D=3.50 rep=1,truth,2.2517817265716507,3.5043014221671296,lost,nan,nan,
+FLOOR,FLOOR base=50 nl=3.0 f=49.97 sigma=0.584 mult=6 D=3.50 rep=2,truth,2.669804522767234,3.5043014221671296,lost,nan,nan,
+FLOOR,FLOOR base=50 nl=3.0 f=49.97 sigma=0.584 mult=6 D=-3.50 rep=0,truth,3.877645881869096,-3.5043014221671296,lost,nan,nan,
+FLOOR,FLOOR base=50 nl=3.0 f=49.97 sigma=0.584 mult=6 D=-3.50 rep=1,truth,4.02927329698397,-3.5043014221671296,lost,nan,nan,
+FLOOR,FLOOR base=50 nl=3.0 f=49.97 sigma=0.584 mult=6 D=-3.50 rep=2,truth,2.3187344735939273,-3.5043014221671296,lost,nan,nan,
+FLOOR,FLOOR base=50 nl=3.0 f=49.97 sigma=0.584 mult=8 D=4.67 rep=0,truth,3.036466471617113,4.67240189622284,found,7.452481372198896,True,"Uncertain: level change below minimum ΔP (spike, cancelling switches, or a jump at the noise limit); ΔP from jump"
+FLOOR,FLOOR base=50 nl=3.0 f=49.97 sigma=0.584 mult=8 D=4.67 rep=0,row,3.0276666666666667,nan,ok,7.452481372198896,nan,"Uncertain: level change below minimum ΔP (spike, cancelling switches, or a jump at the noise limit); ΔP from jump"
+FLOOR,FLOOR base=50 nl=3.0 f=49.97 sigma=0.584 mult=8 D=4.67 rep=1,truth,1.7847700677218579,4.67240189622284,found,6.816406508231765,True,"Uncertain: level change below minimum ΔP (spike, cancelling switches, or a jump at the noise limit); ΔP from jump"
+FLOOR,FLOOR base=50 nl=3.0 f=49.97 sigma=0.584 mult=8 D=4.67 rep=1,row,1.7831666666666666,nan,ok,6.816406508231765,nan,"Uncertain: level change below minimum ΔP (spike, cancelling switches, or a jump at the noise limit); ΔP from jump"
+FLOOR,FLOOR base=50 nl=3.0 f=49.97 sigma=0.584 mult=8 D=4.67 rep=2,truth,4.241247238147311,4.67240189622284,lost,nan,nan,
+FLOOR,FLOOR base=50 nl=3.0 f=49.97 sigma=0.584 mult=8 D=-4.67 rep=0,truth,3.6733948862182193,-4.67240189622284,found,-5.63119308583488,True,"Uncertain: level change below minimum ΔP (spike, cancelling switches, or a jump at the noise limit); ΔP from jump"
+FLOOR,FLOOR base=50 nl=3.0 f=49.97 sigma=0.584 mult=8 D=-4.67 rep=0,row,3.669033333333333,nan,ok,-5.63119308583488,nan,"Uncertain: level change below minimum ΔP (spike, cancelling switches, or a jump at the noise limit); ΔP from jump"
+FLOOR,FLOOR base=50 nl=3.0 f=49.97 sigma=0.584 mult=8 D=-4.67 rep=1,truth,3.971198846127127,-4.67240189622284,lost,nan,nan,
+FLOOR,FLOOR base=50 nl=3.0 f=49.97 sigma=0.584 mult=8 D=-4.67 rep=2,truth,2.2711642768889524,-4.67240189622284,lost,nan,nan,
+FLOOR,FLOOR base=50 nl=3.0 f=49.97 sigma=0.584 mult=9 D=5.26 rep=0,truth,1.5090718641960277,5.256452133250694,lost,nan,nan,
+FLOOR,FLOOR base=50 nl=3.0 f=49.97 sigma=0.584 mult=9 D=5.26 rep=1,truth,2.257014454409606,5.256452133250694,found,6.62861644032396,True,"Uncertain: level change below minimum ΔP (spike, cancelling switches, or a jump at the noise limit); ΔP from jump"
+FLOOR,FLOOR base=50 nl=3.0 f=49.97 sigma=0.584 mult=9 D=5.26 rep=1,row,2.2509,nan,ok,6.62861644032396,nan,"Uncertain: level change below minimum ΔP (spike, cancelling switches, or a jump at the noise limit); ΔP from jump"
+FLOOR,FLOOR base=50 nl=3.0 f=49.97 sigma=0.584 mult=9 D=5.26 rep=2,truth,3.2049365217531713,5.256452133250694,found,5.179292897081417,True,Verified
+FLOOR,FLOOR base=50 nl=3.0 f=49.97 sigma=0.584 mult=9 D=5.26 rep=2,row,3.2029,nan,ok,5.179292897081417,nan,Verified
+FLOOR,FLOOR base=50 nl=3.0 f=49.97 sigma=0.584 mult=9 D=-5.26 rep=0,truth,2.6439733695405216,-5.256452133250694,lost,nan,nan,
+FLOOR,FLOOR base=50 nl=3.0 f=49.97 sigma=0.584 mult=9 D=-5.26 rep=1,truth,1.9468898618395343,-5.256452133250694,found,-5.169453531252046,True,Uncertain: possible multiple switches within the transition
+FLOOR,FLOOR base=50 nl=3.0 f=49.97 sigma=0.584 mult=9 D=-5.26 rep=1,row,1.9431,nan,ok,-5.169453531252046,nan,Uncertain: possible multiple switches within the transition
+FLOOR,FLOOR base=50 nl=3.0 f=49.97 sigma=0.584 mult=9 D=-5.26 rep=2,truth,2.720788638849874,-5.256452133250694,found,-5.717237432063449,True,Verified
+FLOOR,FLOOR base=50 nl=3.0 f=49.97 sigma=0.584 mult=9 D=-5.26 rep=2,row,2.711133333333333,nan,ok,-5.717237432063449,nan,Verified
+FLOOR,FLOOR base=50 nl=3.0 f=49.97 sigma=0.584 mult=10 D=5.84 rep=0,truth,2.989998195643312,5.84050237027855,found,5.753497143599297,True,Verified
+FLOOR,FLOOR base=50 nl=3.0 f=49.97 sigma=0.584 mult=10 D=5.84 rep=0,row,2.9889666666666668,nan,ok,5.753497143599297,nan,Verified
+FLOOR,FLOOR base=50 nl=3.0 f=49.97 sigma=0.584 mult=10 D=5.84 rep=1,truth,1.6884930537846357,5.84050237027855,lost,nan,nan,
+FLOOR,FLOOR base=50 nl=3.0 f=49.97 sigma=0.584 mult=10 D=5.84 rep=2,truth,4.128014357476561,5.84050237027855,lost,nan,nan,
+FLOOR,FLOOR base=50 nl=3.0 f=49.97 sigma=0.584 mult=10 D=-5.84 rep=0,truth,3.9725035392033976,-5.84050237027855,found,-5.624583518788015,True,Uncertain: transient after switch (inrush or another switch; ΔP = settled change)
+FLOOR,FLOOR base=50 nl=3.0 f=49.97 sigma=0.584 mult=10 D=-5.84 rep=0,row,3.965,nan,ok,-5.624583518788015,nan,Uncertain: transient after switch (inrush or another switch; ΔP = settled change)
+FLOOR,FLOOR base=50 nl=3.0 f=49.97 sigma=0.584 mult=10 D=-5.84 rep=1,truth,3.7718913343298537,-5.84050237027855,found,-6.00661541475877,True,Verified
+FLOOR,FLOOR base=50 nl=3.0 f=49.97 sigma=0.584 mult=10 D=-5.84 rep=1,row,3.769433333333333,nan,ok,-6.00661541475877,nan,Verified
+FLOOR,FLOOR base=50 nl=3.0 f=49.97 sigma=0.584 mult=10 D=-5.84 rep=2,truth,2.058056799205405,-5.84050237027855,found,-6.190140352447628,True,Verified
+FLOOR,FLOOR base=50 nl=3.0 f=49.97 sigma=0.584 mult=10 D=-5.84 rep=2,row,2.0648333333333335,nan,ok,-6.190140352447628,nan,Verified
+FLOOR,FLOOR base=50 nl=3.0 f=49.97 sigma=0.584 mult=11 D=6.42 rep=0,truth,4.390116422048313,6.4245526073064045,lost,nan,nan,
+FLOOR,FLOOR base=50 nl=3.0 f=49.97 sigma=0.584 mult=11 D=6.42 rep=1,truth,1.870343108227479,6.4245526073064045,found,7.093631690433618,True,Verified
+FLOOR,FLOOR base=50 nl=3.0 f=49.97 sigma=0.584 mult=11 D=6.42 rep=1,row,1.8735,nan,ok,7.093631690433618,nan,Verified
+FLOOR,FLOOR base=50 nl=3.0 f=49.97 sigma=0.584 mult=11 D=6.42 rep=2,truth,2.813039447063493,6.4245526073064045,found,6.567488018791522,True,Uncertain: possible multiple switches within the transition
+FLOOR,FLOOR base=50 nl=3.0 f=49.97 sigma=0.584 mult=11 D=6.42 rep=2,row,2.800333333333333,nan,ok,6.567488018791522,nan,Uncertain: possible multiple switches within the transition
+FLOOR,FLOOR base=50 nl=3.0 f=49.97 sigma=0.584 mult=11 D=-6.42 rep=0,truth,3.0848779621083238,-6.4245526073064045,found,-6.544475888277134,True,Verified
+FLOOR,FLOOR base=50 nl=3.0 f=49.97 sigma=0.584 mult=11 D=-6.42 rep=0,row,3.0825666666666667,nan,ok,-6.544475888277134,nan,Verified
+FLOOR,FLOOR base=50 nl=3.0 f=49.97 sigma=0.584 mult=11 D=-6.42 rep=1,truth,2.1426320249293087,-6.4245526073064045,found,-6.860672718022606,True,Verified
+FLOOR,FLOOR base=50 nl=3.0 f=49.97 sigma=0.584 mult=11 D=-6.42 rep=1,row,2.146333333333333,nan,ok,-6.860672718022606,nan,Verified
+FLOOR,FLOOR base=50 nl=3.0 f=49.97 sigma=0.584 mult=11 D=-6.42 rep=2,truth,2.5365815402446197,-6.4245526073064045,lost,nan,nan,
+FLOOR,FLOOR base=50 nl=3.0 f=49.97 sigma=0.584 mult=12 D=7.01 rep=0,truth,4.289407435331235,7.008602844334259,lost,nan,nan,
+FLOOR,FLOOR base=50 nl=3.0 f=49.97 sigma=0.584 mult=12 D=7.01 rep=1,truth,3.5949969630054928,7.008602844334259,found,8.998966784880764,True,Uncertain: unsteady pre-window; ΔP from jump
+FLOOR,FLOOR base=50 nl=3.0 f=49.97 sigma=0.584 mult=12 D=7.01 rep=1,row,3.5803666666666665,nan,ok,8.998966784880764,nan,Uncertain: unsteady pre-window; ΔP from jump
+FLOOR,FLOOR base=50 nl=3.0 f=49.97 sigma=0.584 mult=12 D=7.01 rep=2,truth,1.7705502330745553,7.008602844334259,found,6.82567938967037,True,Uncertain: transient after switch (inrush or another switch; ΔP = settled change)
+FLOOR,FLOOR base=50 nl=3.0 f=49.97 sigma=0.584 mult=12 D=7.01 rep=2,row,1.7677333333333334,nan,ok,6.82567938967037,nan,Uncertain: transient after switch (inrush or another switch; ΔP = settled change)
+FLOOR,FLOOR base=50 nl=3.0 f=49.97 sigma=0.584 mult=12 D=-7.01 rep=0,truth,4.196070300836558,-7.008602844334259,found,-7.097143086995175,True,Verified
+FLOOR,FLOOR base=50 nl=3.0 f=49.97 sigma=0.584 mult=12 D=-7.01 rep=0,row,4.184,nan,ok,-7.097143086995175,nan,Verified
+FLOOR,FLOOR base=50 nl=3.0 f=49.97 sigma=0.584 mult=12 D=-7.01 rep=1,truth,2.3512298319353597,-7.008602844334259,found,-7.388189044473378,True,Verified
+FLOOR,FLOOR base=50 nl=3.0 f=49.97 sigma=0.584 mult=12 D=-7.01 rep=1,row,2.352733333333333,nan,ok,-7.388189044473378,nan,Verified
+FLOOR,FLOOR base=50 nl=3.0 f=49.97 sigma=0.584 mult=12 D=-7.01 rep=2,truth,2.6846757334963685,-7.008602844334259,found,-8.212247406613514,True,Uncertain: unsteady pre-window; ΔP from jump
+FLOOR,FLOOR base=50 nl=3.0 f=49.97 sigma=0.584 mult=12 D=-7.01 rep=2,row,2.6798333333333333,nan,ok,-8.212247406613514,nan,Uncertain: unsteady pre-window; ΔP from jump
+FLOOR,FLOOR base=50 nl=3.0 f=49.97 sigma=0.584 mult=14 D=8.18 rep=0,truth,3.271993541855775,8.17670331838997,found,8.335235055391593,True,Verified
+FLOOR,FLOOR base=50 nl=3.0 f=49.97 sigma=0.584 mult=14 D=8.18 rep=0,row,3.2618,nan,ok,8.335235055391593,nan,Verified
+FLOOR,FLOOR base=50 nl=3.0 f=49.97 sigma=0.584 mult=14 D=8.18 rep=1,truth,1.627549445781843,8.17670331838997,found,7.663206557568898,True,Verified
+FLOOR,FLOOR base=50 nl=3.0 f=49.97 sigma=0.584 mult=14 D=8.18 rep=1,row,1.6325666666666667,nan,ok,7.663206557568898,nan,Verified
+FLOOR,FLOOR base=50 nl=3.0 f=49.97 sigma=0.584 mult=14 D=8.18 rep=2,truth,1.6236497269965326,8.17670331838997,found,8.010416592596606,True,Verified
+FLOOR,FLOOR base=50 nl=3.0 f=49.97 sigma=0.584 mult=14 D=8.18 rep=2,row,1.6208666666666667,nan,ok,8.010416592596606,nan,Verified
+FLOOR,FLOOR base=50 nl=3.0 f=49.97 sigma=0.584 mult=14 D=-8.18 rep=0,truth,2.0345673249304985,-8.17670331838997,found,-8.106056767315458,True,Uncertain: unsettled transition (possible multiple steps)
+FLOOR,FLOOR base=50 nl=3.0 f=49.97 sigma=0.584 mult=14 D=-8.18 rep=0,row,2.0237,nan,ok,-8.106056767315458,nan,Uncertain: unsettled transition (possible multiple steps)
+FLOOR,FLOOR base=50 nl=3.0 f=49.97 sigma=0.584 mult=14 D=-8.18 rep=1,truth,3.36366019232226,-8.17670331838997,found,-7.989774227718371,True,Verified
+FLOOR,FLOOR base=50 nl=3.0 f=49.97 sigma=0.584 mult=14 D=-8.18 rep=1,row,3.3619,nan,ok,-7.989774227718371,nan,Verified
+FLOOR,FLOOR base=50 nl=3.0 f=49.97 sigma=0.584 mult=14 D=-8.18 rep=2,truth,2.8200468596162636,-8.17670331838997,found,-8.679949797329606,True,Verified
+FLOOR,FLOOR base=50 nl=3.0 f=49.97 sigma=0.584 mult=14 D=-8.18 rep=2,row,2.813266666666667,nan,ok,-8.679949797329606,nan,Verified
+FLOOR,FLOOR base=50 nl=3.0 f=49.97 sigma=0.584 mult=16 D=9.34 rep=0,truth,3.4165236996599244,9.34480379244568,found,9.583697974332907,True,Uncertain: unsteady pre-window; ΔP from jump
+FLOOR,FLOOR base=50 nl=3.0 f=49.97 sigma=0.584 mult=16 D=9.34 rep=0,row,3.4202666666666666,nan,ok,9.583697974332907,nan,Uncertain: unsteady pre-window; ΔP from jump
+FLOOR,FLOOR base=50 nl=3.0 f=49.97 sigma=0.584 mult=16 D=9.34 rep=1,truth,2.252666905517831,9.34480379244568,found,9.367091466093243,True,Verified
+FLOOR,FLOOR base=50 nl=3.0 f=49.97 sigma=0.584 mult=16 D=9.34 rep=1,row,2.2567333333333335,nan,ok,9.367091466093243,nan,Verified
+FLOOR,FLOOR base=50 nl=3.0 f=49.97 sigma=0.584 mult=16 D=9.34 rep=2,truth,2.86990254370339,9.34480379244568,found,9.593524409444747,True,Verified
+FLOOR,FLOOR base=50 nl=3.0 f=49.97 sigma=0.584 mult=16 D=9.34 rep=2,row,2.8596666666666666,nan,ok,9.593524409444747,nan,Verified
+FLOOR,FLOOR base=50 nl=3.0 f=49.97 sigma=0.584 mult=16 D=-9.34 rep=0,truth,1.6992847239340538,-9.34480379244568,found,-9.302913912936027,True,Verified
+FLOOR,FLOOR base=50 nl=3.0 f=49.97 sigma=0.584 mult=16 D=-9.34 rep=0,row,1.7032333333333334,nan,ok,-9.302913912936027,nan,Verified
+FLOOR,FLOOR base=50 nl=3.0 f=49.97 sigma=0.584 mult=16 D=-9.34 rep=1,truth,4.183764014402567,-9.34480379244568,found,-8.69529340533709,True,Verified
+FLOOR,FLOOR base=50 nl=3.0 f=49.97 sigma=0.584 mult=16 D=-9.34 rep=1,row,4.180733333333333,nan,ok,-8.69529340533709,nan,Verified
+FLOOR,FLOOR base=50 nl=3.0 f=49.97 sigma=0.584 mult=16 D=-9.34 rep=2,truth,2.761394618419303,-9.34480379244568,found,-9.41521084842256,True,Verified
+FLOOR,FLOOR base=50 nl=3.0 f=49.97 sigma=0.584 mult=16 D=-9.34 rep=2,row,2.7570333333333332,nan,ok,-9.41521084842256,nan,Verified
+FLOOR,FLOOR base=300 nl=1.0 f=60.05 sigma=0.211 mult=6 D=1.26 rep=0,truth,2.6614338864781564,1.2642239379355913,lost,nan,nan,
+FLOOR,FLOOR base=300 nl=1.0 f=60.05 sigma=0.211 mult=6 D=1.26 rep=1,truth,4.083539257970688,1.2642239379355913,lost,nan,nan,
+FLOOR,FLOOR base=300 nl=1.0 f=60.05 sigma=0.211 mult=6 D=1.26 rep=2,truth,1.7588944372891424,1.2642239379355913,lost,nan,nan,
+FLOOR,FLOOR base=300 nl=1.0 f=60.05 sigma=0.211 mult=6 D=-1.26 rep=0,truth,2.962970273945219,-1.2642239379355913,lost,nan,nan,
+FLOOR,FLOOR base=300 nl=1.0 f=60.05 sigma=0.211 mult=6 D=-1.26 rep=1,truth,3.7884372515023705,-1.2642239379355913,lost,nan,nan,
+FLOOR,FLOOR base=300 nl=1.0 f=60.05 sigma=0.211 mult=6 D=-1.26 rep=2,truth,2.5181999607340284,-1.2642239379355913,lost,nan,nan,
+FLOOR,FLOOR base=300 nl=1.0 f=60.05 sigma=0.211 mult=8 D=1.69 rep=0,truth,4.446185880986419,1.6856319172474552,lost,nan,nan,
+FLOOR,FLOOR base=300 nl=1.0 f=60.05 sigma=0.211 mult=8 D=1.69 rep=1,truth,4.418007486102786,1.6856319172474552,lost,nan,nan,
+FLOOR,FLOOR base=300 nl=1.0 f=60.05 sigma=0.211 mult=8 D=1.69 rep=2,truth,2.963862272890421,1.6856319172474552,lost,nan,nan,
+FLOOR,FLOOR base=300 nl=1.0 f=60.05 sigma=0.211 mult=8 D=-1.69 rep=0,truth,3.979701884701873,-1.6856319172474552,lost,nan,nan,
+FLOOR,FLOOR base=300 nl=1.0 f=60.05 sigma=0.211 mult=8 D=-1.69 rep=1,truth,3.386336772434568,-1.6856319172474552,lost,nan,nan,
+FLOOR,FLOOR base=300 nl=1.0 f=60.05 sigma=0.211 mult=8 D=-1.69 rep=2,truth,2.617485698236034,-1.6856319172474552,lost,nan,nan,
+FLOOR,FLOOR base=300 nl=1.0 f=60.05 sigma=0.211 mult=9 D=1.90 rep=0,truth,3.208235913321011,1.8963359069033872,lost,nan,nan,
+FLOOR,FLOOR base=300 nl=1.0 f=60.05 sigma=0.211 mult=9 D=1.90 rep=1,truth,1.5633562428468648,1.8963359069033872,lost,nan,nan,
+FLOOR,FLOOR base=300 nl=1.0 f=60.05 sigma=0.211 mult=9 D=1.90 rep=2,truth,2.7828032961450875,1.8963359069033872,lost,nan,nan,
+FLOOR,FLOOR base=300 nl=1.0 f=60.05 sigma=0.211 mult=9 D=-1.90 rep=0,truth,2.663168392882084,-1.8963359069033872,lost,nan,nan,
+FLOOR,FLOOR base=300 nl=1.0 f=60.05 sigma=0.211 mult=9 D=-1.90 rep=1,truth,1.5948597913697509,-1.8963359069033872,lost,nan,nan,
+FLOOR,FLOOR base=300 nl=1.0 f=60.05 sigma=0.211 mult=9 D=-1.90 rep=2,truth,2.857704939529443,-1.8963359069033872,lost,nan,nan,
+FLOOR,FLOOR base=300 nl=1.0 f=60.05 sigma=0.211 mult=10 D=2.11 rep=0,truth,4.259418517928896,2.107039896559319,lost,nan,nan,
+FLOOR,FLOOR base=300 nl=1.0 f=60.05 sigma=0.211 mult=10 D=2.11 rep=1,truth,3.5594955525227094,2.107039896559319,lost,nan,nan,
+FLOOR,FLOOR base=300 nl=1.0 f=60.05 sigma=0.211 mult=10 D=2.11 rep=2,truth,1.767426842488747,2.107039896559319,lost,nan,nan,
+FLOOR,FLOOR base=300 nl=1.0 f=60.05 sigma=0.211 mult=10 D=-2.11 rep=0,truth,2.773248592196141,-2.107039896559319,lost,nan,nan,
+FLOOR,FLOOR base=300 nl=1.0 f=60.05 sigma=0.211 mult=10 D=-2.11 rep=1,truth,3.399003216369915,-2.107039896559319,lost,nan,nan,
+FLOOR,FLOOR base=300 nl=1.0 f=60.05 sigma=0.211 mult=10 D=-2.11 rep=2,truth,3.0093326333221206,-2.107039896559319,lost,nan,nan,
+FLOOR,FLOOR base=300 nl=1.0 f=60.05 sigma=0.211 mult=11 D=2.32 rep=0,truth,1.5031718941652712,2.317743886215251,lost,nan,nan,
+FLOOR,FLOOR base=300 nl=1.0 f=60.05 sigma=0.211 mult=11 D=2.32 rep=1,truth,4.136962147889738,2.317743886215251,lost,nan,nan,
+FLOOR,FLOOR base=300 nl=1.0 f=60.05 sigma=0.211 mult=11 D=2.32 rep=2,truth,2.8896180007551107,2.317743886215251,lost,nan,nan,
+FLOOR,FLOOR base=300 nl=1.0 f=60.05 sigma=0.211 mult=11 D=-2.32 rep=0,truth,2.596771898969528,-2.317743886215251,lost,nan,nan,
+FLOOR,FLOOR base=300 nl=1.0 f=60.05 sigma=0.211 mult=11 D=-2.32 rep=1,truth,4.409602362766325,-2.317743886215251,lost,nan,nan,
+FLOOR,FLOOR base=300 nl=1.0 f=60.05 sigma=0.211 mult=11 D=-2.32 rep=2,truth,3.517744090152324,-2.317743886215251,lost,nan,nan,
+FLOOR,FLOOR base=300 nl=1.0 f=60.05 sigma=0.211 mult=12 D=2.53 rep=0,truth,4.180937307484371,2.5284478758711826,lost,nan,nan,
+FLOOR,FLOOR base=300 nl=1.0 f=60.05 sigma=0.211 mult=12 D=2.53 rep=1,truth,1.9184116661052308,2.5284478758711826,lost,nan,nan,
+FLOOR,FLOOR base=300 nl=1.0 f=60.05 sigma=0.211 mult=12 D=2.53 rep=2,truth,2.4462605510284092,2.5284478758711826,lost,nan,nan,
+FLOOR,FLOOR base=300 nl=1.0 f=60.05 sigma=0.211 mult=12 D=-2.53 rep=0,truth,1.867972580127792,-2.5284478758711826,lost,nan,nan,
+FLOOR,FLOOR base=300 nl=1.0 f=60.05 sigma=0.211 mult=12 D=-2.53 rep=1,truth,3.225227967223725,-2.5284478758711826,lost,nan,nan,
+FLOOR,FLOOR base=300 nl=1.0 f=60.05 sigma=0.211 mult=12 D=-2.53 rep=2,truth,1.8629079003643079,-2.5284478758711826,lost,nan,nan,
+FLOOR,FLOOR base=300 nl=1.0 f=60.05 sigma=0.211 mult=14 D=2.95 rep=0,truth,3.6795363861207346,2.9498558551830465,lost,nan,nan,
+FLOOR,FLOOR base=300 nl=1.0 f=60.05 sigma=0.211 mult=14 D=2.95 rep=1,truth,2.9411168538097328,2.9498558551830465,lost,nan,nan,
+FLOOR,FLOOR base=300 nl=1.0 f=60.05 sigma=0.211 mult=14 D=2.95 rep=2,truth,1.8979449376304167,2.9498558551830465,lost,nan,nan,
+FLOOR,FLOOR base=300 nl=1.0 f=60.05 sigma=0.211 mult=14 D=-2.95 rep=0,truth,1.7113644611349212,-2.9498558551830465,lost,nan,nan,
+FLOOR,FLOOR base=300 nl=1.0 f=60.05 sigma=0.211 mult=14 D=-2.95 rep=1,truth,3.82914801639671,-2.9498558551830465,lost,nan,nan,
+FLOOR,FLOOR base=300 nl=1.0 f=60.05 sigma=0.211 mult=14 D=-2.95 rep=2,truth,3.2710508648683008,-2.9498558551830465,lost,nan,nan,
+FLOOR,FLOOR base=300 nl=1.0 f=60.05 sigma=0.211 mult=16 D=3.37 rep=0,truth,2.5126377076050845,3.3712638344949104,lost,nan,nan,
+FLOOR,FLOOR base=300 nl=1.0 f=60.05 sigma=0.211 mult=16 D=3.37 rep=1,truth,2.3993455508452097,3.3712638344949104,lost,nan,nan,
+FLOOR,FLOOR base=300 nl=1.0 f=60.05 sigma=0.211 mult=16 D=3.37 rep=2,truth,3.1466710617177394,3.3712638344949104,lost,nan,nan,
+FLOOR,FLOOR base=300 nl=1.0 f=60.05 sigma=0.211 mult=16 D=-3.37 rep=0,truth,1.8987472763067172,-3.3712638344949104,lost,nan,nan,
+FLOOR,FLOOR base=300 nl=1.0 f=60.05 sigma=0.211 mult=16 D=-3.37 rep=1,truth,3.4328488368266887,-3.3712638344949104,lost,nan,nan,
+FLOOR,FLOOR base=300 nl=1.0 f=60.05 sigma=0.211 mult=16 D=-3.37 rep=2,truth,2.7681297097549753,-3.3712638344949104,lost,nan,nan,
+FLOOR,FLOOR base=300 nl=1.0 f=49.97 sigma=0.178 mult=6 D=1.07 rep=0,truth,2.263491815857748,1.0652120667213194,lost,nan,nan,
+FLOOR,FLOOR base=300 nl=1.0 f=49.97 sigma=0.178 mult=6 D=1.07 rep=1,truth,2.482410400298306,1.0652120667213194,lost,nan,nan,
+FLOOR,FLOOR base=300 nl=1.0 f=49.97 sigma=0.178 mult=6 D=1.07 rep=2,truth,1.8514116090927637,1.0652120667213194,lost,nan,nan,
+FLOOR,FLOOR base=300 nl=1.0 f=49.97 sigma=0.178 mult=6 D=-1.07 rep=0,truth,4.088930709933673,-1.0652120667213194,lost,nan,nan,
+FLOOR,FLOOR base=300 nl=1.0 f=49.97 sigma=0.178 mult=6 D=-1.07 rep=1,truth,3.838097426544452,-1.0652120667213194,lost,nan,nan,
+FLOOR,FLOOR base=300 nl=1.0 f=49.97 sigma=0.178 mult=6 D=-1.07 rep=2,truth,2.024294930261905,-1.0652120667213194,lost,nan,nan,
+FLOOR,FLOOR base=300 nl=1.0 f=49.97 sigma=0.178 mult=8 D=1.42 rep=0,truth,3.151092549642615,1.4202827556284259,lost,nan,nan,
+FLOOR,FLOOR base=300 nl=1.0 f=49.97 sigma=0.178 mult=8 D=1.42 rep=1,truth,1.7545966288640982,1.4202827556284259,lost,nan,nan,
+FLOOR,FLOOR base=300 nl=1.0 f=49.97 sigma=0.178 mult=8 D=1.42 rep=2,truth,2.7030261347014153,1.4202827556284259,lost,nan,nan,
+FLOOR,FLOOR base=300 nl=1.0 f=49.97 sigma=0.178 mult=8 D=-1.42 rep=0,truth,1.7550890446009384,-1.4202827556284259,lost,nan,nan,
+FLOOR,FLOOR base=300 nl=1.0 f=49.97 sigma=0.178 mult=8 D=-1.42 rep=1,truth,2.0930732314458798,-1.4202827556284259,lost,nan,nan,
+FLOOR,FLOOR base=300 nl=1.0 f=49.97 sigma=0.178 mult=8 D=-1.42 rep=2,truth,1.604121061875075,-1.4202827556284259,lost,nan,nan,
+FLOOR,FLOOR base=300 nl=1.0 f=49.97 sigma=0.178 mult=9 D=1.60 rep=0,truth,3.25082802646785,1.597818100081979,lost,nan,nan,
+FLOOR,FLOOR base=300 nl=1.0 f=49.97 sigma=0.178 mult=9 D=1.60 rep=1,truth,3.0651113364021745,1.597818100081979,lost,nan,nan,
+FLOOR,FLOOR base=300 nl=1.0 f=49.97 sigma=0.178 mult=9 D=1.60 rep=2,truth,3.7091720561007824,1.597818100081979,lost,nan,nan,
+FLOOR,FLOOR base=300 nl=1.0 f=49.97 sigma=0.178 mult=9 D=-1.60 rep=0,truth,2.1769154011139804,-1.597818100081979,lost,nan,nan,
+FLOOR,FLOOR base=300 nl=1.0 f=49.97 sigma=0.178 mult=9 D=-1.60 rep=1,truth,2.7447441321085435,-1.597818100081979,lost,nan,nan,
+FLOOR,FLOOR base=300 nl=1.0 f=49.97 sigma=0.178 mult=9 D=-1.60 rep=2,truth,3.3243172281813567,-1.597818100081979,lost,nan,nan,
+FLOOR,FLOOR base=300 nl=1.0 f=49.97 sigma=0.178 mult=10 D=1.78 rep=0,truth,3.355769992712107,1.7753534445355323,lost,nan,nan,
+FLOOR,FLOOR base=300 nl=1.0 f=49.97 sigma=0.178 mult=10 D=1.78 rep=1,truth,2.2242797920749764,1.7753534445355323,lost,nan,nan,
+FLOOR,FLOOR base=300 nl=1.0 f=49.97 sigma=0.178 mult=10 D=1.78 rep=2,truth,3.237817576378051,1.7753534445355323,lost,nan,nan,
+FLOOR,FLOOR base=300 nl=1.0 f=49.97 sigma=0.178 mult=10 D=-1.78 rep=0,truth,2.5871415571918,-1.7753534445355323,lost,nan,nan,
+FLOOR,FLOOR base=300 nl=1.0 f=49.97 sigma=0.178 mult=10 D=-1.78 rep=1,truth,3.6853269317495574,-1.7753534445355323,lost,nan,nan,
+FLOOR,FLOOR base=300 nl=1.0 f=49.97 sigma=0.178 mult=10 D=-1.78 rep=2,truth,4.377055380431934,-1.7753534445355323,lost,nan,nan,
+FLOOR,FLOOR base=300 nl=1.0 f=49.97 sigma=0.178 mult=11 D=1.95 rep=0,truth,3.432814475800929,1.9528887889890856,lost,nan,nan,
+FLOOR,FLOOR base=300 nl=1.0 f=49.97 sigma=0.178 mult=11 D=1.95 rep=1,truth,4.119898812979683,1.9528887889890856,lost,nan,nan,
+FLOOR,FLOOR base=300 nl=1.0 f=49.97 sigma=0.178 mult=11 D=1.95 rep=2,truth,3.652281272708366,1.9528887889890856,lost,nan,nan,
+FLOOR,FLOOR base=300 nl=1.0 f=49.97 sigma=0.178 mult=11 D=-1.95 rep=0,truth,3.3608470186147357,-1.9528887889890856,lost,nan,nan,
+FLOOR,FLOOR base=300 nl=1.0 f=49.97 sigma=0.178 mult=11 D=-1.95 rep=1,truth,2.6269745175842227,-1.9528887889890856,lost,nan,nan,
+FLOOR,FLOOR base=300 nl=1.0 f=49.97 sigma=0.178 mult=11 D=-1.95 rep=2,truth,3.5780423606111493,-1.9528887889890856,lost,nan,nan,
+FLOOR,FLOOR base=300 nl=1.0 f=49.97 sigma=0.178 mult=12 D=2.13 rep=0,truth,4.305964515660824,2.130424133442639,lost,nan,nan,
+FLOOR,FLOOR base=300 nl=1.0 f=49.97 sigma=0.178 mult=12 D=2.13 rep=1,truth,2.87788483359135,2.130424133442639,lost,nan,nan,
+FLOOR,FLOOR base=300 nl=1.0 f=49.97 sigma=0.178 mult=12 D=2.13 rep=2,truth,2.0357240426436034,2.130424133442639,lost,nan,nan,
+FLOOR,FLOOR base=300 nl=1.0 f=49.97 sigma=0.178 mult=12 D=-2.13 rep=0,truth,3.7204982036742313,-2.130424133442639,lost,nan,nan,
+FLOOR,FLOOR base=300 nl=1.0 f=49.97 sigma=0.178 mult=12 D=-2.13 rep=1,truth,3.145142941852685,-2.130424133442639,lost,nan,nan,
+FLOOR,FLOOR base=300 nl=1.0 f=49.97 sigma=0.178 mult=12 D=-2.13 rep=2,truth,1.8821929870368157,-2.130424133442639,lost,nan,nan,
+FLOOR,FLOOR base=300 nl=1.0 f=49.97 sigma=0.178 mult=14 D=2.49 rep=0,truth,2.7475164141848714,2.4854948223497453,lost,nan,nan,
+FLOOR,FLOOR base=300 nl=1.0 f=49.97 sigma=0.178 mult=14 D=2.49 rep=1,truth,2.1404616351640895,2.4854948223497453,lost,nan,nan,
+FLOOR,FLOOR base=300 nl=1.0 f=49.97 sigma=0.178 mult=14 D=2.49 rep=2,truth,2.2659244517618577,2.4854948223497453,lost,nan,nan,
+FLOOR,FLOOR base=300 nl=1.0 f=49.97 sigma=0.178 mult=14 D=-2.49 rep=0,truth,3.859496843860508,-2.4854948223497453,lost,nan,nan,
+FLOOR,FLOOR base=300 nl=1.0 f=49.97 sigma=0.178 mult=14 D=-2.49 rep=1,truth,2.3618407821976706,-2.4854948223497453,lost,nan,nan,
+FLOOR,FLOOR base=300 nl=1.0 f=49.97 sigma=0.178 mult=14 D=-2.49 rep=2,truth,2.4347687456656164,-2.4854948223497453,lost,nan,nan,
+FLOOR,FLOOR base=300 nl=1.0 f=49.97 sigma=0.178 mult=16 D=2.84 rep=0,truth,3.681824286080655,2.8405655112568517,lost,nan,nan,
+FLOOR,FLOOR base=300 nl=1.0 f=49.97 sigma=0.178 mult=16 D=2.84 rep=1,truth,2.4718763283064433,2.8405655112568517,lost,nan,nan,
+FLOOR,FLOOR base=300 nl=1.0 f=49.97 sigma=0.178 mult=16 D=2.84 rep=2,truth,3.651737945605017,2.8405655112568517,lost,nan,nan,
+FLOOR,FLOOR base=300 nl=1.0 f=49.97 sigma=0.178 mult=16 D=-2.84 rep=0,truth,1.9505145967227655,-2.8405655112568517,lost,nan,nan,
+FLOOR,FLOOR base=300 nl=1.0 f=49.97 sigma=0.178 mult=16 D=-2.84 rep=1,truth,2.056787731174339,-2.8405655112568517,lost,nan,nan,
+FLOOR,FLOOR base=300 nl=1.0 f=49.97 sigma=0.178 mult=16 D=-2.84 rep=2,truth,3.19596046398652,-2.8405655112568517,lost,nan,nan,
+FLOOR,FLOOR base=300 nl=3.0 f=60.05 sigma=0.677 mult=6 D=4.06 rep=0,truth,3.5505424604787885,4.060817877830132,found,7.146806909547763,True,"Uncertain: level change below minimum ΔP (spike, cancelling switches, or a jump at the noise limit); ΔP from jump"
+FLOOR,FLOOR base=300 nl=3.0 f=60.05 sigma=0.677 mult=6 D=4.06 rep=0,row,3.5456,nan,ok,7.146806909547763,nan,"Uncertain: level change below minimum ΔP (spike, cancelling switches, or a jump at the noise limit); ΔP from jump"
+FLOOR,FLOOR base=300 nl=3.0 f=60.05 sigma=0.677 mult=6 D=4.06 rep=1,truth,3.2158876987354392,4.060817877830132,lost,nan,nan,
+FLOOR,FLOOR base=300 nl=3.0 f=60.05 sigma=0.677 mult=6 D=4.06 rep=2,truth,1.5153118819340867,4.060817877830132,found,6.176605897273248,True,"Uncertain: level change below minimum ΔP (spike, cancelling switches, or a jump at the noise limit); ΔP from jump"
+FLOOR,FLOOR base=300 nl=3.0 f=60.05 sigma=0.677 mult=6 D=4.06 rep=2,row,1.5168666666666666,nan,ok,6.176605897273248,nan,"Uncertain: level change below minimum ΔP (spike, cancelling switches, or a jump at the noise limit); ΔP from jump"
+FLOOR,FLOOR base=300 nl=3.0 f=60.05 sigma=0.677 mult=6 D=-4.06 rep=0,truth,3.518472081762709,-4.060817877830132,lost,nan,nan,
+FLOOR,FLOOR base=300 nl=3.0 f=60.05 sigma=0.677 mult=6 D=-4.06 rep=1,truth,2.81335950712339,-4.060817877830132,lost,nan,nan,
+FLOOR,FLOOR base=300 nl=3.0 f=60.05 sigma=0.677 mult=6 D=-4.06 rep=2,truth,3.0911227860476767,-4.060817877830132,lost,nan,nan,
+FLOOR,FLOOR base=300 nl=3.0 f=60.05 sigma=0.677 mult=8 D=5.41 rep=0,truth,2.7749387412689708,5.414423837106844,lost,nan,nan,
+FLOOR,FLOOR base=300 nl=3.0 f=60.05 sigma=0.677 mult=8 D=5.41 rep=1,truth,4.141333993118327,5.414423837106844,lost,nan,nan,
+FLOOR,FLOOR base=300 nl=3.0 f=60.05 sigma=0.677 mult=8 D=5.41 rep=2,truth,3.6638615193234054,5.414423837106844,lost,nan,nan,
+FLOOR,FLOOR base=300 nl=3.0 f=60.05 sigma=0.677 mult=8 D=-5.41 rep=0,truth,1.6517391405305282,-5.414423837106844,lost,nan,nan,
+FLOOR,FLOOR base=300 nl=3.0 f=60.05 sigma=0.677 mult=8 D=-5.41 rep=1,truth,4.062266791307016,-5.414423837106844,lost,nan,nan,
+FLOOR,FLOOR base=300 nl=3.0 f=60.05 sigma=0.677 mult=8 D=-5.41 rep=2,truth,3.8155552273705347,-5.414423837106844,found,-6.791495762930822,True,"Uncertain: level change below minimum ΔP (spike, cancelling switches, or a jump at the noise limit); ΔP from jump"
+FLOOR,FLOOR base=300 nl=3.0 f=60.05 sigma=0.677 mult=8 D=-5.41 rep=2,row,3.8063333333333333,nan,ok,-6.791495762930822,nan,"Uncertain: level change below minimum ΔP (spike, cancelling switches, or a jump at the noise limit); ΔP from jump"
+FLOOR,FLOOR base=300 nl=3.0 f=60.05 sigma=0.677 mult=9 D=6.09 rep=0,truth,2.7591790397014133,6.091226816745199,found,5.986172966751383,True,Uncertain: possible multiple switches within the transition
+FLOOR,FLOOR base=300 nl=3.0 f=60.05 sigma=0.677 mult=9 D=6.09 rep=0,row,2.7528333333333332,nan,ok,5.986172966751383,nan,Uncertain: possible multiple switches within the transition
+FLOOR,FLOOR base=300 nl=3.0 f=60.05 sigma=0.677 mult=9 D=6.09 rep=1,truth,2.838095385036921,6.091226816745199,lost,nan,nan,
+FLOOR,FLOOR base=300 nl=3.0 f=60.05 sigma=0.677 mult=9 D=6.09 rep=2,truth,4.0081149464387575,6.091226816745199,found,6.496244792006564,True,Verified
+FLOOR,FLOOR base=300 nl=3.0 f=60.05 sigma=0.677 mult=9 D=6.09 rep=2,row,3.9984333333333333,nan,ok,6.496244792006564,nan,Verified
+FLOOR,FLOOR base=300 nl=3.0 f=60.05 sigma=0.677 mult=9 D=-6.09 rep=0,truth,2.7299483430995624,-6.091226816745199,lost,nan,nan,
+FLOOR,FLOOR base=300 nl=3.0 f=60.05 sigma=0.677 mult=9 D=-6.09 rep=1,truth,1.5459656944804505,-6.091226816745199,lost,nan,nan,
+FLOOR,FLOOR base=300 nl=3.0 f=60.05 sigma=0.677 mult=9 D=-6.09 rep=2,truth,2.55612743868063,-6.091226816745199,lost,nan,nan,
+FLOOR,FLOOR base=300 nl=3.0 f=60.05 sigma=0.677 mult=10 D=6.77 rep=0,truth,3.145091555197123,6.768029796383555,lost,nan,nan,
+FLOOR,FLOOR base=300 nl=3.0 f=60.05 sigma=0.677 mult=10 D=6.77 rep=1,truth,4.216664998144408,6.768029796383555,found,6.567786412244857,True,Verified
+FLOOR,FLOOR base=300 nl=3.0 f=60.05 sigma=0.677 mult=10 D=6.77 rep=1,row,4.2192,nan,ok,6.567786412244857,nan,Verified
+FLOOR,FLOOR base=300 nl=3.0 f=60.05 sigma=0.677 mult=10 D=6.77 rep=2,truth,2.901369815686369,6.768029796383555,found,6.922025684375853,True,Verified
+FLOOR,FLOOR base=300 nl=3.0 f=60.05 sigma=0.677 mult=10 D=6.77 rep=2,row,2.9050333333333334,nan,ok,6.922025684375853,nan,Verified
+FLOOR,FLOOR base=300 nl=3.0 f=60.05 sigma=0.677 mult=10 D=-6.77 rep=0,truth,1.6301825326980035,-6.768029796383555,lost,nan,nan,
+FLOOR,FLOOR base=300 nl=3.0 f=60.05 sigma=0.677 mult=10 D=-6.77 rep=1,truth,4.4360101515053,-6.768029796383555,lost,nan,nan,
+FLOOR,FLOOR base=300 nl=3.0 f=60.05 sigma=0.677 mult=10 D=-6.77 rep=2,truth,3.2569298760317986,-6.768029796383555,lost,nan,nan,
+FLOOR,FLOOR base=300 nl=3.0 f=60.05 sigma=0.677 mult=11 D=7.44 rep=0,truth,4.3180511871968665,7.44483277602191,found,7.0613634906860625,True,Verified
+FLOOR,FLOOR base=300 nl=3.0 f=60.05 sigma=0.677 mult=11 D=7.44 rep=0,row,4.3200666666666665,nan,ok,7.0613634906860625,nan,Verified
+FLOOR,FLOOR base=300 nl=3.0 f=60.05 sigma=0.677 mult=11 D=7.44 rep=1,truth,1.7464787104362358,7.44483277602191,found,7.524986309604856,True,Verified
+FLOOR,FLOOR base=300 nl=3.0 f=60.05 sigma=0.677 mult=11 D=7.44 rep=1,row,1.7429666666666668,nan,ok,7.524986309604856,nan,Verified
+FLOOR,FLOOR base=300 nl=3.0 f=60.05 sigma=0.677 mult=11 D=7.44 rep=2,truth,4.004120480297891,7.44483277602191,found,7.38919373561464,True,Verified
+FLOOR,FLOOR base=300 nl=3.0 f=60.05 sigma=0.677 mult=11 D=7.44 rep=2,row,4.007766666666667,nan,ok,7.38919373561464,nan,Verified
+FLOOR,FLOOR base=300 nl=3.0 f=60.05 sigma=0.677 mult=11 D=-7.44 rep=0,truth,2.8572763150709166,-7.44483277602191,lost,nan,nan,
+FLOOR,FLOOR base=300 nl=3.0 f=60.05 sigma=0.677 mult=11 D=-7.44 rep=1,truth,2.688770921596287,-7.44483277602191,found,-7.592333831523661,True,Verified
+FLOOR,FLOOR base=300 nl=3.0 f=60.05 sigma=0.677 mult=11 D=-7.44 rep=1,row,2.6881333333333335,nan,ok,-7.592333831523661,nan,Verified
+FLOOR,FLOOR base=300 nl=3.0 f=60.05 sigma=0.677 mult=11 D=-7.44 rep=2,truth,4.088542085092383,-7.44483277602191,found,-7.266333786458006,True,Verified
+FLOOR,FLOOR base=300 nl=3.0 f=60.05 sigma=0.677 mult=11 D=-7.44 rep=2,row,4.091,nan,ok,-7.266333786458006,nan,Verified
+FLOOR,FLOOR base=300 nl=3.0 f=60.05 sigma=0.677 mult=12 D=8.12 rep=0,truth,2.8075860440813862,8.121635755660265,found,8.237733246018081,True,Verified
+FLOOR,FLOOR base=300 nl=3.0 f=60.05 sigma=0.677 mult=12 D=8.12 rep=0,row,2.8038666666666665,nan,ok,8.237733246018081,nan,Verified
+FLOOR,FLOOR base=300 nl=3.0 f=60.05 sigma=0.677 mult=12 D=8.12 rep=1,truth,1.5398664011109713,8.121635755660265,found,7.715552222557903,True,Verified
+FLOOR,FLOOR base=300 nl=3.0 f=60.05 sigma=0.677 mult=12 D=8.12 rep=1,row,1.5309,nan,ok,7.715552222557903,nan,Verified
+FLOOR,FLOOR base=300 nl=3.0 f=60.05 sigma=0.677 mult=12 D=8.12 rep=2,truth,4.132162601113986,8.121635755660265,found,8.270833543024082,True,Verified
+FLOOR,FLOOR base=300 nl=3.0 f=60.05 sigma=0.677 mult=12 D=8.12 rep=2,row,4.130933333333333,nan,ok,8.270833543024082,nan,Verified
+FLOOR,FLOOR base=300 nl=3.0 f=60.05 sigma=0.677 mult=12 D=-8.12 rep=0,truth,2.861183483022954,-8.121635755660265,lost,nan,nan,
+FLOOR,FLOOR base=300 nl=3.0 f=60.05 sigma=0.677 mult=12 D=-8.12 rep=1,truth,3.7273140963204474,-8.121635755660265,found,-8.498534581479248,True,Verified
+FLOOR,FLOOR base=300 nl=3.0 f=60.05 sigma=0.677 mult=12 D=-8.12 rep=1,row,3.7198,nan,ok,-8.498534581479248,nan,Verified
+FLOOR,FLOOR base=300 nl=3.0 f=60.05 sigma=0.677 mult=12 D=-8.12 rep=2,truth,2.4295198153157216,-8.121635755660265,lost,nan,nan,
+FLOOR,FLOOR base=300 nl=3.0 f=60.05 sigma=0.677 mult=14 D=9.48 rep=0,truth,4.388977916652414,9.475241714936976,found,9.135921718677878,True,Verified
+FLOOR,FLOOR base=300 nl=3.0 f=60.05 sigma=0.677 mult=14 D=9.48 rep=0,row,4.385666666666666,nan,ok,9.135921718677878,nan,Verified
+FLOOR,FLOOR base=300 nl=3.0 f=60.05 sigma=0.677 mult=14 D=9.48 rep=1,truth,3.8444345365331842,9.475241714936976,found,9.360910562754498,True,Verified
+FLOOR,FLOOR base=300 nl=3.0 f=60.05 sigma=0.677 mult=14 D=9.48 rep=1,row,3.8371,nan,ok,9.360910562754498,nan,Verified
+FLOOR,FLOOR base=300 nl=3.0 f=60.05 sigma=0.677 mult=14 D=9.48 rep=2,truth,3.2920156391160744,9.475241714936976,found,9.733809848132069,True,Verified
+FLOOR,FLOOR base=300 nl=3.0 f=60.05 sigma=0.677 mult=14 D=9.48 rep=2,row,3.291733333333333,nan,ok,9.733809848132069,nan,Verified
+FLOOR,FLOOR base=300 nl=3.0 f=60.05 sigma=0.677 mult=14 D=-9.48 rep=0,truth,2.676055475825149,-9.475241714936976,found,-9.793842286445397,True,Verified
+FLOOR,FLOOR base=300 nl=3.0 f=60.05 sigma=0.677 mult=14 D=-9.48 rep=0,row,2.6651,nan,ok,-9.793842286445397,nan,Verified
+FLOOR,FLOOR base=300 nl=3.0 f=60.05 sigma=0.677 mult=14 D=-9.48 rep=1,truth,3.9936456835964,-9.475241714936976,found,-9.335657518138305,True,Uncertain: possible multiple switches within the transition
+FLOOR,FLOOR base=300 nl=3.0 f=60.05 sigma=0.677 mult=14 D=-9.48 rep=1,row,3.9860333333333333,nan,ok,-9.335657518138305,nan,Uncertain: possible multiple switches within the transition
+FLOOR,FLOOR base=300 nl=3.0 f=60.05 sigma=0.677 mult=14 D=-9.48 rep=2,truth,2.5939508397634823,-9.475241714936976,found,-9.273781027642428,True,Verified
+FLOOR,FLOOR base=300 nl=3.0 f=60.05 sigma=0.677 mult=14 D=-9.48 rep=2,row,2.5881666666666665,nan,ok,-9.273781027642428,nan,Verified
+FLOOR,FLOOR base=300 nl=3.0 f=60.05 sigma=0.677 mult=16 D=10.83 rep=0,truth,2.160996262273321,10.828847674213687,found,10.932951749433641,True,Verified
+FLOOR,FLOOR base=300 nl=3.0 f=60.05 sigma=0.677 mult=16 D=10.83 rep=0,row,2.1554333333333333,nan,ok,10.932951749433641,nan,Verified
+FLOOR,FLOOR base=300 nl=3.0 f=60.05 sigma=0.677 mult=16 D=10.83 rep=1,truth,1.718271650337293,10.828847674213687,found,11.12988610878034,True,Verified
+FLOOR,FLOOR base=300 nl=3.0 f=60.05 sigma=0.677 mult=16 D=10.83 rep=1,row,1.7096,nan,ok,11.12988610878034,nan,Verified
+FLOOR,FLOOR base=300 nl=3.0 f=60.05 sigma=0.677 mult=16 D=10.83 rep=2,truth,2.7466259691088566,10.828847674213687,found,10.21709656258787,True,Uncertain: transient after switch (inrush or another switch; ΔP = settled change)
+FLOOR,FLOOR base=300 nl=3.0 f=60.05 sigma=0.677 mult=16 D=10.83 rep=2,row,2.7401666666666666,nan,ok,10.21709656258787,nan,Uncertain: transient after switch (inrush or another switch; ΔP = settled change)
+FLOOR,FLOOR base=300 nl=3.0 f=60.05 sigma=0.677 mult=16 D=-10.83 rep=0,truth,2.4435784245229994,-10.828847674213687,found,-10.765195200676771,True,Verified
+FLOOR,FLOOR base=300 nl=3.0 f=60.05 sigma=0.677 mult=16 D=-10.83 rep=0,row,2.4362333333333335,nan,ok,-10.765195200676771,nan,Verified
+FLOOR,FLOOR base=300 nl=3.0 f=60.05 sigma=0.677 mult=16 D=-10.83 rep=1,truth,1.7069205026629892,-10.828847674213687,found,-11.278141638704597,True,Verified
+FLOOR,FLOOR base=300 nl=3.0 f=60.05 sigma=0.677 mult=16 D=-10.83 rep=1,row,1.7058,nan,ok,-11.278141638704597,nan,Verified
+FLOOR,FLOOR base=300 nl=3.0 f=60.05 sigma=0.677 mult=16 D=-10.83 rep=2,truth,3.31043116601772,-10.828847674213687,found,-10.625047289963732,True,Verified
+FLOOR,FLOOR base=300 nl=3.0 f=60.05 sigma=0.677 mult=16 D=-10.83 rep=2,row,3.3082666666666665,nan,ok,-10.625047289963732,nan,Verified
+FLOOR,FLOOR base=300 nl=3.0 f=49.97 sigma=0.571 mult=6 D=3.43 rep=0,truth,3.6733599853789567,3.4278299269128247,lost,nan,nan,
+FLOOR,FLOOR base=300 nl=3.0 f=49.97 sigma=0.571 mult=6 D=3.43 rep=1,truth,1.7941559724510205,3.4278299269128247,lost,nan,nan,
+FLOOR,FLOOR base=300 nl=3.0 f=49.97 sigma=0.571 mult=6 D=3.43 rep=2,truth,3.8399277033500803,3.4278299269128247,lost,nan,nan,
+FLOOR,FLOOR base=300 nl=3.0 f=49.97 sigma=0.571 mult=6 D=-3.43 rep=0,truth,1.6112374534873055,-3.4278299269128247,lost,nan,nan,
+FLOOR,FLOOR base=300 nl=3.0 f=49.97 sigma=0.571 mult=6 D=-3.43 rep=1,truth,3.8841069188965216,-3.4278299269128247,lost,nan,nan,
+FLOOR,FLOOR base=300 nl=3.0 f=49.97 sigma=0.571 mult=6 D=-3.43 rep=2,truth,3.851199652139885,-3.4278299269128247,lost,nan,nan,
+FLOOR,FLOOR base=300 nl=3.0 f=49.97 sigma=0.571 mult=8 D=4.57 rep=0,truth,4.193537956820597,4.570439902550433,lost,nan,nan,
+FLOOR,FLOOR base=300 nl=3.0 f=49.97 sigma=0.571 mult=8 D=4.57 rep=1,truth,4.36734802949657,4.570439902550433,lost,nan,nan,
+FLOOR,FLOOR base=300 nl=3.0 f=49.97 sigma=0.571 mult=8 D=4.57 rep=2,truth,3.2475393680478337,4.570439902550433,found,6.331984157483589,True,"Uncertain: level change below minimum ΔP (spike, cancelling switches, or a jump at the noise limit); ΔP from jump"
+FLOOR,FLOOR base=300 nl=3.0 f=49.97 sigma=0.571 mult=8 D=4.57 rep=2,row,3.243733333333333,nan,ok,6.331984157483589,nan,"Uncertain: level change below minimum ΔP (spike, cancelling switches, or a jump at the noise limit); ΔP from jump"
+FLOOR,FLOOR base=300 nl=3.0 f=49.97 sigma=0.571 mult=8 D=-4.57 rep=0,truth,3.82646640641135,-4.570439902550433,lost,nan,nan,
+FLOOR,FLOOR base=300 nl=3.0 f=49.97 sigma=0.571 mult=8 D=-4.57 rep=1,truth,4.157645621253692,-4.570439902550433,lost,nan,nan,
+FLOOR,FLOOR base=300 nl=3.0 f=49.97 sigma=0.571 mult=8 D=-4.57 rep=2,truth,3.7512680056905525,-4.570439902550433,lost,nan,nan,
+FLOOR,FLOOR base=300 nl=3.0 f=49.97 sigma=0.571 mult=9 D=5.14 rep=0,truth,2.181911965225408,5.141744890369237,lost,nan,nan,
+FLOOR,FLOOR base=300 nl=3.0 f=49.97 sigma=0.571 mult=9 D=5.14 rep=1,truth,3.664614588822423,5.141744890369237,lost,nan,nan,
+FLOOR,FLOOR base=300 nl=3.0 f=49.97 sigma=0.571 mult=9 D=5.14 rep=2,truth,3.437225779699587,5.141744890369237,lost,nan,nan,
+FLOOR,FLOOR base=300 nl=3.0 f=49.97 sigma=0.571 mult=9 D=-5.14 rep=0,truth,4.411332720654087,-5.141744890369237,found,-7.077892157286385,True,"Uncertain: level change below minimum ΔP (spike, cancelling switches, or a jump at the noise limit); ΔP from jump"
+FLOOR,FLOOR base=300 nl=3.0 f=49.97 sigma=0.571 mult=9 D=-5.14 rep=0,row,4.401833333333333,nan,ok,-7.077892157286385,nan,"Uncertain: level change below minimum ΔP (spike, cancelling switches, or a jump at the noise limit); ΔP from jump"
+FLOOR,FLOOR base=300 nl=3.0 f=49.97 sigma=0.571 mult=9 D=-5.14 rep=1,truth,1.7859405243509787,-5.141744890369237,found,-5.5207490908246655,True,Verified
+FLOOR,FLOOR base=300 nl=3.0 f=49.97 sigma=0.571 mult=9 D=-5.14 rep=1,row,1.7965666666666666,nan,ok,-5.5207490908246655,nan,Verified
+FLOOR,FLOOR base=300 nl=3.0 f=49.97 sigma=0.571 mult=9 D=-5.14 rep=2,truth,3.2539156918377428,-5.141744890369237,found,-5.276623930895653,True,Verified
+FLOOR,FLOOR base=300 nl=3.0 f=49.97 sigma=0.571 mult=9 D=-5.14 rep=2,row,3.2424666666666666,nan,ok,-5.276623930895653,nan,Verified
+FLOOR,FLOOR base=300 nl=3.0 f=49.97 sigma=0.571 mult=10 D=5.71 rep=0,truth,3.784374469819783,5.713049878188041,lost,nan,nan,
+FLOOR,FLOOR base=300 nl=3.0 f=49.97 sigma=0.571 mult=10 D=5.71 rep=1,truth,2.629994590096219,5.713049878188041,lost,nan,nan,
+FLOOR,FLOOR base=300 nl=3.0 f=49.97 sigma=0.571 mult=10 D=5.71 rep=2,truth,3.6762603406357104,5.713049878188041,lost,nan,nan,
+FLOOR,FLOOR base=300 nl=3.0 f=49.97 sigma=0.571 mult=10 D=-5.71 rep=0,truth,1.6239075083449857,-5.713049878188041,lost,nan,nan,
+FLOOR,FLOOR base=300 nl=3.0 f=49.97 sigma=0.571 mult=10 D=-5.71 rep=1,truth,1.8221593546287593,-5.713049878188041,lost,nan,nan,
+FLOOR,FLOOR base=300 nl=3.0 f=49.97 sigma=0.571 mult=10 D=-5.71 rep=2,truth,3.3056887732334554,-5.713049878188041,found,-5.824568406701474,True,Uncertain: possible multiple switches within the transition
+FLOOR,FLOOR base=300 nl=3.0 f=49.97 sigma=0.571 mult=10 D=-5.71 rep=2,row,3.2967666666666666,nan,ok,-5.824568406701474,nan,Uncertain: possible multiple switches within the transition
+FLOOR,FLOOR base=300 nl=3.0 f=49.97 sigma=0.571 mult=11 D=6.28 rep=0,truth,3.4940241863649484,6.284354866006845,found,6.149527822513278,True,Verified
+FLOOR,FLOOR base=300 nl=3.0 f=49.97 sigma=0.571 mult=11 D=6.28 rep=0,row,3.4806666666666666,nan,ok,6.149527822513278,nan,Verified
+FLOOR,FLOOR base=300 nl=3.0 f=49.97 sigma=0.571 mult=11 D=6.28 rep=1,truth,4.014303603570081,6.284354866006845,lost,nan,nan,
+FLOOR,FLOOR base=300 nl=3.0 f=49.97 sigma=0.571 mult=11 D=6.28 rep=2,truth,1.7491305005509878,6.284354866006845,lost,nan,nan,
+FLOOR,FLOOR base=300 nl=3.0 f=49.97 sigma=0.571 mult=11 D=-6.28 rep=0,truth,1.9386003746632117,-6.284354866006845,found,-6.315207937815956,True,Uncertain: possible multiple switches within the transition
+FLOOR,FLOOR base=300 nl=3.0 f=49.97 sigma=0.571 mult=11 D=-6.28 rep=0,row,1.9306666666666668,nan,ok,-6.315207937815956,nan,Uncertain: possible multiple switches within the transition
+FLOOR,FLOOR base=300 nl=3.0 f=49.97 sigma=0.571 mult=11 D=-6.28 rep=1,truth,2.3672067256670064,-6.284354866006845,found,-6.087294368304924,True,Uncertain: transient after switch (inrush or another switch; ΔP = settled change)
+FLOOR,FLOOR base=300 nl=3.0 f=49.97 sigma=0.571 mult=11 D=-6.28 rep=1,row,2.36,nan,ok,-6.087294368304924,nan,Uncertain: transient after switch (inrush or another switch; ΔP = settled change)
+FLOOR,FLOOR base=300 nl=3.0 f=49.97 sigma=0.571 mult=11 D=-6.28 rep=2,truth,3.8673514855330184,-6.284354866006845,found,-6.558646944077168,True,Verified
+FLOOR,FLOOR base=300 nl=3.0 f=49.97 sigma=0.571 mult=11 D=-6.28 rep=2,row,3.8573,nan,ok,-6.558646944077168,nan,Verified
+FLOOR,FLOOR base=300 nl=3.0 f=49.97 sigma=0.571 mult=12 D=6.86 rep=0,truth,1.7137460131194002,6.8556598538256495,found,6.427934568982607,True,Verified
+FLOOR,FLOOR base=300 nl=3.0 f=49.97 sigma=0.571 mult=12 D=6.86 rep=0,row,1.7027333333333334,nan,ok,6.427934568982607,nan,Verified
+FLOOR,FLOOR base=300 nl=3.0 f=49.97 sigma=0.571 mult=12 D=6.86 rep=1,truth,3.89708352615345,6.8556598538256495,lost,nan,nan,
+FLOOR,FLOOR base=300 nl=3.0 f=49.97 sigma=0.571 mult=12 D=6.86 rep=2,truth,4.369180957121037,6.8556598538256495,found,6.246429284977637,True,Verified
+FLOOR,FLOOR base=300 nl=3.0 f=49.97 sigma=0.571 mult=12 D=6.86 rep=2,row,4.3673,nan,ok,6.246429284977637,nan,Verified
+FLOOR,FLOOR base=300 nl=3.0 f=49.97 sigma=0.571 mult=12 D=-6.86 rep=0,truth,4.311679942600877,-6.8556598538256495,found,-7.0614772654458875,True,Verified
+FLOOR,FLOOR base=300 nl=3.0 f=49.97 sigma=0.571 mult=12 D=-6.86 rep=0,row,4.306266666666667,nan,ok,-7.0614772654458875,nan,Verified
+FLOOR,FLOOR base=300 nl=3.0 f=49.97 sigma=0.571 mult=12 D=-6.86 rep=1,truth,3.4490891330568543,-6.8556598538256495,found,-6.809152218592601,True,Verified
+FLOOR,FLOOR base=300 nl=3.0 f=49.97 sigma=0.571 mult=12 D=-6.86 rep=1,row,3.443766666666667,nan,ok,-6.809152218592601,nan,Verified
+FLOOR,FLOOR base=300 nl=3.0 f=49.97 sigma=0.571 mult=12 D=-6.86 rep=2,truth,4.213833749108032,-6.8556598538256495,found,-7.515677903011579,True,Verified
+FLOOR,FLOOR base=300 nl=3.0 f=49.97 sigma=0.571 mult=12 D=-6.86 rep=2,row,4.2073,nan,ok,-7.515677903011579,nan,Verified
+FLOOR,FLOOR base=300 nl=3.0 f=49.97 sigma=0.571 mult=14 D=8.00 rep=0,truth,2.8163406243604028,7.998269829463258,found,8.458845807360206,True,Verified
+FLOOR,FLOOR base=300 nl=3.0 f=49.97 sigma=0.571 mult=14 D=8.00 rep=0,row,2.8139,nan,ok,8.458845807360206,nan,Verified
+FLOOR,FLOOR base=300 nl=3.0 f=49.97 sigma=0.571 mult=14 D=8.00 rep=1,truth,3.3662303169830636,7.998269829463258,found,7.844579463630794,True,Verified
+FLOOR,FLOOR base=300 nl=3.0 f=49.97 sigma=0.571 mult=14 D=8.00 rep=1,row,3.3695666666666666,nan,ok,7.844579463630794,nan,Verified
+FLOOR,FLOOR base=300 nl=3.0 f=49.97 sigma=0.571 mult=14 D=8.00 rep=2,truth,3.5844019393774094,7.998269829463258,lost,nan,nan,
+FLOOR,FLOOR base=300 nl=3.0 f=49.97 sigma=0.571 mult=14 D=-8.00 rep=0,truth,2.9358583483381655,-7.998269829463258,found,-8.10099922454475,True,Verified
+FLOOR,FLOOR base=300 nl=3.0 f=49.97 sigma=0.571 mult=14 D=-8.00 rep=0,row,2.9257666666666666,nan,ok,-8.10099922454475,nan,Verified
+FLOOR,FLOOR base=300 nl=3.0 f=49.97 sigma=0.571 mult=14 D=-8.00 rep=1,truth,4.184096912456368,-7.998269829463258,found,-8.012681861406065,True,Verified
+FLOOR,FLOOR base=300 nl=3.0 f=49.97 sigma=0.571 mult=14 D=-8.00 rep=1,row,4.174733333333333,nan,ok,-8.012681861406065,nan,Verified
+FLOOR,FLOOR base=300 nl=3.0 f=49.97 sigma=0.571 mult=14 D=-8.00 rep=2,truth,3.2183796011377304,-7.998269829463258,found,-7.848902336434435,True,Verified
+FLOOR,FLOOR base=300 nl=3.0 f=49.97 sigma=0.571 mult=14 D=-8.00 rep=2,row,3.2094666666666667,nan,ok,-7.848902336434435,nan,Verified
+FLOOR,FLOOR base=300 nl=3.0 f=49.97 sigma=0.571 mult=16 D=9.14 rep=0,truth,3.86552704348783,9.140879805100866,found,9.610425823448168,True,Verified
+FLOOR,FLOOR base=300 nl=3.0 f=49.97 sigma=0.571 mult=16 D=9.14 rep=0,row,3.852733333333333,nan,ok,9.610425823448168,nan,Verified
+FLOOR,FLOOR base=300 nl=3.0 f=49.97 sigma=0.571 mult=16 D=9.14 rep=1,truth,2.0811397446725843,9.140879805100866,found,8.992137550300868,True,Verified
+FLOOR,FLOOR base=300 nl=3.0 f=49.97 sigma=0.571 mult=16 D=9.14 rep=1,row,2.0831,nan,ok,8.992137550300868,nan,Verified
+FLOOR,FLOOR base=300 nl=3.0 f=49.97 sigma=0.571 mult=16 D=9.14 rep=2,truth,2.4635609120253816,9.140879805100866,found,9.259561379553986,True,Verified
+FLOOR,FLOOR base=300 nl=3.0 f=49.97 sigma=0.571 mult=16 D=9.14 rep=2,row,2.4518333333333335,nan,ok,9.259561379553986,nan,Verified
+FLOOR,FLOOR base=300 nl=3.0 f=49.97 sigma=0.571 mult=16 D=-9.14 rep=0,truth,4.3349779653189175,-9.140879805100866,found,-9.267787956264613,True,Verified
+FLOOR,FLOOR base=300 nl=3.0 f=49.97 sigma=0.571 mult=16 D=-9.14 rep=0,row,4.3366,nan,ok,-9.267787956264613,nan,Verified
+FLOOR,FLOOR base=300 nl=3.0 f=49.97 sigma=0.571 mult=16 D=-9.14 rep=1,truth,4.111248626508899,-9.140879805100866,found,-9.717695450872327,True,Verified
+FLOOR,FLOOR base=300 nl=3.0 f=49.97 sigma=0.571 mult=16 D=-9.14 rep=1,row,4.1129,nan,ok,-9.717695450872327,nan,Verified
+FLOOR,FLOOR base=300 nl=3.0 f=49.97 sigma=0.571 mult=16 D=-9.14 rep=2,truth,2.9212885634028094,-9.140879805100866,found,-8.97180383135992,True,Verified
+FLOOR,FLOOR base=300 nl=3.0 f=49.97 sigma=0.571 mult=16 D=-9.14 rep=2,row,2.9236333333333335,nan,ok,-8.97180383135992,nan,Verified
+FLOOR,FLOOR base=1000 nl=1.0 f=60.05 sigma=0.246 mult=6 D=1.48 rep=0,truth,1.7279521167488028,1.4780047899039346,lost,nan,nan,
+FLOOR,FLOOR base=1000 nl=1.0 f=60.05 sigma=0.246 mult=6 D=1.48 rep=1,truth,3.0376890581953,1.4780047899039346,lost,nan,nan,
+FLOOR,FLOOR base=1000 nl=1.0 f=60.05 sigma=0.246 mult=6 D=1.48 rep=2,truth,3.4892466928684582,1.4780047899039346,lost,nan,nan,
+FLOOR,FLOOR base=1000 nl=1.0 f=60.05 sigma=0.246 mult=6 D=-1.48 rep=0,truth,2.6800276802909244,-1.4780047899039346,lost,nan,nan,
+FLOOR,FLOOR base=1000 nl=1.0 f=60.05 sigma=0.246 mult=6 D=-1.48 rep=1,truth,3.450516278405668,-1.4780047899039346,lost,nan,nan,
+FLOOR,FLOOR base=1000 nl=1.0 f=60.05 sigma=0.246 mult=6 D=-1.48 rep=2,truth,1.7333468873937998,-1.4780047899039346,lost,nan,nan,
+FLOOR,FLOOR base=1000 nl=1.0 f=60.05 sigma=0.246 mult=8 D=1.97 rep=0,truth,1.5354552473100462,1.970673053205246,lost,nan,nan,
+FLOOR,FLOOR base=1000 nl=1.0 f=60.05 sigma=0.246 mult=8 D=1.97 rep=1,truth,4.304362253337887,1.970673053205246,lost,nan,nan,
+FLOOR,FLOOR base=1000 nl=1.0 f=60.05 sigma=0.246 mult=8 D=1.97 rep=2,truth,3.800178443022905,1.970673053205246,lost,nan,nan,
+FLOOR,FLOOR base=1000 nl=1.0 f=60.05 sigma=0.246 mult=8 D=-1.97 rep=0,truth,1.9598483017696413,-1.970673053205246,lost,nan,nan,
+FLOOR,FLOOR base=1000 nl=1.0 f=60.05 sigma=0.246 mult=8 D=-1.97 rep=1,truth,1.9747377335029919,-1.970673053205246,lost,nan,nan,
+FLOOR,FLOOR base=1000 nl=1.0 f=60.05 sigma=0.246 mult=8 D=-1.97 rep=2,truth,2.6705692620950403,-1.970673053205246,lost,nan,nan,
+FLOOR,FLOOR base=1000 nl=1.0 f=60.05 sigma=0.246 mult=9 D=2.22 rep=0,truth,3.569030683128396,2.217007184855902,lost,nan,nan,
+FLOOR,FLOOR base=1000 nl=1.0 f=60.05 sigma=0.246 mult=9 D=2.22 rep=1,truth,1.9287114420750124,2.217007184855902,lost,nan,nan,
+FLOOR,FLOOR base=1000 nl=1.0 f=60.05 sigma=0.246 mult=9 D=2.22 rep=2,truth,1.5725037858501647,2.217007184855902,lost,nan,nan,
+FLOOR,FLOOR base=1000 nl=1.0 f=60.05 sigma=0.246 mult=9 D=-2.22 rep=0,truth,4.25215738986777,-2.217007184855902,lost,nan,nan,
+FLOOR,FLOOR base=1000 nl=1.0 f=60.05 sigma=0.246 mult=9 D=-2.22 rep=1,truth,4.299386217211407,-2.217007184855902,lost,nan,nan,
+FLOOR,FLOOR base=1000 nl=1.0 f=60.05 sigma=0.246 mult=9 D=-2.22 rep=2,truth,2.5294315637460643,-2.217007184855902,lost,nan,nan,
+FLOOR,FLOOR base=1000 nl=1.0 f=60.05 sigma=0.246 mult=10 D=2.46 rep=0,truth,2.723772718943348,2.4633413165065576,lost,nan,nan,
+FLOOR,FLOOR base=1000 nl=1.0 f=60.05 sigma=0.246 mult=10 D=2.46 rep=1,truth,3.12945376093449,2.4633413165065576,lost,nan,nan,
+FLOOR,FLOOR base=1000 nl=1.0 f=60.05 sigma=0.246 mult=10 D=2.46 rep=2,truth,4.47109233803209,2.4633413165065576,lost,nan,nan,
+FLOOR,FLOOR base=1000 nl=1.0 f=60.05 sigma=0.246 mult=10 D=-2.46 rep=0,truth,4.252477356093224,-2.4633413165065576,lost,nan,nan,
+FLOOR,FLOOR base=1000 nl=1.0 f=60.05 sigma=0.246 mult=10 D=-2.46 rep=1,truth,3.087083868431481,-2.4633413165065576,lost,nan,nan,
+FLOOR,FLOOR base=1000 nl=1.0 f=60.05 sigma=0.246 mult=10 D=-2.46 rep=2,truth,2.6247958119351007,-2.4633413165065576,lost,nan,nan,
+FLOOR,FLOOR base=1000 nl=1.0 f=60.05 sigma=0.246 mult=11 D=2.71 rep=0,truth,1.8654902635842308,2.7096754481572134,lost,nan,nan,
+FLOOR,FLOOR base=1000 nl=1.0 f=60.05 sigma=0.246 mult=11 D=2.71 rep=1,truth,2.122335672100033,2.7096754481572134,lost,nan,nan,
+FLOOR,FLOOR base=1000 nl=1.0 f=60.05 sigma=0.246 mult=11 D=2.71 rep=2,truth,2.174376036271703,2.7096754481572134,lost,nan,nan,
+FLOOR,FLOOR base=1000 nl=1.0 f=60.05 sigma=0.246 mult=11 D=-2.71 rep=0,truth,3.7658593800573037,-2.7096754481572134,lost,nan,nan,
+FLOOR,FLOOR base=1000 nl=1.0 f=60.05 sigma=0.246 mult=11 D=-2.71 rep=1,truth,3.837012052930031,-2.7096754481572134,lost,nan,nan,
+FLOOR,FLOOR base=1000 nl=1.0 f=60.05 sigma=0.246 mult=11 D=-2.71 rep=2,truth,4.278132373492843,-2.7096754481572134,lost,nan,nan,
+FLOOR,FLOOR base=1000 nl=1.0 f=60.05 sigma=0.246 mult=12 D=2.96 rep=0,truth,3.177835503763112,2.956009579807869,lost,nan,nan,
+FLOOR,FLOOR base=1000 nl=1.0 f=60.05 sigma=0.246 mult=12 D=2.96 rep=1,truth,4.443202908052607,2.956009579807869,lost,nan,nan,
+FLOOR,FLOOR base=1000 nl=1.0 f=60.05 sigma=0.246 mult=12 D=2.96 rep=2,truth,3.383163149686295,2.956009579807869,lost,nan,nan,
+FLOOR,FLOOR base=1000 nl=1.0 f=60.05 sigma=0.246 mult=12 D=-2.96 rep=0,truth,1.5390618436029544,-2.956009579807869,lost,nan,nan,
+FLOOR,FLOOR base=1000 nl=1.0 f=60.05 sigma=0.246 mult=12 D=-2.96 rep=1,truth,3.420258577854114,-2.956009579807869,lost,nan,nan,
+FLOOR,FLOOR base=1000 nl=1.0 f=60.05 sigma=0.246 mult=12 D=-2.96 rep=2,truth,2.0824813055106537,-2.956009579807869,lost,nan,nan,
+FLOOR,FLOOR base=1000 nl=1.0 f=60.05 sigma=0.246 mult=14 D=3.45 rep=0,truth,4.040628171614484,3.4486778431091807,lost,nan,nan,
+FLOOR,FLOOR base=1000 nl=1.0 f=60.05 sigma=0.246 mult=14 D=3.45 rep=1,truth,2.3637509302163515,3.4486778431091807,lost,nan,nan,
+FLOOR,FLOOR base=1000 nl=1.0 f=60.05 sigma=0.246 mult=14 D=3.45 rep=2,truth,4.20051009069792,3.4486778431091807,lost,nan,nan,
+FLOOR,FLOOR base=1000 nl=1.0 f=60.05 sigma=0.246 mult=14 D=-3.45 rep=0,truth,3.7940815009071813,-3.4486778431091807,lost,nan,nan,
+FLOOR,FLOOR base=1000 nl=1.0 f=60.05 sigma=0.246 mult=14 D=-3.45 rep=1,truth,3.4815373599181267,-3.4486778431091807,lost,nan,nan,
+FLOOR,FLOOR base=1000 nl=1.0 f=60.05 sigma=0.246 mult=14 D=-3.45 rep=2,truth,2.0840025799847757,-3.4486778431091807,lost,nan,nan,
+FLOOR,FLOOR base=1000 nl=1.0 f=60.05 sigma=0.246 mult=16 D=3.94 rep=0,truth,2.802219496616463,3.941346106410492,lost,nan,nan,
+FLOOR,FLOOR base=1000 nl=1.0 f=60.05 sigma=0.246 mult=16 D=3.94 rep=1,truth,4.470495165673074,3.941346106410492,found,5.13962715072671,True,"Uncertain: level change below minimum ΔP (spike, cancelling switches, or a jump at the noise limit); ΔP from jump"
+FLOOR,FLOOR base=1000 nl=1.0 f=60.05 sigma=0.246 mult=16 D=3.94 rep=1,row,4.4604,nan,ok,5.13962715072671,nan,"Uncertain: level change below minimum ΔP (spike, cancelling switches, or a jump at the noise limit); ΔP from jump"
+FLOOR,FLOOR base=1000 nl=1.0 f=60.05 sigma=0.246 mult=16 D=3.94 rep=2,truth,3.8624308438294435,3.941346106410492,lost,nan,nan,
+FLOOR,FLOOR base=1000 nl=1.0 f=60.05 sigma=0.246 mult=16 D=-3.94 rep=0,truth,3.293853906801007,-3.941346106410492,lost,nan,nan,
+FLOOR,FLOOR base=1000 nl=1.0 f=60.05 sigma=0.246 mult=16 D=-3.94 rep=1,truth,1.804700247777228,-3.941346106410492,lost,nan,nan,
+FLOOR,FLOOR base=1000 nl=1.0 f=60.05 sigma=0.246 mult=16 D=-3.94 rep=2,truth,4.426775187611974,-3.941346106410492,lost,nan,nan,
+FLOOR,FLOOR base=1000 nl=1.0 f=49.97 sigma=0.204 mult=6 D=1.23 rep=0,truth,3.1283838515636004,1.2266906558433657,lost,nan,nan,
+FLOOR,FLOOR base=1000 nl=1.0 f=49.97 sigma=0.204 mult=6 D=1.23 rep=1,truth,3.360184635973666,1.2266906558433657,lost,nan,nan,
+FLOOR,FLOOR base=1000 nl=1.0 f=49.97 sigma=0.204 mult=6 D=1.23 rep=2,truth,2.0912068659702037,1.2266906558433657,lost,nan,nan,
+FLOOR,FLOOR base=1000 nl=1.0 f=49.97 sigma=0.204 mult=6 D=-1.23 rep=0,truth,1.6300441825070213,-1.2266906558433657,lost,nan,nan,
+FLOOR,FLOOR base=1000 nl=1.0 f=49.97 sigma=0.204 mult=6 D=-1.23 rep=1,truth,2.57860753233623,-1.2266906558433657,lost,nan,nan,
+FLOOR,FLOOR base=1000 nl=1.0 f=49.97 sigma=0.204 mult=6 D=-1.23 rep=2,truth,4.093356797228969,-1.2266906558433657,lost,nan,nan,
+FLOOR,FLOOR base=1000 nl=1.0 f=49.97 sigma=0.204 mult=8 D=1.64 rep=0,truth,1.693014744101258,1.6355875411244876,lost,nan,nan,
+FLOOR,FLOOR base=1000 nl=1.0 f=49.97 sigma=0.204 mult=8 D=1.64 rep=1,truth,1.7195065700833627,1.6355875411244876,lost,nan,nan,
+FLOOR,FLOOR base=1000 nl=1.0 f=49.97 sigma=0.204 mult=8 D=1.64 rep=2,truth,3.8020630153505803,1.6355875411244876,lost,nan,nan,
+FLOOR,FLOOR base=1000 nl=1.0 f=49.97 sigma=0.204 mult=8 D=-1.64 rep=0,truth,3.0260134271942913,-1.6355875411244876,lost,nan,nan,
+FLOOR,FLOOR base=1000 nl=1.0 f=49.97 sigma=0.204 mult=8 D=-1.64 rep=1,truth,3.9256649601494304,-1.6355875411244876,lost,nan,nan,
+FLOOR,FLOOR base=1000 nl=1.0 f=49.97 sigma=0.204 mult=8 D=-1.64 rep=2,truth,3.2363434025130395,-1.6355875411244876,lost,nan,nan,
+FLOOR,FLOOR base=1000 nl=1.0 f=49.97 sigma=0.204 mult=9 D=1.84 rep=0,truth,2.646576801031099,1.8400359837650484,lost,nan,nan,
+FLOOR,FLOOR base=1000 nl=1.0 f=49.97 sigma=0.204 mult=9 D=1.84 rep=1,truth,3.7367208652973423,1.8400359837650484,lost,nan,nan,
+FLOOR,FLOOR base=1000 nl=1.0 f=49.97 sigma=0.204 mult=9 D=1.84 rep=2,truth,2.5264981655965655,1.8400359837650484,lost,nan,nan,
+FLOOR,FLOOR base=1000 nl=1.0 f=49.97 sigma=0.204 mult=9 D=-1.84 rep=0,truth,3.0256640190072535,-1.8400359837650484,lost,nan,nan,
+FLOOR,FLOOR base=1000 nl=1.0 f=49.97 sigma=0.204 mult=9 D=-1.84 rep=1,truth,3.482204748195543,-1.8400359837650484,lost,nan,nan,
+FLOOR,FLOOR base=1000 nl=1.0 f=49.97 sigma=0.204 mult=9 D=-1.84 rep=2,truth,4.454848000292677,-1.8400359837650484,lost,nan,nan,
+FLOOR,FLOOR base=1000 nl=1.0 f=49.97 sigma=0.204 mult=10 D=2.04 rep=0,truth,3.5318967662886336,2.0444844264056092,lost,nan,nan,
+FLOOR,FLOOR base=1000 nl=1.0 f=49.97 sigma=0.204 mult=10 D=2.04 rep=1,truth,4.08231770453039,2.0444844264056092,lost,nan,nan,
+FLOOR,FLOOR base=1000 nl=1.0 f=49.97 sigma=0.204 mult=10 D=2.04 rep=2,truth,3.32242689148713,2.0444844264056092,lost,nan,nan,
+FLOOR,FLOOR base=1000 nl=1.0 f=49.97 sigma=0.204 mult=10 D=-2.04 rep=0,truth,2.4241906706569405,-2.0444844264056092,lost,nan,nan,
+FLOOR,FLOOR base=1000 nl=1.0 f=49.97 sigma=0.204 mult=10 D=-2.04 rep=1,truth,2.316542054326725,-2.0444844264056092,lost,nan,nan,
+FLOOR,FLOOR base=1000 nl=1.0 f=49.97 sigma=0.204 mult=10 D=-2.04 rep=2,truth,3.5919651751072754,-2.0444844264056092,lost,nan,nan,
+FLOOR,FLOOR base=1000 nl=1.0 f=49.97 sigma=0.204 mult=11 D=2.25 rep=0,truth,3.273613154648742,2.2489328690461705,lost,nan,nan,
+FLOOR,FLOOR base=1000 nl=1.0 f=49.97 sigma=0.204 mult=11 D=2.25 rep=1,truth,2.266118358678719,2.2489328690461705,lost,nan,nan,
+FLOOR,FLOOR base=1000 nl=1.0 f=49.97 sigma=0.204 mult=11 D=2.25 rep=2,truth,4.193033118386824,2.2489328690461705,lost,nan,nan,
+FLOOR,FLOOR base=1000 nl=1.0 f=49.97 sigma=0.204 mult=11 D=-2.25 rep=0,truth,1.726640580939711,-2.2489328690461705,lost,nan,nan,
+FLOOR,FLOOR base=1000 nl=1.0 f=49.97 sigma=0.204 mult=11 D=-2.25 rep=1,truth,2.031225799881962,-2.2489328690461705,lost,nan,nan,
+FLOOR,FLOOR base=1000 nl=1.0 f=49.97 sigma=0.204 mult=11 D=-2.25 rep=2,truth,2.5807418823638204,-2.2489328690461705,lost,nan,nan,
+FLOOR,FLOOR base=1000 nl=1.0 f=49.97 sigma=0.204 mult=12 D=2.45 rep=0,truth,4.451524634471877,2.4533813116867313,lost,nan,nan,
+FLOOR,FLOOR base=1000 nl=1.0 f=49.97 sigma=0.204 mult=12 D=2.45 rep=1,truth,2.36545295484081,2.4533813116867313,lost,nan,nan,
+FLOOR,FLOOR base=1000 nl=1.0 f=49.97 sigma=0.204 mult=12 D=2.45 rep=2,truth,4.373558545307413,2.4533813116867313,lost,nan,nan,
+FLOOR,FLOOR base=1000 nl=1.0 f=49.97 sigma=0.204 mult=12 D=-2.45 rep=0,truth,4.485999421624131,-2.4533813116867313,lost,nan,nan,
+FLOOR,FLOOR base=1000 nl=1.0 f=49.97 sigma=0.204 mult=12 D=-2.45 rep=1,truth,4.002173354931304,-2.4533813116867313,lost,nan,nan,
+FLOOR,FLOOR base=1000 nl=1.0 f=49.97 sigma=0.204 mult=12 D=-2.45 rep=2,truth,2.5444499099627174,-2.4533813116867313,lost,nan,nan,
+FLOOR,FLOOR base=1000 nl=1.0 f=49.97 sigma=0.204 mult=14 D=2.86 rep=0,truth,2.9456599590226307,2.8622781969678535,lost,nan,nan,
+FLOOR,FLOOR base=1000 nl=1.0 f=49.97 sigma=0.204 mult=14 D=2.86 rep=1,truth,2.183992006803467,2.8622781969678535,lost,nan,nan,
+FLOOR,FLOOR base=1000 nl=1.0 f=49.97 sigma=0.204 mult=14 D=2.86 rep=2,truth,2.591464497557655,2.8622781969678535,lost,nan,nan,
+FLOOR,FLOOR base=1000 nl=1.0 f=49.97 sigma=0.204 mult=14 D=-2.86 rep=0,truth,2.4419600952907334,-2.8622781969678535,lost,nan,nan,
+FLOOR,FLOOR base=1000 nl=1.0 f=49.97 sigma=0.204 mult=14 D=-2.86 rep=1,truth,3.218626098768208,-2.8622781969678535,lost,nan,nan,
+FLOOR,FLOOR base=1000 nl=1.0 f=49.97 sigma=0.204 mult=14 D=-2.86 rep=2,truth,1.7262185099282128,-2.8622781969678535,lost,nan,nan,
+FLOOR,FLOOR base=1000 nl=1.0 f=49.97 sigma=0.204 mult=16 D=3.27 rep=0,truth,4.206439305205594,3.271175082248975,lost,nan,nan,
+FLOOR,FLOOR base=1000 nl=1.0 f=49.97 sigma=0.204 mult=16 D=3.27 rep=1,truth,1.895293192277849,3.271175082248975,lost,nan,nan,
+FLOOR,FLOOR base=1000 nl=1.0 f=49.97 sigma=0.204 mult=16 D=3.27 rep=2,truth,2.6958084214751805,3.271175082248975,lost,nan,nan,
+FLOOR,FLOOR base=1000 nl=1.0 f=49.97 sigma=0.204 mult=16 D=-3.27 rep=0,truth,3.4742244069288524,-3.271175082248975,lost,nan,nan,
+FLOOR,FLOOR base=1000 nl=1.0 f=49.97 sigma=0.204 mult=16 D=-3.27 rep=1,truth,4.146121719219194,-3.271175082248975,lost,nan,nan,
+FLOOR,FLOOR base=1000 nl=1.0 f=49.97 sigma=0.204 mult=16 D=-3.27 rep=2,truth,2.6713069704268664,-3.271175082248975,lost,nan,nan,
+FLOOR,FLOOR base=1000 nl=3.0 f=60.05 sigma=0.786 mult=6 D=4.71 rep=0,truth,4.3438193052000305,4.713847644001387,lost,nan,nan,
+FLOOR,FLOOR base=1000 nl=3.0 f=60.05 sigma=0.786 mult=6 D=4.71 rep=1,truth,2.60826902709626,4.713847644001387,lost,nan,nan,
+FLOOR,FLOOR base=1000 nl=3.0 f=60.05 sigma=0.786 mult=6 D=4.71 rep=2,truth,3.970311055239036,4.713847644001387,lost,nan,nan,
+FLOOR,FLOOR base=1000 nl=3.0 f=60.05 sigma=0.786 mult=6 D=-4.71 rep=0,truth,3.8110883957167974,-4.713847644001387,lost,nan,nan,
+FLOOR,FLOOR base=1000 nl=3.0 f=60.05 sigma=0.786 mult=6 D=-4.71 rep=1,truth,4.023737516475709,-4.713847644001387,lost,nan,nan,
+FLOOR,FLOOR base=1000 nl=3.0 f=60.05 sigma=0.786 mult=6 D=-4.71 rep=2,truth,3.1448881057278295,-4.713847644001387,lost,nan,nan,
+FLOOR,FLOOR base=1000 nl=3.0 f=60.05 sigma=0.786 mult=8 D=6.29 rep=0,truth,1.6025810367366198,6.285130192001849,found,5.788030716564435,True,Uncertain: transient after switch (inrush or another switch; ΔP = settled change)
+FLOOR,FLOOR base=1000 nl=3.0 f=60.05 sigma=0.786 mult=8 D=6.29 rep=0,row,1.6012333333333333,nan,ok,5.788030716564435,nan,Uncertain: transient after switch (inrush or another switch; ΔP = settled change)
+FLOOR,FLOOR base=1000 nl=3.0 f=60.05 sigma=0.786 mult=8 D=6.29 rep=1,truth,3.9676007736377192,6.285130192001849,lost,nan,nan,
+FLOOR,FLOOR base=1000 nl=3.0 f=60.05 sigma=0.786 mult=8 D=6.29 rep=2,truth,4.210866789010719,6.285130192001849,lost,nan,nan,
+FLOOR,FLOOR base=1000 nl=3.0 f=60.05 sigma=0.786 mult=8 D=-6.29 rep=0,truth,1.9838972247247304,-6.285130192001849,found,-6.452915858441884,True,Verified
+FLOOR,FLOOR base=1000 nl=3.0 f=60.05 sigma=0.786 mult=8 D=-6.29 rep=0,row,1.9778,nan,ok,-6.452915858441884,nan,Verified
+FLOOR,FLOOR base=1000 nl=3.0 f=60.05 sigma=0.786 mult=8 D=-6.29 rep=1,truth,4.13188025861371,-6.285130192001849,found,-6.549182364770559,True,Verified
+FLOOR,FLOOR base=1000 nl=3.0 f=60.05 sigma=0.786 mult=8 D=-6.29 rep=1,row,4.132466666666667,nan,ok,-6.549182364770559,nan,Verified
+FLOOR,FLOOR base=1000 nl=3.0 f=60.05 sigma=0.786 mult=8 D=-6.29 rep=2,truth,2.7097006095059966,-6.285130192001849,found,-6.109818946366886,True,Verified
+FLOOR,FLOOR base=1000 nl=3.0 f=60.05 sigma=0.786 mult=8 D=-6.29 rep=2,row,2.704833333333333,nan,ok,-6.109818946366886,nan,Verified
+FLOOR,FLOOR base=1000 nl=3.0 f=60.05 sigma=0.786 mult=9 D=7.07 rep=0,truth,3.430259013004012,7.07077146600208,lost,nan,nan,
+FLOOR,FLOOR base=1000 nl=3.0 f=60.05 sigma=0.786 mult=9 D=7.07 rep=1,truth,3.3809050671085403,7.07077146600208,found,7.196353173399643,True,Verified
+FLOOR,FLOOR base=1000 nl=3.0 f=60.05 sigma=0.786 mult=9 D=7.07 rep=1,row,3.3799,nan,ok,7.196353173399643,nan,Verified
+FLOOR,FLOOR base=1000 nl=3.0 f=60.05 sigma=0.786 mult=9 D=7.07 rep=2,truth,4.0423871422332365,7.07077146600208,lost,nan,nan,
+FLOOR,FLOOR base=1000 nl=3.0 f=60.05 sigma=0.786 mult=9 D=-7.07 rep=0,truth,3.968175846224939,-7.07077146600208,found,-7.626585767616689,True,Verified
+FLOOR,FLOOR base=1000 nl=3.0 f=60.05 sigma=0.786 mult=9 D=-7.07 rep=0,row,3.9591,nan,ok,-7.626585767616689,nan,Verified
+FLOOR,FLOOR base=1000 nl=3.0 f=60.05 sigma=0.786 mult=9 D=-7.07 rep=1,truth,2.934724593784619,-7.07077146600208,lost,nan,nan,
+FLOOR,FLOOR base=1000 nl=3.0 f=60.05 sigma=0.786 mult=9 D=-7.07 rep=2,truth,2.809372677850279,-7.07077146600208,lost,nan,nan,
+FLOOR,FLOOR base=1000 nl=3.0 f=60.05 sigma=0.786 mult=10 D=7.86 rep=0,truth,2.3416600386404536,7.856412740002311,found,7.835073380351105,True,Verified
+FLOOR,FLOOR base=1000 nl=3.0 f=60.05 sigma=0.786 mult=10 D=7.86 rep=0,row,2.3459333333333334,nan,ok,7.835073380351105,nan,Verified
+FLOOR,FLOOR base=1000 nl=3.0 f=60.05 sigma=0.786 mult=10 D=7.86 rep=1,truth,3.4579147303257125,7.856412740002311,found,8.223960066848804,True,Verified
+FLOOR,FLOOR base=1000 nl=3.0 f=60.05 sigma=0.786 mult=10 D=7.86 rep=1,row,3.4547666666666665,nan,ok,8.223960066848804,nan,Verified
+FLOOR,FLOOR base=1000 nl=3.0 f=60.05 sigma=0.786 mult=10 D=7.86 rep=2,truth,4.233083416521306,7.856412740002311,lost,nan,nan,
+FLOOR,FLOOR base=1000 nl=3.0 f=60.05 sigma=0.786 mult=10 D=-7.86 rep=0,truth,3.667438767834584,-7.856412740002311,found,-7.485828192644021,True,Uncertain: transient after switch (inrush or another switch; ΔP = settled change)
+FLOOR,FLOOR base=1000 nl=3.0 f=60.05 sigma=0.786 mult=10 D=-7.86 rep=0,row,3.6588,nan,ok,-7.485828192644021,nan,Uncertain: transient after switch (inrush or another switch; ΔP = settled change)
+FLOOR,FLOOR base=1000 nl=3.0 f=60.05 sigma=0.786 mult=10 D=-7.86 rep=1,truth,2.933656187134702,-7.856412740002311,lost,nan,nan,
+FLOOR,FLOOR base=1000 nl=3.0 f=60.05 sigma=0.786 mult=10 D=-7.86 rep=2,truth,2.7204406141095796,-7.856412740002311,lost,nan,nan,
+FLOOR,FLOOR base=1000 nl=3.0 f=60.05 sigma=0.786 mult=11 D=8.64 rep=0,truth,2.944086062667443,8.642054014002541,lost,nan,nan,
+FLOOR,FLOOR base=1000 nl=3.0 f=60.05 sigma=0.786 mult=11 D=8.64 rep=1,truth,3.3435730843905636,8.642054014002541,found,8.569877051859066,True,Uncertain: transient after switch (inrush or another switch; ΔP = settled change)
+FLOOR,FLOOR base=1000 nl=3.0 f=60.05 sigma=0.786 mult=11 D=8.64 rep=1,row,3.3429333333333333,nan,ok,8.569877051859066,nan,Uncertain: transient after switch (inrush or another switch; ΔP = settled change)
+FLOOR,FLOOR base=1000 nl=3.0 f=60.05 sigma=0.786 mult=11 D=8.64 rep=2,truth,2.0994423421525417,8.642054014002541,lost,nan,nan,
+FLOOR,FLOOR base=1000 nl=3.0 f=60.05 sigma=0.786 mult=11 D=-8.64 rep=0,truth,2.2582892825557233,-8.642054014002541,lost,nan,nan,
+FLOOR,FLOOR base=1000 nl=3.0 f=60.05 sigma=0.786 mult=11 D=-8.64 rep=1,truth,2.2659705056189323,-8.642054014002541,found,-9.070428846501272,True,Verified
+FLOOR,FLOOR base=1000 nl=3.0 f=60.05 sigma=0.786 mult=11 D=-8.64 rep=1,row,2.2562,nan,ok,-9.070428846501272,nan,Verified
+FLOOR,FLOOR base=1000 nl=3.0 f=60.05 sigma=0.786 mult=11 D=-8.64 rep=2,truth,2.1362355354953717,-8.642054014002541,found,-8.625352905919272,True,Verified
+FLOOR,FLOOR base=1000 nl=3.0 f=60.05 sigma=0.786 mult=11 D=-8.64 rep=2,row,2.1272333333333333,nan,ok,-8.625352905919272,nan,Verified
+FLOOR,FLOOR base=1000 nl=3.0 f=60.05 sigma=0.786 mult=12 D=9.43 rep=0,truth,3.8345757428788834,9.427695288002774,found,9.048668538297648,True,Verified
+FLOOR,FLOOR base=1000 nl=3.0 f=60.05 sigma=0.786 mult=12 D=9.43 rep=0,row,3.8346666666666667,nan,ok,9.048668538297648,nan,Verified
+FLOOR,FLOOR base=1000 nl=3.0 f=60.05 sigma=0.786 mult=12 D=9.43 rep=1,truth,4.1903827442341495,9.427695288002774,found,9.317343567402645,True,Verified
+FLOOR,FLOOR base=1000 nl=3.0 f=60.05 sigma=0.786 mult=12 D=9.43 rep=1,row,4.182066666666667,nan,ok,9.317343567402645,nan,Verified
+FLOOR,FLOOR base=1000 nl=3.0 f=60.05 sigma=0.786 mult=12 D=9.43 rep=2,truth,2.873489052216047,9.427695288002774,lost,nan,nan,
+FLOOR,FLOOR base=1000 nl=3.0 f=60.05 sigma=0.786 mult=12 D=-9.43 rep=0,truth,1.7059133949550225,-9.427695288002774,found,-9.456709971650184,True,Verified
+FLOOR,FLOOR base=1000 nl=3.0 f=60.05 sigma=0.786 mult=12 D=-9.43 rep=0,row,1.7092333333333334,nan,ok,-9.456709971650184,nan,Verified
+FLOOR,FLOOR base=1000 nl=3.0 f=60.05 sigma=0.786 mult=12 D=-9.43 rep=1,truth,2.0792406323913455,-9.427695288002774,found,-9.904438220358998,True,Verified
+FLOOR,FLOOR base=1000 nl=3.0 f=60.05 sigma=0.786 mult=12 D=-9.43 rep=1,row,2.0694666666666666,nan,ok,-9.904438220358998,nan,Verified
+FLOOR,FLOOR base=1000 nl=3.0 f=60.05 sigma=0.786 mult=12 D=-9.43 rep=2,truth,4.341002304333906,-9.427695288002774,lost,nan,nan,
+FLOOR,FLOOR base=1000 nl=3.0 f=60.05 sigma=0.786 mult=14 D=11.00 rep=0,truth,1.8038258950530621,10.998977836003235,found,10.735105467677613,True,Verified
+FLOOR,FLOOR base=1000 nl=3.0 f=60.05 sigma=0.786 mult=14 D=11.00 rep=0,row,1.8000333333333334,nan,ok,10.735105467677613,nan,Verified
+FLOOR,FLOOR base=1000 nl=3.0 f=60.05 sigma=0.786 mult=14 D=11.00 rep=1,truth,4.184518613831758,10.998977836003235,found,11.04403315534205,True,Verified
+FLOOR,FLOOR base=1000 nl=3.0 f=60.05 sigma=0.786 mult=14 D=11.00 rep=1,row,4.1811,nan,ok,11.04403315534205,nan,Verified
+FLOOR,FLOOR base=1000 nl=3.0 f=60.05 sigma=0.786 mult=14 D=11.00 rep=2,truth,2.3691259902091324,10.998977836003235,found,11.141334580025841,True,Verified
+FLOOR,FLOOR base=1000 nl=3.0 f=60.05 sigma=0.786 mult=14 D=11.00 rep=2,row,2.3600333333333334,nan,ok,11.141334580025841,nan,Verified
+FLOOR,FLOOR base=1000 nl=3.0 f=60.05 sigma=0.786 mult=14 D=-11.00 rep=0,truth,2.3845350566282493,-10.998977836003235,found,-10.253936011764836,True,Uncertain: transient after switch (inrush or another switch; ΔP = settled change)
+FLOOR,FLOOR base=1000 nl=3.0 f=60.05 sigma=0.786 mult=14 D=-11.00 rep=0,row,2.3761666666666668,nan,ok,-10.253936011764836,nan,Uncertain: transient after switch (inrush or another switch; ΔP = settled change)
+FLOOR,FLOOR base=1000 nl=3.0 f=60.05 sigma=0.786 mult=14 D=-11.00 rep=1,truth,2.534282971832166,-10.998977836003235,found,-11.25833776670936,True,Verified
+FLOOR,FLOOR base=1000 nl=3.0 f=60.05 sigma=0.786 mult=14 D=-11.00 rep=1,row,2.5327333333333333,nan,ok,-11.25833776670936,nan,Verified
+FLOOR,FLOOR base=1000 nl=3.0 f=60.05 sigma=0.786 mult=14 D=-11.00 rep=2,truth,3.7508928249065296,-10.998977836003235,found,-10.893100944747744,True,Verified
+FLOOR,FLOOR base=1000 nl=3.0 f=60.05 sigma=0.786 mult=14 D=-11.00 rep=2,row,3.7481333333333335,nan,ok,-10.893100944747744,nan,Verified
+FLOOR,FLOOR base=1000 nl=3.0 f=60.05 sigma=0.786 mult=16 D=12.57 rep=0,truth,4.131453501955226,12.570260384003697,found,12.87736108841682,True,Verified
+FLOOR,FLOOR base=1000 nl=3.0 f=60.05 sigma=0.786 mult=16 D=12.57 rep=0,row,4.131833333333334,nan,ok,12.87736108841682,nan,Verified
+FLOOR,FLOOR base=1000 nl=3.0 f=60.05 sigma=0.786 mult=16 D=12.57 rep=1,truth,4.276346745220184,12.570260384003697,found,12.167181167585795,True,Verified
+FLOOR,FLOOR base=1000 nl=3.0 f=60.05 sigma=0.786 mult=16 D=12.57 rep=1,row,4.270733333333333,nan,ok,12.167181167585795,nan,Verified
+FLOOR,FLOOR base=1000 nl=3.0 f=60.05 sigma=0.786 mult=16 D=12.57 rep=2,truth,2.4807742295212423,12.570260384003697,found,11.924760211623266,True,Verified
+FLOOR,FLOOR base=1000 nl=3.0 f=60.05 sigma=0.786 mult=16 D=12.57 rep=2,row,2.4722666666666666,nan,ok,11.924760211623266,nan,Verified
+FLOOR,FLOOR base=1000 nl=3.0 f=60.05 sigma=0.786 mult=16 D=-12.57 rep=0,truth,2.149960514667633,-12.570260384003697,found,-12.215443389980237,True,Uncertain: transient after switch (inrush or another switch; ΔP = settled change)
+FLOOR,FLOOR base=1000 nl=3.0 f=60.05 sigma=0.786 mult=16 D=-12.57 rep=0,row,2.1416,nan,ok,-12.215443389980237,nan,Uncertain: transient after switch (inrush or another switch; ΔP = settled change)
+FLOOR,FLOOR base=1000 nl=3.0 f=60.05 sigma=0.786 mult=16 D=-12.57 rep=1,truth,2.8586725281287007,-12.570260384003697,found,-12.269068657121466,True,Uncertain: transient after switch (inrush or another switch; ΔP = settled change)
+FLOOR,FLOOR base=1000 nl=3.0 f=60.05 sigma=0.786 mult=16 D=-12.57 rep=1,row,2.8495666666666666,nan,ok,-12.269068657121466,nan,Uncertain: transient after switch (inrush or another switch; ΔP = settled change)
+FLOOR,FLOOR base=1000 nl=3.0 f=60.05 sigma=0.786 mult=16 D=-12.57 rep=2,truth,1.503376605045047,-12.570260384003697,found,-12.984926002226189,True,Verified
+FLOOR,FLOOR base=1000 nl=3.0 f=60.05 sigma=0.786 mult=16 D=-12.57 rep=2,row,1.5063333333333333,nan,ok,-12.984926002226189,nan,Verified
+FLOOR,FLOOR base=1000 nl=3.0 f=49.97 sigma=0.635 mult=6 D=3.81 rep=0,truth,3.6615230370163654,3.8116134814779787,lost,nan,nan,
+FLOOR,FLOOR base=1000 nl=3.0 f=49.97 sigma=0.635 mult=6 D=3.81 rep=1,truth,2.7399474864920217,3.8116134814779787,found,7.089286630460265,True,"Uncertain: level change below minimum ΔP (spike, cancelling switches, or a jump at the noise limit); ΔP from jump"
+FLOOR,FLOOR base=1000 nl=3.0 f=49.97 sigma=0.635 mult=6 D=3.81 rep=1,row,2.7437,nan,ok,7.089286630460265,nan,"Uncertain: level change below minimum ΔP (spike, cancelling switches, or a jump at the noise limit); ΔP from jump"
+FLOOR,FLOOR base=1000 nl=3.0 f=49.97 sigma=0.635 mult=6 D=3.81 rep=2,truth,3.525529189839502,3.8116134814779787,lost,nan,nan,
+FLOOR,FLOOR base=1000 nl=3.0 f=49.97 sigma=0.635 mult=6 D=-3.81 rep=0,truth,4.020213979761284,-3.8116134814779787,lost,nan,nan,
+FLOOR,FLOOR base=1000 nl=3.0 f=49.97 sigma=0.635 mult=6 D=-3.81 rep=1,truth,3.490305898263898,-3.8116134814779787,lost,nan,nan,
+FLOOR,FLOOR base=1000 nl=3.0 f=49.97 sigma=0.635 mult=6 D=-3.81 rep=2,truth,1.6990802789908457,-3.8116134814779787,lost,nan,nan,
+FLOOR,FLOOR base=1000 nl=3.0 f=49.97 sigma=0.635 mult=8 D=5.08 rep=0,truth,2.300327770760025,5.082151308637305,lost,nan,nan,
+FLOOR,FLOOR base=1000 nl=3.0 f=49.97 sigma=0.635 mult=8 D=5.08 rep=1,truth,2.6785063853613127,5.082151308637305,lost,nan,nan,
+FLOOR,FLOOR base=1000 nl=3.0 f=49.97 sigma=0.635 mult=8 D=5.08 rep=2,truth,4.126780276574547,5.082151308637305,lost,nan,nan,
+FLOOR,FLOOR base=1000 nl=3.0 f=49.97 sigma=0.635 mult=8 D=-5.08 rep=0,truth,2.281441846326473,-5.082151308637305,found,-5.62494918757875,True,Verified
+FLOOR,FLOOR base=1000 nl=3.0 f=49.97 sigma=0.635 mult=8 D=-5.08 rep=0,row,2.2703333333333333,nan,ok,-5.62494918757875,nan,Verified
+FLOOR,FLOOR base=1000 nl=3.0 f=49.97 sigma=0.635 mult=8 D=-5.08 rep=1,truth,4.336431311842205,-5.082151308637305,lost,nan,nan,
+FLOOR,FLOOR base=1000 nl=3.0 f=49.97 sigma=0.635 mult=8 D=-5.08 rep=2,truth,1.7956258589728566,-5.082151308637305,lost,nan,nan,
+FLOOR,FLOOR base=1000 nl=3.0 f=49.97 sigma=0.635 mult=9 D=5.72 rep=0,truth,2.4281098620029975,5.717420222216968,lost,nan,nan,
+FLOOR,FLOOR base=1000 nl=3.0 f=49.97 sigma=0.635 mult=9 D=5.72 rep=1,truth,3.6983795740556142,5.717420222216968,found,5.923073739271558,True,Verified
+FLOOR,FLOOR base=1000 nl=3.0 f=49.97 sigma=0.635 mult=9 D=5.72 rep=1,row,3.703866666666667,nan,ok,5.923073739271558,nan,Verified
+FLOOR,FLOOR base=1000 nl=3.0 f=49.97 sigma=0.635 mult=9 D=5.72 rep=2,truth,3.6485397288288777,5.717420222216968,found,5.195539249781405,True,Uncertain: transient after switch (inrush or another switch; ΔP = settled change)
+FLOOR,FLOOR base=1000 nl=3.0 f=49.97 sigma=0.635 mult=9 D=5.72 rep=2,row,3.6494333333333335,nan,ok,5.195539249781405,nan,Uncertain: transient after switch (inrush or another switch; ΔP = settled change)
+FLOOR,FLOOR base=1000 nl=3.0 f=49.97 sigma=0.635 mult=9 D=-5.72 rep=0,truth,3.318437557821236,-5.717420222216968,found,-7.3167610249109885,True,"Uncertain: level change below minimum ΔP (spike, cancelling switches, or a jump at the noise limit); ΔP from jump"
+FLOOR,FLOOR base=1000 nl=3.0 f=49.97 sigma=0.635 mult=9 D=-5.72 rep=0,row,3.3138,nan,ok,-7.3167610249109885,nan,"Uncertain: level change below minimum ΔP (spike, cancelling switches, or a jump at the noise limit); ΔP from jump"
+FLOOR,FLOOR base=1000 nl=3.0 f=49.97 sigma=0.635 mult=9 D=-5.72 rep=1,truth,2.5636571849604417,-5.717420222216968,lost,nan,nan,
+FLOOR,FLOOR base=1000 nl=3.0 f=49.97 sigma=0.635 mult=9 D=-5.72 rep=2,truth,3.3414792587928264,-5.717420222216968,lost,nan,nan,
+FLOOR,FLOOR base=1000 nl=3.0 f=49.97 sigma=0.635 mult=10 D=6.35 rep=0,truth,3.6389080308666557,6.352689135796631,found,6.662623390348585,True,Verified
+FLOOR,FLOOR base=1000 nl=3.0 f=49.97 sigma=0.635 mult=10 D=6.35 rep=0,row,3.6344666666666665,nan,ok,6.662623390348585,nan,Verified
+FLOOR,FLOOR base=1000 nl=3.0 f=49.97 sigma=0.635 mult=10 D=6.35 rep=1,truth,1.5405218563694079,6.352689135796631,found,6.276965892068802,True,Verified
+FLOOR,FLOOR base=1000 nl=3.0 f=49.97 sigma=0.635 mult=10 D=6.35 rep=1,row,1.5466666666666666,nan,ok,6.276965892068802,nan,Verified
+FLOOR,FLOOR base=1000 nl=3.0 f=49.97 sigma=0.635 mult=10 D=6.35 rep=2,truth,2.2008254925877497,6.352689135796631,found,6.2306862459776085,True,Verified
+FLOOR,FLOOR base=1000 nl=3.0 f=49.97 sigma=0.635 mult=10 D=6.35 rep=2,row,2.2005666666666666,nan,ok,6.2306862459776085,nan,Verified
+FLOOR,FLOOR base=1000 nl=3.0 f=49.97 sigma=0.635 mult=10 D=-6.35 rep=0,truth,4.441219508610578,-6.352689135796631,lost,nan,nan,
+FLOOR,FLOOR base=1000 nl=3.0 f=49.97 sigma=0.635 mult=10 D=-6.35 rep=1,truth,2.1330880204889984,-6.352689135796631,found,-6.867430493295387,True,Verified
+FLOOR,FLOOR base=1000 nl=3.0 f=49.97 sigma=0.635 mult=10 D=-6.35 rep=1,row,2.1335333333333333,nan,ok,-6.867430493295387,nan,Verified
+FLOOR,FLOOR base=1000 nl=3.0 f=49.97 sigma=0.635 mult=10 D=-6.35 rep=2,truth,2.6762503922650795,-6.352689135796631,found,-6.13829088988814,True,Verified
+FLOOR,FLOOR base=1000 nl=3.0 f=49.97 sigma=0.635 mult=10 D=-6.35 rep=2,row,2.667333333333333,nan,ok,-6.13829088988814,nan,Verified
+FLOOR,FLOOR base=1000 nl=3.0 f=49.97 sigma=0.635 mult=11 D=6.99 rep=0,truth,3.307662239923993,6.987958049376294,found,6.75346042776971,True,Verified
+FLOOR,FLOOR base=1000 nl=3.0 f=49.97 sigma=0.635 mult=11 D=6.99 rep=0,row,3.2927,nan,ok,6.75346042776971,nan,Verified
+FLOOR,FLOOR base=1000 nl=3.0 f=49.97 sigma=0.635 mult=11 D=6.99 rep=1,truth,3.747852572407595,6.987958049376294,found,6.913273976074493,True,Verified
+FLOOR,FLOOR base=1000 nl=3.0 f=49.97 sigma=0.635 mult=11 D=6.99 rep=1,row,3.742366666666667,nan,ok,6.913273976074493,nan,Verified
+FLOOR,FLOOR base=1000 nl=3.0 f=49.97 sigma=0.635 mult=11 D=6.99 rep=2,truth,2.6637489275646913,6.987958049376294,found,7.332459590521012,True,Verified
+FLOOR,FLOOR base=1000 nl=3.0 f=49.97 sigma=0.635 mult=11 D=6.99 rep=2,row,2.6584,nan,ok,7.332459590521012,nan,Verified
+FLOOR,FLOOR base=1000 nl=3.0 f=49.97 sigma=0.635 mult=11 D=-6.99 rep=0,truth,2.1712615531434105,-6.987958049376294,found,-6.911801394706458,True,Verified
+FLOOR,FLOOR base=1000 nl=3.0 f=49.97 sigma=0.635 mult=11 D=-6.99 rep=0,row,2.1642333333333332,nan,ok,-6.911801394706458,nan,Verified
+FLOOR,FLOOR base=1000 nl=3.0 f=49.97 sigma=0.635 mult=11 D=-6.99 rep=1,truth,3.491002746783571,-6.987958049376294,found,-6.539217062240937,True,Verified
+FLOOR,FLOOR base=1000 nl=3.0 f=49.97 sigma=0.635 mult=11 D=-6.99 rep=1,row,3.4928333333333335,nan,ok,-6.539217062240937,nan,Verified
+FLOOR,FLOOR base=1000 nl=3.0 f=49.97 sigma=0.635 mult=11 D=-6.99 rep=2,truth,4.440224274107669,-6.987958049376294,found,-7.2824754662353826,True,Verified
+FLOOR,FLOOR base=1000 nl=3.0 f=49.97 sigma=0.635 mult=11 D=-6.99 rep=2,row,4.4427666666666665,nan,ok,-7.2824754662353826,nan,Verified
+FLOOR,FLOOR base=1000 nl=3.0 f=49.97 sigma=0.635 mult=12 D=7.62 rep=0,truth,2.904548618312434,7.6232269629559575,found,7.4495708514153876,True,Verified
+FLOOR,FLOOR base=1000 nl=3.0 f=49.97 sigma=0.635 mult=12 D=7.62 rep=0,row,2.8904666666666667,nan,ok,7.4495708514153876,nan,Verified
+FLOOR,FLOOR base=1000 nl=3.0 f=49.97 sigma=0.635 mult=12 D=7.62 rep=1,truth,3.0590289339449583,7.6232269629559575,lost,nan,nan,
+FLOOR,FLOOR base=1000 nl=3.0 f=49.97 sigma=0.635 mult=12 D=7.62 rep=2,truth,4.362457580494601,7.6232269629559575,found,7.2435986191874235,True,Uncertain: transient after switch (inrush or another switch; ΔP = settled change)
+FLOOR,FLOOR base=1000 nl=3.0 f=49.97 sigma=0.635 mult=12 D=7.62 rep=2,row,4.356966666666667,nan,ok,7.2435986191874235,nan,Uncertain: transient after switch (inrush or another switch; ΔP = settled change)
+FLOOR,FLOOR base=1000 nl=3.0 f=49.97 sigma=0.635 mult=12 D=-7.62 rep=0,truth,3.201849530279256,-7.6232269629559575,found,-7.450294772860843,True,Verified
+FLOOR,FLOOR base=1000 nl=3.0 f=49.97 sigma=0.635 mult=12 D=-7.62 rep=0,row,3.1925333333333334,nan,ok,-7.450294772860843,nan,Verified
+FLOOR,FLOOR base=1000 nl=3.0 f=49.97 sigma=0.635 mult=12 D=-7.62 rep=1,truth,3.303925178724281,-7.6232269629559575,found,-7.703112455361179,True,Verified
+FLOOR,FLOOR base=1000 nl=3.0 f=49.97 sigma=0.635 mult=12 D=-7.62 rep=1,row,3.2907333333333333,nan,ok,-7.703112455361179,nan,Verified
+FLOOR,FLOOR base=1000 nl=3.0 f=49.97 sigma=0.635 mult=12 D=-7.62 rep=2,truth,4.444328889478779,-7.6232269629559575,found,-7.600031252659392,True,Verified
+FLOOR,FLOOR base=1000 nl=3.0 f=49.97 sigma=0.635 mult=12 D=-7.62 rep=2,row,4.439533333333333,nan,ok,-7.600031252659392,nan,Verified
+FLOOR,FLOOR base=1000 nl=3.0 f=49.97 sigma=0.635 mult=14 D=8.89 rep=0,truth,2.9952905327618398,8.893764790115283,found,8.743359669755137,True,Uncertain: transient after switch (inrush or another switch; ΔP = settled change)
+FLOOR,FLOOR base=1000 nl=3.0 f=49.97 sigma=0.635 mult=14 D=8.89 rep=0,row,2.9984333333333333,nan,ok,8.743359669755137,nan,Uncertain: transient after switch (inrush or another switch; ΔP = settled change)
+FLOOR,FLOOR base=1000 nl=3.0 f=49.97 sigma=0.635 mult=14 D=8.89 rep=1,truth,4.376038392445178,8.893764790115283,found,8.610540416071899,True,Verified
+FLOOR,FLOOR base=1000 nl=3.0 f=49.97 sigma=0.635 mult=14 D=8.89 rep=1,row,4.3697,nan,ok,8.610540416071899,nan,Verified
+FLOOR,FLOOR base=1000 nl=3.0 f=49.97 sigma=0.635 mult=14 D=8.89 rep=2,truth,2.2056183473510917,8.893764790115283,found,9.209307602623767,True,Verified
+FLOOR,FLOOR base=1000 nl=3.0 f=49.97 sigma=0.635 mult=14 D=8.89 rep=2,row,2.2063,nan,ok,9.209307602623767,nan,Verified
+FLOOR,FLOOR base=1000 nl=3.0 f=49.97 sigma=0.635 mult=14 D=-8.89 rep=0,truth,4.348044838175014,-8.893764790115283,found,-8.774094269667216,True,Verified
+FLOOR,FLOOR base=1000 nl=3.0 f=49.97 sigma=0.635 mult=14 D=-8.89 rep=0,row,4.346866666666667,nan,ok,-8.774094269667216,nan,Verified
+FLOOR,FLOOR base=1000 nl=3.0 f=49.97 sigma=0.635 mult=14 D=-8.89 rep=1,truth,3.1208095409012784,-8.893764790115283,found,-8.734974910178835,True,Verified
+FLOOR,FLOOR base=1000 nl=3.0 f=49.97 sigma=0.635 mult=14 D=-8.89 rep=1,row,3.1185,nan,ok,-8.734974910178835,nan,Verified
+FLOOR,FLOOR base=1000 nl=3.0 f=49.97 sigma=0.635 mult=14 D=-8.89 rep=2,truth,3.9632704781378467,-8.893764790115283,found,-8.564043532086885,True,Verified
+FLOOR,FLOOR base=1000 nl=3.0 f=49.97 sigma=0.635 mult=14 D=-8.89 rep=2,row,3.9494666666666665,nan,ok,-8.564043532086885,nan,Verified
+FLOOR,FLOOR base=1000 nl=3.0 f=49.97 sigma=0.635 mult=16 D=10.16 rep=0,truth,4.372706045422706,10.16430261727461,found,10.262587717990414,True,Verified
+FLOOR,FLOOR base=1000 nl=3.0 f=49.97 sigma=0.635 mult=16 D=10.16 rep=0,row,4.359766666666666,nan,ok,10.262587717990414,nan,Verified
+FLOOR,FLOOR base=1000 nl=3.0 f=49.97 sigma=0.635 mult=16 D=10.16 rep=1,truth,2.0104448333137723,10.16430261727461,found,10.085835869940865,True,Verified
+FLOOR,FLOOR base=1000 nl=3.0 f=49.97 sigma=0.635 mult=16 D=10.16 rep=1,row,2.008166666666667,nan,ok,10.085835869940865,nan,Verified
+FLOOR,FLOOR base=1000 nl=3.0 f=49.97 sigma=0.635 mult=16 D=10.16 rep=2,truth,4.4876567577422115,10.16430261727461,found,10.000315872641977,True,Uncertain: transient after switch (inrush or another switch; ΔP = settled change)
+FLOOR,FLOOR base=1000 nl=3.0 f=49.97 sigma=0.635 mult=16 D=10.16 rep=2,row,4.476,nan,ok,10.000315872641977,nan,Uncertain: transient after switch (inrush or another switch; ΔP = settled change)
+FLOOR,FLOOR base=1000 nl=3.0 f=49.97 sigma=0.635 mult=16 D=-10.16 rep=0,truth,3.5169860771667643,-10.16430261727461,lost,nan,nan,
+FLOOR,FLOOR base=1000 nl=3.0 f=49.97 sigma=0.635 mult=16 D=-10.16 rep=1,truth,1.728089370156985,-10.16430261727461,found,-10.484428339966257,True,Verified
+FLOOR,FLOOR base=1000 nl=3.0 f=49.97 sigma=0.635 mult=16 D=-10.16 rep=1,row,1.7182,nan,ok,-10.484428339966257,nan,Verified
+FLOOR,FLOOR base=1000 nl=3.0 f=49.97 sigma=0.635 mult=16 D=-10.16 rep=2,truth,2.079647068946874,-10.16430261727461,found,-10.12841582155977,True,Verified
+FLOOR,FLOOR base=1000 nl=3.0 f=49.97 sigma=0.635 mult=16 D=-10.16 rep=2,row,2.0682,nan,ok,-10.12841582155977,nan,Verified
+FLOOR,FLOOR base=3000 nl=1.0 f=60.05 sigma=0.371 mult=6 D=2.22 rep=0,truth,2.597465288601987,2.2232320229042544,lost,nan,nan,
+FLOOR,FLOOR base=3000 nl=1.0 f=60.05 sigma=0.371 mult=6 D=2.22 rep=1,truth,4.146474572787964,2.2232320229042544,lost,nan,nan,
+FLOOR,FLOOR base=3000 nl=1.0 f=60.05 sigma=0.371 mult=6 D=2.22 rep=2,truth,2.3318046515287363,2.2232320229042544,lost,nan,nan,
+FLOOR,FLOOR base=3000 nl=1.0 f=60.05 sigma=0.371 mult=6 D=-2.22 rep=0,truth,2.4730378903157724,-2.2232320229042544,lost,nan,nan,
+FLOOR,FLOOR base=3000 nl=1.0 f=60.05 sigma=0.371 mult=6 D=-2.22 rep=1,truth,2.325256275560862,-2.2232320229042544,lost,nan,nan,
+FLOOR,FLOOR base=3000 nl=1.0 f=60.05 sigma=0.371 mult=6 D=-2.22 rep=2,truth,4.449102876622221,-2.2232320229042544,lost,nan,nan,
+FLOOR,FLOOR base=3000 nl=1.0 f=60.05 sigma=0.371 mult=8 D=2.96 rep=0,truth,3.5084768316514823,2.964309363872339,lost,nan,nan,
+FLOOR,FLOOR base=3000 nl=1.0 f=60.05 sigma=0.371 mult=8 D=2.96 rep=1,truth,1.8812605800699957,2.964309363872339,lost,nan,nan,
+FLOOR,FLOOR base=3000 nl=1.0 f=60.05 sigma=0.371 mult=8 D=2.96 rep=2,truth,1.5977242176848923,2.964309363872339,lost,nan,nan,
+FLOOR,FLOOR base=3000 nl=1.0 f=60.05 sigma=0.371 mult=8 D=-2.96 rep=0,truth,2.278711252309756,-2.964309363872339,lost,nan,nan,
+FLOOR,FLOOR base=3000 nl=1.0 f=60.05 sigma=0.371 mult=8 D=-2.96 rep=1,truth,2.944624141028977,-2.964309363872339,lost,nan,nan,
+FLOOR,FLOOR base=3000 nl=1.0 f=60.05 sigma=0.371 mult=8 D=-2.96 rep=2,truth,4.219397573460608,-2.964309363872339,lost,nan,nan,
+FLOOR,FLOOR base=3000 nl=1.0 f=60.05 sigma=0.371 mult=9 D=3.33 rep=0,truth,3.0137759233122963,3.3348480343563813,lost,nan,nan,
+FLOOR,FLOOR base=3000 nl=1.0 f=60.05 sigma=0.371 mult=9 D=3.33 rep=1,truth,2.087958804384671,3.3348480343563813,lost,nan,nan,
+FLOOR,FLOOR base=3000 nl=1.0 f=60.05 sigma=0.371 mult=9 D=3.33 rep=2,truth,4.064606400372277,3.3348480343563813,lost,nan,nan,
+FLOOR,FLOOR base=3000 nl=1.0 f=60.05 sigma=0.371 mult=9 D=-3.33 rep=0,truth,3.559440931970989,-3.3348480343563813,lost,nan,nan,
+FLOOR,FLOOR base=3000 nl=1.0 f=60.05 sigma=0.371 mult=9 D=-3.33 rep=1,truth,3.3752886280949483,-3.3348480343563813,lost,nan,nan,
+FLOOR,FLOOR base=3000 nl=1.0 f=60.05 sigma=0.371 mult=9 D=-3.33 rep=2,truth,2.508419742633751,-3.3348480343563813,lost,nan,nan,
+FLOOR,FLOOR base=3000 nl=1.0 f=60.05 sigma=0.371 mult=10 D=3.71 rep=0,truth,2.118004007664,3.7053867048404237,found,5.384007462143927,True,"Uncertain: level change below minimum ΔP (spike, cancelling switches, or a jump at the noise limit); ΔP from jump"
+FLOOR,FLOOR base=3000 nl=1.0 f=60.05 sigma=0.371 mult=10 D=3.71 rep=0,row,2.1147666666666667,nan,ok,5.384007462143927,nan,"Uncertain: level change below minimum ΔP (spike, cancelling switches, or a jump at the noise limit); ΔP from jump"
+FLOOR,FLOOR base=3000 nl=1.0 f=60.05 sigma=0.371 mult=10 D=3.71 rep=1,truth,2.4784971034809717,3.7053867048404237,lost,nan,nan,
+FLOOR,FLOOR base=3000 nl=1.0 f=60.05 sigma=0.371 mult=10 D=3.71 rep=2,truth,4.120201500950794,3.7053867048404237,lost,nan,nan,
+FLOOR,FLOOR base=3000 nl=1.0 f=60.05 sigma=0.371 mult=10 D=-3.71 rep=0,truth,2.305326243665769,-3.7053867048404237,lost,nan,nan,
+FLOOR,FLOOR base=3000 nl=1.0 f=60.05 sigma=0.371 mult=10 D=-3.71 rep=1,truth,3.581241534658464,-3.7053867048404237,lost,nan,nan,
+FLOOR,FLOOR base=3000 nl=1.0 f=60.05 sigma=0.371 mult=10 D=-3.71 rep=2,truth,3.267721839054936,-3.7053867048404237,lost,nan,nan,
+FLOOR,FLOOR base=3000 nl=1.0 f=60.05 sigma=0.371 mult=11 D=4.08 rep=0,truth,3.4095198664910877,4.075925375324466,lost,nan,nan,
+FLOOR,FLOOR base=3000 nl=1.0 f=60.05 sigma=0.371 mult=11 D=4.08 rep=1,truth,1.8111881450799765,4.075925375324466,found,5.156241409942595,True,"Uncertain: level change below minimum ΔP (spike, cancelling switches, or a jump at the noise limit); ΔP from jump"
+FLOOR,FLOOR base=3000 nl=1.0 f=60.05 sigma=0.371 mult=11 D=4.08 rep=1,row,1.8140333333333334,nan,ok,5.156241409942595,nan,"Uncertain: level change below minimum ΔP (spike, cancelling switches, or a jump at the noise limit); ΔP from jump"
+FLOOR,FLOOR base=3000 nl=1.0 f=60.05 sigma=0.371 mult=11 D=4.08 rep=2,truth,4.363326821020421,4.075925375324466,lost,nan,nan,
+FLOOR,FLOOR base=3000 nl=1.0 f=60.05 sigma=0.371 mult=11 D=-4.08 rep=0,truth,1.7482071552612606,-4.075925375324466,lost,nan,nan,
+FLOOR,FLOOR base=3000 nl=1.0 f=60.05 sigma=0.371 mult=11 D=-4.08 rep=1,truth,4.4353775334814465,-4.075925375324466,lost,nan,nan,
+FLOOR,FLOOR base=3000 nl=1.0 f=60.05 sigma=0.371 mult=11 D=-4.08 rep=2,truth,4.4424310192779854,-4.075925375324466,lost,nan,nan,
+FLOOR,FLOOR base=3000 nl=1.0 f=60.05 sigma=0.371 mult=12 D=4.45 rep=0,truth,4.329443424782871,4.446464045808509,found,5.915023139488312,True,"Uncertain: level change below minimum ΔP (spike, cancelling switches, or a jump at the noise limit); ΔP from jump"
+FLOOR,FLOOR base=3000 nl=1.0 f=60.05 sigma=0.371 mult=12 D=4.45 rep=0,row,4.331366666666667,nan,ok,5.915023139488312,nan,"Uncertain: level change below minimum ΔP (spike, cancelling switches, or a jump at the noise limit); ΔP from jump"
+FLOOR,FLOOR base=3000 nl=1.0 f=60.05 sigma=0.371 mult=12 D=4.45 rep=1,truth,2.570673050729315,4.446464045808509,lost,nan,nan,
+FLOOR,FLOOR base=3000 nl=1.0 f=60.05 sigma=0.371 mult=12 D=4.45 rep=2,truth,4.311921479846544,4.446464045808509,lost,nan,nan,
+FLOOR,FLOOR base=3000 nl=1.0 f=60.05 sigma=0.371 mult=12 D=-4.45 rep=0,truth,3.5582599583067687,-4.446464045808509,found,-5.5911933988663804,True,"Uncertain: level change below minimum ΔP (spike, cancelling switches, or a jump at the noise limit); ΔP from jump"
+FLOOR,FLOOR base=3000 nl=1.0 f=60.05 sigma=0.371 mult=12 D=-4.45 rep=0,row,3.5609,nan,ok,-5.5911933988663804,nan,"Uncertain: level change below minimum ΔP (spike, cancelling switches, or a jump at the noise limit); ΔP from jump"
+FLOOR,FLOOR base=3000 nl=1.0 f=60.05 sigma=0.371 mult=12 D=-4.45 rep=1,truth,3.3101923560163886,-4.446464045808509,lost,nan,nan,
+FLOOR,FLOOR base=3000 nl=1.0 f=60.05 sigma=0.371 mult=12 D=-4.45 rep=2,truth,3.223482473186095,-4.446464045808509,lost,nan,nan,
+FLOOR,FLOOR base=3000 nl=1.0 f=60.05 sigma=0.371 mult=14 D=5.19 rep=0,truth,2.0679946272868825,5.187541386776593,found,5.511165013461778,True,Verified
+FLOOR,FLOOR base=3000 nl=1.0 f=60.05 sigma=0.371 mult=14 D=5.19 rep=0,row,2.0629,nan,ok,5.511165013461778,nan,Verified
+FLOOR,FLOOR base=3000 nl=1.0 f=60.05 sigma=0.371 mult=14 D=5.19 rep=1,truth,2.1939614175848385,5.187541386776593,found,5.364870085844359,True,Verified
+FLOOR,FLOOR base=3000 nl=1.0 f=60.05 sigma=0.371 mult=14 D=5.19 rep=1,row,2.191333333333333,nan,ok,5.364870085844359,nan,Verified
+FLOOR,FLOOR base=3000 nl=1.0 f=60.05 sigma=0.371 mult=14 D=5.19 rep=2,truth,1.6483911143473347,5.187541386776593,found,5.209785357854344,True,Verified
+FLOOR,FLOOR base=3000 nl=1.0 f=60.05 sigma=0.371 mult=14 D=5.19 rep=2,row,1.6407666666666667,nan,ok,5.209785357854344,nan,Verified
+FLOOR,FLOOR base=3000 nl=1.0 f=60.05 sigma=0.371 mult=14 D=-5.19 rep=0,truth,2.3254495673055495,-5.187541386776593,found,-5.376981478382277,True,Verified
+FLOOR,FLOOR base=3000 nl=1.0 f=60.05 sigma=0.371 mult=14 D=-5.19 rep=0,row,2.3300666666666667,nan,ok,-5.376981478382277,nan,Verified
+FLOOR,FLOOR base=3000 nl=1.0 f=60.05 sigma=0.371 mult=14 D=-5.19 rep=1,truth,1.5019761561852798,-5.187541386776593,found,-5.008127434617563,True,Verified
+FLOOR,FLOOR base=3000 nl=1.0 f=60.05 sigma=0.371 mult=14 D=-5.19 rep=1,row,1.4967,nan,ok,-5.008127434617563,nan,Verified
+FLOOR,FLOOR base=3000 nl=1.0 f=60.05 sigma=0.371 mult=14 D=-5.19 rep=2,truth,1.6331534025540182,-5.187541386776593,found,-5.108366028515775,True,Verified
+FLOOR,FLOOR base=3000 nl=1.0 f=60.05 sigma=0.371 mult=14 D=-5.19 rep=2,row,1.6251666666666666,nan,ok,-5.108366028515775,nan,Verified
+FLOOR,FLOOR base=3000 nl=1.0 f=60.05 sigma=0.371 mult=16 D=5.93 rep=0,truth,3.425496920863347,5.928618727744678,found,5.815701110229838,True,Verified
+FLOOR,FLOOR base=3000 nl=1.0 f=60.05 sigma=0.371 mult=16 D=5.93 rep=0,row,3.4191666666666665,nan,ok,5.815701110229838,nan,Verified
+FLOOR,FLOOR base=3000 nl=1.0 f=60.05 sigma=0.371 mult=16 D=5.93 rep=1,truth,2.8603403235711236,5.928618727744678,found,5.93638043070041,True,Verified
+FLOOR,FLOOR base=3000 nl=1.0 f=60.05 sigma=0.371 mult=16 D=5.93 rep=1,row,2.8603,nan,ok,5.93638043070041,nan,Verified
+FLOOR,FLOOR base=3000 nl=1.0 f=60.05 sigma=0.371 mult=16 D=5.93 rep=2,truth,2.717713124347403,5.928618727744678,found,5.715828528639122,True,Verified
+FLOOR,FLOOR base=3000 nl=1.0 f=60.05 sigma=0.371 mult=16 D=5.93 rep=2,row,2.7138,nan,ok,5.715828528639122,nan,Verified
+FLOOR,FLOOR base=3000 nl=1.0 f=60.05 sigma=0.371 mult=16 D=-5.93 rep=0,truth,2.4981179913218896,-5.928618727744678,found,-6.110776193920174,True,Verified
+FLOOR,FLOOR base=3000 nl=1.0 f=60.05 sigma=0.371 mult=16 D=-5.93 rep=0,row,2.4891,nan,ok,-6.110776193920174,nan,Verified
+FLOOR,FLOOR base=3000 nl=1.0 f=60.05 sigma=0.371 mult=16 D=-5.93 rep=1,truth,4.380345433873736,-5.928618727744678,found,-5.502071765865367,True,Verified
+FLOOR,FLOOR base=3000 nl=1.0 f=60.05 sigma=0.371 mult=16 D=-5.93 rep=1,row,4.385033333333333,nan,ok,-5.502071765865367,nan,Verified
+FLOOR,FLOOR base=3000 nl=1.0 f=60.05 sigma=0.371 mult=16 D=-5.93 rep=2,truth,2.2239219173615203,-5.928618727744678,found,-5.732474668744544,True,Verified
+FLOOR,FLOOR base=3000 nl=1.0 f=60.05 sigma=0.371 mult=16 D=-5.93 rep=2,row,2.227533333333333,nan,ok,-5.732474668744544,nan,Verified
+FLOOR,FLOOR base=3000 nl=1.0 f=49.97 sigma=0.351 mult=6 D=2.10 rep=0,truth,3.2868843721904013,2.103670660262237,lost,nan,nan,
+FLOOR,FLOOR base=3000 nl=1.0 f=49.97 sigma=0.351 mult=6 D=2.10 rep=1,truth,4.1032269710855065,2.103670660262237,lost,nan,nan,
+FLOOR,FLOOR base=3000 nl=1.0 f=49.97 sigma=0.351 mult=6 D=2.10 rep=2,truth,3.7603752431972803,2.103670660262237,lost,nan,nan,
+FLOOR,FLOOR base=3000 nl=1.0 f=49.97 sigma=0.351 mult=6 D=-2.10 rep=0,truth,1.8685269871573946,-2.103670660262237,lost,nan,nan,
+FLOOR,FLOOR base=3000 nl=1.0 f=49.97 sigma=0.351 mult=6 D=-2.10 rep=1,truth,1.9239904972963995,-2.103670660262237,lost,nan,nan,
+FLOOR,FLOOR base=3000 nl=1.0 f=49.97 sigma=0.351 mult=6 D=-2.10 rep=2,truth,2.018366987098187,-2.103670660262237,lost,nan,nan,
+FLOOR,FLOOR base=3000 nl=1.0 f=49.97 sigma=0.351 mult=8 D=2.80 rep=0,truth,2.0795254264163257,2.8048942136829824,lost,nan,nan,
+FLOOR,FLOOR base=3000 nl=1.0 f=49.97 sigma=0.351 mult=8 D=2.80 rep=1,truth,3.034059116789755,2.8048942136829824,lost,nan,nan,
+FLOOR,FLOOR base=3000 nl=1.0 f=49.97 sigma=0.351 mult=8 D=2.80 rep=2,truth,4.43294290153405,2.8048942136829824,lost,nan,nan,
+FLOOR,FLOOR base=3000 nl=1.0 f=49.97 sigma=0.351 mult=8 D=-2.80 rep=0,truth,4.27854385713929,-2.8048942136829824,lost,nan,nan,
+FLOOR,FLOOR base=3000 nl=1.0 f=49.97 sigma=0.351 mult=8 D=-2.80 rep=1,truth,3.219089960594736,-2.8048942136829824,lost,nan,nan,
+FLOOR,FLOOR base=3000 nl=1.0 f=49.97 sigma=0.351 mult=8 D=-2.80 rep=2,truth,3.7982450320703056,-2.8048942136829824,lost,nan,nan,
+FLOOR,FLOOR base=3000 nl=1.0 f=49.97 sigma=0.351 mult=9 D=3.16 rep=0,truth,2.058863153554766,3.155505990393355,lost,nan,nan,
+FLOOR,FLOOR base=3000 nl=1.0 f=49.97 sigma=0.351 mult=9 D=3.16 rep=1,truth,1.6752182452569233,3.155505990393355,lost,nan,nan,
+FLOOR,FLOOR base=3000 nl=1.0 f=49.97 sigma=0.351 mult=9 D=3.16 rep=2,truth,3.55094727088994,3.155505990393355,lost,nan,nan,
+FLOOR,FLOOR base=3000 nl=1.0 f=49.97 sigma=0.351 mult=9 D=-3.16 rep=0,truth,2.053402105805217,-3.155505990393355,lost,nan,nan,
+FLOOR,FLOOR base=3000 nl=1.0 f=49.97 sigma=0.351 mult=9 D=-3.16 rep=1,truth,1.7111635061328698,-3.155505990393355,lost,nan,nan,
+FLOOR,FLOOR base=3000 nl=1.0 f=49.97 sigma=0.351 mult=9 D=-3.16 rep=2,truth,4.060390372084683,-3.155505990393355,lost,nan,nan,
+FLOOR,FLOOR base=3000 nl=1.0 f=49.97 sigma=0.351 mult=10 D=3.51 rep=0,truth,3.200637119584667,3.506117767103728,lost,nan,nan,
+FLOOR,FLOOR base=3000 nl=1.0 f=49.97 sigma=0.351 mult=10 D=3.51 rep=1,truth,2.5710668826567833,3.506117767103728,lost,nan,nan,
+FLOOR,FLOOR base=3000 nl=1.0 f=49.97 sigma=0.351 mult=10 D=3.51 rep=2,truth,2.6064946302628056,3.506117767103728,lost,nan,nan,
+FLOOR,FLOOR base=3000 nl=1.0 f=49.97 sigma=0.351 mult=10 D=-3.51 rep=0,truth,3.935996419551585,-3.506117767103728,lost,nan,nan,
+FLOOR,FLOOR base=3000 nl=1.0 f=49.97 sigma=0.351 mult=10 D=-3.51 rep=1,truth,2.5840711798941642,-3.506117767103728,lost,nan,nan,
+FLOOR,FLOOR base=3000 nl=1.0 f=49.97 sigma=0.351 mult=10 D=-3.51 rep=2,truth,3.6839579936205222,-3.506117767103728,lost,nan,nan,
+FLOOR,FLOOR base=3000 nl=1.0 f=49.97 sigma=0.351 mult=11 D=3.86 rep=0,truth,4.292108766806469,3.856729543814101,lost,nan,nan,
+FLOOR,FLOOR base=3000 nl=1.0 f=49.97 sigma=0.351 mult=11 D=3.86 rep=1,truth,1.5251315097032372,3.856729543814101,lost,nan,nan,
+FLOOR,FLOOR base=3000 nl=1.0 f=49.97 sigma=0.351 mult=11 D=3.86 rep=2,truth,3.47233377038059,3.856729543814101,lost,nan,nan,
+FLOOR,FLOOR base=3000 nl=1.0 f=49.97 sigma=0.351 mult=11 D=-3.86 rep=0,truth,1.9637030784286476,-3.856729543814101,lost,nan,nan,
+FLOOR,FLOOR base=3000 nl=1.0 f=49.97 sigma=0.351 mult=11 D=-3.86 rep=1,truth,1.5372015695967618,-3.856729543814101,lost,nan,nan,
+FLOOR,FLOOR base=3000 nl=1.0 f=49.97 sigma=0.351 mult=11 D=-3.86 rep=2,truth,2.9994758822154846,-3.856729543814101,found,-5.612089248934808,True,"Uncertain: level change below minimum ΔP (spike, cancelling switches, or a jump at the noise limit); ΔP from jump"
+FLOOR,FLOOR base=3000 nl=1.0 f=49.97 sigma=0.351 mult=11 D=-3.86 rep=2,row,2.9942,nan,ok,-5.612089248934808,nan,"Uncertain: level change below minimum ΔP (spike, cancelling switches, or a jump at the noise limit); ΔP from jump"
+FLOOR,FLOOR base=3000 nl=1.0 f=49.97 sigma=0.351 mult=12 D=4.21 rep=0,truth,2.3648416302335455,4.207341320524474,lost,nan,nan,
+FLOOR,FLOOR base=3000 nl=1.0 f=49.97 sigma=0.351 mult=12 D=4.21 rep=1,truth,3.609671495093992,4.207341320524474,found,5.33744539592135,True,"Uncertain: level change below minimum ΔP (spike, cancelling switches, or a jump at the noise limit); ΔP from jump"
+FLOOR,FLOOR base=3000 nl=1.0 f=49.97 sigma=0.351 mult=12 D=4.21 rep=1,row,3.5961666666666665,nan,ok,5.33744539592135,nan,"Uncertain: level change below minimum ΔP (spike, cancelling switches, or a jump at the noise limit); ΔP from jump"
+FLOOR,FLOOR base=3000 nl=1.0 f=49.97 sigma=0.351 mult=12 D=4.21 rep=2,truth,2.193347654625403,4.207341320524474,lost,nan,nan,
+FLOOR,FLOOR base=3000 nl=1.0 f=49.97 sigma=0.351 mult=12 D=-4.21 rep=0,truth,3.478894178564396,-4.207341320524474,lost,nan,nan,
+FLOOR,FLOOR base=3000 nl=1.0 f=49.97 sigma=0.351 mult=12 D=-4.21 rep=1,truth,2.6346656267477964,-4.207341320524474,lost,nan,nan,
+FLOOR,FLOOR base=3000 nl=1.0 f=49.97 sigma=0.351 mult=12 D=-4.21 rep=2,truth,2.875475429514972,-4.207341320524474,lost,nan,nan,
+FLOOR,FLOOR base=3000 nl=1.0 f=49.97 sigma=0.351 mult=14 D=4.91 rep=0,truth,1.9902458156088936,4.9085648739452195,found,6.518782078811,True,"Uncertain: level change below minimum ΔP (spike, cancelling switches, or a jump at the noise limit); ΔP from jump"
+FLOOR,FLOOR base=3000 nl=1.0 f=49.97 sigma=0.351 mult=14 D=4.91 rep=0,row,1.9938333333333333,nan,ok,6.518782078811,nan,"Uncertain: level change below minimum ΔP (spike, cancelling switches, or a jump at the noise limit); ΔP from jump"
+FLOOR,FLOOR base=3000 nl=1.0 f=49.97 sigma=0.351 mult=14 D=4.91 rep=1,truth,2.736958635394138,4.9085648739452195,lost,nan,nan,
+FLOOR,FLOOR base=3000 nl=1.0 f=49.97 sigma=0.351 mult=14 D=4.91 rep=2,truth,3.3100257825508983,4.9085648739452195,lost,nan,nan,
+FLOOR,FLOOR base=3000 nl=1.0 f=49.97 sigma=0.351 mult=14 D=-4.91 rep=0,truth,3.059535815359698,-4.9085648739452195,lost,nan,nan,
+FLOOR,FLOOR base=3000 nl=1.0 f=49.97 sigma=0.351 mult=14 D=-4.91 rep=1,truth,4.074351911251846,-4.9085648739452195,lost,nan,nan,
+FLOOR,FLOOR base=3000 nl=1.0 f=49.97 sigma=0.351 mult=14 D=-4.91 rep=2,truth,1.8421015912544632,-4.9085648739452195,found,-5.2047312552731455,True,"Uncertain: level change below minimum ΔP (spike, cancelling switches, or a jump at the noise limit); ΔP from jump"
+FLOOR,FLOOR base=3000 nl=1.0 f=49.97 sigma=0.351 mult=14 D=-4.91 rep=2,row,1.8312333333333333,nan,ok,-5.2047312552731455,nan,"Uncertain: level change below minimum ΔP (spike, cancelling switches, or a jump at the noise limit); ΔP from jump"
+FLOOR,FLOOR base=3000 nl=1.0 f=49.97 sigma=0.351 mult=16 D=5.61 rep=0,truth,1.8273839747373404,5.609788427365965,found,5.591364314685961,True,Verified
+FLOOR,FLOOR base=3000 nl=1.0 f=49.97 sigma=0.351 mult=16 D=5.61 rep=0,row,1.8248666666666666,nan,ok,5.591364314685961,nan,Verified
+FLOOR,FLOOR base=3000 nl=1.0 f=49.97 sigma=0.351 mult=16 D=5.61 rep=1,truth,3.9259988381977955,5.609788427365965,found,5.425157808113909,True,Verified
+FLOOR,FLOOR base=3000 nl=1.0 f=49.97 sigma=0.351 mult=16 D=5.61 rep=1,row,3.9225,nan,ok,5.425157808113909,nan,Verified
+FLOOR,FLOOR base=3000 nl=1.0 f=49.97 sigma=0.351 mult=16 D=5.61 rep=2,truth,1.5215331297169068,5.609788427365965,found,5.3007431332844135,True,Verified
+FLOOR,FLOOR base=3000 nl=1.0 f=49.97 sigma=0.351 mult=16 D=5.61 rep=2,row,1.5138,nan,ok,5.3007431332844135,nan,Verified
+FLOOR,FLOOR base=3000 nl=1.0 f=49.97 sigma=0.351 mult=16 D=-5.61 rep=0,truth,1.8517632939412398,-5.609788427365965,found,-5.637404562018219,True,Verified
+FLOOR,FLOOR base=3000 nl=1.0 f=49.97 sigma=0.351 mult=16 D=-5.61 rep=0,row,1.8511,nan,ok,-5.637404562018219,nan,Verified
+FLOOR,FLOOR base=3000 nl=1.0 f=49.97 sigma=0.351 mult=16 D=-5.61 rep=1,truth,1.7839356708530203,-5.609788427365965,found,-5.572040133694827,True,Verified
+FLOOR,FLOOR base=3000 nl=1.0 f=49.97 sigma=0.351 mult=16 D=-5.61 rep=1,row,1.7848333333333333,nan,ok,-5.572040133694827,nan,Verified
+FLOOR,FLOOR base=3000 nl=1.0 f=49.97 sigma=0.351 mult=16 D=-5.61 rep=2,truth,1.75334910325422,-5.609788427365965,found,-5.515203344484689,True,Verified
+FLOOR,FLOOR base=3000 nl=1.0 f=49.97 sigma=0.351 mult=16 D=-5.61 rep=2,row,1.7412,nan,ok,-5.515203344484689,nan,Verified
+FLOOR,FLOOR base=3000 nl=3.0 f=60.05 sigma=0.978 mult=6 D=5.87 rep=0,truth,2.8315035342424664,5.869052747211711,lost,nan,nan,
+FLOOR,FLOOR base=3000 nl=3.0 f=60.05 sigma=0.978 mult=6 D=5.87 rep=1,truth,1.6664357299306511,5.869052747211711,lost,nan,nan,
+FLOOR,FLOOR base=3000 nl=3.0 f=60.05 sigma=0.978 mult=6 D=5.87 rep=2,truth,2.065919098627301,5.869052747211711,lost,nan,nan,
+FLOOR,FLOOR base=3000 nl=3.0 f=60.05 sigma=0.978 mult=6 D=-5.87 rep=0,truth,2.7870008911189874,-5.869052747211711,found,-11.052904008693531,True,"Uncertain: level change below minimum ΔP (spike, cancelling switches, or a jump at the noise limit); ΔP from jump"
+FLOOR,FLOOR base=3000 nl=3.0 f=60.05 sigma=0.978 mult=6 D=-5.87 rep=0,row,2.7855666666666665,nan,ok,-11.052904008693531,nan,"Uncertain: level change below minimum ΔP (spike, cancelling switches, or a jump at the noise limit); ΔP from jump"
+FLOOR,FLOOR base=3000 nl=3.0 f=60.05 sigma=0.978 mult=6 D=-5.87 rep=1,truth,2.898138726062408,-5.869052747211711,found,-7.760987195911639,True,"Uncertain: level change below minimum ΔP (spike, cancelling switches, or a jump at the noise limit); ΔP from jump"
+FLOOR,FLOOR base=3000 nl=3.0 f=60.05 sigma=0.978 mult=6 D=-5.87 rep=1,row,2.9056333333333333,nan,ok,-7.760987195911639,nan,"Uncertain: level change below minimum ΔP (spike, cancelling switches, or a jump at the noise limit); ΔP from jump"
+FLOOR,FLOOR base=3000 nl=3.0 f=60.05 sigma=0.978 mult=6 D=-5.87 rep=2,truth,3.5515498515465596,-5.869052747211711,lost,nan,nan,
+FLOOR,FLOOR base=3000 nl=3.0 f=60.05 sigma=0.978 mult=8 D=7.83 rep=0,truth,4.480361030974758,7.825403662948948,found,10.440068308343598,True,"Uncertain: level change below minimum ΔP (spike, cancelling switches, or a jump at the noise limit); ΔP from jump"
+FLOOR,FLOOR base=3000 nl=3.0 f=60.05 sigma=0.978 mult=8 D=7.83 rep=0,row,4.482666666666667,nan,ok,10.440068308343598,nan,"Uncertain: level change below minimum ΔP (spike, cancelling switches, or a jump at the noise limit); ΔP from jump"
+FLOOR,FLOOR base=3000 nl=3.0 f=60.05 sigma=0.978 mult=8 D=7.83 rep=1,truth,2.1294695778450246,7.825403662948948,lost,nan,nan,
+FLOOR,FLOOR base=3000 nl=3.0 f=60.05 sigma=0.978 mult=8 D=7.83 rep=2,truth,3.80020607645422,7.825403662948948,lost,nan,nan,
+FLOOR,FLOOR base=3000 nl=3.0 f=60.05 sigma=0.978 mult=8 D=-7.83 rep=0,truth,4.375584217703905,-7.825403662948948,lost,nan,nan,
+FLOOR,FLOOR base=3000 nl=3.0 f=60.05 sigma=0.978 mult=8 D=-7.83 rep=1,truth,1.623029131055659,-7.825403662948948,lost,nan,nan,
+FLOOR,FLOOR base=3000 nl=3.0 f=60.05 sigma=0.978 mult=8 D=-7.83 rep=2,truth,2.1436221469974837,-7.825403662948948,lost,nan,nan,
+FLOOR,FLOOR base=3000 nl=3.0 f=60.05 sigma=0.978 mult=9 D=8.80 rep=0,truth,3.5904600872819152,8.803579120817567,found,12.30923089207272,True,"Uncertain: level change below minimum ΔP (spike, cancelling switches, or a jump at the noise limit); ΔP from jump"
+FLOOR,FLOOR base=3000 nl=3.0 f=60.05 sigma=0.978 mult=9 D=8.80 rep=0,row,3.5913333333333335,nan,ok,12.30923089207272,nan,"Uncertain: level change below minimum ΔP (spike, cancelling switches, or a jump at the noise limit); ΔP from jump"
+FLOOR,FLOOR base=3000 nl=3.0 f=60.05 sigma=0.978 mult=9 D=8.80 rep=1,truth,2.833243547416602,8.803579120817567,lost,nan,nan,
+FLOOR,FLOOR base=3000 nl=3.0 f=60.05 sigma=0.978 mult=9 D=8.80 rep=2,truth,2.546152075843649,8.803579120817567,lost,nan,nan,
+FLOOR,FLOOR base=3000 nl=3.0 f=60.05 sigma=0.978 mult=9 D=-8.80 rep=0,truth,2.2907417321321204,-8.803579120817567,lost,nan,nan,
+FLOOR,FLOOR base=3000 nl=3.0 f=60.05 sigma=0.978 mult=9 D=-8.80 rep=1,truth,3.8752041655650977,-8.803579120817567,found,-9.168910502404287,True,Verified
+FLOOR,FLOOR base=3000 nl=3.0 f=60.05 sigma=0.978 mult=9 D=-8.80 rep=1,row,3.874433333333333,nan,ok,-9.168910502404287,nan,Verified
+FLOOR,FLOOR base=3000 nl=3.0 f=60.05 sigma=0.978 mult=9 D=-8.80 rep=2,truth,4.034416208153548,-8.803579120817567,lost,nan,nan,
+FLOOR,FLOOR base=3000 nl=3.0 f=60.05 sigma=0.978 mult=10 D=9.78 rep=0,truth,2.2409229731214344,9.781754578686185,lost,nan,nan,
+FLOOR,FLOOR base=3000 nl=3.0 f=60.05 sigma=0.978 mult=10 D=9.78 rep=1,truth,3.8597268996027334,9.781754578686185,lost,nan,nan,
+FLOOR,FLOOR base=3000 nl=3.0 f=60.05 sigma=0.978 mult=10 D=9.78 rep=2,truth,1.8470571382487302,9.781754578686185,found,9.276701628566116,True,Uncertain: transient after switch (inrush or another switch; ΔP = settled change)
+FLOOR,FLOOR base=3000 nl=3.0 f=60.05 sigma=0.978 mult=10 D=9.78 rep=2,row,1.8431,nan,ok,9.276701628566116,nan,Uncertain: transient after switch (inrush or another switch; ΔP = settled change)
+FLOOR,FLOOR base=3000 nl=3.0 f=60.05 sigma=0.978 mult=10 D=-9.78 rep=0,truth,3.085184836699161,-9.781754578686185,lost,nan,nan,
+FLOOR,FLOOR base=3000 nl=3.0 f=60.05 sigma=0.978 mult=10 D=-9.78 rep=1,truth,3.6616324347505373,-9.781754578686185,found,-8.313553392205904,True,Uncertain: transient after switch (inrush or another switch; ΔP = settled change)
+FLOOR,FLOOR base=3000 nl=3.0 f=60.05 sigma=0.978 mult=10 D=-9.78 rep=1,row,3.649366666666667,nan,ok,-8.313553392205904,nan,Uncertain: transient after switch (inrush or another switch; ΔP = settled change)
+FLOOR,FLOOR base=3000 nl=3.0 f=60.05 sigma=0.978 mult=10 D=-9.78 rep=2,truth,1.5935010856406402,-9.781754578686185,lost,nan,nan,
+FLOOR,FLOOR base=3000 nl=3.0 f=60.05 sigma=0.978 mult=11 D=10.76 rep=0,truth,3.8460511610543726,10.759930036554803,found,10.800100852311061,True,Verified
+FLOOR,FLOOR base=3000 nl=3.0 f=60.05 sigma=0.978 mult=11 D=10.76 rep=0,row,3.8473,nan,ok,10.800100852311061,nan,Verified
+FLOOR,FLOOR base=3000 nl=3.0 f=60.05 sigma=0.978 mult=11 D=10.76 rep=1,truth,3.0922100400026133,10.759930036554803,lost,nan,nan,
+FLOOR,FLOOR base=3000 nl=3.0 f=60.05 sigma=0.978 mult=11 D=10.76 rep=2,truth,3.300195732201129,10.759930036554803,found,10.857918919025451,True,Uncertain: transient after switch (inrush or another switch; ΔP = settled change)
+FLOOR,FLOOR base=3000 nl=3.0 f=60.05 sigma=0.978 mult=11 D=10.76 rep=2,row,3.298,nan,ok,10.857918919025451,nan,Uncertain: transient after switch (inrush or another switch; ΔP = settled change)
+FLOOR,FLOOR base=3000 nl=3.0 f=60.05 sigma=0.978 mult=11 D=-10.76 rep=0,truth,1.7452785256554786,-10.759930036554803,found,-10.205907983894122,True,Uncertain: transient after switch (inrush or another switch; ΔP = settled change)
+FLOOR,FLOOR base=3000 nl=3.0 f=60.05 sigma=0.978 mult=11 D=-10.76 rep=0,row,1.7448333333333332,nan,ok,-10.205907983894122,nan,Uncertain: transient after switch (inrush or another switch; ΔP = settled change)
+FLOOR,FLOOR base=3000 nl=3.0 f=60.05 sigma=0.978 mult=11 D=-10.76 rep=1,truth,4.2145612847527545,-10.759930036554803,lost,nan,nan,
+FLOOR,FLOOR base=3000 nl=3.0 f=60.05 sigma=0.978 mult=11 D=-10.76 rep=2,truth,3.8602045364043702,-10.759930036554803,found,-10.818778632416524,True,Uncertain: possible multiple switches within the transition
+FLOOR,FLOOR base=3000 nl=3.0 f=60.05 sigma=0.978 mult=11 D=-10.76 rep=2,row,3.8539666666666665,nan,ok,-10.818778632416524,nan,Uncertain: possible multiple switches within the transition
+FLOOR,FLOOR base=3000 nl=3.0 f=60.05 sigma=0.978 mult=12 D=11.74 rep=0,truth,4.190661969451453,11.738105494423422,found,11.45680149259897,True,Uncertain: transient after switch (inrush or another switch; ΔP = settled change)
+FLOOR,FLOOR base=3000 nl=3.0 f=60.05 sigma=0.978 mult=12 D=11.74 rep=0,row,4.1882,nan,ok,11.45680149259897,nan,Uncertain: transient after switch (inrush or another switch; ΔP = settled change)
+FLOOR,FLOOR base=3000 nl=3.0 f=60.05 sigma=0.978 mult=12 D=11.74 rep=1,truth,1.9809707241741998,11.738105494423422,found,12.616921375933998,True,Uncertain: transient after switch (inrush or another switch; ΔP = settled change)
+FLOOR,FLOOR base=3000 nl=3.0 f=60.05 sigma=0.978 mult=12 D=11.74 rep=1,row,1.9747333333333332,nan,ok,12.616921375933998,nan,Uncertain: transient after switch (inrush or another switch; ΔP = settled change)
+FLOOR,FLOOR base=3000 nl=3.0 f=60.05 sigma=0.978 mult=12 D=11.74 rep=2,truth,3.8991301164818664,11.738105494423422,lost,nan,nan,
+FLOOR,FLOOR base=3000 nl=3.0 f=60.05 sigma=0.978 mult=12 D=-11.74 rep=0,truth,2.9669462027752704,-11.738105494423422,found,-11.80950511259016,True,Uncertain: transient after switch (inrush or another switch; ΔP = settled change)
+FLOOR,FLOOR base=3000 nl=3.0 f=60.05 sigma=0.978 mult=12 D=-11.74 rep=0,row,2.9677333333333333,nan,ok,-11.80950511259016,nan,Uncertain: transient after switch (inrush or another switch; ΔP = settled change)
+FLOOR,FLOOR base=3000 nl=3.0 f=60.05 sigma=0.978 mult=12 D=-11.74 rep=1,truth,3.285087785410195,-11.738105494423422,found,-11.354706523874029,True,Verified
+FLOOR,FLOOR base=3000 nl=3.0 f=60.05 sigma=0.978 mult=12 D=-11.74 rep=1,row,3.2889,nan,ok,-11.354706523874029,nan,Verified
+FLOOR,FLOOR base=3000 nl=3.0 f=60.05 sigma=0.978 mult=12 D=-11.74 rep=2,truth,1.6223522853483425,-11.738105494423422,found,-11.932924293348151,True,Uncertain: transient after switch (inrush or another switch; ΔP = settled change)
+FLOOR,FLOOR base=3000 nl=3.0 f=60.05 sigma=0.978 mult=12 D=-11.74 rep=2,row,1.6083666666666667,nan,ok,-11.932924293348151,nan,Uncertain: transient after switch (inrush or another switch; ΔP = settled change)
+FLOOR,FLOOR base=3000 nl=3.0 f=60.05 sigma=0.978 mult=14 D=13.69 rep=0,truth,2.114524701454324,13.694456410160658,found,13.237401876486274,True,Verified
+FLOOR,FLOOR base=3000 nl=3.0 f=60.05 sigma=0.978 mult=14 D=13.69 rep=0,row,2.116433333333333,nan,ok,13.237401876486274,nan,Verified
+FLOOR,FLOOR base=3000 nl=3.0 f=60.05 sigma=0.978 mult=14 D=13.69 rep=1,truth,3.4727640940836584,13.694456410160658,found,13.980937072982215,True,Verified
+FLOOR,FLOOR base=3000 nl=3.0 f=60.05 sigma=0.978 mult=14 D=13.69 rep=1,row,3.4757666666666664,nan,ok,13.980937072982215,nan,Verified
+FLOOR,FLOOR base=3000 nl=3.0 f=60.05 sigma=0.978 mult=14 D=13.69 rep=2,truth,3.1416740028672154,13.694456410160658,found,13.94540714303048,True,Verified
+FLOOR,FLOOR base=3000 nl=3.0 f=60.05 sigma=0.978 mult=14 D=13.69 rep=2,row,3.1370666666666667,nan,ok,13.94540714303048,nan,Verified
+FLOOR,FLOOR base=3000 nl=3.0 f=60.05 sigma=0.978 mult=14 D=-13.69 rep=0,truth,1.7201317327882255,-13.694456410160658,found,-13.324119774098563,True,Verified
+FLOOR,FLOOR base=3000 nl=3.0 f=60.05 sigma=0.978 mult=14 D=-13.69 rep=0,row,1.7150666666666667,nan,ok,-13.324119774098563,nan,Verified
+FLOOR,FLOOR base=3000 nl=3.0 f=60.05 sigma=0.978 mult=14 D=-13.69 rep=1,truth,3.126129063224595,-13.694456410160658,found,-12.704614140973717,True,Uncertain: transient after switch (inrush or another switch; ΔP = settled change)
+FLOOR,FLOOR base=3000 nl=3.0 f=60.05 sigma=0.978 mult=14 D=-13.69 rep=1,row,3.1155666666666666,nan,ok,-12.704614140973717,nan,Uncertain: transient after switch (inrush or another switch; ΔP = settled change)
+FLOOR,FLOOR base=3000 nl=3.0 f=60.05 sigma=0.978 mult=14 D=-13.69 rep=2,truth,2.6279720524253607,-13.694456410160658,lost,nan,nan,
+FLOOR,FLOOR base=3000 nl=3.0 f=60.05 sigma=0.978 mult=16 D=15.65 rep=0,truth,3.1306775109931912,15.650807325897896,found,14.982034146010847,True,Uncertain: transient after switch (inrush or another switch; ΔP = settled change)
+FLOOR,FLOOR base=3000 nl=3.0 f=60.05 sigma=0.978 mult=16 D=15.65 rep=0,row,3.128833333333333,nan,ok,14.982034146010847,nan,Uncertain: transient after switch (inrush or another switch; ΔP = settled change)
+FLOOR,FLOOR base=3000 nl=3.0 f=60.05 sigma=0.978 mult=16 D=15.65 rep=1,truth,4.379636627310079,15.650807325897896,found,16.377598460356694,True,Uncertain: transient after switch (inrush or another switch; ΔP = settled change)
+FLOOR,FLOOR base=3000 nl=3.0 f=60.05 sigma=0.978 mult=16 D=15.65 rep=1,row,4.376966666666666,nan,ok,16.377598460356694,nan,Uncertain: transient after switch (inrush or another switch; ΔP = settled change)
+FLOOR,FLOOR base=3000 nl=3.0 f=60.05 sigma=0.978 mult=16 D=15.65 rep=2,truth,2.2669689166640046,15.650807325897896,found,15.7403990746393,True,Verified
+FLOOR,FLOOR base=3000 nl=3.0 f=60.05 sigma=0.978 mult=16 D=15.65 rep=2,row,2.2628,nan,ok,15.7403990746393,nan,Verified
+FLOOR,FLOOR base=3000 nl=3.0 f=60.05 sigma=0.978 mult=16 D=-15.65 rep=0,truth,2.8149058973271193,-15.650807325897896,found,-15.700813290120095,True,Uncertain: transient after switch (inrush or another switch; ΔP = settled change)
+FLOOR,FLOOR base=3000 nl=3.0 f=60.05 sigma=0.978 mult=16 D=-15.65 rep=0,row,2.8166,nan,ok,-15.700813290120095,nan,Uncertain: transient after switch (inrush or another switch; ΔP = settled change)
+FLOOR,FLOOR base=3000 nl=3.0 f=60.05 sigma=0.978 mult=16 D=-15.65 rep=1,truth,3.4181093277083887,-15.650807325897896,found,-15.369652735920681,True,Verified
+FLOOR,FLOOR base=3000 nl=3.0 f=60.05 sigma=0.978 mult=16 D=-15.65 rep=1,row,3.4119,nan,ok,-15.369652735920681,nan,Verified
+FLOOR,FLOOR base=3000 nl=3.0 f=60.05 sigma=0.978 mult=16 D=-15.65 rep=2,truth,4.103295298702392,-15.650807325897896,found,-16.5116698461552,True,Verified
+FLOOR,FLOOR base=3000 nl=3.0 f=60.05 sigma=0.978 mult=16 D=-15.65 rep=2,row,4.093866666666667,nan,ok,-16.5116698461552,nan,Verified
+FLOOR,FLOOR base=3000 nl=3.0 f=49.97 sigma=0.925 mult=6 D=5.55 rep=0,truth,4.396855040254623,5.551215527343027,lost,nan,nan,
+FLOOR,FLOOR base=3000 nl=3.0 f=49.97 sigma=0.925 mult=6 D=5.55 rep=1,truth,3.659584530674505,5.551215527343027,lost,nan,nan,
+FLOOR,FLOOR base=3000 nl=3.0 f=49.97 sigma=0.925 mult=6 D=5.55 rep=2,truth,1.5032190376609904,5.551215527343027,lost,nan,nan,
+FLOOR,FLOOR base=3000 nl=3.0 f=49.97 sigma=0.925 mult=6 D=-5.55 rep=0,truth,3.0023557794496596,-5.551215527343027,lost,nan,nan,
+FLOOR,FLOOR base=3000 nl=3.0 f=49.97 sigma=0.925 mult=6 D=-5.55 rep=1,truth,3.9299292753792145,-5.551215527343027,lost,nan,nan,
+FLOOR,FLOOR base=3000 nl=3.0 f=49.97 sigma=0.925 mult=6 D=-5.55 rep=2,truth,1.981902319843738,-5.551215527343027,lost,nan,nan,
+FLOOR,FLOOR base=3000 nl=3.0 f=49.97 sigma=0.925 mult=8 D=7.40 rep=0,truth,3.036903313307257,7.401620703124037,lost,nan,nan,
+FLOOR,FLOOR base=3000 nl=3.0 f=49.97 sigma=0.925 mult=8 D=7.40 rep=1,truth,3.6270086858050177,7.401620703124037,found,11.471102880113449,True,"Uncertain: level change below minimum ΔP (spike, cancelling switches, or a jump at the noise limit); ΔP from jump"
+FLOOR,FLOOR base=3000 nl=3.0 f=49.97 sigma=0.925 mult=8 D=7.40 rep=1,row,3.6262333333333334,nan,ok,11.471102880113449,nan,"Uncertain: level change below minimum ΔP (spike, cancelling switches, or a jump at the noise limit); ΔP from jump"
+FLOOR,FLOOR base=3000 nl=3.0 f=49.97 sigma=0.925 mult=8 D=7.40 rep=2,truth,3.863817594347026,7.401620703124037,found,13.112740438134551,True,"Uncertain: level change below minimum ΔP (spike, cancelling switches, or a jump at the noise limit); ΔP from jump"
+FLOOR,FLOOR base=3000 nl=3.0 f=49.97 sigma=0.925 mult=8 D=7.40 rep=2,row,3.869266666666667,nan,ok,13.112740438134551,nan,"Uncertain: level change below minimum ΔP (spike, cancelling switches, or a jump at the noise limit); ΔP from jump"
+FLOOR,FLOOR base=3000 nl=3.0 f=49.97 sigma=0.925 mult=8 D=-7.40 rep=0,truth,2.5473766974279446,-7.401620703124037,lost,nan,nan,
+FLOOR,FLOOR base=3000 nl=3.0 f=49.97 sigma=0.925 mult=8 D=-7.40 rep=1,truth,1.5965334482738174,-7.401620703124037,lost,nan,nan,
+FLOOR,FLOOR base=3000 nl=3.0 f=49.97 sigma=0.925 mult=8 D=-7.40 rep=2,truth,1.7509810655848046,-7.401620703124037,found,-11.055160904175864,True,"Uncertain: level change below minimum ΔP (spike, cancelling switches, or a jump at the noise limit); ΔP from jump"
+FLOOR,FLOOR base=3000 nl=3.0 f=49.97 sigma=0.925 mult=8 D=-7.40 rep=2,row,1.7450666666666668,nan,ok,-11.055160904175864,nan,"Uncertain: level change below minimum ΔP (spike, cancelling switches, or a jump at the noise limit); ΔP from jump"
+FLOOR,FLOOR base=3000 nl=3.0 f=49.97 sigma=0.925 mult=9 D=8.33 rep=0,truth,2.2818494239394176,8.326823291014541,lost,nan,nan,
+FLOOR,FLOOR base=3000 nl=3.0 f=49.97 sigma=0.925 mult=9 D=8.33 rep=1,truth,2.7983698112407436,8.326823291014541,found,9.059418973356514,True,Verified
+FLOOR,FLOOR base=3000 nl=3.0 f=49.97 sigma=0.925 mult=9 D=8.33 rep=1,row,2.8019333333333334,nan,ok,9.059418973356514,nan,Verified
+FLOOR,FLOOR base=3000 nl=3.0 f=49.97 sigma=0.925 mult=9 D=8.33 rep=2,truth,2.8370104000831837,8.326823291014541,found,8.38897258877978,True,Uncertain: possible multiple switches within the transition
+FLOOR,FLOOR base=3000 nl=3.0 f=49.97 sigma=0.925 mult=9 D=8.33 rep=2,row,2.827733333333333,nan,ok,8.38897258877978,nan,Uncertain: possible multiple switches within the transition
+FLOOR,FLOOR base=3000 nl=3.0 f=49.97 sigma=0.925 mult=9 D=-8.33 rep=0,truth,4.320077797798843,-8.326823291014541,found,-10.89052435591202,True,"Uncertain: level change below minimum ΔP (spike, cancelling switches, or a jump at the noise limit); ΔP from jump"
+FLOOR,FLOOR base=3000 nl=3.0 f=49.97 sigma=0.925 mult=9 D=-8.33 rep=0,row,4.3264,nan,ok,-10.89052435591202,nan,"Uncertain: level change below minimum ΔP (spike, cancelling switches, or a jump at the noise limit); ΔP from jump"
+FLOOR,FLOOR base=3000 nl=3.0 f=49.97 sigma=0.925 mult=9 D=-8.33 rep=1,truth,2.249960100060392,-8.326823291014541,lost,nan,nan,
+FLOOR,FLOOR base=3000 nl=3.0 f=49.97 sigma=0.925 mult=9 D=-8.33 rep=2,truth,4.262956762401713,-8.326823291014541,found,-7.626513133527169,True,Uncertain: transient after switch (inrush or another switch; ΔP = settled change)
+FLOOR,FLOOR base=3000 nl=3.0 f=49.97 sigma=0.925 mult=9 D=-8.33 rep=2,row,4.2628,nan,ok,-7.626513133527169,nan,Uncertain: transient after switch (inrush or another switch; ΔP = settled change)
+FLOOR,FLOOR base=3000 nl=3.0 f=49.97 sigma=0.925 mult=10 D=9.25 rep=0,truth,1.8938278205041876,9.252025878905046,lost,nan,nan,
+FLOOR,FLOOR base=3000 nl=3.0 f=49.97 sigma=0.925 mult=10 D=9.25 rep=1,truth,3.751173557623522,9.252025878905046,lost,nan,nan,
+FLOOR,FLOOR base=3000 nl=3.0 f=49.97 sigma=0.925 mult=10 D=9.25 rep=2,truth,2.669721915117968,9.252025878905046,found,7.98826835737691,True,Verified
+FLOOR,FLOOR base=3000 nl=3.0 f=49.97 sigma=0.925 mult=10 D=9.25 rep=2,row,2.6578,nan,ok,7.98826835737691,nan,Verified
+FLOOR,FLOOR base=3000 nl=3.0 f=49.97 sigma=0.925 mult=10 D=-9.25 rep=0,truth,2.3449383957762002,-9.252025878905046,found,-9.342032156548157,True,Uncertain: transient after switch (inrush or another switch; ΔP = settled change)
+FLOOR,FLOOR base=3000 nl=3.0 f=49.97 sigma=0.925 mult=10 D=-9.25 rep=0,row,2.3427,nan,ok,-9.342032156548157,nan,Uncertain: transient after switch (inrush or another switch; ΔP = settled change)
+FLOOR,FLOOR base=3000 nl=3.0 f=49.97 sigma=0.925 mult=10 D=-9.25 rep=1,truth,2.3402927874922805,-9.252025878905046,found,-8.982957479971901,True,Verified
+FLOOR,FLOOR base=3000 nl=3.0 f=49.97 sigma=0.925 mult=10 D=-9.25 rep=1,row,2.3401,nan,ok,-8.982957479971901,nan,Verified
+FLOOR,FLOOR base=3000 nl=3.0 f=49.97 sigma=0.925 mult=10 D=-9.25 rep=2,truth,3.301612556005452,-9.252025878905046,found,-8.748154582226562,True,Uncertain: transient after switch (inrush or another switch; ΔP = settled change)
+FLOOR,FLOOR base=3000 nl=3.0 f=49.97 sigma=0.925 mult=10 D=-9.25 rep=2,row,3.2871333333333332,nan,ok,-8.748154582226562,nan,Uncertain: transient after switch (inrush or another switch; ΔP = settled change)
+FLOOR,FLOOR base=3000 nl=3.0 f=49.97 sigma=0.925 mult=11 D=10.18 rep=0,truth,1.8491133747005168,10.177228466795551,found,10.251107951315134,True,Verified
+FLOOR,FLOOR base=3000 nl=3.0 f=49.97 sigma=0.925 mult=11 D=10.18 rep=0,row,1.8471666666666666,nan,ok,10.251107951315134,nan,Verified
+FLOOR,FLOOR base=3000 nl=3.0 f=49.97 sigma=0.925 mult=11 D=10.18 rep=1,truth,1.995622209615692,10.177228466795551,found,9.66125241212012,True,Verified
+FLOOR,FLOOR base=3000 nl=3.0 f=49.97 sigma=0.925 mult=11 D=10.18 rep=1,row,1.9938666666666667,nan,ok,9.66125241212012,nan,Verified
+FLOOR,FLOOR base=3000 nl=3.0 f=49.97 sigma=0.925 mult=11 D=10.18 rep=2,truth,2.2594061905476948,10.177228466795551,found,10.07346159970939,True,Uncertain: transient after switch (inrush or another switch; ΔP = settled change)
+FLOOR,FLOOR base=3000 nl=3.0 f=49.97 sigma=0.925 mult=11 D=10.18 rep=2,row,2.2531,nan,ok,10.07346159970939,nan,Uncertain: transient after switch (inrush or another switch; ΔP = settled change)
+FLOOR,FLOOR base=3000 nl=3.0 f=49.97 sigma=0.925 mult=11 D=-10.18 rep=0,truth,3.187701406738907,-10.177228466795551,lost,nan,nan,
+FLOOR,FLOOR base=3000 nl=3.0 f=49.97 sigma=0.925 mult=11 D=-10.18 rep=1,truth,1.8209638541796345,-10.177228466795551,found,-10.55612763298086,True,Verified
+FLOOR,FLOOR base=3000 nl=3.0 f=49.97 sigma=0.925 mult=11 D=-10.18 rep=1,row,1.8071666666666666,nan,ok,-10.55612763298086,nan,Verified
+FLOOR,FLOOR base=3000 nl=3.0 f=49.97 sigma=0.925 mult=11 D=-10.18 rep=2,truth,4.258303519191854,-10.177228466795551,lost,nan,nan,
+FLOOR,FLOOR base=3000 nl=3.0 f=49.97 sigma=0.925 mult=12 D=11.10 rep=0,truth,2.5373046524929794,11.102431054686054,found,11.535138945163453,True,Verified
+FLOOR,FLOOR base=3000 nl=3.0 f=49.97 sigma=0.925 mult=12 D=11.10 rep=0,row,2.5300666666666665,nan,ok,11.535138945163453,nan,Verified
+FLOOR,FLOOR base=3000 nl=3.0 f=49.97 sigma=0.925 mult=12 D=11.10 rep=1,truth,2.607325899129966,11.102431054686054,found,10.639170763731727,True,Uncertain: transient after switch (inrush or another switch; ΔP = settled change)
+FLOOR,FLOOR base=3000 nl=3.0 f=49.97 sigma=0.925 mult=12 D=11.10 rep=1,row,2.6051333333333333,nan,ok,10.639170763731727,nan,Uncertain: transient after switch (inrush or another switch; ΔP = settled change)
+FLOOR,FLOOR base=3000 nl=3.0 f=49.97 sigma=0.925 mult=12 D=11.10 rep=2,truth,2.0365434775011764,11.102431054686054,found,11.379002131973266,True,Verified
+FLOOR,FLOOR base=3000 nl=3.0 f=49.97 sigma=0.925 mult=12 D=11.10 rep=2,row,2.0306333333333333,nan,ok,11.379002131973266,nan,Verified
+FLOOR,FLOOR base=3000 nl=3.0 f=49.97 sigma=0.925 mult=12 D=-11.10 rep=0,truth,2.8050552564606916,-11.102431054686054,found,-11.360052658109453,True,Uncertain: transient after switch (inrush or another switch; ΔP = settled change)
+FLOOR,FLOOR base=3000 nl=3.0 f=49.97 sigma=0.925 mult=12 D=-11.10 rep=0,row,2.8038,nan,ok,-11.360052658109453,nan,Uncertain: transient after switch (inrush or another switch; ΔP = settled change)
+FLOOR,FLOOR base=3000 nl=3.0 f=49.97 sigma=0.925 mult=12 D=-11.10 rep=1,truth,4.114256806154138,-11.102431054686054,lost,nan,nan,
+FLOOR,FLOOR base=3000 nl=3.0 f=49.97 sigma=0.925 mult=12 D=-11.10 rep=2,truth,3.9276853172819246,-11.102431054686054,found,-10.990083311104172,True,Verified
+FLOOR,FLOOR base=3000 nl=3.0 f=49.97 sigma=0.925 mult=12 D=-11.10 rep=2,row,3.9259,nan,ok,-10.990083311104172,nan,Verified
+FLOOR,FLOOR base=3000 nl=3.0 f=49.97 sigma=0.925 mult=14 D=12.95 rep=0,truth,2.0330060934806027,12.952836230467064,found,12.623469804584602,True,Uncertain: transient after switch (inrush or another switch; ΔP = settled change)
+FLOOR,FLOOR base=3000 nl=3.0 f=49.97 sigma=0.925 mult=14 D=12.95 rep=0,row,2.022133333333333,nan,ok,12.623469804584602,nan,Uncertain: transient after switch (inrush or another switch; ΔP = settled change)
+FLOOR,FLOOR base=3000 nl=3.0 f=49.97 sigma=0.925 mult=14 D=12.95 rep=1,truth,1.6356426950455227,12.952836230467064,found,12.595543303983504,True,Uncertain: transient after switch (inrush or another switch; ΔP = settled change)
+FLOOR,FLOOR base=3000 nl=3.0 f=49.97 sigma=0.925 mult=14 D=12.95 rep=1,row,1.6255,nan,ok,12.595543303983504,nan,Uncertain: transient after switch (inrush or another switch; ΔP = settled change)
+FLOOR,FLOOR base=3000 nl=3.0 f=49.97 sigma=0.925 mult=14 D=12.95 rep=2,truth,4.004635917314781,12.952836230467064,found,13.88606562318273,True,Uncertain: transient after switch (inrush or another switch; ΔP = settled change)
+FLOOR,FLOOR base=3000 nl=3.0 f=49.97 sigma=0.925 mult=14 D=12.95 rep=2,row,3.9971666666666668,nan,ok,13.88606562318273,nan,Uncertain: transient after switch (inrush or another switch; ΔP = settled change)
+FLOOR,FLOOR base=3000 nl=3.0 f=49.97 sigma=0.925 mult=14 D=-12.95 rep=0,truth,3.2535133405227197,-12.952836230467064,found,-12.360082362632966,True,Uncertain: transient after switch (inrush or another switch; ΔP = settled change)
+FLOOR,FLOOR base=3000 nl=3.0 f=49.97 sigma=0.925 mult=14 D=-12.95 rep=0,row,3.252266666666667,nan,ok,-12.360082362632966,nan,Uncertain: transient after switch (inrush or another switch; ΔP = settled change)
+FLOOR,FLOOR base=3000 nl=3.0 f=49.97 sigma=0.925 mult=14 D=-12.95 rep=1,truth,2.859433150750326,-12.952836230467064,found,-12.880553897437494,True,Verified
+FLOOR,FLOOR base=3000 nl=3.0 f=49.97 sigma=0.925 mult=14 D=-12.95 rep=1,row,2.862633333333333,nan,ok,-12.880553897437494,nan,Verified
+FLOOR,FLOOR base=3000 nl=3.0 f=49.97 sigma=0.925 mult=14 D=-12.95 rep=2,truth,1.8527460720349809,-12.952836230467064,found,-12.413074022012552,True,Verified
+FLOOR,FLOOR base=3000 nl=3.0 f=49.97 sigma=0.925 mult=14 D=-12.95 rep=2,row,1.8456666666666666,nan,ok,-12.413074022012552,nan,Verified
+FLOOR,FLOOR base=3000 nl=3.0 f=49.97 sigma=0.925 mult=16 D=14.80 rep=0,truth,2.5445270951240873,14.803241406248073,found,15.48583466809896,True,Verified
+FLOOR,FLOOR base=3000 nl=3.0 f=49.97 sigma=0.925 mult=16 D=14.80 rep=0,row,2.532366666666667,nan,ok,15.48583466809896,nan,Verified
+FLOOR,FLOOR base=3000 nl=3.0 f=49.97 sigma=0.925 mult=16 D=14.80 rep=1,truth,3.3763711410032133,14.803241406248073,found,14.674946635319884,True,Verified
+FLOOR,FLOOR base=3000 nl=3.0 f=49.97 sigma=0.925 mult=16 D=14.80 rep=1,row,3.3778333333333332,nan,ok,14.674946635319884,nan,Verified
+FLOOR,FLOOR base=3000 nl=3.0 f=49.97 sigma=0.925 mult=16 D=14.80 rep=2,truth,1.935647008270879,14.803241406248073,found,14.80960920280313,True,Uncertain: transient after switch (inrush or another switch; ΔP = settled change)
+FLOOR,FLOOR base=3000 nl=3.0 f=49.97 sigma=0.925 mult=16 D=14.80 rep=2,row,1.9382,nan,ok,14.80960920280313,nan,Uncertain: transient after switch (inrush or another switch; ΔP = settled change)
+FLOOR,FLOOR base=3000 nl=3.0 f=49.97 sigma=0.925 mult=16 D=-14.80 rep=0,truth,3.4558879825543123,-14.803241406248073,found,-15.195046438163445,True,Verified
+FLOOR,FLOOR base=3000 nl=3.0 f=49.97 sigma=0.925 mult=16 D=-14.80 rep=0,row,3.4467333333333334,nan,ok,-15.195046438163445,nan,Verified
+FLOOR,FLOOR base=3000 nl=3.0 f=49.97 sigma=0.925 mult=16 D=-14.80 rep=1,truth,2.7469488550652663,-14.803241406248073,found,-14.922610321581487,True,Uncertain: transient after switch (inrush or another switch; ΔP = settled change)
+FLOOR,FLOOR base=3000 nl=3.0 f=49.97 sigma=0.925 mult=16 D=-14.80 rep=1,row,2.732466666666667,nan,ok,-14.922610321581487,nan,Uncertain: transient after switch (inrush or another switch; ΔP = settled change)
+FLOOR,FLOOR base=3000 nl=3.0 f=49.97 sigma=0.925 mult=16 D=-14.80 rep=2,truth,2.1463738074378584,-14.803241406248073,found,-14.923564842561518,True,Verified
+FLOOR,FLOOR base=3000 nl=3.0 f=49.97 sigma=0.925 mult=16 D=-14.80 rep=2,row,2.1371,nan,ok,-14.923564842561518,nan,Verified

@@ -1,0 +1,25 @@
+A_W period_s noise -> runs_with_listed_events / runs ; listed statuses
+  10  0.8 clean  -> 1/1  {'Uncertain: soft transition': 1}
+  10  0.8 noisy  -> 3/4  {'Uncertain: soft transition': 5}
+  10  1.2 clean  -> 1/1  {'Verified': 1}
+  10  1.2 noisy  -> 4/4  {'Uncertain: soft transition': 6, 'Verified': 2, 'Uncertain: unsteady pre-window': 2}
+  10  1.6 clean  -> 0/1  {}
+  10  1.6 noisy  -> 1/4  {'Uncertain: soft transition': 1}
+  10  2.0 clean  -> 0/1  {}
+  10  2.0 noisy  -> 0/4  {}
+  25  0.8 clean  -> 1/1  {'Uncertain: soft transition': 1}
+  25  0.8 noisy  -> 4/4  {'Uncertain: soft transition': 5}
+  25  1.2 clean  -> 1/1  {'Uncertain: unsteady pre-window': 1}
+  25  1.2 noisy  -> 4/4  {'Uncertain: soft transition': 12, 'Uncertain: unsteady pre-window': 4}
+  25  1.6 clean  -> 1/1  {'Uncertain: soft transition': 1}
+  25  1.6 noisy  -> 4/4  {'Uncertain: soft transition': 5}
+  25  2.0 clean  -> 1/1  {'Uncertain: soft transition': 1}
+  25  2.0 noisy  -> 1/4  {'Uncertain: soft transition': 1}
+  50  0.8 clean  -> 1/1  {'Uncertain: soft transition': 1}
+  50  0.8 noisy  -> 4/4  {'Uncertain: soft transition': 4}
+  50  1.2 clean  -> 1/1  {'Uncertain: unsteady pre-window': 1}
+  50  1.2 noisy  -> 4/4  {'Uncertain: soft transition': 1, 'Uncertain: unsteady pre-window': 4}
+  50  1.6 clean  -> 1/1  {'Uncertain: soft transition': 2}
+  50  1.6 noisy  -> 4/4  {'Uncertain: soft transition': 7}
+  50  2.0 clean  -> 0/1  {}
+  50  2.0 noisy  -> 3/4  {'Uncertain: soft transition': 3}

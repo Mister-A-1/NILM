@@ -1,0 +1,82 @@
+# ---------------------------------------------------------------------------
+# Data: never commit. The whole datasets/ directory is excluded, whatever it
+# contains. Get PLAID from figshare, DOI 10.6084/m9.figshare.10084619.v2
+# (see README).
+# ---------------------------------------------------------------------------
+/datasets/
+datasets/
+*.h5
+*.hdf5
+
+# ---------------------------------------------------------------------------
+# Python virtual environments, caches and build artefacts
+# ---------------------------------------------------------------------------
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+*.egg-info/
+build/
+dist/
+
+# ---------------------------------------------------------------------------
+# Local files deliberately kept out of the GitHub release (not deleted)
+# ---------------------------------------------------------------------------
+# Owner-made convenience scripts. They duplicate the official entry points
+# (phase2.run, phase2_eval), and run_phase2_plaid.py bypasses the
+# aggregate-only loader checks.
+/run_phase2_plaid.py
+/extract_ground_truth_batch.py
+# Local inspection outputs for recording 1877. The _cusum workbook comes from
+# a detector version that predates sign-off.
+/reports/phase2/recording_1877_cusum.xlsx
+/reports/phase2/recording_1877_ground_truth.xlsx
+# Ground-truth workbook that extract_ground_truth_batch.py would write
+/reports/phase2/plaid_ground_truth_*.xlsx
+
+# ---------------------------------------------------------------------------
+# Local Claude Code settings (CLAUDE.md and agents/ are kept)
+# ---------------------------------------------------------------------------
+.claude/settings.local.json
+
+# ---------------------------------------------------------------------------
+# Secrets and local configuration
+# ---------------------------------------------------------------------------
+.env
+.env.*
+*.key
+*.pem
+*.p12
+
+# ---------------------------------------------------------------------------
+# IDE and operating-system files
+# ---------------------------------------------------------------------------
+.vscode/
+.idea/
+*.code-workspace
+*.swp
+*~
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# ---------------------------------------------------------------------------
+# Temporary outputs and logs
+# ---------------------------------------------------------------------------
+*.log
+*.tmp
+tmp/
+temp/
+scratch/
+# Excel/Office lock files
+~$*
+
+# NOTE: there is deliberately no blanket *.xlsx, *.csv or reports/ rule. The
+# five signed-off regression workbooks and the audit evidence (csv/xlsx) in
+# reports/ are research records and must be committed.

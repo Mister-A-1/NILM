@@ -1,0 +1,838 @@
+M2 soft 10W 0.2s clean
+  [+10W@2.007] ON terr=+0.13 dP=+10.00 <Uncertain: soft transition over 9 cycles>
+M2 expo-drift 10W tau=0.067 clean
+M2 ramp-in-drift 10W 0.2s clean
+M2 wobble A=5.0W period=0.8s clean
+M2 ramp 10W 0.4s clean
+M2 soft 10W 0.2s n1s0
+  [+10W@2.007] MISSED <Rejected: gradual change>
+M2 expo-drift 10W tau=0.067 n1s0
+  EXTRA t=2.009 ON dP=+8.89 <Uncertain: soft transition over 4 cycles>
+M2 ramp-in-drift 10W 0.2s n1s0
+M2 wobble A=5.0W period=0.8s n1s0
+  EXTRA t=1.809 OFF dP=-9.15 <Uncertain: soft transition over 10 cycles>
+M2 ramp 10W 0.4s n1s0
+M2 soft 10W 0.2s n1s1
+  [+10W@2.007] ON terr=+1.13 dP=+10.02 <Uncertain: soft transition over 8 cycles>
+M2 expo-drift 10W tau=0.067 n1s1
+M2 ramp-in-drift 10W 0.2s n1s1
+M2 wobble A=5.0W period=0.8s n1s1
+M2 ramp 10W 0.4s n1s1
+M2 soft 10W 0.2s n1s2
+  [+10W@2.007] ON terr=+2.13 dP=+9.66 <Uncertain: soft transition over 8 cycles>
+M2 expo-drift 10W tau=0.067 n1s2
+M2 ramp-in-drift 10W 0.2s n1s2
+M2 wobble A=5.0W period=0.8s n1s2
+M2 ramp 10W 0.4s n1s2
+M2 soft 10W 0.2s n2s0
+  [+10W@2.007] ON terr=+2.13 dP=+9.43 <Uncertain: soft transition over 7 cycles>
+M2 expo-drift 10W tau=0.067 n2s0
+M2 ramp-in-drift 10W 0.2s n2s0
+M2 wobble A=5.0W period=0.8s n2s0
+M2 ramp 10W 0.4s n2s0
+M2 soft 10W 0.3s clean
+  [+10W@2.007] MISSED <no candidate>
+M2 expo-drift 10W tau=0.100 clean
+M2 ramp-in-drift 10W 0.3s clean
+M2 wobble A=5.0W period=1.2s clean
+M2 ramp 10W 0.6s clean
+M2 soft 10W 0.3s n1s0
+  [+10W@2.007] MISSED <no candidate>
+M2 expo-drift 10W tau=0.100 n1s0
+M2 ramp-in-drift 10W 0.3s n1s0
+M2 wobble A=5.0W period=1.2s n1s0
+M2 ramp 10W 0.6s n1s0
+M2 soft 10W 0.3s n1s1
+  [+10W@2.007] MISSED <no candidate>
+M2 expo-drift 10W tau=0.100 n1s1
+M2 ramp-in-drift 10W 0.3s n1s1
+M2 wobble A=5.0W period=1.2s n1s1
+M2 ramp 10W 0.6s n1s1
+M2 soft 10W 0.3s n1s2
+  [+10W@2.007] MISSED <no candidate>
+M2 expo-drift 10W tau=0.100 n1s2
+M2 ramp-in-drift 10W 0.3s n1s2
+  EXTRA t=2.059 ON dP=+10.64 <Uncertain: soft transition over 12 cycles>
+M2 wobble A=5.0W period=1.2s n1s2
+M2 ramp 10W 0.6s n1s2
+M2 soft 10W 0.3s n2s0
+  [+10W@2.007] MISSED <no candidate>
+  EXTRA t=2.059 ON dP=+10.10 <Uncertain: soft transition over 12 cycles>
+M2 expo-drift 10W tau=0.100 n2s0
+M2 ramp-in-drift 10W 0.3s n2s0
+M2 wobble A=5.0W period=1.2s n2s0
+M2 ramp 10W 0.6s n2s0
+M2 soft 10W 0.4s clean
+  [+10W@2.007] MISSED <no candidate>
+M2 expo-drift 10W tau=0.133 clean
+M2 ramp-in-drift 10W 0.4s clean
+M2 wobble A=5.0W period=1.6s clean
+M2 ramp 10W 0.8s clean
+M2 soft 10W 0.4s n1s0
+  [+10W@2.007] MISSED <no candidate>
+M2 expo-drift 10W tau=0.133 n1s0
+M2 ramp-in-drift 10W 0.4s n1s0
+M2 wobble A=5.0W period=1.6s n1s0
+M2 ramp 10W 0.8s n1s0
+M2 soft 10W 0.4s n1s1
+  [+10W@2.007] MISSED <no candidate>
+M2 expo-drift 10W tau=0.133 n1s1
+M2 ramp-in-drift 10W 0.4s n1s1
+M2 wobble A=5.0W period=1.6s n1s1
+M2 ramp 10W 0.8s n1s1
+M2 soft 10W 0.4s n1s2
+  [+10W@2.007] MISSED <no candidate>
+M2 expo-drift 10W tau=0.133 n1s2
+M2 ramp-in-drift 10W 0.4s n1s2
+M2 wobble A=5.0W period=1.6s n1s2
+M2 ramp 10W 0.8s n1s2
+M2 soft 10W 0.4s n2s0
+  [+10W@2.007] MISSED <no candidate>
+M2 expo-drift 10W tau=0.133 n2s0
+M2 ramp-in-drift 10W 0.4s n2s0
+M2 wobble A=5.0W period=1.6s n2s0
+M2 ramp 10W 0.8s n2s0
+M2 soft 10W 0.5s clean
+  [+10W@2.007] MISSED <no candidate>
+M2 expo-drift 10W tau=0.167 clean
+M2 ramp-in-drift 10W 0.5s clean
+M2 wobble A=5.0W period=2.0s clean
+M2 ramp 10W 1.0s clean
+M2 soft 10W 0.5s n1s0
+  [+10W@2.007] MISSED <no candidate>
+M2 expo-drift 10W tau=0.167 n1s0
+M2 ramp-in-drift 10W 0.5s n1s0
+M2 wobble A=5.0W period=2.0s n1s0
+M2 ramp 10W 1.0s n1s0
+M2 soft 10W 0.5s n1s1
+  [+10W@2.007] MISSED <no candidate>
+M2 expo-drift 10W tau=0.167 n1s1
+M2 ramp-in-drift 10W 0.5s n1s1
+M2 wobble A=5.0W period=2.0s n1s1
+M2 ramp 10W 1.0s n1s1
+M2 soft 10W 0.5s n1s2
+  [+10W@2.007] MISSED <no candidate>
+M2 expo-drift 10W tau=0.167 n1s2
+M2 ramp-in-drift 10W 0.5s n1s2
+M2 wobble A=5.0W period=2.0s n1s2
+M2 ramp 10W 1.0s n1s2
+M2 soft 10W 0.5s n2s0
+  [+10W@2.007] MISSED <no candidate>
+M2 expo-drift 10W tau=0.167 n2s0
+M2 ramp-in-drift 10W 0.5s n2s0
+M2 wobble A=5.0W period=2.0s n2s0
+M2 ramp 10W 1.0s n2s0
+M2 soft 50W 0.2s clean
+  [+50W@2.007] ON terr=+0.13 dP=+50.00 <Uncertain: soft transition over 11 cycles>
+M2 expo-drift 50W tau=0.067 clean
+  EXTRA t=2.009 ON dP=+49.10 <Uncertain: gradual or multi-step change>
+M2 ramp-in-drift 50W 0.2s clean
+M2 wobble A=25.0W period=0.8s clean
+M2 ramp 50W 0.4s clean
+  EXTRA t=2.009 ON dP=+50.00 <Uncertain: soft transition over 23 cycles>
+M2 soft 50W 0.2s n1s0
+  [+50W@2.007] ON terr=+0.13 dP=+50.12 <Uncertain: soft transition over 11 cycles>
+M2 expo-drift 50W tau=0.067 n1s0
+  EXTRA t=2.009 ON dP=+49.11 <Uncertain: gradual or multi-step change>
+M2 ramp-in-drift 50W 0.2s n1s0
+M2 wobble A=25.0W period=0.8s n1s0
+M2 ramp 50W 0.4s n1s0
+  EXTRA t=2.009 ON dP=+49.85 <Uncertain: soft transition over 23 cycles>
+M2 soft 50W 0.2s n1s1
+  [+50W@2.007] ON terr=+0.13 dP=+50.04 <Uncertain: soft transition over 11 cycles>
+M2 expo-drift 50W tau=0.067 n1s1
+  EXTRA t=2.009 ON dP=+49.32 <Uncertain: gradual or multi-step change>
+M2 ramp-in-drift 50W 0.2s n1s1
+M2 wobble A=25.0W period=0.8s n1s1
+M2 ramp 50W 0.4s n1s1
+  EXTRA t=2.009 ON dP=+49.92 <Uncertain: soft transition over 22 cycles>
+M2 soft 50W 0.2s n1s2
+  [+50W@2.007] ON terr=+0.13 dP=+49.75 <Uncertain: soft transition over 11 cycles>
+M2 expo-drift 50W tau=0.067 n1s2
+  EXTRA t=2.009 ON dP=+48.63 <Uncertain: gradual or multi-step change>
+M2 ramp-in-drift 50W 0.2s n1s2
+M2 wobble A=25.0W period=0.8s n1s2
+M2 ramp 50W 0.4s n1s2
+  EXTRA t=2.026 ON dP=+49.87 <Uncertain: soft transition over 22 cycles>
+M2 soft 50W 0.2s n2s0
+  [+50W@2.007] ON terr=+1.13 dP=+50.21 <Uncertain: soft transition over 11 cycles>
+M2 expo-drift 50W tau=0.067 n2s0
+  EXTRA t=2.009 ON dP=+49.79 <Uncertain: gradual or multi-step change>
+M2 ramp-in-drift 50W 0.2s n2s0
+  EXTRA t=1.926 ON dP=+52.15 <Uncertain: gradual or multi-step change>
+M2 wobble A=25.0W period=0.8s n2s0
+  EXTRA t=1.509 ON dP=+21.86 <Uncertain: gradual or multi-step change; unsteady post-window>
+M2 ramp 50W 0.4s n2s0
+M2 soft 50W 0.3s clean
+  [+50W@2.007] ON terr=+0.13 dP=+50.00 <Uncertain: soft transition over 17 cycles>
+M2 expo-drift 50W tau=0.100 clean
+  EXTRA t=2.009 ON dP=+48.74 <Uncertain: gradual or multi-step change>
+M2 ramp-in-drift 50W 0.3s clean
+M2 wobble A=25.0W period=1.2s clean
+M2 ramp 50W 0.6s clean
+M2 soft 50W 0.3s n1s0
+  [+50W@2.007] ON terr=+0.13 dP=+49.79 <Uncertain: soft transition over 17 cycles>
+M2 expo-drift 50W tau=0.100 n1s0
+  EXTRA t=2.009 ON dP=+48.79 <Uncertain: gradual or multi-step change>
+M2 ramp-in-drift 50W 0.3s n1s0
+M2 wobble A=25.0W period=1.2s n1s0
+  EXTRA t=3.693 ON dP=+23.94 <Uncertain: soft transition over 11 cycles>
+M2 ramp 50W 0.6s n1s0
+M2 soft 50W 0.3s n1s1
+  [+50W@2.007] ON terr=+0.13 dP=+50.12 <Uncertain: soft transition over 17 cycles>
+M2 expo-drift 50W tau=0.100 n1s1
+M2 ramp-in-drift 50W 0.3s n1s1
+M2 wobble A=25.0W period=1.2s n1s1
+  EXTRA t=3.693 ON dP=+24.24 <Uncertain: soft transition over 12 cycles>
+M2 ramp 50W 0.6s n1s1
+M2 soft 50W 0.3s n1s2
+  [+50W@2.007] ON terr=+0.13 dP=+49.71 <Uncertain: soft transition over 17 cycles>
+M2 expo-drift 50W tau=0.100 n1s2
+  EXTRA t=2.009 ON dP=+48.10 <Uncertain: gradual or multi-step change>
+M2 ramp-in-drift 50W 0.3s n1s2
+M2 wobble A=25.0W period=1.2s n1s2
+  EXTRA t=3.709 ON dP=+23.85 <Uncertain: soft transition over 10 cycles>
+M2 ramp 50W 0.6s n1s2
+M2 soft 50W 0.3s n2s0
+  [+50W@2.007] ON terr=+1.13 dP=+49.62 <Uncertain: soft transition over 15 cycles>
+M2 expo-drift 50W tau=0.100 n2s0
+  EXTRA t=2.009 ON dP=+48.52 <Uncertain: gradual or multi-step change>
+M2 ramp-in-drift 50W 0.3s n2s0
+  EXTRA t=1.926 ON dP=+51.75 <Uncertain: gradual or multi-step change>
+M2 wobble A=25.0W period=1.2s n2s0
+  EXTRA t=3.093 OFF dP=-48.60 <Uncertain: soft transition over 24 cycles>
+  EXTRA t=3.709 ON dP=+23.52 <Uncertain: soft transition over 10 cycles>
+M2 ramp 50W 0.6s n2s0
+M2 soft 50W 0.4s clean
+  [+50W@2.007] ON terr=+0.13 dP=+50.00 <Uncertain: soft transition over 23 cycles>
+M2 expo-drift 50W tau=0.133 clean
+M2 ramp-in-drift 50W 0.4s clean
+M2 wobble A=25.0W period=1.6s clean
+  EXTRA t=4.409 ON dP=+24.65 <Uncertain: soft transition over 16 cycles>
+M2 ramp 50W 0.8s clean
+M2 soft 50W 0.4s n1s0
+  [+50W@2.007] ON terr=+0.13 dP=+49.85 <Uncertain: soft transition over 23 cycles>
+M2 expo-drift 50W tau=0.133 n1s0
+  EXTRA t=2.009 ON dP=+47.24 <Uncertain: gradual or multi-step change>
+M2 ramp-in-drift 50W 0.4s n1s0
+M2 wobble A=25.0W period=1.6s n1s0
+  EXTRA t=4.426 ON dP=+24.21 <Uncertain: soft transition over 15 cycles>
+M2 ramp 50W 0.8s n1s0
+M2 soft 50W 0.4s n1s1
+  [+50W@2.007] ON terr=+0.13 dP=+49.92 <Uncertain: soft transition over 22 cycles>
+M2 expo-drift 50W tau=0.133 n1s1
+M2 ramp-in-drift 50W 0.4s n1s1
+M2 wobble A=25.0W period=1.6s n1s1
+M2 ramp 50W 0.8s n1s1
+M2 soft 50W 0.4s n1s2
+  [+50W@2.007] ON terr=+1.13 dP=+49.87 <Uncertain: soft transition over 22 cycles>
+M2 expo-drift 50W tau=0.133 n1s2
+  EXTRA t=2.009 ON dP=+48.43 <Uncertain: gradual or multi-step change>
+M2 ramp-in-drift 50W 0.4s n1s2
+M2 wobble A=25.0W period=1.6s n1s2
+  EXTRA t=4.409 ON dP=+24.76 <Uncertain: soft transition over 16 cycles>
+M2 ramp 50W 0.8s n1s2
+M2 soft 50W 0.4s n2s0
+  [+50W@2.007] MISSED <Rejected: gradual change>
+M2 expo-drift 50W tau=0.133 n2s0
+  EXTRA t=2.009 ON dP=+49.30 <Uncertain: gradual or multi-step change>
+M2 ramp-in-drift 50W 0.4s n2s0
+  EXTRA t=2.026 ON dP=+51.53 <Uncertain: soft transition over 22 cycles>
+M2 wobble A=25.0W period=1.6s n2s0
+M2 ramp 50W 0.8s n2s0
+M2 soft 50W 0.5s clean
+  [+50W@2.007] MISSED <Rejected: gradual change>
+M2 expo-drift 50W tau=0.167 clean
+M2 ramp-in-drift 50W 0.5s clean
+M2 wobble A=25.0W period=2.0s clean
+M2 ramp 50W 1.0s clean
+M2 soft 50W 0.5s n1s0
+  [+50W@2.007] MISSED <Rejected: gradual change>
+M2 expo-drift 50W tau=0.167 n1s0
+  EXTRA t=2.009 ON dP=+47.45 <Uncertain: soft transition over 24 cycles>
+M2 ramp-in-drift 50W 0.5s n1s0
+M2 wobble A=25.0W period=2.0s n1s0
+M2 ramp 50W 1.0s n1s0
+M2 soft 50W 0.5s n1s1
+  [+50W@2.007] MISSED <Rejected: gradual change>
+M2 expo-drift 50W tau=0.167 n1s1
+M2 ramp-in-drift 50W 0.5s n1s1
+M2 wobble A=25.0W period=2.0s n1s1
+M2 ramp 50W 1.0s n1s1
+M2 soft 50W 0.5s n1s2
+  [+50W@2.007] MISSED <Rejected: gradual change>
+M2 expo-drift 50W tau=0.167 n1s2
+  EXTRA t=2.009 ON dP=+47.43 <Uncertain: gradual or multi-step change>
+M2 ramp-in-drift 50W 0.5s n1s2
+M2 wobble A=25.0W period=2.0s n1s2
+  EXTRA t=1.526 ON dP=+24.59 <Uncertain: soft transition over 20 cycles>
+M2 ramp 50W 1.0s n1s2
+M2 soft 50W 0.5s n2s0
+  [+50W@2.007] MISSED <Rejected: gradual change>
+M2 expo-drift 50W tau=0.167 n2s0
+  EXTRA t=2.026 ON dP=+47.88 <Uncertain: soft transition over 24 cycles>
+M2 ramp-in-drift 50W 0.5s n2s0
+M2 wobble A=25.0W period=2.0s n2s0
+M2 ramp 50W 1.0s n2s0
+M2 soft 300W 0.2s clean
+  [+300W@2.007] ON terr=+0.13 dP=+300.00 <Uncertain: soft transition over 12 cycles>
+M2 expo-drift 300W tau=0.067 clean
+  EXTRA t=2.009 ON dP=+298.46 <Uncertain: gradual or multi-step change>
+M2 ramp-in-drift 300W 0.2s clean
+M2 wobble A=150.0W period=0.8s clean
+M2 ramp 300W 0.4s clean
+  EXTRA t=2.009 ON dP=+300.00 <Uncertain: soft transition over 23 cycles>
+M2 soft 300W 0.2s n1s0
+  [+300W@2.007] ON terr=+0.13 dP=+300.14 <Uncertain: soft transition over 12 cycles>
+M2 expo-drift 300W tau=0.067 n1s0
+  EXTRA t=2.009 ON dP=+298.50 <Uncertain: gradual or multi-step change>
+M2 ramp-in-drift 300W 0.2s n1s0
+M2 wobble A=150.0W period=0.8s n1s0
+  EXTRA t=1.776 OFF dP=-269.34 <Uncertain: unsteady pre-window; gradual or multi-step change; unsteady post-window>
+M2 ramp 300W 0.4s n1s0
+  EXTRA t=2.009 ON dP=+299.86 <Uncertain: soft transition over 23 cycles>
+M2 soft 300W 0.2s n1s1
+  [+300W@2.007] ON terr=+0.13 dP=+300.03 <Uncertain: soft transition over 12 cycles>
+M2 expo-drift 300W tau=0.067 n1s1
+  EXTRA t=2.009 ON dP=+298.36 <Uncertain: gradual or multi-step change>
+M2 ramp-in-drift 300W 0.2s n1s1
+M2 wobble A=150.0W period=0.8s n1s1
+  EXTRA t=1.909 OFF dP=-265.59 <Uncertain: unsteady pre-window; gradual or multi-step change; unsteady post-window>
+  EXTRA t=2.309 ON dP=+258.61 <Uncertain: unsteady pre-window; gradual or multi-step change; unsteady post-window>
+M2 ramp 300W 0.4s n1s1
+  EXTRA t=2.009 ON dP=+300.02 <Uncertain: soft transition over 23 cycles>
+M2 soft 300W 0.2s n1s2
+  [+300W@2.007] ON terr=+0.13 dP=+299.74 <Uncertain: soft transition over 12 cycles>
+M2 expo-drift 300W tau=0.067 n1s2
+  EXTRA t=2.009 ON dP=+297.66 <Uncertain: gradual or multi-step change>
+M2 ramp-in-drift 300W 0.2s n1s2
+M2 wobble A=150.0W period=0.8s n1s2
+  EXTRA t=2.309 ON dP=+258.63 <Uncertain: unsteady pre-window; gradual or multi-step change; unsteady post-window>
+M2 ramp 300W 0.4s n1s2
+  EXTRA t=2.009 ON dP=+299.95 <Uncertain: soft transition over 24 cycles>
+M2 soft 300W 0.2s n2s0
+  [+300W@2.007] ON terr=+0.13 dP=+300.25 <Uncertain: soft transition over 12 cycles>
+M2 expo-drift 300W tau=0.067 n2s0
+  EXTRA t=2.009 ON dP=+298.51 <Uncertain: gradual or multi-step change>
+M2 ramp-in-drift 300W 0.2s n2s0
+  EXTRA t=2.009 ON dP=+301.33 <Uncertain: soft transition over 12 cycles>
+M2 wobble A=150.0W period=0.8s n2s0
+M2 ramp 300W 0.4s n2s0
+  EXTRA t=2.009 ON dP=+300.28 <Uncertain: soft transition over 24 cycles>
+M2 soft 300W 0.3s clean
+  [+300W@2.007] ON terr=+0.13 dP=+300.00 <Uncertain: soft transition over 18 cycles>
+M2 expo-drift 300W tau=0.100 clean
+  EXTRA t=2.009 ON dP=+297.23 <Uncertain: gradual or multi-step change>
+M2 ramp-in-drift 300W 0.3s clean
+M2 wobble A=150.0W period=1.2s clean
+M2 ramp 300W 0.6s clean
+M2 soft 300W 0.3s n1s0
+  [+300W@2.007] ON terr=+0.13 dP=+300.06 <Uncertain: soft transition over 18 cycles>
+M2 expo-drift 300W tau=0.100 n1s0
+  EXTRA t=2.009 ON dP=+297.99 <Uncertain: gradual or multi-step change>
+M2 ramp-in-drift 300W 0.3s n1s0
+M2 wobble A=150.0W period=1.2s n1s0
+M2 ramp 300W 0.6s n1s0
+M2 soft 300W 0.3s n1s1
+  [+300W@2.007] ON terr=+0.13 dP=+300.11 <Uncertain: soft transition over 18 cycles>
+M2 expo-drift 300W tau=0.100 n1s1
+  EXTRA t=2.009 ON dP=+297.39 <Uncertain: gradual or multi-step change>
+M2 ramp-in-drift 300W 0.3s n1s1
+M2 wobble A=150.0W period=1.2s n1s1
+M2 ramp 300W 0.6s n1s1
+M2 soft 300W 0.3s n1s2
+  [+300W@2.007] ON terr=+0.13 dP=+299.94 <Uncertain: soft transition over 18 cycles>
+M2 expo-drift 300W tau=0.100 n1s2
+  EXTRA t=2.009 ON dP=+296.72 <Uncertain: gradual or multi-step change>
+M2 ramp-in-drift 300W 0.3s n1s2
+M2 wobble A=150.0W period=1.2s n1s2
+M2 ramp 300W 0.6s n1s2
+M2 soft 300W 0.3s n2s0
+  [+300W@2.007] ON terr=+0.13 dP=+300.14 <Uncertain: soft transition over 18 cycles>
+M2 expo-drift 300W tau=0.100 n2s0
+  EXTRA t=2.009 ON dP=+298.37 <Uncertain: gradual or multi-step change>
+M2 ramp-in-drift 300W 0.3s n2s0
+  EXTRA t=2.009 ON dP=+301.34 <Uncertain: soft transition over 18 cycles>
+M2 wobble A=150.0W period=1.2s n2s0
+M2 ramp 300W 0.6s n2s0
+M2 soft 300W 0.4s clean
+  [+300W@2.007] ON terr=+0.13 dP=+300.00 <Uncertain: soft transition over 23 cycles>
+M2 expo-drift 300W tau=0.133 clean
+  EXTRA t=2.009 ON dP=+296.27 <Uncertain: gradual or multi-step change>
+M2 ramp-in-drift 300W 0.4s clean
+M2 wobble A=150.0W period=1.6s clean
+  EXTRA t=1.526 ON dP=+147.91 <Uncertain: soft transition over 16 cycles>
+  EXTRA t=4.409 ON dP=+147.91 <Uncertain: soft transition over 16 cycles>
+M2 ramp 300W 0.8s clean
+M2 soft 300W 0.4s n1s0
+  [+300W@2.007] ON terr=+0.13 dP=+299.86 <Uncertain: soft transition over 23 cycles>
+M2 expo-drift 300W tau=0.133 n1s0
+  EXTRA t=2.009 ON dP=+296.49 <Uncertain: gradual or multi-step change>
+M2 ramp-in-drift 300W 0.4s n1s0
+M2 wobble A=150.0W period=1.6s n1s0
+  EXTRA t=1.526 ON dP=+147.75 <Uncertain: soft transition over 16 cycles>
+  EXTRA t=4.409 ON dP=+147.59 <Uncertain: soft transition over 16 cycles>
+M2 ramp 300W 0.8s n1s0
+M2 soft 300W 0.4s n1s1
+  [+300W@2.007] ON terr=+0.13 dP=+300.02 <Uncertain: soft transition over 23 cycles>
+M2 expo-drift 300W tau=0.133 n1s1
+  EXTRA t=2.009 ON dP=+297.21 <Uncertain: gradual or multi-step change>
+M2 ramp-in-drift 300W 0.4s n1s1
+M2 wobble A=150.0W period=1.6s n1s1
+  EXTRA t=1.526 ON dP=+147.78 <Uncertain: soft transition over 16 cycles>
+  EXTRA t=4.409 ON dP=+148.15 <Uncertain: soft transition over 16 cycles>
+M2 ramp 300W 0.8s n1s1
+M2 soft 300W 0.4s n1s2
+  [+300W@2.007] ON terr=+0.13 dP=+299.95 <Uncertain: soft transition over 24 cycles>
+M2 expo-drift 300W tau=0.133 n1s2
+  EXTRA t=2.009 ON dP=+293.18 <Uncertain: gradual or multi-step change; unsteady post-window>
+M2 ramp-in-drift 300W 0.4s n1s2
+M2 wobble A=150.0W period=1.6s n1s2
+  EXTRA t=1.526 ON dP=+147.81 <Uncertain: soft transition over 16 cycles>
+  EXTRA t=4.409 ON dP=+148.10 <Uncertain: soft transition over 16 cycles>
+M2 ramp 300W 0.8s n1s2
+M2 soft 300W 0.4s n2s0
+  [+300W@2.007] ON terr=+0.13 dP=+300.28 <Uncertain: soft transition over 24 cycles>
+M2 expo-drift 300W tau=0.133 n2s0
+  EXTRA t=2.009 ON dP=+298.49 <Uncertain: gradual or multi-step change>
+M2 ramp-in-drift 300W 0.4s n2s0
+  EXTRA t=2.009 ON dP=+301.80 <Uncertain: soft transition over 24 cycles>
+M2 wobble A=150.0W period=1.6s n2s0
+  EXTRA t=1.526 ON dP=+146.75 <Uncertain: soft transition over 16 cycles>
+  EXTRA t=4.409 ON dP=+146.92 <Uncertain: soft transition over 16 cycles>
+M2 ramp 300W 0.8s n2s0
+M2 soft 300W 0.5s clean
+  [+300W@2.007] MISSED <Rejected: gradual change>
+M2 expo-drift 300W tau=0.167 clean
+M2 ramp-in-drift 300W 0.5s clean
+M2 wobble A=150.0W period=2.0s clean
+  EXTRA t=1.526 ON dP=+148.66 <Uncertain: soft transition over 21 cycles>
+M2 ramp 300W 1.0s clean
+M2 soft 300W 0.5s n1s0
+  [+300W@2.007] MISSED <Rejected: gradual change>
+M2 expo-drift 300W tau=0.167 n1s0
+  EXTRA t=2.009 ON dP=+294.67 <Uncertain: gradual or multi-step change; unsteady post-window>
+M2 ramp-in-drift 300W 0.5s n1s0
+M2 wobble A=150.0W period=2.0s n1s0
+  EXTRA t=1.526 ON dP=+148.06 <Uncertain: soft transition over 21 cycles>
+M2 ramp 300W 1.0s n1s0
+M2 soft 300W 0.5s n1s1
+  [+300W@2.007] MISSED <Rejected: gradual change>
+M2 expo-drift 300W tau=0.167 n1s1
+  EXTRA t=2.009 ON dP=+294.85 <Uncertain: gradual or multi-step change>
+M2 ramp-in-drift 300W 0.5s n1s1
+M2 wobble A=150.0W period=2.0s n1s1
+  EXTRA t=1.526 ON dP=+148.60 <Uncertain: soft transition over 21 cycles>
+M2 ramp 300W 1.0s n1s1
+M2 soft 300W 0.5s n1s2
+  [+300W@2.007] MISSED <Rejected: gradual change>
+M2 expo-drift 300W tau=0.167 n1s2
+  EXTRA t=2.009 ON dP=+293.68 <Uncertain: gradual or multi-step change; unsteady post-window>
+M2 ramp-in-drift 300W 0.5s n1s2
+M2 wobble A=150.0W period=2.0s n1s2
+  EXTRA t=1.526 ON dP=+148.29 <Uncertain: soft transition over 21 cycles>
+M2 ramp 300W 1.0s n1s2
+M2 soft 300W 0.5s n2s0
+  [+300W@2.007] MISSED <Rejected: gradual change>
+M2 expo-drift 300W tau=0.167 n2s0
+  EXTRA t=2.009 ON dP=+295.48 <Uncertain: gradual or multi-step change>
+M2 ramp-in-drift 300W 0.5s n2s0
+M2 wobble A=150.0W period=2.0s n2s0
+  EXTRA t=1.526 ON dP=+147.69 <Uncertain: soft transition over 22 cycles>
+M2 ramp 300W 1.0s n2s0
+M3 inrush300 + +10W at +10cyc clean
+  [+300W@2.007] ON terr=-0.87 dP=+312.10 <Verified>
+  [+10W@2.174] MISSED <no candidate>
+M3 inrush300 + -10W at +10cyc clean
+  [+300W@2.007] ON terr=-0.87 dP=+292.10 <Verified>
+  [-10W@2.174] MISSED <no candidate>
+M3 inrush300 + +30W at +10cyc clean
+  [+300W@2.007] ON terr=-0.87 dP=+332.48 <Verified>
+  [+30W@2.174] MISSED <no candidate>
+M3 inrush300 + -30W at +10cyc clean
+  [+300W@2.007] ON terr=-0.87 dP=+272.10 <Verified>
+  [-30W@2.174] MISSED <no candidate>
+M3 inrush300 + +100W at +10cyc clean
+  [+300W@2.007] ON terr=-0.87 dP=+299.10 <Uncertain: contains another switch during settling (split)>
+  [+100W@2.174] ON terr=+0.13 dP=+103.82 <Uncertain: switch inside transition of previous candidate>
+M3 inrush300 + -100W at +10cyc clean
+  [+300W@2.007] ON terr=-0.87 dP=+202.10 <Verified>
+  [-100W@2.174] MISSED <no candidate>
+M3 inrush300 + +10W at +14cyc clean
+  [+300W@2.007] ON terr=-0.87 dP=+312.10 <Verified>
+  [+10W@2.240] MISSED <no candidate>
+M3 inrush300 + -10W at +14cyc clean
+  [+300W@2.007] ON terr=-0.87 dP=+292.10 <Verified>
+  [-10W@2.240] MISSED <no candidate>
+M3 inrush300 + +30W at +14cyc clean
+  [+300W@2.007] ON terr=-0.87 dP=+332.48 <Verified>
+  [+30W@2.240] MISSED <no candidate>
+M3 inrush300 + -30W at +14cyc clean
+  [+300W@2.007] ON terr=-0.87 dP=+272.10 <Verified>
+  [-30W@2.240] MISSED <no candidate>
+M3 inrush300 + +100W at +14cyc clean
+  [+300W@2.007] ON terr=-0.87 dP=+297.63 <Uncertain: contains another switch during settling (split)>
+  [+100W@2.240] ON terr=-0.87 dP=+105.30 <Uncertain: switch inside transition of previous candidate>
+M3 inrush300 + -100W at +14cyc clean
+  [+300W@2.007] ON terr=-0.87 dP=+202.10 <Verified>
+  [-100W@2.240] MISSED <no candidate>
+M3 inrush300 + +10W at +18cyc clean
+  [+300W@2.007] ON terr=-0.87 dP=+312.10 <Verified>
+  [+10W@2.307] MISSED <no candidate>
+M3 inrush300 + -10W at +18cyc clean
+  [+300W@2.007] ON terr=-0.87 dP=+292.10 <Verified>
+  [-10W@2.307] MISSED <no candidate>
+M3 inrush300 + +30W at +18cyc clean
+  [+300W@2.007] ON terr=-0.87 dP=+299.76 <Uncertain: contains another switch during settling (split)>
+  [+30W@2.307] ON terr=-0.87 dP=+32.72 <Uncertain: switch inside transition of previous candidate>
+M3 inrush300 + -30W at +18cyc clean
+  [+300W@2.007] ON terr=-0.87 dP=+272.10 <Verified>
+  [-30W@2.307] MISSED <no candidate>
+M3 inrush300 + +100W at +18cyc clean
+  [+300W@2.007] ON terr=-0.87 dP=+300.21 <Uncertain: contains another switch during settling (split)>
+  [+100W@2.307] ON terr=-0.87 dP=+102.72 <Uncertain: switch inside transition of previous candidate>
+M3 inrush300 + -100W at +18cyc clean
+  [+300W@2.007] ON terr=-0.87 dP=+202.10 <Verified>
+  [-100W@2.307] MISSED <no candidate>
+M3 inrush300 + +10W at +25cyc clean
+  [+300W@2.007] ON terr=-0.87 dP=+312.10 <Verified>
+  [+10W@2.424] MISSED <no candidate>
+M3 inrush300 + -10W at +25cyc clean
+  [+300W@2.007] ON terr=-0.87 dP=+292.10 <Verified>
+  [-10W@2.424] MISSED <no candidate>
+M3 inrush300 + +30W at +25cyc clean
+  [+300W@2.007] ON terr=-0.87 dP=+301.63 <Uncertain: contains another switch during settling (split)>
+  [+30W@2.424] ON terr=-0.87 dP=+30.85 <Uncertain: switch inside transition of previous candidate>
+M3 inrush300 + -30W at +25cyc clean
+  [+300W@2.007] ON terr=-0.87 dP=+272.10 <Verified>
+  [-30W@2.424] MISSED <no candidate>
+M3 inrush300 + +100W at +25cyc clean
+  [+300W@2.007] ON terr=-0.87 dP=+302.08 <Uncertain: contains another switch during settling (split)>
+  [+100W@2.424] ON terr=-0.87 dP=+100.85 <Uncertain: switch inside transition of previous candidate>
+M3 inrush300 + -100W at +25cyc clean
+  [+300W@2.007] ON terr=-0.87 dP=+202.10 <Verified>
+  [-100W@2.424] MISSED <no candidate>
+M3 inrush300 + +10W at +40cyc clean
+  [+300W@2.007] ON terr=-0.87 dP=+300.58 <Uncertain: contains another switch during settling (split)>
+  [+10W@2.674] ON terr=-0.87 dP=+10.07 <Uncertain: switch inside transition of previous candidate>
+M3 inrush300 + -10W at +40cyc clean
+  [+300W@2.007] ON terr=-0.87 dP=+290.65 <Verified>
+  [-10W@2.674] MISSED <no candidate>
+M3 inrush300 + +30W at +40cyc clean
+  [+300W@2.007] ON terr=-0.87 dP=+300.58 <Uncertain: contains another switch during settling (split)>
+  [+30W@2.674] ON terr=-0.87 dP=+30.07 <Uncertain: switch inside transition of previous candidate>
+M3 inrush300 + -30W at +40cyc clean
+  [+300W@2.007] ON terr=-0.87 dP=+270.65 <Verified>
+  [-30W@2.674] MISSED <no candidate>
+M3 inrush300 + +100W at +40cyc clean
+  [+300W@2.007] ON terr=-0.87 dP=+300.58 <Uncertain: contains another switch during settling (split)>
+  [+100W@2.674] ON terr=-0.87 dP=+100.07 <Uncertain: switch inside transition of previous candidate>
+M3 inrush300 + -100W at +40cyc clean
+  [+300W@2.007] ON terr=-0.87 dP=+200.65 <Verified>
+  [-100W@2.674] MISSED <no candidate>
+M3 inrush300 + +10W at +10cyc noisy
+  [+300W@2.007] ON terr=-0.87 dP=+312.32 <Verified>
+  [+10W@2.174] MISSED <no candidate>
+M3 inrush300 + -10W at +10cyc noisy
+  [+300W@2.007] ON terr=-0.87 dP=+292.34 <Verified>
+  [-10W@2.174] MISSED <no candidate>
+M3 inrush300 + +30W at +10cyc noisy
+  [+300W@2.007] ON terr=-0.87 dP=+332.30 <Verified>
+  [+30W@2.174] MISSED <no candidate>
+M3 inrush300 + -30W at +10cyc noisy
+  [+300W@2.007] ON terr=-0.87 dP=+272.36 <Verified>
+  [-30W@2.174] MISSED <no candidate>
+M3 inrush300 + +100W at +10cyc noisy
+  [+300W@2.007] ON terr=-0.87 dP=+298.34 <Uncertain: contains another switch during settling (split)>
+  [+100W@2.174] ON terr=+0.13 dP=+104.05 <Uncertain: switch inside transition of previous candidate>
+M3 inrush300 + -100W at +10cyc noisy
+  [+300W@2.007] ON terr=-0.87 dP=+202.35 <Verified>
+  [-100W@2.174] MISSED <no candidate>
+M3 inrush300 + +10W at +14cyc noisy
+  [+300W@2.007] ON terr=-0.87 dP=+312.32 <Verified>
+  [+10W@2.240] MISSED <no candidate>
+M3 inrush300 + -10W at +14cyc noisy
+  [+300W@2.007] ON terr=-0.87 dP=+292.34 <Verified>
+  [-10W@2.240] MISSED <no candidate>
+M3 inrush300 + +30W at +14cyc noisy
+  [+300W@2.007] ON terr=-0.87 dP=+332.30 <Verified>
+  [+30W@2.240] MISSED <no candidate>
+M3 inrush300 + -30W at +14cyc noisy
+  [+300W@2.007] ON terr=-0.87 dP=+272.36 <Verified>
+  [-30W@2.240] MISSED <no candidate>
+M3 inrush300 + +100W at +14cyc noisy
+  [+300W@2.007] ON terr=-0.87 dP=+293.46 <Uncertain: contains another switch during settling (split)>
+  [+100W@2.240] ON terr=+0.13 dP=+108.93 <Uncertain: switch inside transition of previous candidate>
+M3 inrush300 + -100W at +14cyc noisy
+  [+300W@2.007] ON terr=-0.87 dP=+202.35 <Verified>
+  [-100W@2.240] MISSED <no candidate>
+M3 inrush300 + +10W at +18cyc noisy
+  [+300W@2.007] ON terr=-0.87 dP=+312.32 <Verified>
+  [+10W@2.307] MISSED <no candidate>
+M3 inrush300 + -10W at +18cyc noisy
+  [+300W@2.007] ON terr=-0.87 dP=+292.34 <Verified>
+  [-10W@2.307] MISSED <no candidate>
+M3 inrush300 + +30W at +18cyc noisy
+  [+300W@2.007] ON terr=-0.87 dP=+299.26 <Uncertain: contains another switch during settling (split)>
+  [+30W@2.307] ON terr=-0.87 dP=+33.04 <Uncertain: switch inside transition of previous candidate>
+M3 inrush300 + -30W at +18cyc noisy
+  [+300W@2.007] ON terr=-0.87 dP=+272.36 <Verified>
+  [-30W@2.307] MISSED <no candidate>
+M3 inrush300 + +100W at +18cyc noisy
+  [+300W@2.007] ON terr=-0.87 dP=+299.35 <Uncertain: contains another switch during settling (split)>
+  [+100W@2.307] ON terr=-0.87 dP=+103.04 <Uncertain: switch inside transition of previous candidate>
+M3 inrush300 + -100W at +18cyc noisy
+  [+300W@2.007] ON terr=-0.87 dP=+202.35 <Verified>
+  [-100W@2.307] MISSED <no candidate>
+M3 inrush300 + +10W at +25cyc noisy
+  [+300W@2.007] ON terr=-0.87 dP=+312.32 <Verified>
+  [+10W@2.424] MISSED <no candidate>
+M3 inrush300 + -10W at +25cyc noisy
+  [+300W@2.007] ON terr=-0.87 dP=+292.34 <Verified>
+  [-10W@2.424] MISSED <no candidate>
+M3 inrush300 + +30W at +25cyc noisy
+  [+300W@2.007] ON terr=-0.87 dP=+300.95 <Uncertain: contains another switch during settling (split)>
+  [+30W@2.424] ON terr=+0.13 dP=+31.36 <Uncertain: switch inside transition of previous candidate>
+M3 inrush300 + -30W at +25cyc noisy
+  [+300W@2.007] ON terr=-0.87 dP=+272.36 <Verified>
+  [-30W@2.424] MISSED <no candidate>
+M3 inrush300 + +100W at +25cyc noisy
+  [+300W@2.007] ON terr=-0.87 dP=+301.63 <Uncertain: contains another switch during settling (split)>
+  [+100W@2.424] ON terr=-0.87 dP=+100.76 <Uncertain: switch inside transition of previous candidate>
+M3 inrush300 + -100W at +25cyc noisy
+  [+300W@2.007] ON terr=-0.87 dP=+202.35 <Verified>
+  [-100W@2.424] MISSED <no candidate>
+M3 inrush300 + +10W at +40cyc noisy
+  [+300W@2.007] ON terr=-0.87 dP=+300.87 <Uncertain: contains another switch during settling (split)>
+  [+10W@2.674] ON terr=-0.87 dP=+9.91 <Uncertain: switch inside transition of previous candidate>
+M3 inrush300 + -10W at +40cyc noisy
+  [+300W@2.007] ON terr=-0.87 dP=+290.79 <Verified>
+  [-10W@2.674] MISSED <no candidate>
+M3 inrush300 + +30W at +40cyc noisy
+  [+300W@2.007] ON terr=-0.87 dP=+300.87 <Uncertain: contains another switch during settling (split)>
+  [+30W@2.674] ON terr=-0.87 dP=+29.90 <Uncertain: switch inside transition of previous candidate>
+M3 inrush300 + -30W at +40cyc noisy
+  [+300W@2.007] ON terr=-0.87 dP=+270.80 <Verified>
+  [-30W@2.674] MISSED <no candidate>
+M3 inrush300 + +100W at +40cyc noisy
+  [+300W@2.007] ON terr=-0.87 dP=+300.88 <Uncertain: contains another switch during settling (split)>
+  [+100W@2.674] ON terr=-0.87 dP=+99.90 <Uncertain: switch inside transition of previous candidate>
+M3 inrush300 + -100W at +40cyc noisy
+  [+300W@2.007] ON terr=-0.87 dP=+200.79 <Verified>
+  [-100W@2.674] MISSED <no candidate>
+M4 tail 100W tau=0.2 clean
+  [+100W@1.507] ON terr=-0.87 dP=+102.37 <Verified>
+M4 tail 100W tau=0.2 + OFF100 during clean
+  [+100W@1.507] MISSED <Rejected: below minimum ΔP>
+  [-100W@1.807] MISSED <no candidate>
+M4 tail 100W tau=0.2 + OFF100 after clean
+  [+100W@1.507] ON terr=-0.87 dP=+102.37 <Verified>
+  [-100W@4.007] OFF terr=-0.87 dP=-100.00 <Verified>
+M4 tail 400W tau=0.2 clean
+  [+400W@1.507] ON terr=-0.87 dP=+407.37 <Uncertain: unsteady post-window>
+M4 tail 400W tau=0.2 + OFF100 during clean
+  [+400W@1.507] ON terr=-0.87 dP=+313.20 <Uncertain: unsteady post-window>
+  [-100W@1.807] MISSED <no candidate>
+M4 tail 400W tau=0.2 + OFF100 after clean
+  [+400W@1.507] ON terr=-0.87 dP=+407.37 <Uncertain: unsteady post-window>
+  [-100W@4.007] OFF terr=-0.87 dP=-100.01 <Verified>
+M4 tail 1000W tau=0.2 clean
+  [+1000W@1.507] ON terr=-0.87 dP=+1016.95 <Uncertain: unsteady post-window>
+M4 tail 1000W tau=0.2 + OFF100 during clean
+  [+1000W@1.507] ON terr=-0.87 dP=+933.01 <Uncertain: unsteady post-window>
+  [-100W@1.807] MISSED <no candidate>
+M4 tail 1000W tau=0.2 + OFF100 after clean
+  [+1000W@1.507] ON terr=-0.87 dP=+1016.95 <Uncertain: unsteady post-window>
+  [-100W@4.007] OFF terr=-0.87 dP=-100.02 <Verified>
+M4 tail 100W tau=0.3 clean
+  [+100W@1.507] ON terr=-0.87 dP=+109.51 <Uncertain: unsteady post-window>
+M4 tail 100W tau=0.3 + OFF100 during clean
+  [+100W@1.507] ON terr=-0.87 dP=+9.51 <Uncertain: unsteady post-window>
+  [-100W@1.807] MISSED <no candidate>
+M4 tail 100W tau=0.3 + OFF100 after clean
+  [+100W@1.507] ON terr=-0.87 dP=+109.51 <Uncertain: unsteady post-window>
+  [-100W@4.007] OFF terr=-0.87 dP=-100.07 <Verified>
+M4 tail 400W tau=0.3 clean
+  [+400W@1.507] ON terr=-0.87 dP=+438.06 <Uncertain: unsteady post-window>
+M4 tail 400W tau=0.3 + OFF100 during clean
+  [+400W@1.507] ON terr=-0.87 dP=+338.06 <Uncertain: unsteady post-window>
+  [-100W@1.807] MISSED <no candidate>
+M4 tail 400W tau=0.3 + OFF100 after clean
+  [+400W@1.507] ON terr=-0.87 dP=+438.06 <Uncertain: unsteady post-window>
+  [-100W@4.007] OFF terr=-0.87 dP=-100.28 <Verified>
+M4 tail 1000W tau=0.3 clean
+  [+1000W@1.507] ON terr=-0.87 dP=+1095.14 <Uncertain: unsteady post-window>
+M4 tail 1000W tau=0.3 + OFF100 during clean
+  [+1000W@1.507] ON terr=-0.87 dP=+995.14 <Uncertain: unsteady post-window>
+  [-100W@1.807] MISSED <no candidate>
+M4 tail 1000W tau=0.3 + OFF100 after clean
+  [+1000W@1.507] ON terr=-0.87 dP=+1095.14 <Uncertain: unsteady post-window>
+  [-100W@4.007] OFF terr=-0.87 dP=-100.70 <Verified>
+M4 tail 100W tau=0.4 clean
+  [+100W@1.507] ON terr=-0.87 dP=+122.54 <Uncertain: unsteady post-window>
+M4 tail 100W tau=0.4 + OFF100 during clean
+  [+100W@1.507] ON terr=-0.87 dP=+22.54 <Uncertain: unsteady post-window>
+  [-100W@1.807] MISSED <no candidate>
+M4 tail 100W tau=0.4 + OFF100 after clean
+  [+100W@1.507] ON terr=-0.87 dP=+122.54 <Uncertain: unsteady post-window>
+  [-100W@4.007] OFF terr=-0.87 dP=-100.41 <Verified>
+M4 tail 400W tau=0.4 clean
+  [+400W@1.507] ON terr=-0.87 dP=+490.17 <Uncertain: unsteady post-window>
+M4 tail 400W tau=0.4 + OFF100 during clean
+  [+400W@1.507] ON terr=-0.87 dP=+390.17 <Uncertain: unsteady post-window>
+  [-100W@1.807] MISSED <no candidate>
+M4 tail 400W tau=0.4 + OFF100 after clean
+  [+400W@1.507] ON terr=-0.87 dP=+490.17 <Uncertain: unsteady post-window>
+  [-100W@4.007] OFF terr=-0.87 dP=-101.63 <Verified>
+M4 tail 1000W tau=0.4 clean
+  [+1000W@1.507] ON terr=-0.87 dP=+1225.43 <Uncertain: unsteady post-window>
+M4 tail 1000W tau=0.4 + OFF100 during clean
+  [+1000W@1.507] ON terr=-0.87 dP=+1125.43 <Uncertain: unsteady post-window>
+  [-100W@1.807] MISSED <no candidate>
+M4 tail 1000W tau=0.4 + OFF100 after clean
+  [+1000W@1.507] ON terr=-0.87 dP=+1225.43 <Uncertain: unsteady post-window>
+  [-100W@4.007] OFF terr=-0.87 dP=-104.08 <Verified>
+M4 tail 100W tau=0.2 n1
+  [+100W@1.507] ON terr=-0.87 dP=+102.84 <Verified>
+M4 tail 100W tau=0.2 + OFF100 during n1
+  [+100W@1.507] MISSED <Rejected: below minimum ΔP>
+  [-100W@1.807] MISSED <no candidate>
+M4 tail 100W tau=0.2 + OFF100 after n1
+  [+100W@1.507] ON terr=-0.87 dP=+102.84 <Verified>
+  [-100W@4.007] OFF terr=-0.87 dP=-100.29 <Verified>
+M4 tail 400W tau=0.2 n1
+  [+400W@1.507] ON terr=-0.87 dP=+409.53 <Uncertain: unsteady post-window>
+M4 tail 400W tau=0.2 + OFF100 during n1
+  [+400W@1.507] ON terr=-0.87 dP=+313.14 <Uncertain: unsteady post-window>
+  [-100W@1.807] MISSED <no candidate>
+M4 tail 400W tau=0.2 + OFF100 after n1
+  [+400W@1.507] ON terr=-0.87 dP=+409.53 <Uncertain: unsteady post-window>
+  [-100W@4.007] OFF terr=-0.87 dP=-100.33 <Verified>
+M4 tail 1000W tau=0.2 n1
+  [+1000W@1.507] ON terr=-0.87 dP=+1018.53 <Uncertain: unsteady post-window>
+M4 tail 1000W tau=0.2 + OFF100 during n1
+  [+1000W@1.507] ON terr=-0.87 dP=+932.88 <Uncertain: unsteady post-window>
+  [-100W@1.807] MISSED <no candidate>
+M4 tail 1000W tau=0.2 + OFF100 after n1
+  [+1000W@1.507] ON terr=-0.87 dP=+1018.53 <Uncertain: unsteady post-window>
+  [-100W@4.007] OFF terr=-0.87 dP=-100.33 <Verified>
+M4 tail 100W tau=0.3 n1
+  [+100W@1.507] ON terr=-0.87 dP=+110.12 <Uncertain: unsteady post-window>
+M4 tail 100W tau=0.3 + OFF100 during n1
+  [+100W@1.507] ON terr=-0.87 dP=+10.10 <Uncertain: unsteady post-window>
+  [-100W@1.807] MISSED <no candidate>
+M4 tail 100W tau=0.3 + OFF100 after n1
+  [+100W@1.507] ON terr=-0.87 dP=+110.12 <Uncertain: unsteady post-window>
+  [-100W@4.007] OFF terr=-0.87 dP=-100.34 <Verified>
+M4 tail 400W tau=0.3 n1
+  [+400W@1.507] ON terr=-0.87 dP=+440.31 <Uncertain: unsteady post-window>
+M4 tail 400W tau=0.3 + OFF100 during n1
+  [+400W@1.507] ON terr=-0.87 dP=+340.31 <Uncertain: unsteady post-window>
+  [-100W@1.807] MISSED <no candidate>
+M4 tail 400W tau=0.3 + OFF100 after n1
+  [+400W@1.507] ON terr=-0.87 dP=+440.31 <Uncertain: unsteady post-window>
+  [-100W@4.007] OFF terr=-0.87 dP=-100.55 <Verified>
+M4 tail 1000W tau=0.3 n1
+  [+1000W@1.507] ON terr=-0.87 dP=+1100.68 <Uncertain: unsteady post-window>
+M4 tail 1000W tau=0.3 + OFF100 during n1
+  [+1000W@1.507] ON terr=-0.87 dP=+1000.68 <Uncertain: unsteady post-window>
+  [-100W@1.807] MISSED <no candidate>
+M4 tail 1000W tau=0.3 + OFF100 after n1
+  [+1000W@1.507] ON terr=-0.87 dP=+1100.68 <Uncertain: unsteady post-window>
+  [-100W@4.007] OFF terr=-0.87 dP=-100.83 <Verified>
+M4 tail 100W tau=0.4 n1
+  [+100W@1.507] ON terr=-0.87 dP=+123.57 <Uncertain: unsteady post-window>
+M4 tail 100W tau=0.4 + OFF100 during n1
+  [+100W@1.507] ON terr=-0.87 dP=+23.57 <Uncertain: unsteady post-window>
+  [-100W@1.807] MISSED <no candidate>
+M4 tail 100W tau=0.4 + OFF100 after n1
+  [+100W@1.507] ON terr=-0.87 dP=+123.57 <Uncertain: unsteady post-window>
+  [-100W@4.007] OFF terr=-0.87 dP=-100.60 <Verified>
+M4 tail 400W tau=0.4 n1
+  [+400W@1.507] ON terr=-0.87 dP=+494.09 <Uncertain: unsteady post-window>
+M4 tail 400W tau=0.4 + OFF100 during n1
+  [+400W@1.507] ON terr=-0.87 dP=+394.09 <Uncertain: unsteady post-window>
+  [-100W@1.807] MISSED <no candidate>
+M4 tail 400W tau=0.4 + OFF100 after n1
+  [+400W@1.507] ON terr=-0.87 dP=+494.09 <Uncertain: unsteady post-window>
+  [-100W@4.007] OFF terr=-0.87 dP=-101.56 <Verified>
+M4 tail 1000W tau=0.4 n1
+  [+1000W@1.507] ON terr=-0.87 dP=+1235.13 <Uncertain: unsteady post-window>
+M4 tail 1000W tau=0.4 + OFF100 during n1
+  [+1000W@1.507] ON terr=-0.87 dP=+1135.13 <Uncertain: unsteady post-window>
+  [-100W@1.807] MISSED <no candidate>
+M4 tail 1000W tau=0.4 + OFF100 after n1
+  [+1000W@1.507] ON terr=-0.87 dP=+1235.13 <Uncertain: unsteady post-window>
+  [-100W@4.007] OFF terr=-0.87 dP=-104.09 <Verified>
+M4 tail 100W tau=0.2 n2
+  [+100W@1.507] ON terr=-0.87 dP=+104.84 <Verified>
+M4 tail 100W tau=0.2 + OFF100 during n2
+  [+100W@1.507] MISSED <Rejected: below minimum ΔP>
+  [-100W@1.807] MISSED <no candidate>
+M4 tail 100W tau=0.2 + OFF100 after n2
+  [+100W@1.507] ON terr=-0.87 dP=+104.84 <Verified>
+  [-100W@4.007] OFF terr=-0.87 dP=-100.60 <Verified>
+M4 tail 400W tau=0.2 n2
+  [+400W@1.507] ON terr=-0.87 dP=+408.14 <Verified>
+M4 tail 400W tau=0.2 + OFF100 during n2
+  [+400W@1.507] ON terr=-0.87 dP=+305.86 <Verified>
+  [-100W@1.807] MISSED <no candidate>
+M4 tail 400W tau=0.2 + OFF100 after n2
+  [+400W@1.507] ON terr=-0.87 dP=+408.14 <Verified>
+  [-100W@4.007] OFF terr=-0.87 dP=-100.80 <Verified>
+M4 tail 1000W tau=0.2 n2
+  [+1000W@1.507] ON terr=-0.87 dP=+1015.48 <Uncertain: unsteady post-window>
+M4 tail 1000W tau=0.2 + OFF100 during n2
+  [+1000W@1.507] ON terr=-0.87 dP=+932.89 <Uncertain: unsteady post-window>
+  [-100W@1.807] MISSED <no candidate>
+M4 tail 1000W tau=0.2 + OFF100 after n2
+  [+1000W@1.507] ON terr=-0.87 dP=+1015.48 <Uncertain: unsteady post-window>
+  [-100W@4.007] OFF terr=-0.87 dP=-100.76 <Verified>
+M4 tail 100W tau=0.3 n2
+  [+100W@1.507] ON terr=-0.87 dP=+108.61 <Verified>
+M4 tail 100W tau=0.3 + OFF100 during n2
+  [+100W@1.507] ON terr=-0.87 dP=+14.14 <Uncertain: unsteady post-window>
+  [-100W@1.807] MISSED <no candidate>
+M4 tail 100W tau=0.3 + OFF100 after n2
+  [+100W@1.507] ON terr=-0.87 dP=+108.61 <Verified>
+  [-100W@4.007] OFF terr=-0.87 dP=-100.65 <Verified>
+M4 tail 400W tau=0.3 n2
+  [+400W@1.507] ON terr=-0.87 dP=+440.41 <Uncertain: unsteady post-window>
+M4 tail 400W tau=0.3 + OFF100 during n2
+  [+400W@1.507] ON terr=-0.87 dP=+340.40 <Uncertain: unsteady post-window>
+  [-100W@1.807] MISSED <no candidate>
+M4 tail 400W tau=0.3 + OFF100 after n2
+  [+400W@1.507] ON terr=-0.87 dP=+440.41 <Uncertain: unsteady post-window>
+  [-100W@4.007] OFF terr=-0.87 dP=-101.09 <Verified>
+M4 tail 1000W tau=0.3 n2
+  [+1000W@1.507] ON terr=-0.87 dP=+1100.80 <Uncertain: unsteady post-window>
+M4 tail 1000W tau=0.3 + OFF100 during n2
+  [+1000W@1.507] ON terr=-0.87 dP=+1000.79 <Uncertain: unsteady post-window>
+  [-100W@1.807] MISSED <no candidate>
+M4 tail 1000W tau=0.3 + OFF100 after n2
+  [+1000W@1.507] ON terr=-0.87 dP=+1100.80 <Uncertain: unsteady post-window>
+  [-100W@4.007] OFF terr=-0.87 dP=-101.30 <Verified>
+M4 tail 100W tau=0.4 n2
+  [+100W@1.507] ON terr=-0.87 dP=+127.47 <Uncertain: unsteady post-window>
+M4 tail 100W tau=0.4 + OFF100 during n2
+  [+100W@1.507] ON terr=-0.87 dP=+27.45 <Uncertain: unsteady post-window>
+  [-100W@1.807] MISSED <no candidate>
+M4 tail 100W tau=0.4 + OFF100 after n2
+  [+100W@1.507] ON terr=-0.87 dP=+127.47 <Uncertain: unsteady post-window>
+  [-100W@4.007] OFF terr=-0.87 dP=-100.94 <Verified>
+M4 tail 400W tau=0.4 n2
+  [+400W@1.507] ON terr=-0.87 dP=+494.19 <Uncertain: unsteady post-window>
+M4 tail 400W tau=0.4 + OFF100 during n2
+  [+400W@1.507] ON terr=-0.87 dP=+394.18 <Uncertain: unsteady post-window>
+  [-100W@1.807] MISSED <no candidate>
+M4 tail 400W tau=0.4 + OFF100 after n2
+  [+400W@1.507] ON terr=-0.87 dP=+494.19 <Uncertain: unsteady post-window>
+  [-100W@4.007] OFF terr=-0.87 dP=-102.18 <Verified>
+M4 tail 1000W tau=0.4 n2
+  [+1000W@1.507] ON terr=-0.87 dP=+1235.25 <Uncertain: unsteady post-window>
+M4 tail 1000W tau=0.4 + OFF100 during n2
+  [+1000W@1.507] ON terr=-0.87 dP=+1135.24 <Uncertain: unsteady post-window>
+  [-100W@1.807] MISSED <no candidate>
+M4 tail 1000W tau=0.4 + OFF100 after n2
+  [+1000W@1.507] ON terr=-0.87 dP=+1235.25 <Uncertain: unsteady post-window>
+  [-100W@4.007] OFF terr=-0.87 dP=-104.07 <Verified>

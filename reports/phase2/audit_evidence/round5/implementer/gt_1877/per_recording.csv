@@ -1,0 +1,7 @@
+recording,set,tol_cycles,f_meas_hz,n_gt_valid,n_gt_invalid,marker_flags,n_det,tp,fp,fn
+1877,verified,3,59.9663,4,0,,4,4,0,0
+1877,verified,6,59.9663,4,0,,4,4,0,0
+1877,verified,12,59.9663,4,0,,4,4,0,0
+1877,listed,3,59.9663,4,0,,4,4,0,0
+1877,listed,6,59.9663,4,0,,4,4,0,0
+1877,listed,12,59.9663,4,0,,4,4,0,0

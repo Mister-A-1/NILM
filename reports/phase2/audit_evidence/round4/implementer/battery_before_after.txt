@@ -1,0 +1,66 @@
+# battery before (round-3 snapshot) / after (round 4), auditor scripts unmodified except output paths
+== r3grid before
+== truth outcomes by family
+outcome  found  lost_flagged  lost_silent
+family                                   
+H1p        254             0           34
+H1p50        8             0            4
+M3p        290            70            0
+M4p         54             0            0
+PAIR        91            12           17
+SOFT        67             3           38
+== extras by family/status
+st      Uncertain
+family           
+EXPO           19
+H1p             6
+M3p             5
+M4p            18
+OSC            13
+PAIR            2
+SOFT            8
+== Verified extras
+bad Verified rows: 2
+wrong dir rows: 4
+== r3grid after
+== truth outcomes by family
+outcome  found  lost_flagged  lost_silent
+family                                   
+H1p        282             0            6
+H1p50       12             0            0
+M3p        292            68            0
+M4p         54             0            0
+PAIR        96            24            0
+SOFT       100             0            8
+== extras by family/status
+st      Uncertain
+family           
+EXPO           15
+H1p             3
+M3p             1
+M4p            18
+OSC            12
+SOFT            6
+== Verified extras
+Empty DataFrame
+bad Verified rows: 0
+wrong dir rows: 1
+== h1 before
+{('clean', 'total'): 540, ('clean', 'Verified'): 180, ('clean', 'extras'): 0, ('noisy', 'total'): 180, ('noisy', 'Verified'): 53, ('noisy', 'extras'): 1, ('clean', 'Uncertain'): 360, ('noisy', 'Uncertain'): 126, ('noisy', 'missed'): 1}
+LOST / WRONG: 1
+== wobble before Verified-run count: 2
+== h1 after
+{('clean', 'total'): 540, ('clean', 'Verified'): 190, ('clean', 'extras'): 0, ('noisy', 'total'): 180, ('noisy', 'Verified'): 54, ('noisy', 'extras'): 0, ('clean', 'Uncertain'): 350, ('noisy', 'Uncertain'): 126}
+LOST / WRONG: 0
+== wobble after Verified-run count: 0
+== F1 ramp_jump after
+D=+15 sl=1.0 base=800 sigma=0.768 true cycle 96 significant jumps: [(95, 15.0)]
+   candidates cp: [62, 77, 90, 105, 118, 131, 144, 157, 170, 183, 196, 209, 222, 235]
+   listed: [[1.5950666666666666, 15.000000000001137, 'Uncertain: background ramp; unsteady pre-window; unsteady post-window; ΔP from jump']]
+D=-200 sl=0.75 base=150 sigma=0.576 true cycle 199 significant jumps: [(199, -200.0)]
+   candidates cp: [62, 78, 92, 106, 120, 134, 148, 162, 176, 190]
+   listed: [[3.3284, -199.99999999999906, 'Uncertain: background ramp; unsteady pre-window; ΔP from jump']]
+D=-50 sl=-1.0 base=800 sigma=0.768 true cycle 140 significant jumps: [(139, -50.0)]
+   candidates cp: [62, 77, 90, 103, 116, 129, 150, 163, 176, 189, 202, 215, 228]
+   listed: [[2.3284, -49.99999999999852, 'Uncertain: next candidate too close; background ramp; unsteady pre-window; ΔP from jump']]
+== F3 verified_bias: Verified rows before 10, after 0

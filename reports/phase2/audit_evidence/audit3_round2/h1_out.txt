@@ -1,0 +1,1446 @@
+D=+10 slope=+0.05 base=50 pos=early clean
+  [+10W@1.307] ON terr=+0.13 dP=+10.80 <Verified>
+D=+10 slope=+0.05 base=50 pos=mid clean
+  [+10W@2.507] ON terr=+0.13 dP=+10.80 <Verified>
+D=+10 slope=+0.05 base=50 pos=late clean
+  [+10W@3.707] ON terr=-0.87 dP=+10.80 <Verified>
+D=+10 slope=+0.05 base=100 pos=early clean
+  [+10W@1.307] ON terr=+0.13 dP=+10.80 <Verified>
+D=+10 slope=+0.05 base=100 pos=early noisy
+  [+10W@1.307] ON terr=+0.13 dP=+11.00 <Verified>
+D=+10 slope=+0.05 base=100 pos=mid clean
+  [+10W@2.507] ON terr=+0.13 dP=+10.80 <Verified>
+D=+10 slope=+0.05 base=100 pos=mid noisy
+  [+10W@2.507] ON terr=+0.13 dP=+10.88 <Verified>
+D=+10 slope=+0.05 base=100 pos=late clean
+  [+10W@3.707] ON terr=-0.87 dP=+10.80 <Verified>
+D=+10 slope=+0.05 base=100 pos=late noisy
+  [+10W@3.707] ON terr=-0.87 dP=+10.77 <Verified>
+D=+10 slope=+0.05 base=300 pos=early clean
+  [+10W@1.307] ON terr=+0.13 dP=+10.80 <Verified>
+D=+10 slope=+0.05 base=300 pos=mid clean
+  [+10W@2.507] ON terr=+0.13 dP=+10.80 <Verified>
+D=+10 slope=+0.05 base=300 pos=late clean
+  [+10W@3.707] ON terr=-0.87 dP=+10.80 <Verified>
+D=+10 slope=+0.20 base=50 pos=early clean
+  [+10W@1.307] MISSED <no candidate>
+D=+10 slope=+0.20 base=50 pos=mid clean
+  [+10W@2.507] MISSED <no candidate>
+D=+10 slope=+0.20 base=50 pos=late clean
+  [+10W@3.707] MISSED <no candidate>
+D=+10 slope=+0.20 base=100 pos=early clean
+  [+10W@1.307] ON terr=+0.13 dP=+13.40 <Uncertain: unsteady pre-window; unsteady post-window>
+D=+10 slope=+0.20 base=100 pos=early noisy
+  [+10W@1.307] MISSED <no candidate>
+D=+10 slope=+0.20 base=100 pos=mid clean
+  [+10W@2.507] MISSED <no candidate>
+D=+10 slope=+0.20 base=100 pos=mid noisy
+  [+10W@2.507] MISSED <no candidate>
+D=+10 slope=+0.20 base=100 pos=late clean
+  [+10W@3.707] MISSED <no candidate>
+D=+10 slope=+0.20 base=100 pos=late noisy
+  [+10W@3.707] ON terr=-0.87 dP=+13.48 <Uncertain: unsettled transition (possible multiple steps)>
+D=+10 slope=+0.20 base=300 pos=early clean
+  [+10W@1.307] ON terr=+0.13 dP=+13.20 <Verified>
+D=+10 slope=+0.20 base=300 pos=mid clean
+  [+10W@2.507] ON terr=-0.87 dP=+13.20 <Verified>
+D=+10 slope=+0.20 base=300 pos=late clean
+  [+10W@3.707] ON terr=-0.87 dP=+13.20 <Verified>
+D=+10 slope=+0.50 base=50 pos=early clean
+  [+10W@1.307] MISSED <no candidate>
+D=+10 slope=+0.50 base=50 pos=mid clean
+  [+10W@2.507] MISSED <no candidate>
+D=+10 slope=+0.50 base=50 pos=late clean
+  [+10W@3.707] MISSED <no candidate>
+D=+10 slope=+0.50 base=100 pos=early clean
+  [+10W@1.307] MISSED <no candidate>
+D=+10 slope=+0.50 base=100 pos=early noisy
+  [+10W@1.307] MISSED <no candidate>
+D=+10 slope=+0.50 base=100 pos=mid clean
+  [+10W@2.507] MISSED <no candidate>
+D=+10 slope=+0.50 base=100 pos=mid noisy
+  [+10W@2.507] ON terr=+0.13 dP=+18.31 <Uncertain: unsteady pre-window; unsteady post-window>
+D=+10 slope=+0.50 base=100 pos=late clean
+  [+10W@3.707] MISSED <no candidate>
+D=+10 slope=+0.50 base=100 pos=late noisy
+  [+10W@3.707] MISSED <no candidate>
+D=+10 slope=+0.50 base=300 pos=early clean
+  [+10W@1.307] ON terr=-0.87 dP=+16.75 <Uncertain: next candidate too close; unsteady pre-window>
+D=+10 slope=+0.50 base=300 pos=mid clean
+  [+10W@2.507] ON terr=-0.87 dP=+23.00 <Uncertain: unsteady pre-window; gradual or multi-step change; unsteady post-window>
+D=+10 slope=+0.50 base=300 pos=late clean
+  [+10W@3.707] MISSED <no candidate>
+  EXTRA t=3.626 ON dP=+18.00 <Uncertain: unsteady pre-window; gradual or multi-step change; unsteady post-window>
+D=+10 slope=-0.05 base=50 pos=early clean
+  [+10W@1.307] ON terr=+0.13 dP=+9.20 <Verified>
+D=+10 slope=-0.05 base=50 pos=mid clean
+  [+10W@2.507] ON terr=+0.13 dP=+9.20 <Verified>
+D=+10 slope=-0.05 base=50 pos=late clean
+  [+10W@3.707] ON terr=+0.13 dP=+9.20 <Verified>
+D=+10 slope=-0.05 base=100 pos=early clean
+  [+10W@1.307] ON terr=+0.13 dP=+9.20 <Verified>
+D=+10 slope=-0.05 base=100 pos=early noisy
+  [+10W@1.307] ON terr=+0.13 dP=+9.37 <Uncertain: unsteady pre-window>
+D=+10 slope=-0.05 base=100 pos=mid clean
+  [+10W@2.507] ON terr=+0.13 dP=+9.20 <Verified>
+D=+10 slope=-0.05 base=100 pos=mid noisy
+  [+10W@2.507] ON terr=+0.13 dP=+9.48 <Verified>
+D=+10 slope=-0.05 base=100 pos=late clean
+  [+10W@3.707] ON terr=+0.13 dP=+9.20 <Verified>
+D=+10 slope=-0.05 base=100 pos=late noisy
+  [+10W@3.707] ON terr=+0.13 dP=+9.07 <Verified>
+D=+10 slope=-0.05 base=300 pos=early clean
+  [+10W@1.307] ON terr=+0.13 dP=+9.20 <Verified>
+D=+10 slope=-0.05 base=300 pos=mid clean
+  [+10W@2.507] ON terr=+0.13 dP=+9.20 <Verified>
+D=+10 slope=-0.05 base=300 pos=late clean
+  [+10W@3.707] ON terr=+0.13 dP=+9.20 <Verified>
+D=+10 slope=-0.20 base=50 pos=early clean
+  [+10W@1.307] ON terr=+0.13 dP=+5.40 <Uncertain: unsteady pre-window; unsteady post-window>
+D=+10 slope=-0.20 base=50 pos=mid clean
+  [+10W@2.507] ON terr=-0.87 dP=+6.60 <Uncertain: unsteady pre-window; unsteady post-window>
+D=+10 slope=-0.20 base=50 pos=late clean
+  [+10W@3.707] MISSED <Rejected: below minimum ΔP>
+D=+10 slope=-0.20 base=100 pos=early clean
+  [+10W@1.307] ON terr=+0.13 dP=+5.40 <Uncertain: unsteady pre-window; unsteady post-window>
+D=+10 slope=-0.20 base=100 pos=early noisy
+  [+10W@1.307] ON terr=+0.13 dP=+6.91 <Uncertain: unsteady pre-window>
+D=+10 slope=-0.20 base=100 pos=mid clean
+  [+10W@2.507] ON terr=-0.87 dP=+6.60 <Uncertain: unsteady pre-window; unsteady post-window>
+D=+10 slope=-0.20 base=100 pos=mid noisy
+  [+10W@2.507] ON terr=+0.13 dP=+7.21 <Uncertain: next candidate too close; unsteady pre-window>
+D=+10 slope=-0.20 base=100 pos=late clean
+  [+10W@3.707] MISSED <Rejected: below minimum ΔP>
+D=+10 slope=-0.20 base=100 pos=late noisy
+  [+10W@3.707] MISSED <Rejected: below minimum ΔP>
+D=+10 slope=-0.20 base=300 pos=early clean
+  [+10W@1.307] ON terr=+0.13 dP=+6.80 <Verified>
+D=+10 slope=-0.20 base=300 pos=mid clean
+  [+10W@2.507] ON terr=-0.87 dP=+6.80 <Verified>
+D=+10 slope=-0.20 base=300 pos=late clean
+  [+10W@3.707] ON terr=-0.87 dP=+6.80 <Verified>
+D=+10 slope=-0.50 base=50 pos=early clean
+  [+10W@1.307] MISSED <Rejected: below minimum ΔP>
+D=+10 slope=-0.50 base=50 pos=mid clean
+  [+10W@2.507] MISSED <Rejected: below minimum ΔP>
+D=+10 slope=-0.50 base=50 pos=late clean
+  [+10W@3.707] MISSED <Rejected: below minimum ΔP>
+D=+10 slope=-0.50 base=100 pos=early clean
+  [+10W@1.307] MISSED <Rejected: below minimum ΔP>
+D=+10 slope=-0.50 base=100 pos=early noisy
+  [+10W@1.307] MISSED <no candidate>
+  EXTRA t=1.059 OFF dP=-22.99 <Uncertain: gradual or multi-step change; unsteady post-window>
+D=+10 slope=-0.50 base=100 pos=mid clean
+  [+10W@2.507] MISSED <Rejected: below minimum ΔP>
+D=+10 slope=-0.50 base=100 pos=mid noisy
+  [+10W@2.507] OFF terr=+0.13 dP=-5.77 WRONG-DIR <Uncertain: unsteady pre-window; gradual or multi-step change; unsteady post-window>
+D=+10 slope=-0.50 base=100 pos=late clean
+  [+10W@3.707] MISSED <Rejected: below minimum ΔP>
+D=+10 slope=-0.50 base=100 pos=late noisy
+  [+10W@3.707] MISSED <Rejected: below minimum ΔP>
+D=+10 slope=-0.50 base=300 pos=early clean
+  [+10W@1.307] MISSED <Rejected: below minimum ΔP>
+D=+10 slope=-0.50 base=300 pos=mid clean
+  [+10W@2.507] MISSED <Rejected: below minimum ΔP>
+D=+10 slope=-0.50 base=300 pos=late clean
+  [+10W@3.707] MISSED <Rejected: below minimum ΔP>
+D=-10 slope=+0.05 base=50 pos=early clean
+  [-10W@1.307] OFF terr=+0.13 dP=-9.20 <Verified>
+D=-10 slope=+0.05 base=50 pos=mid clean
+  [-10W@2.507] OFF terr=+0.13 dP=-9.20 <Verified>
+D=-10 slope=+0.05 base=50 pos=late clean
+  [-10W@3.707] OFF terr=+0.13 dP=-9.20 <Verified>
+D=-10 slope=+0.05 base=100 pos=early clean
+  [-10W@1.307] OFF terr=+0.13 dP=-9.20 <Verified>
+D=-10 slope=+0.05 base=100 pos=early noisy
+  [-10W@1.307] OFF terr=+0.13 dP=-9.00 <Verified>
+D=-10 slope=+0.05 base=100 pos=mid clean
+  [-10W@2.507] OFF terr=+0.13 dP=-9.20 <Verified>
+D=-10 slope=+0.05 base=100 pos=mid noisy
+  [-10W@2.507] OFF terr=+0.13 dP=-9.11 <Verified>
+D=-10 slope=+0.05 base=100 pos=late clean
+  [-10W@3.707] OFF terr=+0.13 dP=-9.20 <Verified>
+D=-10 slope=+0.05 base=100 pos=late noisy
+  [-10W@3.707] OFF terr=+0.13 dP=-9.20 <Verified>
+D=-10 slope=+0.05 base=300 pos=early clean
+  [-10W@1.307] OFF terr=+0.13 dP=-9.20 <Verified>
+D=-10 slope=+0.05 base=300 pos=mid clean
+  [-10W@2.507] OFF terr=+0.13 dP=-9.20 <Verified>
+D=-10 slope=+0.05 base=300 pos=late clean
+  [-10W@3.707] OFF terr=+0.13 dP=-9.20 <Verified>
+D=-10 slope=+0.20 base=50 pos=early clean
+  [-10W@1.307] OFF terr=+0.13 dP=-6.60 <Uncertain: unsteady pre-window; unsteady post-window>
+D=-10 slope=+0.20 base=50 pos=mid clean
+  [-10W@2.507] OFF terr=-0.87 dP=-6.20 <Uncertain: unsteady pre-window; unsteady post-window>
+D=-10 slope=+0.20 base=50 pos=late clean
+  [-10W@3.707] MISSED <Rejected: below minimum ΔP>
+D=-10 slope=+0.20 base=100 pos=early clean
+  [-10W@1.307] OFF terr=+0.13 dP=-6.60 <Uncertain: unsteady pre-window; unsteady post-window>
+D=-10 slope=+0.20 base=100 pos=early noisy
+  [-10W@1.307] OFF terr=+0.13 dP=-5.85 <Uncertain: unsettled transition (possible multiple steps)>
+D=-10 slope=+0.20 base=100 pos=mid clean
+  [-10W@2.507] OFF terr=-0.87 dP=-6.20 <Uncertain: unsteady pre-window; unsteady post-window>
+D=-10 slope=+0.20 base=100 pos=mid noisy
+  [-10W@2.507] OFF terr=+0.13 dP=-6.01 <Uncertain: unsteady pre-window; unsettled transition (possible multiple steps)>
+D=-10 slope=+0.20 base=100 pos=late clean
+  [-10W@3.707] MISSED <Rejected: below minimum ΔP>
+D=-10 slope=+0.20 base=100 pos=late noisy
+  [-10W@3.707] OFF terr=-0.87 dP=-6.52 <Uncertain: unsettled transition (possible multiple steps)>
+D=-10 slope=+0.20 base=300 pos=early clean
+  [-10W@1.307] OFF terr=+0.13 dP=-6.80 <Verified>
+D=-10 slope=+0.20 base=300 pos=mid clean
+  [-10W@2.507] OFF terr=-0.87 dP=-6.80 <Verified>
+D=-10 slope=+0.20 base=300 pos=late clean
+  [-10W@3.707] OFF terr=-0.87 dP=-6.80 <Verified>
+D=-10 slope=+0.50 base=50 pos=early clean
+  [-10W@1.307] MISSED <Rejected: below minimum ΔP>
+D=-10 slope=+0.50 base=50 pos=mid clean
+  [-10W@2.507] MISSED <Rejected: below minimum ΔP>
+D=-10 slope=+0.50 base=50 pos=late clean
+  [-10W@3.707] MISSED <Rejected: below minimum ΔP>
+D=-10 slope=+0.50 base=100 pos=early clean
+  [-10W@1.307] ON terr=-0.87 dP=+6.50 WRONG-DIR <Uncertain: unsteady pre-window; unsteady post-window>
+D=-10 slope=+0.50 base=100 pos=early noisy
+  [-10W@1.307] MISSED <Rejected: below minimum ΔP>
+D=-10 slope=+0.50 base=100 pos=mid clean
+  [-10W@2.507] MISSED <Rejected: below minimum ΔP>
+D=-10 slope=+0.50 base=100 pos=mid noisy
+  [-10W@2.507] MISSED <Rejected: below minimum ΔP>
+D=-10 slope=+0.50 base=100 pos=late clean
+  [-10W@3.707] MISSED <Rejected: below minimum ΔP>
+D=-10 slope=+0.50 base=100 pos=late noisy
+  [-10W@3.707] MISSED <no candidate>
+  EXTRA t=2.793 ON dP=+26.37 <Uncertain: unsteady pre-window; gradual or multi-step change; unsteady post-window>
+D=-10 slope=+0.50 base=300 pos=early clean
+  [-10W@1.307] MISSED <Rejected: below minimum ΔP>
+D=-10 slope=+0.50 base=300 pos=mid clean
+  [-10W@2.507] MISSED <Rejected: below minimum ΔP>
+D=-10 slope=+0.50 base=300 pos=late clean
+  [-10W@3.707] MISSED <Rejected: below minimum ΔP>
+D=-10 slope=-0.05 base=50 pos=early clean
+  [-10W@1.307] OFF terr=+0.13 dP=-10.80 <Verified>
+D=-10 slope=-0.05 base=50 pos=mid clean
+  [-10W@2.507] OFF terr=+0.13 dP=-10.80 <Verified>
+D=-10 slope=-0.05 base=50 pos=late clean
+  [-10W@3.707] OFF terr=-0.87 dP=-10.80 <Verified>
+D=-10 slope=-0.05 base=100 pos=early clean
+  [-10W@1.307] OFF terr=+0.13 dP=-10.80 <Verified>
+D=-10 slope=-0.05 base=100 pos=early noisy
+  [-10W@1.307] OFF terr=+0.13 dP=-10.63 <Uncertain: unsteady pre-window>
+D=-10 slope=-0.05 base=100 pos=mid clean
+  [-10W@2.507] OFF terr=+0.13 dP=-10.80 <Verified>
+D=-10 slope=-0.05 base=100 pos=mid noisy
+  [-10W@2.507] OFF terr=+0.13 dP=-10.52 <Verified>
+D=-10 slope=-0.05 base=100 pos=late clean
+  [-10W@3.707] OFF terr=-0.87 dP=-10.80 <Verified>
+D=-10 slope=-0.05 base=100 pos=late noisy
+  [-10W@3.707] OFF terr=-0.87 dP=-10.99 <Verified>
+D=-10 slope=-0.05 base=300 pos=early clean
+  [-10W@1.307] OFF terr=+0.13 dP=-10.80 <Verified>
+D=-10 slope=-0.05 base=300 pos=mid clean
+  [-10W@2.507] OFF terr=+0.13 dP=-10.80 <Verified>
+D=-10 slope=-0.05 base=300 pos=late clean
+  [-10W@3.707] OFF terr=-0.87 dP=-10.80 <Verified>
+D=-10 slope=-0.20 base=50 pos=early clean
+  [-10W@1.307] MISSED <no candidate>
+D=-10 slope=-0.20 base=50 pos=mid clean
+  [-10W@2.507] MISSED <no candidate>
+D=-10 slope=-0.20 base=50 pos=late clean
+  [-10W@3.707] MISSED <no candidate>
+D=-10 slope=-0.20 base=100 pos=early clean
+  [-10W@1.307] MISSED <no candidate>
+D=-10 slope=-0.20 base=100 pos=early noisy
+  [-10W@1.307] MISSED <no candidate>
+D=-10 slope=-0.20 base=100 pos=mid clean
+  [-10W@2.507] MISSED <no candidate>
+D=-10 slope=-0.20 base=100 pos=mid noisy
+  [-10W@2.507] OFF terr=-0.87 dP=-12.84 <Uncertain: unsteady pre-window>
+D=-10 slope=-0.20 base=100 pos=late clean
+  [-10W@3.707] MISSED <no candidate>
+D=-10 slope=-0.20 base=100 pos=late noisy
+  [-10W@3.707] OFF terr=-0.87 dP=-15.40 <Uncertain: unsteady pre-window; unsettled transition (possible multiple steps)>
+D=-10 slope=-0.20 base=300 pos=early clean
+  [-10W@1.307] OFF terr=+0.13 dP=-13.20 <Verified>
+D=-10 slope=-0.20 base=300 pos=mid clean
+  [-10W@2.507] OFF terr=-0.87 dP=-13.20 <Verified>
+D=-10 slope=-0.20 base=300 pos=late clean
+  [-10W@3.707] OFF terr=-0.87 dP=-13.20 <Verified>
+D=-10 slope=-0.50 base=50 pos=early clean
+  [-10W@1.307] OFF terr=-0.87 dP=-17.25 <Uncertain: next candidate too close; unsteady pre-window>
+D=-10 slope=-0.50 base=50 pos=mid clean
+  [-10W@2.507] OFF terr=-0.87 dP=-17.50 <Uncertain: next candidate too close; unsteady pre-window>
+D=-10 slope=-0.50 base=50 pos=late clean
+  [-10W@3.707] OFF terr=-0.87 dP=-23.22 <Uncertain: unsteady pre-window; gradual or multi-step change>
+D=-10 slope=-0.50 base=100 pos=early clean
+  [-10W@1.307] OFF terr=-0.87 dP=-17.25 <Uncertain: next candidate too close; unsteady pre-window>
+D=-10 slope=-0.50 base=100 pos=early noisy
+  [-10W@1.307] MISSED <no candidate>
+D=-10 slope=-0.50 base=100 pos=mid clean
+  [-10W@2.507] OFF terr=-0.87 dP=-17.50 <Uncertain: next candidate too close; unsteady pre-window>
+D=-10 slope=-0.50 base=100 pos=mid noisy
+  [-10W@2.507] MISSED <no candidate>
+D=-10 slope=-0.50 base=100 pos=late clean
+  [-10W@3.707] OFF terr=-0.87 dP=-23.22 <Uncertain: unsteady pre-window; gradual or multi-step change>
+D=-10 slope=-0.50 base=100 pos=late noisy
+  [-10W@3.707] MISSED <no candidate>
+D=-10 slope=-0.50 base=300 pos=early clean
+  [-10W@1.307] OFF terr=-0.87 dP=-16.75 <Uncertain: next candidate too close; unsteady pre-window>
+D=-10 slope=-0.50 base=300 pos=mid clean
+  [-10W@2.507] OFF terr=-0.87 dP=-18.50 <Uncertain: unsteady pre-window; unsteady post-window>
+D=-10 slope=-0.50 base=300 pos=late clean
+  [-10W@3.707] MISSED <no candidate>
+  EXTRA t=3.626 OFF dP=-18.00 <Uncertain: unsteady pre-window; gradual or multi-step change; unsteady post-window>
+D=+20 slope=+0.05 base=50 pos=early clean
+  [+20W@1.307] ON terr=+0.13 dP=+20.80 <Verified>
+D=+20 slope=+0.05 base=50 pos=mid clean
+  [+20W@2.507] ON terr=+0.13 dP=+20.80 <Verified>
+D=+20 slope=+0.05 base=50 pos=late clean
+  [+20W@3.707] ON terr=-0.87 dP=+20.80 <Verified>
+D=+20 slope=+0.05 base=100 pos=early clean
+  [+20W@1.307] ON terr=+0.13 dP=+20.80 <Verified>
+D=+20 slope=+0.05 base=100 pos=early noisy
+  [+20W@1.307] ON terr=+0.13 dP=+21.00 <Verified>
+D=+20 slope=+0.05 base=100 pos=mid clean
+  [+20W@2.507] ON terr=+0.13 dP=+20.80 <Verified>
+D=+20 slope=+0.05 base=100 pos=mid noisy
+  [+20W@2.507] ON terr=+0.13 dP=+20.88 <Verified>
+D=+20 slope=+0.05 base=100 pos=late clean
+  [+20W@3.707] ON terr=-0.87 dP=+20.80 <Verified>
+D=+20 slope=+0.05 base=100 pos=late noisy
+  [+20W@3.707] ON terr=-0.87 dP=+20.77 <Verified>
+D=+20 slope=+0.05 base=300 pos=early clean
+  [+20W@1.307] ON terr=+0.13 dP=+20.80 <Verified>
+D=+20 slope=+0.05 base=300 pos=mid clean
+  [+20W@2.507] ON terr=+0.13 dP=+20.80 <Verified>
+D=+20 slope=+0.05 base=300 pos=late clean
+  [+20W@3.707] ON terr=-0.87 dP=+20.80 <Verified>
+D=+20 slope=+0.20 base=50 pos=early clean
+  [+20W@1.307] ON terr=-0.87 dP=+23.60 <Uncertain: unsteady pre-window; unsteady post-window>
+D=+20 slope=+0.20 base=50 pos=mid clean
+  [+20W@2.507] ON terr=-0.87 dP=+23.80 <Uncertain: unsteady pre-window; unsteady post-window>
+D=+20 slope=+0.20 base=50 pos=late clean
+  [+20W@3.707] MISSED <no candidate>
+D=+20 slope=+0.20 base=100 pos=early clean
+  [+20W@1.307] ON terr=-0.87 dP=+23.60 <Uncertain: unsteady pre-window; unsteady post-window>
+D=+20 slope=+0.20 base=100 pos=early noisy
+  [+20W@1.307] ON terr=-0.87 dP=+24.27 <Uncertain: unsettled transition (possible multiple steps)>
+D=+20 slope=+0.20 base=100 pos=mid clean
+  [+20W@2.507] ON terr=-0.87 dP=+23.20 <Uncertain: unsteady pre-window; unsteady post-window>
+D=+20 slope=+0.20 base=100 pos=mid noisy
+  [+20W@2.507] ON terr=+0.13 dP=+23.99 <Uncertain: unsteady pre-window; unsettled transition (possible multiple steps)>
+D=+20 slope=+0.20 base=100 pos=late clean
+  [+20W@3.707] MISSED <no candidate>
+D=+20 slope=+0.20 base=100 pos=late noisy
+  [+20W@3.707] ON terr=-0.87 dP=+23.48 <Uncertain: unsettled transition (possible multiple steps)>
+D=+20 slope=+0.20 base=300 pos=early clean
+  [+20W@1.307] ON terr=-0.87 dP=+23.20 <Verified>
+D=+20 slope=+0.20 base=300 pos=mid clean
+  [+20W@2.507] ON terr=-0.87 dP=+23.20 <Verified>
+D=+20 slope=+0.20 base=300 pos=late clean
+  [+20W@3.707] ON terr=-0.87 dP=+23.20 <Verified>
+D=+20 slope=+0.50 base=50 pos=early clean
+  [+20W@1.307] MISSED <no candidate>
+D=+20 slope=+0.50 base=50 pos=mid clean
+  [+20W@2.507] MISSED <no candidate>
+D=+20 slope=+0.50 base=50 pos=late clean
+  [+20W@3.707] MISSED <no candidate>
+D=+20 slope=+0.50 base=100 pos=early clean
+  [+20W@1.307] MISSED <no candidate>
+D=+20 slope=+0.50 base=100 pos=early noisy
+  [+20W@1.307] MISSED <no candidate>
+D=+20 slope=+0.50 base=100 pos=mid clean
+  [+20W@2.507] MISSED <no candidate>
+D=+20 slope=+0.50 base=100 pos=mid noisy
+  [+20W@2.507] ON terr=+0.13 dP=+28.31 <Uncertain: unsteady pre-window; unsteady post-window>
+D=+20 slope=+0.50 base=100 pos=late clean
+  [+20W@3.707] MISSED <no candidate>
+D=+20 slope=+0.50 base=100 pos=late noisy
+  [+20W@3.707] ON terr=-0.87 dP=+26.96 <Uncertain: next candidate too close; unsteady pre-window>
+D=+20 slope=+0.50 base=300 pos=early clean
+  [+20W@1.307] ON terr=-0.87 dP=+26.75 <Uncertain: next candidate too close; unsteady pre-window>
+D=+20 slope=+0.50 base=300 pos=mid clean
+  [+20W@2.507] ON terr=-0.87 dP=+33.00 <Uncertain: unsteady pre-window; unsteady post-window>
+D=+20 slope=+0.50 base=300 pos=late clean
+  [+20W@3.707] MISSED <no candidate>
+  EXTRA t=3.626 ON dP=+28.00 <Uncertain: unsteady pre-window; gradual or multi-step change; unsteady post-window>
+D=+20 slope=-0.05 base=50 pos=early clean
+  [+20W@1.307] ON terr=+0.13 dP=+19.20 <Verified>
+D=+20 slope=-0.05 base=50 pos=mid clean
+  [+20W@2.507] ON terr=+0.13 dP=+19.20 <Verified>
+D=+20 slope=-0.05 base=50 pos=late clean
+  [+20W@3.707] ON terr=+0.13 dP=+19.20 <Verified>
+D=+20 slope=-0.05 base=100 pos=early clean
+  [+20W@1.307] ON terr=+0.13 dP=+19.20 <Verified>
+D=+20 slope=-0.05 base=100 pos=early noisy
+  [+20W@1.307] ON terr=+0.13 dP=+19.37 <Uncertain: unsteady pre-window>
+D=+20 slope=-0.05 base=100 pos=mid clean
+  [+20W@2.507] ON terr=+0.13 dP=+19.20 <Verified>
+D=+20 slope=-0.05 base=100 pos=mid noisy
+  [+20W@2.507] ON terr=+0.13 dP=+19.48 <Verified>
+D=+20 slope=-0.05 base=100 pos=late clean
+  [+20W@3.707] ON terr=+0.13 dP=+19.20 <Verified>
+D=+20 slope=-0.05 base=100 pos=late noisy
+  [+20W@3.707] ON terr=+0.13 dP=+19.07 <Verified>
+D=+20 slope=-0.05 base=300 pos=early clean
+  [+20W@1.307] ON terr=+0.13 dP=+19.20 <Verified>
+D=+20 slope=-0.05 base=300 pos=mid clean
+  [+20W@2.507] ON terr=+0.13 dP=+19.20 <Verified>
+D=+20 slope=-0.05 base=300 pos=late clean
+  [+20W@3.707] ON terr=+0.13 dP=+19.20 <Verified>
+D=+20 slope=-0.20 base=50 pos=early clean
+  [+20W@1.307] ON terr=+0.13 dP=+16.20 <Uncertain: unsteady pre-window; unsteady post-window>
+D=+20 slope=-0.20 base=50 pos=mid clean
+  [+20W@2.507] ON terr=+0.13 dP=+16.80 <Uncertain: unsteady pre-window; unsteady post-window>
+D=+20 slope=-0.20 base=50 pos=late clean
+  [+20W@3.707] ON terr=-0.87 dP=+14.82 <Uncertain: unsteady pre-window; unsettled transition (possible multiple steps)>
+D=+20 slope=-0.20 base=100 pos=early clean
+  [+20W@1.307] ON terr=+0.13 dP=+16.20 <Uncertain: unsteady pre-window; unsteady post-window>
+D=+20 slope=-0.20 base=100 pos=early noisy
+  [+20W@1.307] ON terr=+0.13 dP=+16.91 <Uncertain: unsteady pre-window>
+D=+20 slope=-0.20 base=100 pos=mid clean
+  [+20W@2.507] ON terr=+0.13 dP=+16.80 <Uncertain: unsteady pre-window; unsteady post-window>
+D=+20 slope=-0.20 base=100 pos=mid noisy
+  [+20W@2.507] ON terr=+0.13 dP=+17.21 <Uncertain: next candidate too close; unsteady pre-window>
+D=+20 slope=-0.20 base=100 pos=late clean
+  [+20W@3.707] ON terr=-0.87 dP=+14.82 <Uncertain: unsteady pre-window; unsettled transition (possible multiple steps)>
+D=+20 slope=-0.20 base=100 pos=late noisy
+  [+20W@3.707] ON terr=-0.87 dP=+14.60 <Uncertain: unsteady pre-window>
+D=+20 slope=-0.20 base=300 pos=early clean
+  [+20W@1.307] ON terr=+0.13 dP=+16.80 <Verified>
+D=+20 slope=-0.20 base=300 pos=mid clean
+  [+20W@2.507] ON terr=+0.13 dP=+16.80 <Verified>
+D=+20 slope=-0.20 base=300 pos=late clean
+  [+20W@3.707] ON terr=-0.87 dP=+16.80 <Verified>
+D=+20 slope=-0.50 base=50 pos=early clean
+  [+20W@1.307] ON terr=-0.87 dP=+12.75 <Uncertain: next candidate too close; unsteady pre-window>
+D=+20 slope=-0.50 base=50 pos=mid clean
+  [+20W@2.507] ON terr=+0.13 dP=+12.00 <Uncertain: unsteady pre-window; unsteady post-window>
+D=+20 slope=-0.50 base=50 pos=late clean
+  [+20W@3.707] ON terr=+0.13 dP=+7.28 <Uncertain: unsteady pre-window>
+D=+20 slope=-0.50 base=100 pos=early clean
+  [+20W@1.307] ON terr=-0.87 dP=+12.75 <Uncertain: next candidate too close; unsteady pre-window>
+D=+20 slope=-0.50 base=100 pos=early noisy
+  [+20W@1.307] OFF terr=-0.87 dP=-8.59 WRONG-DIR <Uncertain: unsteady pre-window; unsteady post-window>
+D=+20 slope=-0.50 base=100 pos=mid clean
+  [+20W@2.507] ON terr=+0.13 dP=+12.00 <Uncertain: unsteady pre-window; unsteady post-window>
+D=+20 slope=-0.50 base=100 pos=mid noisy
+  [+20W@2.507] MISSED <Rejected: below minimum ΔP>
+D=+20 slope=-0.50 base=100 pos=late clean
+  [+20W@3.707] ON terr=+0.13 dP=+7.28 <Uncertain: unsteady pre-window>
+D=+20 slope=-0.50 base=100 pos=late noisy
+  [+20W@3.707] ON terr=-0.87 dP=+6.79 <Uncertain: unsteady pre-window>
+D=+20 slope=-0.50 base=300 pos=early clean
+  [+20W@1.307] ON terr=-0.87 dP=+13.25 <Uncertain: next candidate too close; unsteady pre-window>
+D=+20 slope=-0.50 base=300 pos=mid clean
+  [+20W@2.507] ON terr=+0.13 dP=+12.00 <Uncertain: unsteady pre-window; unsteady post-window>
+D=+20 slope=-0.50 base=300 pos=late clean
+  [+20W@3.707] ON terr=+0.13 dP=+7.54 <Uncertain: unsteady pre-window>
+D=-20 slope=+0.05 base=50 pos=early clean
+  [-20W@1.307] OFF terr=+0.13 dP=-19.20 <Verified>
+D=-20 slope=+0.05 base=50 pos=mid clean
+  [-20W@2.507] OFF terr=+0.13 dP=-19.20 <Verified>
+D=-20 slope=+0.05 base=50 pos=late clean
+  [-20W@3.707] OFF terr=+0.13 dP=-19.20 <Verified>
+D=-20 slope=+0.05 base=100 pos=early clean
+  [-20W@1.307] OFF terr=+0.13 dP=-19.20 <Verified>
+D=-20 slope=+0.05 base=100 pos=early noisy
+  [-20W@1.307] OFF terr=+0.13 dP=-19.00 <Verified>
+D=-20 slope=+0.05 base=100 pos=mid clean
+  [-20W@2.507] OFF terr=+0.13 dP=-19.20 <Verified>
+D=-20 slope=+0.05 base=100 pos=mid noisy
+  [-20W@2.507] OFF terr=+0.13 dP=-19.10 <Verified>
+D=-20 slope=+0.05 base=100 pos=late clean
+  [-20W@3.707] OFF terr=+0.13 dP=-19.20 <Verified>
+D=-20 slope=+0.05 base=100 pos=late noisy
+  [-20W@3.707] OFF terr=+0.13 dP=-19.19 <Verified>
+D=-20 slope=+0.05 base=300 pos=early clean
+  [-20W@1.307] OFF terr=+0.13 dP=-19.20 <Verified>
+D=-20 slope=+0.05 base=300 pos=mid clean
+  [-20W@2.507] OFF terr=+0.13 dP=-19.20 <Verified>
+D=-20 slope=+0.05 base=300 pos=late clean
+  [-20W@3.707] OFF terr=+0.13 dP=-19.20 <Verified>
+D=-20 slope=+0.20 base=50 pos=early clean
+  [-20W@1.307] OFF terr=+0.13 dP=-16.60 <Uncertain: unsteady pre-window; unsteady post-window>
+D=-20 slope=+0.20 base=50 pos=mid clean
+  [-20W@2.507] OFF terr=+0.13 dP=-16.40 <Uncertain: unsteady pre-window; unsteady post-window>
+D=-20 slope=+0.20 base=50 pos=late clean
+  [-20W@3.707] OFF terr=-0.87 dP=-14.82 <Uncertain: unsteady pre-window; unsettled transition (possible multiple steps)>
+D=-20 slope=+0.20 base=100 pos=early clean
+  [-20W@1.307] OFF terr=+0.13 dP=-16.60 <Uncertain: unsteady pre-window; unsteady post-window>
+D=-20 slope=+0.20 base=100 pos=early noisy
+  [-20W@1.307] OFF terr=+0.13 dP=-15.85 <Uncertain: unsettled transition (possible multiple steps)>
+D=-20 slope=+0.20 base=100 pos=mid clean
+  [-20W@2.507] OFF terr=+0.13 dP=-16.40 <Uncertain: unsteady pre-window; unsteady post-window>
+D=-20 slope=+0.20 base=100 pos=mid noisy
+  [-20W@2.507] OFF terr=+0.13 dP=-16.01 <Uncertain: unsteady pre-window; unsettled transition (possible multiple steps)>
+D=-20 slope=+0.20 base=100 pos=late clean
+  [-20W@3.707] OFF terr=-0.87 dP=-14.82 <Uncertain: unsteady pre-window; unsettled transition (possible multiple steps)>
+D=-20 slope=+0.20 base=100 pos=late noisy
+  [-20W@3.707] OFF terr=-0.87 dP=-16.51 <Uncertain: unsettled transition (possible multiple steps)>
+D=-20 slope=+0.20 base=300 pos=early clean
+  [-20W@1.307] OFF terr=+0.13 dP=-16.80 <Verified>
+D=-20 slope=+0.20 base=300 pos=mid clean
+  [-20W@2.507] OFF terr=+0.13 dP=-16.80 <Verified>
+D=-20 slope=+0.20 base=300 pos=late clean
+  [-20W@3.707] OFF terr=-0.87 dP=-16.80 <Verified>
+D=-20 slope=+0.50 base=50 pos=early clean
+  [-20W@1.307] OFF terr=-0.87 dP=-5.00 <Uncertain: unsteady pre-window; unsteady post-window>
+D=-20 slope=+0.50 base=50 pos=mid clean
+  [-20W@2.507] OFF terr=+0.13 dP=-11.00 <Uncertain: unsteady pre-window; unsteady post-window>
+D=-20 slope=+0.50 base=50 pos=late clean
+  [-20W@3.707] OFF terr=+0.13 dP=-7.28 <Uncertain: unsteady pre-window>
+D=-20 slope=+0.50 base=100 pos=early clean
+  [-20W@1.307] MISSED <Rejected: below minimum ΔP>
+D=-20 slope=+0.50 base=100 pos=early noisy
+  [-20W@1.307] OFF terr=-0.87 dP=-7.67 <Uncertain: unsteady pre-window; unsteady post-window>
+D=-20 slope=+0.50 base=100 pos=mid clean
+  [-20W@2.507] OFF terr=+0.13 dP=-11.00 <Uncertain: unsteady pre-window; unsteady post-window>
+D=-20 slope=+0.50 base=100 pos=mid noisy
+  [-20W@2.507] OFF terr=-0.87 dP=-11.38 <Uncertain: unsteady pre-window; unsteady post-window>
+D=-20 slope=+0.50 base=100 pos=late clean
+  [-20W@3.707] OFF terr=+0.13 dP=-7.28 <Uncertain: unsteady pre-window>
+D=-20 slope=+0.50 base=100 pos=late noisy
+  [-20W@3.707] OFF terr=+0.13 dP=-7.60 <Uncertain: unsteady pre-window>
+D=-20 slope=+0.50 base=300 pos=early clean
+  [-20W@1.307] OFF terr=-0.87 dP=-13.25 <Uncertain: next candidate too close; unsteady pre-window>
+D=-20 slope=+0.50 base=300 pos=mid clean
+  [-20W@2.507] OFF terr=+0.13 dP=-7.50 <Uncertain: unsteady pre-window; unsteady post-window>
+D=-20 slope=+0.50 base=300 pos=late clean
+  [-20W@3.707] OFF terr=+0.13 dP=-7.54 <Uncertain: unsteady pre-window; unsettled transition (possible multiple steps)>
+D=-20 slope=-0.05 base=50 pos=early clean
+  [-20W@1.307] OFF terr=+0.13 dP=-20.80 <Verified>
+D=-20 slope=-0.05 base=50 pos=mid clean
+  [-20W@2.507] OFF terr=+0.13 dP=-20.80 <Verified>
+D=-20 slope=-0.05 base=50 pos=late clean
+  [-20W@3.707] OFF terr=-0.87 dP=-20.80 <Verified>
+D=-20 slope=-0.05 base=100 pos=early clean
+  [-20W@1.307] OFF terr=+0.13 dP=-20.80 <Verified>
+D=-20 slope=-0.05 base=100 pos=early noisy
+  [-20W@1.307] OFF terr=+0.13 dP=-20.63 <Uncertain: unsteady pre-window>
+D=-20 slope=-0.05 base=100 pos=mid clean
+  [-20W@2.507] OFF terr=+0.13 dP=-20.80 <Verified>
+D=-20 slope=-0.05 base=100 pos=mid noisy
+  [-20W@2.507] OFF terr=+0.13 dP=-20.52 <Verified>
+D=-20 slope=-0.05 base=100 pos=late clean
+  [-20W@3.707] OFF terr=-0.87 dP=-20.80 <Verified>
+D=-20 slope=-0.05 base=100 pos=late noisy
+  [-20W@3.707] OFF terr=-0.87 dP=-20.99 <Verified>
+D=-20 slope=-0.05 base=300 pos=early clean
+  [-20W@1.307] OFF terr=+0.13 dP=-20.80 <Verified>
+D=-20 slope=-0.05 base=300 pos=mid clean
+  [-20W@2.507] OFF terr=+0.13 dP=-20.80 <Verified>
+D=-20 slope=-0.05 base=300 pos=late clean
+  [-20W@3.707] OFF terr=-0.87 dP=-20.80 <Verified>
+D=-20 slope=-0.20 base=50 pos=early clean
+  [-20W@1.307] OFF terr=-0.87 dP=-23.20 <Uncertain: unsteady pre-window; unsteady post-window>
+D=-20 slope=-0.20 base=50 pos=mid clean
+  [-20W@2.507] OFF terr=-0.87 dP=-23.40 <Uncertain: unsteady pre-window; unsteady post-window>
+D=-20 slope=-0.20 base=50 pos=late clean
+  [-20W@3.707] MISSED <no candidate>
+D=-20 slope=-0.20 base=100 pos=early clean
+  [-20W@1.307] OFF terr=-0.87 dP=-23.20 <Uncertain: unsteady pre-window; unsteady post-window>
+D=-20 slope=-0.20 base=100 pos=early noisy
+  [-20W@1.307] OFF terr=-0.87 dP=-23.31 <Uncertain: unsteady pre-window>
+D=-20 slope=-0.20 base=100 pos=mid clean
+  [-20W@2.507] OFF terr=-0.87 dP=-23.40 <Uncertain: unsteady pre-window; unsteady post-window>
+D=-20 slope=-0.20 base=100 pos=mid noisy
+  [-20W@2.507] OFF terr=-0.87 dP=-22.84 <Uncertain: unsteady pre-window>
+D=-20 slope=-0.20 base=100 pos=late clean
+  [-20W@3.707] MISSED <no candidate>
+D=-20 slope=-0.20 base=100 pos=late noisy
+  [-20W@3.707] OFF terr=-0.87 dP=-25.40 <Uncertain: unsteady pre-window; unsettled transition (possible multiple steps)>
+D=-20 slope=-0.20 base=300 pos=early clean
+  [-20W@1.307] OFF terr=-0.87 dP=-23.20 <Verified>
+D=-20 slope=-0.20 base=300 pos=mid clean
+  [-20W@2.507] OFF terr=-0.87 dP=-23.20 <Verified>
+D=-20 slope=-0.20 base=300 pos=late clean
+  [-20W@3.707] OFF terr=-0.87 dP=-23.20 <Verified>
+D=-20 slope=-0.50 base=50 pos=early clean
+  [-20W@1.307] OFF terr=-0.87 dP=-27.25 <Uncertain: next candidate too close; unsteady pre-window>
+D=-20 slope=-0.50 base=50 pos=mid clean
+  [-20W@2.507] OFF terr=-0.87 dP=-27.50 <Uncertain: next candidate too close; unsteady pre-window>
+D=-20 slope=-0.50 base=50 pos=late clean
+  [-20W@3.707] OFF terr=-0.87 dP=-33.22 <Uncertain: unsteady pre-window; unsettled transition (possible multiple steps)>
+D=-20 slope=-0.50 base=100 pos=early clean
+  [-20W@1.307] OFF terr=-0.87 dP=-27.25 <Uncertain: next candidate too close; unsteady pre-window>
+D=-20 slope=-0.50 base=100 pos=early noisy
+  [-20W@1.307] MISSED <no candidate>
+D=-20 slope=-0.50 base=100 pos=mid clean
+  [-20W@2.507] OFF terr=-0.87 dP=-27.50 <Uncertain: next candidate too close; unsteady pre-window>
+D=-20 slope=-0.50 base=100 pos=mid noisy
+  [-20W@2.507] MISSED <no candidate>
+D=-20 slope=-0.50 base=100 pos=late clean
+  [-20W@3.707] OFF terr=-0.87 dP=-33.22 <Uncertain: unsteady pre-window; unsettled transition (possible multiple steps)>
+D=-20 slope=-0.50 base=100 pos=late noisy
+  [-20W@3.707] MISSED <no candidate>
+D=-20 slope=-0.50 base=300 pos=early clean
+  [-20W@1.307] OFF terr=-0.87 dP=-26.75 <Uncertain: next candidate too close; unsteady pre-window>
+D=-20 slope=-0.50 base=300 pos=mid clean
+  [-20W@2.507] OFF terr=-0.87 dP=-28.50 <Uncertain: unsteady pre-window; unsteady post-window>
+D=-20 slope=-0.50 base=300 pos=late clean
+  [-20W@3.707] MISSED <no candidate>
+  EXTRA t=3.626 OFF dP=-28.00 <Uncertain: unsteady pre-window; gradual or multi-step change; unsteady post-window>
+D=+30 slope=+0.05 base=50 pos=early clean
+  [+30W@1.307] ON terr=-0.87 dP=+30.80 <Verified>
+D=+30 slope=+0.05 base=50 pos=mid clean
+  [+30W@2.507] ON terr=+0.13 dP=+30.80 <Verified>
+D=+30 slope=+0.05 base=50 pos=late clean
+  [+30W@3.707] ON terr=-0.87 dP=+30.80 <Verified>
+D=+30 slope=+0.05 base=100 pos=early clean
+  [+30W@1.307] ON terr=-0.87 dP=+30.80 <Verified>
+D=+30 slope=+0.05 base=100 pos=early noisy
+  [+30W@1.307] ON terr=-0.87 dP=+30.82 <Verified>
+D=+30 slope=+0.05 base=100 pos=mid clean
+  [+30W@2.507] ON terr=+0.13 dP=+30.80 <Verified>
+D=+30 slope=+0.05 base=100 pos=mid noisy
+  [+30W@2.507] ON terr=+0.13 dP=+30.88 <Verified>
+D=+30 slope=+0.05 base=100 pos=late clean
+  [+30W@3.707] ON terr=-0.87 dP=+30.80 <Verified>
+D=+30 slope=+0.05 base=100 pos=late noisy
+  [+30W@3.707] ON terr=-0.87 dP=+30.77 <Verified>
+D=+30 slope=+0.05 base=300 pos=early clean
+  [+30W@1.307] ON terr=-0.87 dP=+30.80 <Verified>
+D=+30 slope=+0.05 base=300 pos=mid clean
+  [+30W@2.507] ON terr=+0.13 dP=+30.80 <Verified>
+D=+30 slope=+0.05 base=300 pos=late clean
+  [+30W@3.707] ON terr=-0.87 dP=+30.80 <Verified>
+D=+30 slope=+0.20 base=50 pos=early clean
+  [+30W@1.307] ON terr=-0.87 dP=+33.60 <Uncertain: unsteady pre-window; unsteady post-window>
+D=+30 slope=+0.20 base=50 pos=mid clean
+  [+30W@2.507] ON terr=-0.87 dP=+33.20 <Uncertain: unsteady pre-window; unsteady post-window>
+D=+30 slope=+0.20 base=50 pos=late clean
+  [+30W@3.707] ON terr=-0.87 dP=+35.18 <Uncertain: unsteady pre-window; unsettled transition (possible multiple steps)>
+D=+30 slope=+0.20 base=100 pos=early clean
+  [+30W@1.307] ON terr=-0.87 dP=+33.60 <Uncertain: unsteady pre-window; unsteady post-window>
+D=+30 slope=+0.20 base=100 pos=early noisy
+  [+30W@1.307] ON terr=-0.87 dP=+34.27 <Uncertain: unsettled transition (possible multiple steps)>
+D=+30 slope=+0.20 base=100 pos=mid clean
+  [+30W@2.507] ON terr=-0.87 dP=+33.80 <Uncertain: unsteady pre-window; unsteady post-window>
+D=+30 slope=+0.20 base=100 pos=mid noisy
+  [+30W@2.507] ON terr=-0.87 dP=+34.05 <Uncertain: unsteady pre-window; unsettled transition (possible multiple steps)>
+D=+30 slope=+0.20 base=100 pos=late clean
+  [+30W@3.707] ON terr=-0.87 dP=+35.00 <Uncertain: unsteady pre-window; unsettled transition (possible multiple steps)>
+D=+30 slope=+0.20 base=100 pos=late noisy
+  [+30W@3.707] ON terr=-0.87 dP=+33.48 <Uncertain: unsettled transition (possible multiple steps)>
+D=+30 slope=+0.20 base=300 pos=early clean
+  [+30W@1.307] ON terr=-0.87 dP=+33.20 <Verified>
+D=+30 slope=+0.20 base=300 pos=mid clean
+  [+30W@2.507] ON terr=-0.87 dP=+33.20 <Verified>
+D=+30 slope=+0.20 base=300 pos=late clean
+  [+30W@3.707] ON terr=-0.87 dP=+33.20 <Verified>
+D=+30 slope=+0.50 base=50 pos=early clean
+  [+30W@1.307] MISSED <no candidate>
+D=+30 slope=+0.50 base=50 pos=mid clean
+  [+30W@2.507] MISSED <no candidate>
+D=+30 slope=+0.50 base=50 pos=late clean
+  [+30W@3.707] MISSED <no candidate>
+D=+30 slope=+0.50 base=100 pos=early clean
+  [+30W@1.307] MISSED <no candidate>
+D=+30 slope=+0.50 base=100 pos=early noisy
+  [+30W@1.307] MISSED <no candidate>
+D=+30 slope=+0.50 base=100 pos=mid clean
+  [+30W@2.507] MISSED <no candidate>
+D=+30 slope=+0.50 base=100 pos=mid noisy
+  [+30W@2.507] ON terr=+0.13 dP=+38.31 <Uncertain: unsteady pre-window; unsteady post-window>
+D=+30 slope=+0.50 base=100 pos=late clean
+  [+30W@3.707] MISSED <no candidate>
+D=+30 slope=+0.50 base=100 pos=late noisy
+  [+30W@3.707] ON terr=-0.87 dP=+36.09 <Uncertain: next candidate too close; unsteady pre-window>
+D=+30 slope=+0.50 base=300 pos=early clean
+  [+30W@1.307] ON terr=-0.87 dP=+36.75 <Uncertain: next candidate too close; unsteady pre-window>
+D=+30 slope=+0.50 base=300 pos=mid clean
+  [+30W@2.507] ON terr=-0.87 dP=+43.00 <Uncertain: unsteady pre-window; unsteady post-window>
+D=+30 slope=+0.50 base=300 pos=late clean
+  [+30W@3.707] ON terr=-0.87 dP=+37.00 <Uncertain: next candidate too close; unsteady pre-window>
+D=+30 slope=-0.05 base=50 pos=early clean
+  [+30W@1.307] ON terr=+0.13 dP=+29.20 <Verified>
+D=+30 slope=-0.05 base=50 pos=mid clean
+  [+30W@2.507] ON terr=+0.13 dP=+29.20 <Verified>
+D=+30 slope=-0.05 base=50 pos=late clean
+  [+30W@3.707] ON terr=+0.13 dP=+29.20 <Verified>
+D=+30 slope=-0.05 base=100 pos=early clean
+  [+30W@1.307] ON terr=+0.13 dP=+29.20 <Verified>
+D=+30 slope=-0.05 base=100 pos=early noisy
+  [+30W@1.307] ON terr=+0.13 dP=+29.37 <Uncertain: unsteady pre-window>
+D=+30 slope=-0.05 base=100 pos=mid clean
+  [+30W@2.507] ON terr=+0.13 dP=+29.20 <Verified>
+D=+30 slope=-0.05 base=100 pos=mid noisy
+  [+30W@2.507] ON terr=+0.13 dP=+29.48 <Verified>
+D=+30 slope=-0.05 base=100 pos=late clean
+  [+30W@3.707] ON terr=+0.13 dP=+29.20 <Verified>
+D=+30 slope=-0.05 base=100 pos=late noisy
+  [+30W@3.707] ON terr=+0.13 dP=+29.07 <Verified>
+D=+30 slope=-0.05 base=300 pos=early clean
+  [+30W@1.307] ON terr=+0.13 dP=+29.20 <Verified>
+D=+30 slope=-0.05 base=300 pos=mid clean
+  [+30W@2.507] ON terr=+0.13 dP=+29.20 <Verified>
+D=+30 slope=-0.05 base=300 pos=late clean
+  [+30W@3.707] ON terr=+0.13 dP=+29.20 <Verified>
+D=+30 slope=-0.20 base=50 pos=early clean
+  [+30W@1.307] ON terr=+0.13 dP=+26.20 <Uncertain: unsteady pre-window; unsteady post-window>
+D=+30 slope=-0.20 base=50 pos=mid clean
+  [+30W@2.507] ON terr=+0.13 dP=+26.80 <Uncertain: unsteady pre-window; unsteady post-window>
+D=+30 slope=-0.20 base=50 pos=late clean
+  [+30W@3.707] ON terr=-0.87 dP=+24.82 <Uncertain: unsteady pre-window; unsettled transition (possible multiple steps)>
+D=+30 slope=-0.20 base=100 pos=early clean
+  [+30W@1.307] ON terr=+0.13 dP=+26.20 <Uncertain: unsteady pre-window; unsteady post-window>
+D=+30 slope=-0.20 base=100 pos=early noisy
+  [+30W@1.307] ON terr=+0.13 dP=+26.91 <Uncertain: unsteady pre-window>
+D=+30 slope=-0.20 base=100 pos=mid clean
+  [+30W@2.507] ON terr=+0.13 dP=+26.80 <Uncertain: unsteady pre-window; unsteady post-window>
+D=+30 slope=-0.20 base=100 pos=mid noisy
+  [+30W@2.507] ON terr=-0.87 dP=+27.16 <Uncertain: unsteady pre-window>
+D=+30 slope=-0.20 base=100 pos=late clean
+  [+30W@3.707] ON terr=-0.87 dP=+24.82 <Uncertain: unsteady pre-window; unsettled transition (possible multiple steps)>
+D=+30 slope=-0.20 base=100 pos=late noisy
+  [+30W@3.707] ON terr=-0.87 dP=+24.60 <Uncertain: unsteady pre-window>
+D=+30 slope=-0.20 base=300 pos=early clean
+  [+30W@1.307] ON terr=+0.13 dP=+26.80 <Verified>
+D=+30 slope=-0.20 base=300 pos=mid clean
+  [+30W@2.507] ON terr=+0.13 dP=+26.80 <Verified>
+D=+30 slope=-0.20 base=300 pos=late clean
+  [+30W@3.707] ON terr=-0.87 dP=+26.80 <Verified>
+D=+30 slope=-0.50 base=50 pos=early clean
+  [+30W@1.307] ON terr=-0.87 dP=+22.75 <Uncertain: next candidate too close; unsteady pre-window>
+D=+30 slope=-0.50 base=50 pos=mid clean
+  [+30W@2.507] ON terr=+0.13 dP=+22.00 <Uncertain: unsteady pre-window; unsteady post-window>
+D=+30 slope=-0.50 base=50 pos=late clean
+  [+30W@3.707] ON terr=+0.13 dP=+17.28 <Uncertain: unsteady pre-window>
+D=+30 slope=-0.50 base=100 pos=early clean
+  [+30W@1.307] ON terr=-0.87 dP=+22.75 <Uncertain: next candidate too close; unsteady pre-window>
+D=+30 slope=-0.50 base=100 pos=early noisy
+  [+30W@1.307] ON terr=-0.87 dP=+22.82 <Uncertain: next candidate too close; unsteady pre-window>
+D=+30 slope=-0.50 base=100 pos=mid clean
+  [+30W@2.507] ON terr=+0.13 dP=+22.00 <Uncertain: unsteady pre-window; unsteady post-window>
+D=+30 slope=-0.50 base=100 pos=mid noisy
+  [+30W@2.507] ON terr=+0.13 dP=+11.33 <Uncertain: unsteady pre-window; unsteady post-window>
+D=+30 slope=-0.50 base=100 pos=late clean
+  [+30W@3.707] ON terr=+0.13 dP=+17.28 <Uncertain: unsteady pre-window>
+D=+30 slope=-0.50 base=100 pos=late noisy
+  [+30W@3.707] ON terr=-0.87 dP=+16.79 <Uncertain: unsteady pre-window>
+D=+30 slope=-0.50 base=300 pos=early clean
+  [+30W@1.307] ON terr=-0.87 dP=+23.25 <Uncertain: next candidate too close; unsteady pre-window>
+D=+30 slope=-0.50 base=300 pos=mid clean
+  [+30W@2.507] ON terr=+0.13 dP=+22.00 <Uncertain: unsteady pre-window; unsteady post-window>
+D=+30 slope=-0.50 base=300 pos=late clean
+  [+30W@3.707] ON terr=+0.13 dP=+17.54 <Uncertain: unsteady pre-window>
+D=-30 slope=+0.05 base=50 pos=early clean
+  [-30W@1.307] OFF terr=+0.13 dP=-29.20 <Verified>
+D=-30 slope=+0.05 base=50 pos=mid clean
+  [-30W@2.507] OFF terr=+0.13 dP=-29.20 <Verified>
+D=-30 slope=+0.05 base=50 pos=late clean
+  [-30W@3.707] OFF terr=+0.13 dP=-29.20 <Verified>
+D=-30 slope=+0.05 base=100 pos=early clean
+  [-30W@1.307] OFF terr=+0.13 dP=-29.20 <Verified>
+D=-30 slope=+0.05 base=100 pos=early noisy
+  [-30W@1.307] OFF terr=+0.13 dP=-28.99 <Verified>
+D=-30 slope=+0.05 base=100 pos=mid clean
+  [-30W@2.507] OFF terr=+0.13 dP=-29.20 <Verified>
+D=-30 slope=+0.05 base=100 pos=mid noisy
+  [-30W@2.507] OFF terr=+0.13 dP=-29.08 <Verified>
+D=-30 slope=+0.05 base=100 pos=late clean
+  [-30W@3.707] OFF terr=+0.13 dP=-29.20 <Verified>
+D=-30 slope=+0.05 base=100 pos=late noisy
+  [-30W@3.707] OFF terr=+0.13 dP=-29.19 <Verified>
+D=-30 slope=+0.05 base=300 pos=early clean
+  [-30W@1.307] OFF terr=+0.13 dP=-29.20 <Verified>
+D=-30 slope=+0.05 base=300 pos=mid clean
+  [-30W@2.507] OFF terr=+0.13 dP=-29.20 <Verified>
+D=-30 slope=+0.05 base=300 pos=late clean
+  [-30W@3.707] OFF terr=+0.13 dP=-29.20 <Verified>
+D=-30 slope=+0.20 base=50 pos=early clean
+  [-30W@1.307] OFF terr=+0.13 dP=-26.60 <Uncertain: unsteady pre-window; unsteady post-window>
+D=-30 slope=+0.20 base=50 pos=mid clean
+  [-30W@2.507] OFF terr=+0.13 dP=-26.40 <Uncertain: unsteady pre-window; unsteady post-window>
+D=-30 slope=+0.20 base=50 pos=late clean
+  [-30W@3.707] OFF terr=-0.87 dP=-24.82 <Uncertain: unsteady pre-window; unsettled transition (possible multiple steps)>
+D=-30 slope=+0.20 base=100 pos=early clean
+  [-30W@1.307] OFF terr=+0.13 dP=-26.60 <Uncertain: unsteady pre-window; unsteady post-window>
+D=-30 slope=+0.20 base=100 pos=early noisy
+  [-30W@1.307] OFF terr=+0.13 dP=-25.85 <Uncertain: unsettled transition (possible multiple steps)>
+D=-30 slope=+0.20 base=100 pos=mid clean
+  [-30W@2.507] OFF terr=+0.13 dP=-26.40 <Uncertain: unsteady pre-window; unsteady post-window>
+D=-30 slope=+0.20 base=100 pos=mid noisy
+  [-30W@2.507] OFF terr=+0.13 dP=-26.01 <Uncertain: unsteady pre-window; unsettled transition (possible multiple steps)>
+D=-30 slope=+0.20 base=100 pos=late clean
+  [-30W@3.707] OFF terr=-0.87 dP=-24.82 <Uncertain: unsteady pre-window; unsettled transition (possible multiple steps)>
+D=-30 slope=+0.20 base=100 pos=late noisy
+  [-30W@3.707] OFF terr=-0.87 dP=-26.51 <Uncertain: unsettled transition (possible multiple steps)>
+D=-30 slope=+0.20 base=300 pos=early clean
+  [-30W@1.307] OFF terr=+0.13 dP=-26.80 <Verified>
+D=-30 slope=+0.20 base=300 pos=mid clean
+  [-30W@2.507] OFF terr=+0.13 dP=-26.80 <Verified>
+D=-30 slope=+0.20 base=300 pos=late clean
+  [-30W@3.707] OFF terr=-0.87 dP=-26.80 <Verified>
+D=-30 slope=+0.50 base=50 pos=early clean
+  [-30W@1.307] OFF terr=-0.87 dP=-15.00 <Uncertain: unsteady pre-window; unsteady post-window>
+D=-30 slope=+0.50 base=50 pos=mid clean
+  [-30W@2.507] OFF terr=+0.13 dP=-21.00 <Uncertain: unsteady pre-window; unsteady post-window>
+D=-30 slope=+0.50 base=50 pos=late clean
+  [-30W@3.707] OFF terr=+0.13 dP=-17.28 <Uncertain: unsteady pre-window>
+D=-30 slope=+0.50 base=100 pos=early clean
+  [-30W@1.307] OFF terr=-0.87 dP=-13.50 <Uncertain: unsteady pre-window; unsteady post-window>
+D=-30 slope=+0.50 base=100 pos=early noisy
+  [-30W@1.307] OFF terr=-0.87 dP=-17.67 <Uncertain: unsteady pre-window; unsteady post-window>
+D=-30 slope=+0.50 base=100 pos=mid clean
+  [-30W@2.507] OFF terr=+0.13 dP=-21.00 <Uncertain: unsteady pre-window; unsteady post-window>
+D=-30 slope=+0.50 base=100 pos=mid noisy
+  [-30W@2.507] OFF terr=-0.87 dP=-21.38 <Uncertain: unsteady pre-window; unsteady post-window>
+D=-30 slope=+0.50 base=100 pos=late clean
+  [-30W@3.707] OFF terr=+0.13 dP=-17.28 <Uncertain: unsteady pre-window>
+D=-30 slope=+0.50 base=100 pos=late noisy
+  [-30W@3.707] OFF terr=-0.87 dP=-17.16 <Uncertain: unsteady pre-window>
+D=-30 slope=+0.50 base=300 pos=early clean
+  [-30W@1.307] OFF terr=-0.87 dP=-23.25 <Uncertain: next candidate too close; unsteady pre-window>
+D=-30 slope=+0.50 base=300 pos=mid clean
+  [-30W@2.507] OFF terr=+0.13 dP=-17.50 <Uncertain: unsteady pre-window; unsteady post-window>
+D=-30 slope=+0.50 base=300 pos=late clean
+  [-30W@3.707] OFF terr=+0.13 dP=-17.54 <Uncertain: unsteady pre-window; unsettled transition (possible multiple steps)>
+D=-30 slope=-0.05 base=50 pos=early clean
+  [-30W@1.307] OFF terr=-0.87 dP=-30.80 <Verified>
+D=-30 slope=-0.05 base=50 pos=mid clean
+  [-30W@2.507] OFF terr=+0.13 dP=-30.80 <Verified>
+D=-30 slope=-0.05 base=50 pos=late clean
+  [-30W@3.707] OFF terr=-0.87 dP=-30.80 <Verified>
+D=-30 slope=-0.05 base=100 pos=early clean
+  [-30W@1.307] OFF terr=-0.87 dP=-30.80 <Verified>
+D=-30 slope=-0.05 base=100 pos=early noisy
+  [-30W@1.307] OFF terr=-0.87 dP=-30.67 <Uncertain: unsteady pre-window>
+D=-30 slope=-0.05 base=100 pos=mid clean
+  [-30W@2.507] OFF terr=+0.13 dP=-30.80 <Verified>
+D=-30 slope=-0.05 base=100 pos=mid noisy
+  [-30W@2.507] OFF terr=+0.13 dP=-30.52 <Verified>
+D=-30 slope=-0.05 base=100 pos=late clean
+  [-30W@3.707] OFF terr=-0.87 dP=-30.80 <Verified>
+D=-30 slope=-0.05 base=100 pos=late noisy
+  [-30W@3.707] OFF terr=-0.87 dP=-30.99 <Verified>
+D=-30 slope=-0.05 base=300 pos=early clean
+  [-30W@1.307] OFF terr=-0.87 dP=-30.80 <Verified>
+D=-30 slope=-0.05 base=300 pos=mid clean
+  [-30W@2.507] OFF terr=+0.13 dP=-30.80 <Verified>
+D=-30 slope=-0.05 base=300 pos=late clean
+  [-30W@3.707] OFF terr=-0.87 dP=-30.80 <Verified>
+D=-30 slope=-0.20 base=50 pos=early clean
+  [-30W@1.307] OFF terr=-0.87 dP=-33.20 <Uncertain: unsteady pre-window; unsteady post-window>
+D=-30 slope=-0.20 base=50 pos=mid clean
+  [-30W@2.507] OFF terr=-0.87 dP=-33.40 <Uncertain: unsteady pre-window; unsteady post-window>
+D=-30 slope=-0.20 base=50 pos=late clean
+  [-30W@3.707] OFF terr=-0.87 dP=-35.18 <Uncertain: unsteady pre-window; unsettled transition (possible multiple steps)>
+D=-30 slope=-0.20 base=100 pos=early clean
+  [-30W@1.307] OFF terr=-0.87 dP=-33.20 <Uncertain: unsteady pre-window; unsteady post-window>
+D=-30 slope=-0.20 base=100 pos=early noisy
+  [-30W@1.307] OFF terr=-0.87 dP=-33.31 <Uncertain: unsteady pre-window>
+D=-30 slope=-0.20 base=100 pos=mid clean
+  [-30W@2.507] OFF terr=-0.87 dP=-33.40 <Uncertain: unsteady pre-window; unsteady post-window>
+D=-30 slope=-0.20 base=100 pos=mid noisy
+  [-30W@2.507] OFF terr=-0.87 dP=-32.84 <Uncertain: unsteady pre-window>
+D=-30 slope=-0.20 base=100 pos=late clean
+  [-30W@3.707] OFF terr=-0.87 dP=-35.18 <Uncertain: unsteady pre-window; unsettled transition (possible multiple steps)>
+D=-30 slope=-0.20 base=100 pos=late noisy
+  [-30W@3.707] OFF terr=-0.87 dP=-35.41 <Uncertain: unsteady pre-window; unsettled transition (possible multiple steps)>
+D=-30 slope=-0.20 base=300 pos=early clean
+  [-30W@1.307] OFF terr=-0.87 dP=-33.20 <Verified>
+D=-30 slope=-0.20 base=300 pos=mid clean
+  [-30W@2.507] OFF terr=-0.87 dP=-33.20 <Verified>
+D=-30 slope=-0.20 base=300 pos=late clean
+  [-30W@3.707] OFF terr=-0.87 dP=-33.20 <Verified>
+D=-30 slope=-0.50 base=50 pos=early clean
+  [-30W@1.307] OFF terr=-0.87 dP=-37.25 <Uncertain: next candidate too close; unsteady pre-window>
+D=-30 slope=-0.50 base=50 pos=mid clean
+  [-30W@2.507] OFF terr=-0.87 dP=-37.50 <Uncertain: next candidate too close; unsteady pre-window>
+D=-30 slope=-0.50 base=50 pos=late clean
+  [-30W@3.707] OFF terr=-0.87 dP=-43.22 <Uncertain: unsteady pre-window; unsettled transition (possible multiple steps)>
+D=-30 slope=-0.50 base=100 pos=early clean
+  [-30W@1.307] OFF terr=-0.87 dP=-37.25 <Uncertain: next candidate too close; unsteady pre-window>
+D=-30 slope=-0.50 base=100 pos=early noisy
+  [-30W@1.307] MISSED <no candidate>
+D=-30 slope=-0.50 base=100 pos=mid clean
+  [-30W@2.507] OFF terr=-0.87 dP=-37.50 <Uncertain: next candidate too close; unsteady pre-window>
+D=-30 slope=-0.50 base=100 pos=mid noisy
+  [-30W@2.507] MISSED <no candidate>
+D=-30 slope=-0.50 base=100 pos=late clean
+  [-30W@3.707] OFF terr=-0.87 dP=-43.22 <Uncertain: unsteady pre-window; unsettled transition (possible multiple steps)>
+D=-30 slope=-0.50 base=100 pos=late noisy
+  [-30W@3.707] MISSED <no candidate>
+D=-30 slope=-0.50 base=300 pos=early clean
+  [-30W@1.307] OFF terr=-0.87 dP=-36.75 <Uncertain: next candidate too close; unsteady pre-window>
+D=-30 slope=-0.50 base=300 pos=mid clean
+  [-30W@2.507] OFF terr=-0.87 dP=-38.50 <Uncertain: unsteady pre-window; unsteady post-window>
+D=-30 slope=-0.50 base=300 pos=late clean
+  [-30W@3.707] OFF terr=-0.87 dP=-37.00 <Uncertain: next candidate too close; unsteady pre-window>
+D=+100 slope=+0.05 base=50 pos=early clean
+  [+100W@1.307] ON terr=-0.87 dP=+100.80 <Verified>
+D=+100 slope=+0.05 base=50 pos=mid clean
+  [+100W@2.507] ON terr=-0.87 dP=+100.80 <Verified>
+D=+100 slope=+0.05 base=50 pos=late clean
+  [+100W@3.707] ON terr=-0.87 dP=+100.80 <Verified>
+D=+100 slope=+0.05 base=100 pos=early clean
+  [+100W@1.307] ON terr=-0.87 dP=+100.80 <Verified>
+D=+100 slope=+0.05 base=100 pos=early noisy
+  [+100W@1.307] ON terr=-0.87 dP=+100.82 <Verified>
+D=+100 slope=+0.05 base=100 pos=mid clean
+  [+100W@2.507] ON terr=-0.87 dP=+100.80 <Verified>
+D=+100 slope=+0.05 base=100 pos=mid noisy
+  [+100W@2.507] ON terr=-0.87 dP=+100.91 <Verified>
+D=+100 slope=+0.05 base=100 pos=late clean
+  [+100W@3.707] ON terr=-0.87 dP=+100.80 <Verified>
+D=+100 slope=+0.05 base=100 pos=late noisy
+  [+100W@3.707] ON terr=-0.87 dP=+100.77 <Verified>
+D=+100 slope=+0.05 base=300 pos=early clean
+  [+100W@1.307] ON terr=-0.87 dP=+100.80 <Verified>
+D=+100 slope=+0.05 base=300 pos=mid clean
+  [+100W@2.507] ON terr=-0.87 dP=+100.80 <Verified>
+D=+100 slope=+0.05 base=300 pos=late clean
+  [+100W@3.707] ON terr=-0.87 dP=+100.80 <Verified>
+D=+100 slope=+0.20 base=50 pos=early clean
+  [+100W@1.307] ON terr=-0.87 dP=+103.60 <Uncertain: unsteady pre-window; unsteady post-window>
+D=+100 slope=+0.20 base=50 pos=mid clean
+  [+100W@2.507] ON terr=-0.87 dP=+103.20 <Uncertain: unsteady pre-window; unsteady post-window>
+D=+100 slope=+0.20 base=50 pos=late clean
+  [+100W@3.707] ON terr=-0.87 dP=+105.00 <Uncertain: unsteady pre-window; unsettled transition (possible multiple steps)>
+D=+100 slope=+0.20 base=100 pos=early clean
+  [+100W@1.307] ON terr=-0.87 dP=+103.20 <Uncertain: unsteady pre-window>
+D=+100 slope=+0.20 base=100 pos=early noisy
+  [+100W@1.307] ON terr=-0.87 dP=+104.02 <Uncertain: unsettled transition (possible multiple steps)>
+D=+100 slope=+0.20 base=100 pos=mid clean
+  [+100W@2.507] ON terr=-0.87 dP=+103.20 <Uncertain: unsteady pre-window>
+D=+100 slope=+0.20 base=100 pos=mid noisy
+  [+100W@2.507] ON terr=-0.87 dP=+103.86 <Uncertain: unsteady pre-window; unsettled transition (possible multiple steps)>
+D=+100 slope=+0.20 base=100 pos=late clean
+  [+100W@3.707] ON terr=-0.87 dP=+103.20 <Uncertain: unsteady pre-window>
+D=+100 slope=+0.20 base=100 pos=late noisy
+  [+100W@3.707] ON terr=-0.87 dP=+103.26 <Verified>
+D=+100 slope=+0.20 base=300 pos=early clean
+  [+100W@1.307] ON terr=-0.87 dP=+103.20 <Verified>
+D=+100 slope=+0.20 base=300 pos=mid clean
+  [+100W@2.507] ON terr=-0.87 dP=+103.20 <Verified>
+D=+100 slope=+0.20 base=300 pos=late clean
+  [+100W@3.707] ON terr=-0.87 dP=+103.20 <Verified>
+D=+100 slope=+0.50 base=50 pos=early clean
+  [+100W@1.307] ON terr=-0.87 dP=+115.00 <Uncertain: unsteady pre-window; unsteady post-window>
+D=+100 slope=+0.50 base=50 pos=mid clean
+  [+100W@2.507] ON terr=-0.87 dP=+108.00 <Uncertain: unsteady pre-window; unsteady post-window>
+D=+100 slope=+0.50 base=50 pos=late clean
+  [+100W@3.707] ON terr=-0.87 dP=+113.20 <Uncertain: unsteady pre-window; unsettled transition (possible multiple steps)>
+D=+100 slope=+0.50 base=100 pos=early clean
+  [+100W@1.307] ON terr=-0.87 dP=+109.00 <Uncertain: unsteady pre-window; unsteady post-window>
+D=+100 slope=+0.50 base=100 pos=early noisy
+  [+100W@1.307] ON terr=-0.87 dP=+107.44 <Uncertain: next candidate too close; unsteady pre-window>
+D=+100 slope=+0.50 base=100 pos=mid clean
+  [+100W@2.507] ON terr=-0.87 dP=+106.75 <Uncertain: next candidate too close; unsteady pre-window>
+D=+100 slope=+0.50 base=100 pos=mid noisy
+  [+100W@2.507] ON terr=-0.87 dP=+106.83 <Uncertain: next candidate too close; unsteady pre-window>
+D=+100 slope=+0.50 base=100 pos=late clean
+  [+100W@3.707] ON terr=-0.87 dP=+106.75 <Uncertain: next candidate too close; unsteady pre-window>
+D=+100 slope=+0.50 base=100 pos=late noisy
+  [+100W@3.707] ON terr=-0.87 dP=+112.69 <Uncertain: unsteady pre-window; unsettled transition (possible multiple steps)>
+D=+100 slope=+0.50 base=300 pos=early clean
+  [+100W@1.307] ON terr=-0.87 dP=+106.75 <Uncertain: next candidate too close; unsteady pre-window>
+D=+100 slope=+0.50 base=300 pos=mid clean
+  [+100W@2.507] ON terr=-0.87 dP=+113.00 <Uncertain: unsteady pre-window; unsteady post-window>
+D=+100 slope=+0.50 base=300 pos=late clean
+  [+100W@3.707] ON terr=-0.87 dP=+112.00 <Uncertain: unsteady pre-window; unsettled transition (possible multiple steps)>
+D=+100 slope=-0.05 base=50 pos=early clean
+  [+100W@1.307] ON terr=-0.87 dP=+99.20 <Verified>
+D=+100 slope=-0.05 base=50 pos=mid clean
+  [+100W@2.507] ON terr=-0.87 dP=+99.20 <Verified>
+D=+100 slope=-0.05 base=50 pos=late clean
+  [+100W@3.707] ON terr=-0.87 dP=+99.20 <Verified>
+D=+100 slope=-0.05 base=100 pos=early clean
+  [+100W@1.307] ON terr=-0.87 dP=+99.20 <Verified>
+D=+100 slope=-0.05 base=100 pos=early noisy
+  [+100W@1.307] ON terr=-0.87 dP=+99.33 <Uncertain: unsteady pre-window>
+D=+100 slope=-0.05 base=100 pos=mid clean
+  [+100W@2.507] ON terr=-0.87 dP=+99.20 <Verified>
+D=+100 slope=-0.05 base=100 pos=mid noisy
+  [+100W@2.507] ON terr=-0.87 dP=+99.48 <Verified>
+D=+100 slope=-0.05 base=100 pos=late clean
+  [+100W@3.707] ON terr=-0.87 dP=+99.20 <Verified>
+D=+100 slope=-0.05 base=100 pos=late noisy
+  [+100W@3.707] ON terr=-0.87 dP=+99.01 <Verified>
+D=+100 slope=-0.05 base=300 pos=early clean
+  [+100W@1.307] ON terr=-0.87 dP=+99.20 <Verified>
+D=+100 slope=-0.05 base=300 pos=mid clean
+  [+100W@2.507] ON terr=-0.87 dP=+99.20 <Verified>
+D=+100 slope=-0.05 base=300 pos=late clean
+  [+100W@3.707] ON terr=-0.87 dP=+99.20 <Verified>
+D=+100 slope=-0.20 base=50 pos=early clean
+  [+100W@1.307] ON terr=+0.13 dP=+96.20 <Uncertain: unsteady pre-window; unsteady post-window>
+D=+100 slope=-0.20 base=50 pos=mid clean
+  [+100W@2.507] ON terr=+0.13 dP=+96.80 <Uncertain: unsteady pre-window; unsteady post-window>
+D=+100 slope=-0.20 base=50 pos=late clean
+  [+100W@3.707] ON terr=-0.87 dP=+94.82 <Uncertain: unsteady pre-window; unsettled transition (possible multiple steps)>
+D=+100 slope=-0.20 base=100 pos=early clean
+  [+100W@1.307] ON terr=+0.13 dP=+96.80 <Uncertain: unsteady pre-window>
+D=+100 slope=-0.20 base=100 pos=early noisy
+  [+100W@1.307] ON terr=+0.13 dP=+96.91 <Uncertain: unsteady pre-window>
+D=+100 slope=-0.20 base=100 pos=mid clean
+  [+100W@2.507] ON terr=+0.13 dP=+96.80 <Uncertain: unsteady pre-window>
+D=+100 slope=-0.20 base=100 pos=mid noisy
+  [+100W@2.507] ON terr=-0.87 dP=+97.16 <Uncertain: unsteady pre-window>
+D=+100 slope=-0.20 base=100 pos=late clean
+  [+100W@3.707] ON terr=-0.87 dP=+96.80 <Uncertain: unsteady pre-window>
+D=+100 slope=-0.20 base=100 pos=late noisy
+  [+100W@3.707] ON terr=-0.87 dP=+96.58 <Uncertain: unsteady pre-window>
+D=+100 slope=-0.20 base=300 pos=early clean
+  [+100W@1.307] ON terr=+0.13 dP=+96.80 <Verified>
+D=+100 slope=-0.20 base=300 pos=mid clean
+  [+100W@2.507] ON terr=+0.13 dP=+96.80 <Verified>
+D=+100 slope=-0.20 base=300 pos=late clean
+  [+100W@3.707] ON terr=-0.87 dP=+96.80 <Verified>
+D=+100 slope=-0.50 base=50 pos=early clean
+  [+100W@1.307] ON terr=-0.87 dP=+93.25 <Uncertain: next candidate too close; unsteady pre-window>
+D=+100 slope=-0.50 base=50 pos=mid clean
+  [+100W@2.507] ON terr=+0.13 dP=+92.00 <Uncertain: unsteady pre-window; unsteady post-window>
+D=+100 slope=-0.50 base=50 pos=late clean
+  [+100W@3.707] ON terr=+0.13 dP=+87.28 <Uncertain: unsteady pre-window>
+D=+100 slope=-0.50 base=100 pos=early clean
+  [+100W@1.307] ON terr=-0.87 dP=+93.25 <Uncertain: next candidate too close; unsteady pre-window>
+D=+100 slope=-0.50 base=100 pos=early noisy
+  [+100W@1.307] ON terr=-0.87 dP=+93.10 <Uncertain: next candidate too close; unsteady pre-window>
+D=+100 slope=-0.50 base=100 pos=mid clean
+  [+100W@2.507] ON terr=-0.87 dP=+93.25 <Uncertain: next candidate too close; unsteady pre-window>
+D=+100 slope=-0.50 base=100 pos=mid noisy
+  [+100W@2.507] ON terr=-0.87 dP=+93.30 <Uncertain: next candidate too close; unsteady pre-window>
+D=+100 slope=-0.50 base=100 pos=late clean
+  [+100W@3.707] ON terr=+0.13 dP=+87.30 <Uncertain: unsteady pre-window>
+D=+100 slope=-0.50 base=100 pos=late noisy
+  [+100W@3.707] ON terr=-0.87 dP=+86.80 <Uncertain: unsteady pre-window>
+D=+100 slope=-0.50 base=300 pos=early clean
+  [+100W@1.307] ON terr=-0.87 dP=+93.25 <Uncertain: next candidate too close; unsteady pre-window>
+D=+100 slope=-0.50 base=300 pos=mid clean
+  [+100W@2.507] ON terr=-0.87 dP=+91.50 <Uncertain: unsteady pre-window; unsteady post-window>
+D=+100 slope=-0.50 base=300 pos=late clean
+  [+100W@3.707] ON terr=+0.13 dP=+88.00 <Uncertain: unsteady pre-window; unsettled transition (possible multiple steps)>
+D=-100 slope=+0.05 base=50 pos=early clean
+  [-100W@1.307] OFF terr=-0.87 dP=-99.20 <Verified>
+D=-100 slope=+0.05 base=50 pos=mid clean
+  [-100W@2.507] OFF terr=-0.87 dP=-99.20 <Verified>
+D=-100 slope=+0.05 base=50 pos=late clean
+  [-100W@3.707] OFF terr=-0.87 dP=-99.20 <Verified>
+D=-100 slope=+0.05 base=100 pos=early clean
+  [-100W@1.307] OFF terr=-0.87 dP=-99.20 <Verified>
+D=-100 slope=+0.05 base=100 pos=early noisy
+  [-100W@1.307] OFF terr=-0.87 dP=-99.23 <Verified>
+D=-100 slope=+0.05 base=100 pos=mid clean
+  [-100W@2.507] OFF terr=-0.87 dP=-99.20 <Verified>
+D=-100 slope=+0.05 base=100 pos=mid noisy
+  [-100W@2.507] OFF terr=-0.87 dP=-99.07 <Verified>
+D=-100 slope=+0.05 base=100 pos=late clean
+  [-100W@3.707] OFF terr=-0.87 dP=-99.20 <Verified>
+D=-100 slope=+0.05 base=100 pos=late noisy
+  [-100W@3.707] OFF terr=-0.87 dP=-99.24 <Verified>
+D=-100 slope=+0.05 base=300 pos=early clean
+  [-100W@1.307] OFF terr=-0.87 dP=-99.20 <Verified>
+D=-100 slope=+0.05 base=300 pos=mid clean
+  [-100W@2.507] OFF terr=-0.87 dP=-99.20 <Verified>
+D=-100 slope=+0.05 base=300 pos=late clean
+  [-100W@3.707] OFF terr=-0.87 dP=-99.20 <Verified>
+D=-100 slope=+0.20 base=50 pos=early clean
+  [-100W@1.307] OFF terr=+0.13 dP=-96.60 <Uncertain: unsteady pre-window; unsteady post-window>
+D=-100 slope=+0.20 base=50 pos=mid clean
+  [-100W@2.507] OFF terr=+0.13 dP=-96.40 <Uncertain: unsteady pre-window; unsteady post-window>
+D=-100 slope=+0.20 base=50 pos=late clean
+  [-100W@3.707] OFF terr=-0.87 dP=-94.82 <Uncertain: unsteady pre-window; unsettled transition (possible multiple steps)>
+D=-100 slope=+0.20 base=100 pos=early clean
+  [-100W@1.307] OFF terr=+0.13 dP=-96.60 <Uncertain: unsteady post-window>
+D=-100 slope=+0.20 base=100 pos=early noisy
+  [-100W@1.307] OFF terr=+0.13 dP=-95.85 <Uncertain: unsettled transition (possible multiple steps)>
+D=-100 slope=+0.20 base=100 pos=mid clean
+  [-100W@2.507] OFF terr=+0.13 dP=-96.40 <Uncertain: unsteady post-window>
+D=-100 slope=+0.20 base=100 pos=mid noisy
+  [-100W@2.507] OFF terr=+0.13 dP=-96.01 <Uncertain: unsettled transition (possible multiple steps)>
+D=-100 slope=+0.20 base=100 pos=late clean
+  [-100W@3.707] OFF terr=-0.87 dP=-94.82 <Uncertain: unsettled transition (possible multiple steps)>
+D=-100 slope=+0.20 base=100 pos=late noisy
+  [-100W@3.707] OFF terr=-0.87 dP=-96.51 <Uncertain: unsettled transition (possible multiple steps)>
+D=-100 slope=+0.20 base=300 pos=early clean
+  [-100W@1.307] OFF terr=+0.13 dP=-96.80 <Verified>
+D=-100 slope=+0.20 base=300 pos=mid clean
+  [-100W@2.507] OFF terr=+0.13 dP=-96.80 <Verified>
+D=-100 slope=+0.20 base=300 pos=late clean
+  [-100W@3.707] OFF terr=-0.87 dP=-96.80 <Verified>
+D=-100 slope=+0.50 base=50 pos=early clean
+  [-100W@1.307] OFF terr=-0.87 dP=-85.00 <Uncertain: unsteady pre-window; unsteady post-window>
+D=-100 slope=+0.50 base=50 pos=mid clean
+  [-100W@2.507] OFF terr=+0.13 dP=-91.00 <Uncertain: unsteady pre-window; unsteady post-window>
+D=-100 slope=+0.50 base=50 pos=late clean
+  [-100W@3.707] OFF terr=+0.13 dP=-87.28 <Uncertain: unsteady pre-window>
+D=-100 slope=+0.50 base=100 pos=early clean
+  [-100W@1.307] OFF terr=-0.87 dP=-83.50 <Uncertain: unsteady pre-window; unsteady post-window>
+D=-100 slope=+0.50 base=100 pos=early noisy
+  [-100W@1.307] OFF terr=-0.87 dP=-87.67 <Uncertain: unsteady pre-window; unsteady post-window>
+D=-100 slope=+0.50 base=100 pos=mid clean
+  [-100W@2.507] OFF terr=-0.87 dP=-90.50 <Uncertain: unsteady pre-window; unsteady post-window>
+D=-100 slope=+0.50 base=100 pos=mid noisy
+  [-100W@2.507] OFF terr=-0.87 dP=-91.38 <Uncertain: unsteady pre-window; unsteady post-window>
+D=-100 slope=+0.50 base=100 pos=late clean
+  [-100W@3.707] OFF terr=+0.13 dP=-87.28 <Uncertain: unsteady pre-window>
+D=-100 slope=+0.50 base=100 pos=late noisy
+  [-100W@3.707] OFF terr=+0.13 dP=-87.51 <Uncertain: unsteady pre-window>
+D=-100 slope=+0.50 base=300 pos=early clean
+  [-100W@1.307] OFF terr=-0.87 dP=-93.25 <Uncertain: next candidate too close; unsteady pre-window>
+D=-100 slope=+0.50 base=300 pos=mid clean
+  [-100W@2.507] OFF terr=-0.87 dP=-87.00 <Uncertain: unsteady pre-window; unsteady post-window>
+D=-100 slope=+0.50 base=300 pos=late clean
+  [-100W@3.707] OFF terr=+0.13 dP=-87.54 <Uncertain: unsteady pre-window; unsettled transition (possible multiple steps)>
+D=-100 slope=-0.05 base=50 pos=early clean
+  [-100W@1.307] OFF terr=-0.87 dP=-100.80 <Verified>
+D=-100 slope=-0.05 base=50 pos=mid clean
+  [-100W@2.507] OFF terr=-0.87 dP=-100.80 <Verified>
+D=-100 slope=-0.05 base=50 pos=late clean
+  [-100W@3.707] OFF terr=-0.87 dP=-100.80 <Verified>
+D=-100 slope=-0.05 base=100 pos=early clean
+  [-100W@1.307] OFF terr=-0.87 dP=-100.80 <Verified>
+D=-100 slope=-0.05 base=100 pos=early noisy
+  [-100W@1.307] OFF terr=-0.87 dP=-100.67 <Verified>
+D=-100 slope=-0.05 base=100 pos=mid clean
+  [-100W@2.507] OFF terr=-0.87 dP=-100.80 <Verified>
+D=-100 slope=-0.05 base=100 pos=mid noisy
+  [-100W@2.507] OFF terr=-0.87 dP=-100.53 <Verified>
+D=-100 slope=-0.05 base=100 pos=late clean
+  [-100W@3.707] OFF terr=-0.87 dP=-100.80 <Verified>
+D=-100 slope=-0.05 base=100 pos=late noisy
+  [-100W@3.707] OFF terr=-0.87 dP=-100.93 <Verified>
+D=-100 slope=-0.05 base=300 pos=early clean
+  [-100W@1.307] OFF terr=-0.87 dP=-100.80 <Verified>
+D=-100 slope=-0.05 base=300 pos=mid clean
+  [-100W@2.507] OFF terr=-0.87 dP=-100.80 <Verified>
+D=-100 slope=-0.05 base=300 pos=late clean
+  [-100W@3.707] OFF terr=-0.87 dP=-100.80 <Verified>
+D=-100 slope=-0.20 base=50 pos=early clean
+  [-100W@1.307] OFF terr=-0.87 dP=-103.20 <Uncertain: unsteady pre-window; unsteady post-window>
+D=-100 slope=-0.20 base=50 pos=mid clean
+  [-100W@2.507] OFF terr=-0.87 dP=-103.40 <Uncertain: unsteady pre-window; unsteady post-window>
+D=-100 slope=-0.20 base=50 pos=late clean
+  [-100W@3.707] OFF terr=-0.87 dP=-105.18 <Uncertain: unsteady pre-window; unsettled transition (possible multiple steps)>
+D=-100 slope=-0.20 base=100 pos=early clean
+  [-100W@1.307] OFF terr=-0.87 dP=-103.20 <Uncertain: unsteady post-window>
+D=-100 slope=-0.20 base=100 pos=early noisy
+  [-100W@1.307] OFF terr=-0.87 dP=-103.31 <Uncertain: unsteady pre-window>
+D=-100 slope=-0.20 base=100 pos=mid clean
+  [-100W@2.507] OFF terr=-0.87 dP=-103.40 <Uncertain: unsteady post-window>
+D=-100 slope=-0.20 base=100 pos=mid noisy
+  [-100W@2.507] OFF terr=-0.87 dP=-102.83 <Uncertain: unsteady pre-window>
+D=-100 slope=-0.20 base=100 pos=late clean
+  [-100W@3.707] OFF terr=-0.87 dP=-105.18 <Uncertain: unsettled transition (possible multiple steps)>
+D=-100 slope=-0.20 base=100 pos=late noisy
+  [-100W@3.707] OFF terr=-0.87 dP=-105.41 <Uncertain: unsteady pre-window; unsettled transition (possible multiple steps)>
+D=-100 slope=-0.20 base=300 pos=early clean
+  [-100W@1.307] OFF terr=-0.87 dP=-103.20 <Verified>
+D=-100 slope=-0.20 base=300 pos=mid clean
+  [-100W@2.507] OFF terr=-0.87 dP=-103.20 <Verified>
+D=-100 slope=-0.20 base=300 pos=late clean
+  [-100W@3.707] OFF terr=-0.87 dP=-103.20 <Verified>
+D=-100 slope=-0.50 base=50 pos=early clean
+  [-100W@1.307] OFF terr=-0.87 dP=-107.25 <Uncertain: next candidate too close; unsteady pre-window>
+D=-100 slope=-0.50 base=50 pos=mid clean
+  [-100W@2.507] OFF terr=-0.87 dP=-107.50 <Uncertain: next candidate too close; unsteady pre-window>
+D=-100 slope=-0.50 base=50 pos=late clean
+  [-100W@3.707] OFF terr=-0.87 dP=-113.22 <Uncertain: unsteady pre-window; unsettled transition (possible multiple steps)>
+D=-100 slope=-0.50 base=100 pos=early clean
+  [-100W@1.307] OFF terr=-0.87 dP=-107.25 <Uncertain: next candidate too close; unsteady pre-window>
+D=-100 slope=-0.50 base=100 pos=early noisy
+  [-100W@1.307] MISSED <no candidate>
+D=-100 slope=-0.50 base=100 pos=mid clean
+  [-100W@2.507] OFF terr=-0.87 dP=-108.50 <Uncertain: unsteady pre-window; unsteady post-window>
+D=-100 slope=-0.50 base=100 pos=mid noisy
+  [-100W@2.507] OFF terr=-0.87 dP=-116.37 <Uncertain: unsteady pre-window; unsteady post-window>
+D=-100 slope=-0.50 base=100 pos=late clean
+  [-100W@3.707] OFF terr=-0.87 dP=-113.22 <Uncertain: unsteady pre-window; unsettled transition (possible multiple steps)>
+D=-100 slope=-0.50 base=100 pos=late noisy
+  [-100W@3.707] OFF terr=-0.87 dP=-113.21 <Uncertain: unsteady pre-window; unsettled transition (possible multiple steps)>
+D=-100 slope=-0.50 base=300 pos=early clean
+  [-100W@1.307] OFF terr=-0.87 dP=-106.75 <Uncertain: next candidate too close; unsteady pre-window>
+D=-100 slope=-0.50 base=300 pos=mid clean
+  [-100W@2.507] OFF terr=-0.87 dP=-108.50 <Uncertain: unsteady pre-window; unsteady post-window>
+D=-100 slope=-0.50 base=300 pos=late clean
+  [-100W@3.707] OFF terr=-0.87 dP=-112.96 <Uncertain: unsteady pre-window; unsettled transition (possible multiple steps)>
+D=+300 slope=+0.05 base=50 pos=early clean
+  [+300W@1.307] ON terr=-0.87 dP=+300.80 <Verified>
+D=+300 slope=+0.05 base=50 pos=mid clean
+  [+300W@2.507] ON terr=-0.87 dP=+300.80 <Verified>
+D=+300 slope=+0.05 base=50 pos=late clean
+  [+300W@3.707] ON terr=-0.87 dP=+300.80 <Verified>
+D=+300 slope=+0.05 base=100 pos=early clean
+  [+300W@1.307] ON terr=-0.87 dP=+300.80 <Verified>
+D=+300 slope=+0.05 base=100 pos=early noisy
+  [+300W@1.307] ON terr=-0.87 dP=+300.81 <Verified>
+D=+300 slope=+0.05 base=100 pos=mid clean
+  [+300W@2.507] ON terr=-0.87 dP=+300.80 <Verified>
+D=+300 slope=+0.05 base=100 pos=mid noisy
+  [+300W@2.507] ON terr=-0.87 dP=+300.89 <Verified>
+D=+300 slope=+0.05 base=100 pos=late clean
+  [+300W@3.707] ON terr=-0.87 dP=+300.80 <Verified>
+D=+300 slope=+0.05 base=100 pos=late noisy
+  [+300W@3.707] ON terr=-0.87 dP=+300.78 <Verified>
+D=+300 slope=+0.05 base=300 pos=early clean
+  [+300W@1.307] ON terr=-0.87 dP=+300.80 <Verified>
+D=+300 slope=+0.05 base=300 pos=mid clean
+  [+300W@2.507] ON terr=-0.87 dP=+300.80 <Verified>
+D=+300 slope=+0.05 base=300 pos=late clean
+  [+300W@3.707] ON terr=-0.87 dP=+300.80 <Verified>
+D=+300 slope=+0.20 base=50 pos=early clean
+  [+300W@1.307] ON terr=-0.87 dP=+303.20 <Uncertain: unsteady pre-window>
+D=+300 slope=+0.20 base=50 pos=mid clean
+  [+300W@2.507] ON terr=-0.87 dP=+303.20 <Uncertain: unsteady pre-window>
+D=+300 slope=+0.20 base=50 pos=late clean
+  [+300W@3.707] ON terr=-0.87 dP=+303.20 <Uncertain: unsteady pre-window>
+D=+300 slope=+0.20 base=100 pos=early clean
+  [+300W@1.307] ON terr=-0.87 dP=+303.20 <Uncertain: unsteady pre-window>
+D=+300 slope=+0.20 base=100 pos=early noisy
+  [+300W@1.307] ON terr=-0.87 dP=+303.10 <Verified>
+D=+300 slope=+0.20 base=100 pos=mid clean
+  [+300W@2.507] ON terr=-0.87 dP=+303.20 <Uncertain: unsteady pre-window>
+D=+300 slope=+0.20 base=100 pos=mid noisy
+  [+300W@2.507] ON terr=-0.87 dP=+303.34 <Uncertain: unsteady pre-window>
+D=+300 slope=+0.20 base=100 pos=late clean
+  [+300W@3.707] ON terr=-0.87 dP=+303.20 <Uncertain: unsteady pre-window>
+D=+300 slope=+0.20 base=100 pos=late noisy
+  [+300W@3.707] ON terr=-0.87 dP=+303.18 <Verified>
+D=+300 slope=+0.20 base=300 pos=early clean
+  [+300W@1.307] ON terr=-0.87 dP=+303.20 <Verified>
+D=+300 slope=+0.20 base=300 pos=mid clean
+  [+300W@2.507] ON terr=-0.87 dP=+303.20 <Verified>
+D=+300 slope=+0.20 base=300 pos=late clean
+  [+300W@3.707] ON terr=-0.87 dP=+303.20 <Verified>
+D=+300 slope=+0.50 base=50 pos=early clean
+  [+300W@1.307] ON terr=-0.87 dP=+306.75 <Uncertain: next candidate too close; unsteady pre-window>
+D=+300 slope=+0.50 base=50 pos=mid clean
+  [+300W@2.507] ON terr=-0.87 dP=+306.75 <Uncertain: next candidate too close; unsteady pre-window>
+D=+300 slope=+0.50 base=50 pos=late clean
+  [+300W@3.707] ON terr=-0.87 dP=+312.50 <Uncertain: unsteady pre-window; unsettled transition (possible multiple steps)>
+D=+300 slope=+0.50 base=100 pos=early clean
+  [+300W@1.307] ON terr=-0.87 dP=+306.75 <Uncertain: next candidate too close; unsteady pre-window>
+D=+300 slope=+0.50 base=100 pos=early noisy
+  [+300W@1.307] ON terr=-0.87 dP=+308.61 <Uncertain: unsteady pre-window; unsteady post-window>
+D=+300 slope=+0.50 base=100 pos=mid clean
+  [+300W@2.507] ON terr=-0.87 dP=+306.75 <Uncertain: next candidate too close; unsteady pre-window>
+D=+300 slope=+0.50 base=100 pos=mid noisy
+  [+300W@2.507] ON terr=-0.87 dP=+306.73 <Uncertain: next candidate too close; unsteady pre-window>
+D=+300 slope=+0.50 base=100 pos=late clean
+  [+300W@3.707] ON terr=-0.87 dP=+306.75 <Uncertain: next candidate too close; unsteady pre-window>
+D=+300 slope=+0.50 base=100 pos=late noisy
+  [+300W@3.707] ON terr=-0.87 dP=+307.40 <Uncertain: next candidate too close; unsteady pre-window>
+D=+300 slope=+0.50 base=300 pos=early clean
+  [+300W@1.307] ON terr=-0.87 dP=+306.75 <Uncertain: next candidate too close; unsteady pre-window>
+D=+300 slope=+0.50 base=300 pos=mid clean
+  [+300W@2.507] ON terr=-0.87 dP=+308.00 <Uncertain: unsteady pre-window>
+D=+300 slope=+0.50 base=300 pos=late clean
+  [+300W@3.707] ON terr=-0.87 dP=+308.00 <Uncertain: unsteady pre-window>
+D=+300 slope=-0.05 base=50 pos=early clean
+  [+300W@1.307] ON terr=-0.87 dP=+299.20 <Verified>
+D=+300 slope=-0.05 base=50 pos=mid clean
+  [+300W@2.507] ON terr=-0.87 dP=+299.20 <Verified>
+D=+300 slope=-0.05 base=50 pos=late clean
+  [+300W@3.707] ON terr=-0.87 dP=+299.20 <Verified>
+D=+300 slope=-0.05 base=100 pos=early clean
+  [+300W@1.307] ON terr=-0.87 dP=+299.20 <Verified>
+D=+300 slope=-0.05 base=100 pos=early noisy
+  [+300W@1.307] ON terr=-0.87 dP=+299.31 <Uncertain: unsteady pre-window>
+D=+300 slope=-0.05 base=100 pos=mid clean
+  [+300W@2.507] ON terr=-0.87 dP=+299.20 <Verified>
+D=+300 slope=-0.05 base=100 pos=mid noisy
+  [+300W@2.507] ON terr=-0.87 dP=+299.49 <Verified>
+D=+300 slope=-0.05 base=100 pos=late clean
+  [+300W@3.707] ON terr=-0.87 dP=+299.20 <Verified>
+D=+300 slope=-0.05 base=100 pos=late noisy
+  [+300W@3.707] ON terr=-0.87 dP=+299.01 <Verified>
+D=+300 slope=-0.05 base=300 pos=early clean
+  [+300W@1.307] ON terr=-0.87 dP=+299.20 <Verified>
+D=+300 slope=-0.05 base=300 pos=mid clean
+  [+300W@2.507] ON terr=-0.87 dP=+299.20 <Verified>
+D=+300 slope=-0.05 base=300 pos=late clean
+  [+300W@3.707] ON terr=-0.87 dP=+299.20 <Verified>
+D=+300 slope=-0.20 base=50 pos=early clean
+  [+300W@1.307] ON terr=-0.87 dP=+296.80 <Uncertain: unsteady pre-window>
+D=+300 slope=-0.20 base=50 pos=mid clean
+  [+300W@2.507] ON terr=-0.87 dP=+296.80 <Uncertain: unsteady pre-window>
+D=+300 slope=-0.20 base=50 pos=late clean
+  [+300W@3.707] ON terr=-0.87 dP=+296.80 <Uncertain: unsteady pre-window>
+D=+300 slope=-0.20 base=100 pos=early clean
+  [+300W@1.307] ON terr=-0.87 dP=+296.80 <Uncertain: unsteady pre-window>
+D=+300 slope=-0.20 base=100 pos=early noisy
+  [+300W@1.307] ON terr=-0.87 dP=+296.64 <Uncertain: unsteady pre-window>
+D=+300 slope=-0.20 base=100 pos=mid clean
+  [+300W@2.507] ON terr=-0.87 dP=+296.80 <Uncertain: unsteady pre-window>
+D=+300 slope=-0.20 base=100 pos=mid noisy
+  [+300W@2.507] ON terr=-0.87 dP=+297.16 <Uncertain: unsteady pre-window>
+D=+300 slope=-0.20 base=100 pos=late clean
+  [+300W@3.707] ON terr=-0.87 dP=+296.80 <Uncertain: unsteady pre-window>
+D=+300 slope=-0.20 base=100 pos=late noisy
+  [+300W@3.707] ON terr=-0.87 dP=+296.59 <Uncertain: unsteady pre-window>
+D=+300 slope=-0.20 base=300 pos=early clean
+  [+300W@1.307] ON terr=-0.87 dP=+296.80 <Verified>
+D=+300 slope=-0.20 base=300 pos=mid clean
+  [+300W@2.507] ON terr=-0.87 dP=+296.80 <Verified>
+D=+300 slope=-0.20 base=300 pos=late clean
+  [+300W@3.707] ON terr=-0.87 dP=+296.80 <Verified>
+D=+300 slope=-0.50 base=50 pos=early clean
+  [+300W@1.307] ON terr=-0.87 dP=+293.25 <Uncertain: next candidate too close; unsteady pre-window>
+D=+300 slope=-0.50 base=50 pos=mid clean
+  [+300W@2.507] ON terr=-0.87 dP=+293.25 <Uncertain: next candidate too close; unsteady pre-window>
+D=+300 slope=-0.50 base=50 pos=late clean
+  [+300W@3.707] ON terr=-0.87 dP=+293.25 <Uncertain: next candidate too close; unsteady pre-window>
+D=+300 slope=-0.50 base=100 pos=early clean
+  [+300W@1.307] ON terr=-0.87 dP=+293.25 <Uncertain: next candidate too close; unsteady pre-window>
+D=+300 slope=-0.50 base=100 pos=early noisy
+  [+300W@1.307] ON terr=-0.87 dP=+292.81 <Uncertain: next candidate too close; unsteady pre-window>
+D=+300 slope=-0.50 base=100 pos=mid clean
+  [+300W@2.507] ON terr=-0.87 dP=+293.25 <Uncertain: next candidate too close; unsteady pre-window>
+D=+300 slope=-0.50 base=100 pos=mid noisy
+  [+300W@2.507] ON terr=-0.87 dP=+293.30 <Uncertain: next candidate too close; unsteady pre-window>
+D=+300 slope=-0.50 base=100 pos=late clean
+  [+300W@3.707] ON terr=-0.87 dP=+293.25 <Uncertain: next candidate too close; unsteady pre-window>
+D=+300 slope=-0.50 base=100 pos=late noisy
+  [+300W@3.707] ON terr=-0.87 dP=+287.44 <Uncertain: unsteady pre-window; unsettled transition (possible multiple steps)>
+D=+300 slope=-0.50 base=300 pos=early clean
+  [+300W@1.307] ON terr=-0.87 dP=+293.25 <Uncertain: next candidate too close; unsteady pre-window>
+D=+300 slope=-0.50 base=300 pos=mid clean
+  [+300W@2.507] ON terr=-0.87 dP=+292.00 <Uncertain: unsteady pre-window>
+D=+300 slope=-0.50 base=300 pos=late clean
+  [+300W@3.707] ON terr=-0.87 dP=+292.00 <Uncertain: unsteady pre-window>
+D=-300 slope=+0.05 base=50 pos=early clean
+  [-300W@1.307] OFF terr=-0.87 dP=-299.20 <Verified>
+D=-300 slope=+0.05 base=50 pos=mid clean
+  [-300W@2.507] OFF terr=-0.87 dP=-299.20 <Verified>
+D=-300 slope=+0.05 base=50 pos=late clean
+  [-300W@3.707] OFF terr=-0.87 dP=-299.20 <Verified>
+D=-300 slope=+0.05 base=100 pos=early clean
+  [-300W@1.307] OFF terr=-0.87 dP=-299.20 <Verified>
+D=-300 slope=+0.05 base=100 pos=early noisy
+  [-300W@1.307] OFF terr=-0.87 dP=-299.20 <Verified>
+D=-300 slope=+0.05 base=100 pos=mid clean
+  [-300W@2.507] OFF terr=-0.87 dP=-299.20 <Verified>
+D=-300 slope=+0.05 base=100 pos=mid noisy
+  [-300W@2.507] OFF terr=-0.87 dP=-299.07 <Verified>
+D=-300 slope=+0.05 base=100 pos=late clean
+  [-300W@3.707] OFF terr=-0.87 dP=-299.20 <Verified>
+D=-300 slope=+0.05 base=100 pos=late noisy
+  [-300W@3.707] OFF terr=-0.87 dP=-299.27 <Verified>
+D=-300 slope=+0.05 base=300 pos=early clean
+  [-300W@1.307] OFF terr=-0.87 dP=-299.20 <Verified>
+D=-300 slope=+0.05 base=300 pos=mid clean
+  [-300W@2.507] OFF terr=-0.87 dP=-299.20 <Verified>
+D=-300 slope=+0.05 base=300 pos=late clean
+  [-300W@3.707] OFF terr=-0.87 dP=-299.20 <Verified>
+D=-300 slope=+0.20 base=50 pos=early clean
+  [-300W@1.307] OFF terr=-0.87 dP=-296.40 <Uncertain: unsteady post-window>
+D=-300 slope=+0.20 base=50 pos=mid clean
+  [-300W@2.507] OFF terr=-0.87 dP=-296.20 <Uncertain: unsteady post-window>
+D=-300 slope=+0.20 base=50 pos=late clean
+  [-300W@3.707] OFF terr=-0.87 dP=-294.82 <Uncertain: unsettled transition (possible multiple steps)>
+D=-300 slope=+0.20 base=100 pos=early clean
+  [-300W@1.307] OFF terr=-0.87 dP=-296.40 <Uncertain: unsteady post-window>
+D=-300 slope=+0.20 base=100 pos=early noisy
+  [-300W@1.307] OFF terr=-0.87 dP=-295.68 <Uncertain: unsettled transition (possible multiple steps)>
+D=-300 slope=+0.20 base=100 pos=mid clean
+  [-300W@2.507] OFF terr=-0.87 dP=-296.20 <Uncertain: unsteady post-window>
+D=-300 slope=+0.20 base=100 pos=mid noisy
+  [-300W@2.507] OFF terr=-0.87 dP=-295.92 <Uncertain: unsettled transition (possible multiple steps)>
+D=-300 slope=+0.20 base=100 pos=late clean
+  [-300W@3.707] OFF terr=-0.87 dP=-294.82 <Uncertain: unsettled transition (possible multiple steps)>
+D=-300 slope=+0.20 base=100 pos=late noisy
+  [-300W@3.707] OFF terr=-0.87 dP=-296.74 <Uncertain: unsettled transition (possible multiple steps)>
+D=-300 slope=+0.20 base=300 pos=early clean
+  [-300W@1.307] OFF terr=-0.87 dP=-296.80 <Verified>
+D=-300 slope=+0.20 base=300 pos=mid clean
+  [-300W@2.507] OFF terr=-0.87 dP=-296.80 <Verified>
+D=-300 slope=+0.20 base=300 pos=late clean
+  [-300W@3.707] OFF terr=-0.87 dP=-296.80 <Verified>
+D=-300 slope=+0.50 base=50 pos=early clean
+  [-300W@1.307] OFF terr=-0.87 dP=-285.00 <Uncertain: unsteady pre-window; unsteady post-window>
+D=-300 slope=+0.50 base=50 pos=mid clean
+  [-300W@2.507] OFF terr=-0.87 dP=-290.50 <Uncertain: unsteady pre-window; unsteady post-window>
+D=-300 slope=+0.50 base=50 pos=late clean
+  [-300W@3.707] OFF terr=-0.87 dP=-286.78 <Uncertain: unsteady pre-window>
+D=-300 slope=+0.50 base=100 pos=early clean
+  [-300W@1.307] OFF terr=-0.87 dP=-283.50 <Uncertain: unsteady pre-window; unsteady post-window>
+D=-300 slope=+0.50 base=100 pos=early noisy
+  [-300W@1.307] OFF terr=-0.87 dP=-287.67 <Uncertain: unsteady pre-window; unsteady post-window>
+D=-300 slope=+0.50 base=100 pos=mid clean
+  [-300W@2.507] OFF terr=-0.87 dP=-290.50 <Uncertain: unsteady pre-window; unsteady post-window>
+D=-300 slope=+0.50 base=100 pos=mid noisy
+  [-300W@2.507] OFF terr=-0.87 dP=-291.38 <Uncertain: unsteady pre-window; unsteady post-window>
+D=-300 slope=+0.50 base=100 pos=late clean
+  [-300W@3.707] OFF terr=-0.87 dP=-286.78 <Uncertain: unsteady pre-window>
+D=-300 slope=+0.50 base=100 pos=late noisy
+  [-300W@3.707] OFF terr=-0.87 dP=-286.91 <Verified>
+D=-300 slope=+0.50 base=300 pos=early clean
+  [-300W@1.307] OFF terr=-0.87 dP=-293.25 <Uncertain: next candidate too close>
+D=-300 slope=+0.50 base=300 pos=mid clean
+  [-300W@2.507] OFF terr=-0.87 dP=-287.00 <Uncertain: unsteady post-window>
+D=-300 slope=+0.50 base=300 pos=late clean
+  [-300W@3.707] OFF terr=-0.87 dP=-287.04 <Uncertain: unsettled transition (possible multiple steps)>
+D=-300 slope=-0.05 base=50 pos=early clean
+  [-300W@1.307] OFF terr=-0.87 dP=-300.80 <Verified>
+D=-300 slope=-0.05 base=50 pos=mid clean
+  [-300W@2.507] OFF terr=-0.87 dP=-300.80 <Verified>
+D=-300 slope=-0.05 base=50 pos=late clean
+  [-300W@3.707] OFF terr=-0.87 dP=-300.80 <Verified>
+D=-300 slope=-0.05 base=100 pos=early clean
+  [-300W@1.307] OFF terr=-0.87 dP=-300.80 <Verified>
+D=-300 slope=-0.05 base=100 pos=early noisy
+  [-300W@1.307] OFF terr=-0.87 dP=-300.65 <Verified>
+D=-300 slope=-0.05 base=100 pos=mid clean
+  [-300W@2.507] OFF terr=-0.87 dP=-300.80 <Verified>
+D=-300 slope=-0.05 base=100 pos=mid noisy
+  [-300W@2.507] OFF terr=-0.87 dP=-300.54 <Verified>
+D=-300 slope=-0.05 base=100 pos=late clean
+  [-300W@3.707] OFF terr=-0.87 dP=-300.80 <Verified>
+D=-300 slope=-0.05 base=100 pos=late noisy
+  [-300W@3.707] OFF terr=-0.87 dP=-301.02 <Verified>
+D=-300 slope=-0.05 base=300 pos=early clean
+  [-300W@1.307] OFF terr=-0.87 dP=-300.80 <Verified>
+D=-300 slope=-0.05 base=300 pos=mid clean
+  [-300W@2.507] OFF terr=-0.87 dP=-300.80 <Verified>
+D=-300 slope=-0.05 base=300 pos=late clean
+  [-300W@3.707] OFF terr=-0.87 dP=-300.80 <Verified>
+D=-300 slope=-0.20 base=50 pos=early clean
+  [-300W@1.307] OFF terr=-0.87 dP=-303.20 <Uncertain: unsteady post-window>
+D=-300 slope=-0.20 base=50 pos=mid clean
+  [-300W@2.507] OFF terr=-0.87 dP=-303.40 <Uncertain: unsteady post-window>
+D=-300 slope=-0.20 base=50 pos=late clean
+  [-300W@3.707] OFF terr=-0.87 dP=-305.18 <Uncertain: unsettled transition (possible multiple steps)>
+D=-300 slope=-0.20 base=100 pos=early clean
+  [-300W@1.307] OFF terr=-0.87 dP=-303.20 <Uncertain: unsteady post-window>
+D=-300 slope=-0.20 base=100 pos=early noisy
+  [-300W@1.307] OFF terr=-0.87 dP=-303.29 <Verified>
+D=-300 slope=-0.20 base=100 pos=mid clean
+  [-300W@2.507] OFF terr=-0.87 dP=-303.40 <Uncertain: unsteady post-window>
+D=-300 slope=-0.20 base=100 pos=mid noisy
+  [-300W@2.507] OFF terr=-0.87 dP=-302.85 <Verified>
+D=-300 slope=-0.20 base=100 pos=late clean
+  [-300W@3.707] OFF terr=-0.87 dP=-305.18 <Uncertain: unsettled transition (possible multiple steps)>
+D=-300 slope=-0.20 base=100 pos=late noisy
+  [-300W@3.707] OFF terr=-0.87 dP=-305.33 <Uncertain: unsettled transition (possible multiple steps)>
+D=-300 slope=-0.20 base=300 pos=early clean
+  [-300W@1.307] OFF terr=-0.87 dP=-303.20 <Verified>
+D=-300 slope=-0.20 base=300 pos=mid clean
+  [-300W@2.507] OFF terr=-0.87 dP=-303.20 <Verified>
+D=-300 slope=-0.20 base=300 pos=late clean
+  [-300W@3.707] OFF terr=-0.87 dP=-303.20 <Verified>
+D=-300 slope=-0.50 base=50 pos=early clean
+  [-300W@1.307] OFF terr=-0.87 dP=-307.25 <Uncertain: next candidate too close; unsteady pre-window>
+D=-300 slope=-0.50 base=50 pos=mid clean
+  [-300W@2.507] OFF terr=-0.87 dP=-308.50 <Uncertain: unsteady pre-window; unsteady post-window>
+D=-300 slope=-0.50 base=50 pos=late clean
+  [-300W@3.707] OFF terr=-0.87 dP=-313.22 <Uncertain: unsteady pre-window; unsettled transition (possible multiple steps)>
+D=-300 slope=-0.50 base=100 pos=early clean
+  [-300W@1.307] OFF terr=-0.87 dP=-307.25 <Uncertain: next candidate too close; unsteady pre-window>
+D=-300 slope=-0.50 base=100 pos=early noisy
+  [-300W@1.307] OFF terr=-0.87 dP=-328.57 <Uncertain: unsteady pre-window; unsteady post-window>
+D=-300 slope=-0.50 base=100 pos=mid clean
+  [-300W@2.507] OFF terr=-0.87 dP=-308.50 <Uncertain: unsteady pre-window; unsteady post-window>
+D=-300 slope=-0.50 base=100 pos=mid noisy
+  [-300W@2.507] OFF terr=-0.87 dP=-316.35 <Uncertain: unsteady pre-window; unsteady post-window>
+D=-300 slope=-0.50 base=100 pos=late clean
+  [-300W@3.707] OFF terr=-0.87 dP=-313.22 <Uncertain: unsteady pre-window; unsettled transition (possible multiple steps)>
+D=-300 slope=-0.50 base=100 pos=late noisy
+  [-300W@3.707] OFF terr=-0.87 dP=-313.22 <Uncertain: unsteady pre-window; unsettled transition (possible multiple steps)>
+D=-300 slope=-0.50 base=300 pos=early clean
+  [-300W@1.307] OFF terr=-0.87 dP=-306.75 <Uncertain: next candidate too close>
+D=-300 slope=-0.50 base=300 pos=mid clean
+  [-300W@2.507] OFF terr=-0.87 dP=-308.50 <Uncertain: unsteady post-window>
+D=-300 slope=-0.50 base=300 pos=late clean
+  [-300W@3.707] OFF terr=-0.87 dP=-312.96 <Uncertain: unsettled transition (possible multiple steps)>

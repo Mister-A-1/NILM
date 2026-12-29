@@ -1,0 +1,132 @@
+recording,appliance,label,event,sample,time_s,valid,flag,marker_flags
+2232,1,Iron solder,ON,302642,10.088066666666666,False,index_out_of_range,on_off_index_out_of_range
+2232,1,Iron solder,OFF,367205,12.240166666666667,False,index_out_of_range,on_off_index_out_of_range
+2232,0,Fan,OFF,417848,13.928266666666667,False,index_out_of_range,on_off_index_out_of_range
+2234,0,Iron solder,ON,312428,10.414266666666666,False,index_out_of_range,on_off_index_out_of_range
+2234,0,Iron solder,OFF,505708,16.856933333333334,False,index_out_of_range,on_off_index_out_of_range
+2234,1,Vacuum,OFF,546253,18.208433333333332,False,index_out_of_range,on_off_index_out_of_range
+2236,1,Fan,OFF,355876,11.862533333333333,False,index_out_of_range,on_off_index_out_of_range;status_event_count_mismatch
+2237,0,Fan,OFF,357776,11.925866666666666,False,index_out_of_range,on_off_index_out_of_range;status_event_count_mismatch
+2237,1,Coffee maker,OFF,482879,16.095966666666666,False,index_out_of_range,on_off_index_out_of_range;status_event_count_mismatch
+2238,0,Water kettle,OFF,327386,10.912866666666666,False,index_out_of_range,on_off_index_out_of_range;status_event_count_mismatch
+2238,1,Air Conditioner,OFF,377370,12.579,False,index_out_of_range,on_off_index_out_of_range;status_event_count_mismatch
+2239,1,Coffee maker,OFF,386292,12.8764,False,index_out_of_range,on_off_index_out_of_range;status_event_count_mismatch
+2240,1,Fan,OFF,337389,11.2463,False,index_out_of_range,on_off_index_out_of_range;status_event_count_mismatch
+2240,0,Water kettle,OFF,420291,14.0097,False,index_out_of_range,on_off_index_out_of_range;status_event_count_mismatch
+2241,0,Compact Fluorescent Lamp,OFF,628546,20.951533333333334,False,index_out_of_range,on_off_index_out_of_range
+2242,1,Hair Iron,ON,327260,10.908666666666667,False,index_out_of_range,on_off_index_out_of_range
+2242,2,Laptop,OFF,371343,12.3781,False,index_out_of_range,on_off_index_out_of_range
+2242,3,Iron solder,ON,392540,13.084666666666667,False,index_out_of_range,on_off_index_out_of_range
+2242,3,Iron solder,OFF,406597,13.553233333333333,False,index_out_of_range,on_off_index_out_of_range
+2242,1,Hair Iron,OFF,542318,18.077266666666667,False,index_out_of_range,on_off_index_out_of_range
+2242,0,Compact Fluorescent Lamp,OFF,583065,19.4355,False,index_out_of_range,on_off_index_out_of_range
+2244,1,Hair Iron,OFF,404155,13.471833333333333,False,index_out_of_range,on_off_index_out_of_range
+2244,3,Iron solder,ON,419190,13.973,False,index_out_of_range,on_off_index_out_of_range
+2244,0,Compact Fluorescent Lamp,OFF,453427,15.114233333333333,False,index_out_of_range,on_off_index_out_of_range
+2244,2,Laptop,OFF,494941,16.498033333333332,False,index_out_of_range,on_off_index_out_of_range
+2244,3,Iron solder,OFF,538940,17.964666666666666,False,index_out_of_range,on_off_index_out_of_range
+2245,2,Laptop,ON,315253,10.508433333333333,False,index_out_of_range,on_off_index_out_of_range
+2245,3,Iron solder,ON,375854,12.528466666666667,False,index_out_of_range,on_off_index_out_of_range
+2245,3,Iron solder,OFF,414961,13.832033333333333,False,index_out_of_range,on_off_index_out_of_range
+2245,1,Hair Iron,OFF,474622,15.820733333333333,False,index_out_of_range,on_off_index_out_of_range
+2245,0,Compact Fluorescent Lamp,OFF,532467,17.7489,False,index_out_of_range,on_off_index_out_of_range
+2245,2,Laptop,OFF,584772,19.4924,False,index_out_of_range,on_off_index_out_of_range
+2246,0,Compact Fluorescent Lamp,OFF,385370,12.845666666666666,False,index_out_of_range,on_off_index_out_of_range
+2246,3,Iron solder,ON,392658,13.0886,False,index_out_of_range,on_off_index_out_of_range
+2246,1,Hair Iron,OFF,443835,14.7945,False,index_out_of_range,on_off_index_out_of_range
+2246,3,Iron solder,OFF,497159,16.57196666666667,False,index_out_of_range,on_off_index_out_of_range
+2246,2,Laptop,OFF,552490,18.416333333333334,False,index_out_of_range,on_off_index_out_of_range
+2247,0,Compact Fluorescent Lamp,OFF,330453,11.0151,False,index_out_of_range,on_off_index_out_of_range
+2247,3,Iron solder,OFF,384460,12.815333333333333,False,index_out_of_range,on_off_index_out_of_range
+2247,1,Hair Iron,OFF,434154,14.4718,False,index_out_of_range,on_off_index_out_of_range
+2247,2,Laptop,OFF,471681,15.7227,False,index_out_of_range,on_off_index_out_of_range
+2248,1,Hair Iron,ON,338372,11.279066666666667,False,index_out_of_range,on_off_index_out_of_range
+2248,2,Laptop,OFF,415200,13.84,False,index_out_of_range,on_off_index_out_of_range
+2248,3,Iron solder,OFF,465434,15.514466666666667,False,index_out_of_range,on_off_index_out_of_range
+2248,0,Compact Fluorescent Lamp,OFF,512457,17.0819,False,index_out_of_range,on_off_index_out_of_range
+2248,1,Hair Iron,OFF,556932,18.5644,False,index_out_of_range,on_off_index_out_of_range
+2249,0,Fan,OFF,358248,11.9416,False,index_out_of_range,on_off_index_out_of_range;status_event_count_mismatch
+2249,1,Hair Iron,OFF,418264,13.942133333333333,False,index_out_of_range,on_off_index_out_of_range;status_event_count_mismatch
+2251,1,Laptop,OFF,312344,10.411466666666668,False,index_out_of_range,on_off_index_out_of_range;status_event_count_mismatch
+2251,0,Air Conditioner,OFF,380263,12.675433333333334,False,index_out_of_range,on_off_index_out_of_range;status_event_count_mismatch
+2251,2,Fridge defroster,OFF,433057,14.435233333333333,False,index_out_of_range,on_off_index_out_of_range;status_event_count_mismatch
+2253,1,Air Conditioner,OFF,328362,10.9454,False,index_out_of_range,on_off_index_out_of_range;status_event_count_mismatch
+2253,0,Compact Fluorescent Lamp,OFF,376155,12.5385,False,index_out_of_range,on_off_index_out_of_range;status_event_count_mismatch
+2253,2,Fridge defroster,OFF,424938,14.1646,False,index_out_of_range,on_off_index_out_of_range;status_event_count_mismatch
+2255,2,Iron solder,ON,326966,10.898866666666667,False,index_out_of_range,on_off_index_out_of_range
+2255,1,Hair Iron,OFF,357132,11.9044,False,index_out_of_range,on_off_index_out_of_range
+2255,0,Compact Fluorescent Lamp,OFF,417237,13.9079,False,index_out_of_range,on_off_index_out_of_range
+2255,2,Iron solder,OFF,470220,15.674,False,index_out_of_range,on_off_index_out_of_range
+2259,2,Fridge,ON,361917,12.0639,False,index_out_of_range,on_off_index_out_of_range
+2259,0,Incandescent Light Bulb,OFF,415233,13.8411,False,index_out_of_range,on_off_index_out_of_range
+2259,2,Fridge,OFF,448498,14.949933333333334,False,index_out_of_range,on_off_index_out_of_range
+2259,1,Iron solder,OFF,498676,16.622533333333333,False,index_out_of_range,on_off_index_out_of_range
+2260,0,Compact Fluorescent Lamp,OFF,338132,11.271066666666666,False,index_out_of_range,on_off_index_out_of_range;status_event_count_mismatch
+2260,2,Coffee maker,OFF,398486,13.282866666666667,False,index_out_of_range,on_off_index_out_of_range;status_event_count_mismatch
+2261,0,Compact Fluorescent Lamp,OFF,340713,11.3571,False,index_out_of_range,on_off_index_out_of_range;status_event_count_mismatch
+2261,1,Incandescent Light Bulb,OFF,381787,12.726233333333333,False,index_out_of_range,on_off_index_out_of_range;status_event_count_mismatch
+2263,2,Fridge defroster,OFF,302720,10.090666666666667,False,index_out_of_range,on_off_index_out_of_range;status_event_count_mismatch
+2263,1,Water kettle,OFF,356085,11.8695,False,index_out_of_range,on_off_index_out_of_range;status_event_count_mismatch
+2265,2,Fridge defroster,OFF,381373,12.712433333333333,False,index_out_of_range,on_off_index_out_of_range;status_event_count_mismatch
+2265,0,Compact Fluorescent Lamp,OFF,435946,14.531533333333334,False,index_out_of_range,on_off_index_out_of_range;status_event_count_mismatch
+2265,1,Water kettle,OFF,476894,15.896466666666667,False,index_out_of_range,on_off_index_out_of_range;status_event_count_mismatch
+2266,0,Water kettle,OFF,301289,10.042966666666667,False,index_out_of_range,on_off_index_out_of_range;status_event_count_mismatch
+2266,1,Hair Iron,OFF,340903,11.363433333333333,False,index_out_of_range,on_off_index_out_of_range;status_event_count_mismatch
+2266,2,Fridge,OFF,403398,13.4466,False,index_out_of_range,on_off_index_out_of_range;status_event_count_mismatch
+2268,1,Laptop,OFF,328804,10.960133333333333,False,index_out_of_range,on_off_index_out_of_range;status_event_count_mismatch
+2268,0,Water kettle,OFF,388929,12.9643,False,index_out_of_range,on_off_index_out_of_range;status_event_count_mismatch
+2268,2,Vacuum,OFF,446487,14.8829,False,index_out_of_range,on_off_index_out_of_range;status_event_count_mismatch
+2269,2,Coffee maker,OFF,402875,13.429166666666667,False,index_out_of_range,on_off_index_out_of_range;status_event_count_mismatch
+2269,0,Compact Fluorescent Lamp,OFF,474796,15.826533333333334,False,index_out_of_range,on_off_index_out_of_range;status_event_count_mismatch
+2269,1,Air Conditioner,OFF,521343,17.3781,False,index_out_of_range,on_off_index_out_of_range;status_event_count_mismatch
+2270,2,Coffee maker,ON,305424,10.1808,False,index_out_of_range,on_off_index_out_of_range;status_event_count_mismatch
+2270,1,Vacuum,ON,381314,12.710466666666667,False,index_out_of_range,on_off_index_out_of_range;status_event_count_mismatch
+2270,1,Vacuum,OFF,509209,16.973633333333332,False,index_out_of_range,on_off_index_out_of_range;status_event_count_mismatch
+2270,2,Coffee maker,OFF,567181,18.906033333333333,False,index_out_of_range,on_off_index_out_of_range;status_event_count_mismatch
+2270,0,Hair Iron,OFF,598352,19.945066666666666,False,index_out_of_range,on_off_index_out_of_range;status_event_count_mismatch
+2271,2,Coffee maker,OFF,419399,13.979966666666666,False,index_out_of_range,on_off_index_out_of_range;status_event_count_mismatch
+2271,0,Hair Iron,OFF,485736,16.1912,False,index_out_of_range,on_off_index_out_of_range;status_event_count_mismatch
+2271,1,Vacuum,OFF,548982,18.2994,False,index_out_of_range,on_off_index_out_of_range;status_event_count_mismatch
+2272,3,Fridge,OFF,412377,13.7459,False,index_out_of_range,on_off_index_out_of_range
+2272,2,Iron solder,ON,458050,15.268333333333333,False,index_out_of_range,on_off_index_out_of_range
+2272,1,Air Conditioner,OFF,488392,16.279733333333333,False,index_out_of_range,on_off_index_out_of_range
+2272,0,Incandescent Light Bulb,OFF,535149,17.8383,False,index_out_of_range,on_off_index_out_of_range
+2272,2,Iron solder,OFF,581251,19.375033333333334,False,index_out_of_range,on_off_index_out_of_range
+2273,0,Compact Fluorescent Lamp,OFF,328724,10.957466666666667,False,index_out_of_range,on_off_index_out_of_range;status_event_count_mismatch
+2273,1,Incandescent Light Bulb,OFF,364839,12.1613,False,index_out_of_range,on_off_index_out_of_range;status_event_count_mismatch
+2273,3,Fridge defroster,OFF,399335,13.311166666666667,False,index_out_of_range,on_off_index_out_of_range;status_event_count_mismatch
+2273,2,Fan,OFF,443883,14.7961,False,index_out_of_range,on_off_index_out_of_range;status_event_count_mismatch
+2275,0,Incandescent Light Bulb,OFF,371446,12.381533333333334,False,index_out_of_range,on_off_index_out_of_range;status_event_count_mismatch
+2275,2,Coffee maker,OFF,544795,18.159833333333335,False,index_out_of_range,on_off_index_out_of_range;status_event_count_mismatch
+2275,1,Water kettle,OFF,582830,19.427666666666667,False,index_out_of_range,on_off_index_out_of_range;status_event_count_mismatch
+2277,2,Coffee maker,OFF,376877,12.562566666666667,False,index_out_of_range,on_off_index_out_of_range;status_event_count_mismatch
+2277,0,Incandescent Light Bulb,OFF,437156,14.571866666666667,False,index_out_of_range,on_off_index_out_of_range;status_event_count_mismatch
+2279,2,Coffee maker,OFF,349788,11.6596,False,index_out_of_range,on_off_index_out_of_range;status_event_count_mismatch
+2279,1,Water kettle,OFF,370290,12.343,False,index_out_of_range,on_off_index_out_of_range;status_event_count_mismatch
+2279,0,Incandescent Light Bulb,OFF,415180,13.839333333333334,False,index_out_of_range,on_off_index_out_of_range;status_event_count_mismatch
+2281,2,Coffee maker,OFF,367968,12.2656,False,index_out_of_range,on_off_index_out_of_range;status_event_count_mismatch
+2281,0,Incandescent Light Bulb,OFF,413087,13.769566666666666,False,index_out_of_range,on_off_index_out_of_range;status_event_count_mismatch
+2283,0,Incandescent Light Bulb,ON,326056,10.868533333333334,False,index_out_of_range,on_off_index_out_of_range;status_event_count_mismatch
+2283,2,Coffee maker,OFF,417867,13.9289,False,index_out_of_range,on_off_index_out_of_range;status_event_count_mismatch
+2283,0,Incandescent Light Bulb,OFF,463649,15.454966666666667,False,index_out_of_range,on_off_index_out_of_range;status_event_count_mismatch
+2283,1,Water kettle,OFF,495019,16.500633333333333,False,index_out_of_range,on_off_index_out_of_range;status_event_count_mismatch
+2284,1,Water kettle,OFF,317192,10.573066666666668,False,index_out_of_range,on_off_index_out_of_range;status_event_count_mismatch
+2284,2,Coffee maker,OFF,395692,13.189733333333333,False,index_out_of_range,on_off_index_out_of_range;status_event_count_mismatch
+2285,2,Fridge,OFF,326297,10.876566666666667,False,index_out_of_range,on_off_index_out_of_range;status_event_count_mismatch
+2285,0,Water kettle,OFF,381230,12.707666666666666,False,index_out_of_range,on_off_index_out_of_range;status_event_count_mismatch
+2285,1,Air Conditioner,OFF,465084,15.5028,False,index_out_of_range,on_off_index_out_of_range;status_event_count_mismatch
+2291,1,Coffee maker,OFF,318006,10.6002,False,index_out_of_range,on_off_index_out_of_range;status_event_count_mismatch
+2291,0,Laptop,OFF,410956,13.698533333333334,False,index_out_of_range,on_off_index_out_of_range;status_event_count_mismatch
+2325,0,Blender,ON,315515,10.517166666666666,False,index_out_of_range,on_off_index_out_of_range
+2325,0,Blender,OFF,441779,14.725966666666666,False,index_out_of_range,on_off_index_out_of_range
+2325,1,Iron solder,OFF,484842,16.1614,False,index_out_of_range,on_off_index_out_of_range
+2334,1,Blender,OFF,403057,13.435233333333333,False,index_out_of_range,on_off_index_out_of_range;status_event_count_mismatch
+2341,1,Coffee maker,OFF,386704,12.890133333333333,False,index_out_of_range,on_off_index_out_of_range;status_event_count_mismatch
+2341,0,Blender,OFF,428012,14.267066666666667,False,index_out_of_range,on_off_index_out_of_range;status_event_count_mismatch
+2342,2,Fridge,OFF,348615,11.6205,False,index_out_of_range,on_off_index_out_of_range;status_event_count_mismatch
+2342,1,Hair Iron,OFF,412230,13.741,False,index_out_of_range,on_off_index_out_of_range;status_event_count_mismatch
+2343,2,Fridge,OFF,311935,10.397833333333333,False,index_out_of_range,on_off_index_out_of_range;status_event_count_mismatch
+2343,1,Laptop,OFF,391014,13.0338,False,index_out_of_range,on_off_index_out_of_range;status_event_count_mismatch
+2343,0,Blender,OFF,396664,13.222133333333334,False,index_out_of_range,on_off_index_out_of_range;status_event_count_mismatch
+2347,0,Compact Fluorescent Lamp,OFF,353836,11.794533333333334,False,index_out_of_range,on_off_index_out_of_range;status_event_count_mismatch
+2347,1,Incandescent Light Bulb,OFF,394153,13.138433333333333,False,index_out_of_range,on_off_index_out_of_range;status_event_count_mismatch

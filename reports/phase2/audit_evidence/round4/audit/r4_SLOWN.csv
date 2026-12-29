@@ -1,0 +1,133 @@
+fam,case,kind,t,true_dp,outcome,dp,sign_ok,status
+SLOWN,SLOWN base=300 lev=0.5 nz=flicker D=40,truth,3.84209708348603,40,found,39.54816992245924,True,Verified
+SLOWN,SLOWN base=300 lev=0.5 nz=flicker D=40,row,3.842766666666667,nan,ok,39.54816992245924,nan,Verified
+SLOWN,SLOWN base=300 lev=0.5 nz=flicker D=-150,truth,3.063238644483602,-150,found,-149.77990456633052,True,Verified
+SLOWN,SLOWN base=300 lev=0.5 nz=flicker D=-150,row,3.0633333333333335,nan,ok,-149.77990456633052,nan,Verified
+SLOWN,SLOWN base=300 lev=0.5 nz=lf D=40,truth,3.565710428176354,40,found,40.15923754929793,True,Verified
+SLOWN,SLOWN base=300 lev=0.5 nz=lf D=40,row,3.5521666666666665,nan,ok,40.15923754929793,nan,Verified
+SLOWN,SLOWN base=300 lev=0.5 nz=lf D=-150,truth,2.1732875931573243,-150,found,-149.44054343340372,True,Verified
+SLOWN,SLOWN base=300 lev=0.5 nz=lf D=-150,row,2.1706666666666665,nan,ok,-149.44054343340372,nan,Verified
+SLOWN,SLOWN base=300 lev=0.5 nz=flicker+white D=40,truth,2.0057458372436354,40,found,39.33519259210664,True,Verified
+SLOWN,SLOWN base=300 lev=0.5 nz=flicker+white D=40,row,2.0069333333333335,nan,ok,39.33519259210664,nan,Verified
+SLOWN,SLOWN base=300 lev=0.5 nz=flicker+white D=-150,truth,3.9404451720708904,-150,found,-149.69995439642946,True,Verified
+SLOWN,SLOWN base=300 lev=0.5 nz=flicker+white D=-150,row,3.9292,nan,ok,-149.69995439642946,nan,Verified
+SLOWN,SLOWN base=300 lev=1.0 nz=flicker D=40,truth,3.4313822955022983,40,found,40.63579138537051,True,Verified
+SLOWN,SLOWN base=300 lev=1.0 nz=flicker D=40,row,3.4185666666666665,nan,ok,40.63579138537051,nan,Verified
+SLOWN,SLOWN base=300 lev=1.0 nz=flicker D=-150,truth,2.245373990004687,-150,found,-150.66017331624465,True,Verified
+SLOWN,SLOWN base=300 lev=1.0 nz=flicker D=-150,row,2.2319666666666667,nan,ok,-150.66017331624465,nan,Verified
+SLOWN,SLOWN base=300 lev=1.0 nz=lf D=40,truth,2.2281837542653626,40,found,40.95474840023053,True,Verified
+SLOWN,SLOWN base=300 lev=1.0 nz=lf D=40,row,2.2196666666666665,nan,ok,40.95474840023053,nan,Verified
+SLOWN,SLOWN base=300 lev=1.0 nz=lf D=-150,truth,2.8930565826572847,-150,found,-150.88244838605993,True,Verified
+SLOWN,SLOWN base=300 lev=1.0 nz=lf D=-150,row,2.8871333333333333,nan,ok,-150.88244838605993,nan,Verified
+SLOWN,SLOWN base=300 lev=1.0 nz=flicker+white D=40,truth,3.488235134515306,40,found,39.04400793108783,True,Uncertain: unsteady pre-window; ΔP from jump
+SLOWN,SLOWN base=300 lev=1.0 nz=flicker+white D=40,row,3.4750666666666667,nan,ok,39.04400793108783,nan,Uncertain: unsteady pre-window; ΔP from jump
+SLOWN,SLOWN base=300 lev=1.0 nz=flicker+white D=-150,truth,3.137447450450893,-150,found,-150.1596396894933,True,Verified
+SLOWN,SLOWN base=300 lev=1.0 nz=flicker+white D=-150,row,3.1369666666666665,nan,ok,-150.1596396894933,nan,Verified
+SLOWN,SLOWN base=300 lev=2.0 nz=flicker D=40,truth,3.9703964464797554,40,found,39.21814002073302,True,Verified
+SLOWN,SLOWN base=300 lev=2.0 nz=flicker D=40,row,3.961,nan,ok,39.21814002073302,nan,Verified
+SLOWN,SLOWN base=300 lev=2.0 nz=flicker D=-150,truth,2.7841527055883235,-150,found,-150.35618429363296,True,Verified
+SLOWN,SLOWN base=300 lev=2.0 nz=flicker D=-150,row,2.7796,nan,ok,-150.35618429363296,nan,Verified
+SLOWN,SLOWN base=300 lev=2.0 nz=lf D=40,truth,3.385227608268371,40,found,40.04872236949916,True,Uncertain: unsteady pre-window; ΔP from jump
+SLOWN,SLOWN base=300 lev=2.0 nz=lf D=40,row,3.3783666666666665,nan,ok,40.04872236949916,nan,Uncertain: unsteady pre-window; ΔP from jump
+SLOWN,SLOWN base=300 lev=2.0 nz=lf D=-150,truth,2.572967116342395,-150,found,-146.24378726097825,True,Verified
+SLOWN,SLOWN base=300 lev=2.0 nz=lf D=-150,row,2.5726333333333335,nan,ok,-146.24378726097825,nan,Verified
+SLOWN,SLOWN base=300 lev=2.0 nz=flicker+white D=40,truth,3.811873415790642,40,found,39.79668566871766,True,Verified
+SLOWN,SLOWN base=300 lev=2.0 nz=flicker+white D=40,row,3.7986,nan,ok,39.79668566871766,nan,Verified
+SLOWN,SLOWN base=300 lev=2.0 nz=flicker+white D=-150,truth,3.5703624736127386,-150,found,-149.55802439120748,True,Verified
+SLOWN,SLOWN base=300 lev=2.0 nz=flicker+white D=-150,row,3.5596666666666668,nan,ok,-149.55802439120748,nan,Verified
+SLOWN,SLOWN base=1500 lev=0.5 nz=flicker D=40,truth,3.6929937662393266,40,found,41.29772750025995,True,Verified
+SLOWN,SLOWN base=1500 lev=0.5 nz=flicker D=40,row,3.6870333333333334,nan,ok,41.29772750025995,nan,Verified
+SLOWN,SLOWN base=1500 lev=0.5 nz=flicker D=40,extra,4.4873,nan,ok,-6.709567772494211,nan,"Uncertain: level change below minimum ΔP (spike, cancelling switches, or a jump at the noise limit); ΔP from jump"
+SLOWN,SLOWN base=1500 lev=0.5 nz=flicker D=-150,truth,2.0133533617411183,-150,found,-152.88735937432057,True,Verified
+SLOWN,SLOWN base=1500 lev=0.5 nz=flicker D=-150,row,1.9998333333333334,nan,ok,-152.88735937432057,nan,Verified
+SLOWN,SLOWN base=1500 lev=0.5 nz=lf D=40,truth,2.6157390781021554,40,found,44.82658582539261,True,Uncertain: gradual or multi-step change
+SLOWN,SLOWN base=1500 lev=0.5 nz=lf D=40,row,2.6025,nan,ok,44.82658582539261,nan,Uncertain: gradual or multi-step change
+SLOWN,SLOWN base=1500 lev=0.5 nz=lf D=-150,truth,3.337782306853665,-150,found,-154.91055899331695,True,Verified
+SLOWN,SLOWN base=1500 lev=0.5 nz=lf D=-150,row,3.2984333333333336,nan,ok,-154.91055899331695,nan,Verified
+SLOWN,SLOWN base=1500 lev=0.5 nz=flicker+white D=40,truth,3.8084590079715257,40,found,37.28632709032081,True,Uncertain: transient after switch (inrush or another switch; ΔP = settled change)
+SLOWN,SLOWN base=1500 lev=0.5 nz=flicker+white D=40,row,3.8012,nan,ok,37.28632709032081,nan,Uncertain: transient after switch (inrush or another switch; ΔP = settled change)
+SLOWN,SLOWN base=1500 lev=0.5 nz=flicker+white D=-150,truth,2.7619288286002392,-150,found,-147.88901941960467,True,Verified
+SLOWN,SLOWN base=1500 lev=0.5 nz=flicker+white D=-150,row,2.7619666666666665,nan,ok,-147.88901941960467,nan,Verified
+SLOWN,SLOWN base=1500 lev=1.0 nz=flicker D=40,truth,3.4002119428301842,40,found,34.8774186002654,True,Uncertain: background ramp; ΔP from jump
+SLOWN,SLOWN base=1500 lev=1.0 nz=flicker D=40,row,3.3894,nan,ok,34.8774186002654,nan,Uncertain: background ramp; ΔP from jump
+SLOWN,SLOWN base=1500 lev=1.0 nz=flicker D=-150,truth,3.4978145172074955,-150,found,-150.74111030353743,True,Verified
+SLOWN,SLOWN base=1500 lev=1.0 nz=flicker D=-150,row,3.4931,nan,ok,-150.74111030353743,nan,Verified
+SLOWN,SLOWN base=1500 lev=1.0 nz=lf D=40,truth,3.54620752755885,40,found,40.284426789103236,True,Uncertain: background ramp; ΔP from jump
+SLOWN,SLOWN base=1500 lev=1.0 nz=lf D=40,row,3.5390333333333333,nan,ok,40.284426789103236,nan,Uncertain: background ramp; ΔP from jump
+SLOWN,SLOWN base=1500 lev=1.0 nz=lf D=-150,truth,2.9868891862593268,-150,found,-149.59849915843984,True,Uncertain: background ramp; ΔP from jump
+SLOWN,SLOWN base=1500 lev=1.0 nz=lf D=-150,row,2.9851,nan,ok,-149.59849915843984,nan,Uncertain: background ramp; ΔP from jump
+SLOWN,SLOWN base=1500 lev=1.0 nz=flicker+white D=40,truth,3.5301736808216364,40,found,39.58617851699296,True,Uncertain: post-switch level not sustained (inrush plateau or continuing change)
+SLOWN,SLOWN base=1500 lev=1.0 nz=flicker+white D=40,row,3.5236666666666667,nan,ok,39.58617851699296,nan,Uncertain: post-switch level not sustained (inrush plateau or continuing change)
+SLOWN,SLOWN base=1500 lev=1.0 nz=flicker+white D=-150,truth,2.055979275547742,-150,found,-150.1924554537443,True,Uncertain: next candidate too close; background ramp; ΔP from jump
+SLOWN,SLOWN base=1500 lev=1.0 nz=flicker+white D=-150,row,2.0486666666666666,nan,ok,-150.1924554537443,nan,Uncertain: next candidate too close; background ramp; ΔP from jump
+SLOWN,SLOWN base=1500 lev=2.0 nz=flicker D=0,extra,4.2252,nan,ok,-18.333434558454655,nan,Uncertain: next candidate too close; ΔP from jump
+SLOWN,SLOWN base=1500 lev=2.0 nz=flicker D=0,extra,4.3419,nan,ok,-20.304470615441687,nan,Uncertain: background ramp; unsteady pre-window; ΔP from jump
+SLOWN,SLOWN base=1500 lev=2.0 nz=flicker D=0,extra,5.825733333333333,nan,ok,19.059591179641984,nan,Uncertain: next candidate too close; background ramp; ΔP from jump
+SLOWN,SLOWN base=1500 lev=2.0 nz=flicker D=40,truth,2.113952900213488,40,found,38.12802710153346,True,Uncertain: background ramp; post-switch level not sustained (inrush plateau or continuing change); ΔP from jump
+SLOWN,SLOWN base=1500 lev=2.0 nz=flicker D=40,row,2.1023,nan,ok,38.12802710153346,nan,Uncertain: background ramp; post-switch level not sustained (inrush plateau or continuing change); ΔP from jump
+SLOWN,SLOWN base=1500 lev=2.0 nz=flicker D=40,extra,4.9199,nan,ok,27.43296588478961,nan,"Uncertain: background ramp; level change below minimum ΔP (spike, cancelling switches, or a jump at the noise limit); ΔP from jump"
+SLOWN,SLOWN base=1500 lev=2.0 nz=flicker D=-150,truth,2.300443782422321,-150,found,-156.33210965117541,True,Verified
+SLOWN,SLOWN base=1500 lev=2.0 nz=flicker D=-150,extra,0.42113333333333336,nan,ok,-19.916443335154327,nan,Uncertain: background ramp; unsteady pre-window; ΔP from jump
+SLOWN,SLOWN base=1500 lev=2.0 nz=flicker D=-150,row,2.2884333333333333,nan,ok,-156.33210965117541,nan,Verified
+SLOWN,SLOWN base=1500 lev=2.0 nz=flicker D=-150,extra,4.722566666666666,nan,ok,-19.644130075533212,nan,"Uncertain: background ramp; post-switch level not sustained (inrush plateau or continuing change); level change below minimum ΔP (spike, cancelling switches, or a jump at the noise limit); ΔP from jump"
+SLOWN,SLOWN base=1500 lev=2.0 nz=lf D=40,truth,2.4027483901687186,40,found,26.632793005803023,True,Uncertain: next candidate too close; transient after switch (inrush or another switch; ΔP = settled change)
+SLOWN,SLOWN base=1500 lev=2.0 nz=lf D=40,row,2.3947666666666665,nan,ok,26.632793005803023,nan,Uncertain: next candidate too close; transient after switch (inrush or another switch; ΔP = settled change)
+SLOWN,SLOWN base=1500 lev=2.0 nz=lf D=-150,truth,3.0259255326106933,-150,found,-148.95335219719072,True,Uncertain: next candidate too close; background ramp; ΔP from jump
+SLOWN,SLOWN base=1500 lev=2.0 nz=lf D=-150,row,3.0212333333333334,nan,ok,-148.95335219719072,nan,Uncertain: next candidate too close; background ramp; ΔP from jump
+SLOWN,SLOWN base=1500 lev=2.0 nz=flicker+white D=0,extra,5.1193333333333335,nan,ok,-32.38626995411755,nan,Uncertain: ΔP magnitude uncertain (jump and settled change differ beyond 3 W / 10 %)
+SLOWN,SLOWN base=1500 lev=2.0 nz=flicker+white D=40,truth,2.1566378855094186,40,found,40.663652006531265,True,Uncertain: background ramp; unsteady pre-window; ΔP from jump
+SLOWN,SLOWN base=1500 lev=2.0 nz=flicker+white D=40,row,2.1571333333333333,nan,ok,40.663652006531265,nan,Uncertain: background ramp; unsteady pre-window; ΔP from jump
+SLOWN,SLOWN base=1500 lev=2.0 nz=flicker+white D=40,extra,6.491933333333333,nan,ok,26.977772171854895,nan,"Uncertain: background ramp; level change below minimum ΔP (spike, cancelling switches, or a jump at the noise limit); ΔP from jump"
+SLOWN,SLOWN base=1500 lev=2.0 nz=flicker+white D=-150,truth,2.8722733790154855,-150,found,-158.17005845860785,True,Uncertain: background ramp; ΔP from jump
+SLOWN,SLOWN base=1500 lev=2.0 nz=flicker+white D=-150,row,2.8674333333333335,nan,ok,-158.17005845860785,nan,Uncertain: background ramp; ΔP from jump
+SLOWN,SLOWN base=3000 lev=0.5 nz=flicker D=40,truth,3.3758511576253842,40,found,30.617905123552646,True,Uncertain: transient after switch (inrush or another switch; ΔP = settled change)
+SLOWN,SLOWN base=3000 lev=0.5 nz=flicker D=40,row,3.3706,nan,ok,30.617905123552646,nan,Uncertain: transient after switch (inrush or another switch; ΔP = settled change)
+SLOWN,SLOWN base=3000 lev=0.5 nz=flicker D=-150,truth,2.677153751492652,-150,found,-146.65992944484515,True,Uncertain: background ramp; ΔP from jump
+SLOWN,SLOWN base=3000 lev=0.5 nz=flicker D=-150,row,2.6721333333333335,nan,ok,-146.65992944484515,nan,Uncertain: background ramp; ΔP from jump
+SLOWN,SLOWN base=3000 lev=0.5 nz=lf D=40,truth,2.9475763372927277,40,found,40.149530067428714,True,Uncertain: background ramp; ΔP from jump
+SLOWN,SLOWN base=3000 lev=0.5 nz=lf D=40,row,2.9458333333333333,nan,ok,40.149530067428714,nan,Uncertain: background ramp; ΔP from jump
+SLOWN,SLOWN base=3000 lev=0.5 nz=lf D=-150,truth,3.479515636996696,-150,found,-149.473126385883,True,Uncertain: next candidate too close; background ramp; ΔP from jump
+SLOWN,SLOWN base=3000 lev=0.5 nz=lf D=-150,row,3.4747,nan,ok,-149.473126385883,nan,Uncertain: next candidate too close; background ramp; ΔP from jump
+SLOWN,SLOWN base=3000 lev=0.5 nz=flicker+white D=40,truth,3.574127412962563,40,found,44.42519915306684,True,Uncertain: background ramp; ΔP from jump
+SLOWN,SLOWN base=3000 lev=0.5 nz=flicker+white D=40,row,3.5783,nan,ok,44.42519915306684,nan,Uncertain: background ramp; ΔP from jump
+SLOWN,SLOWN base=3000 lev=0.5 nz=flicker+white D=-150,truth,3.9127881052761984,-150,found,-149.66704920904795,True,Verified
+SLOWN,SLOWN base=3000 lev=0.5 nz=flicker+white D=-150,row,3.9078333333333335,nan,ok,-149.66704920904795,nan,Verified
+SLOWN,SLOWN base=3000 lev=1.0 nz=flicker D=40,truth,3.861178129828299,40,found,54.217176925611966,True,Uncertain: ΔP magnitude uncertain (jump and settled change differ beyond 3 W / 10 %)
+SLOWN,SLOWN base=3000 lev=1.0 nz=flicker D=40,extra,2.7352,nan,ok,-21.427448053402713,nan,"Uncertain: background ramp; level change below minimum ΔP (spike, cancelling switches, or a jump at the noise limit); ΔP from jump"
+SLOWN,SLOWN base=3000 lev=1.0 nz=flicker D=40,row,3.8522333333333334,nan,ok,54.217176925611966,nan,Uncertain: ΔP magnitude uncertain (jump and settled change differ beyond 3 W / 10 %)
+SLOWN,SLOWN base=3000 lev=1.0 nz=flicker D=-150,truth,3.619251887230442,-150,found,-151.62297449158132,True,Uncertain: background ramp; ΔP from jump
+SLOWN,SLOWN base=3000 lev=1.0 nz=flicker D=-150,row,3.6171,nan,ok,-151.62297449158132,nan,Uncertain: background ramp; ΔP from jump
+SLOWN,SLOWN base=3000 lev=1.0 nz=lf D=40,truth,3.8202418141117738,40,found,40.240266303714634,True,Uncertain: background ramp; ΔP from jump
+SLOWN,SLOWN base=3000 lev=1.0 nz=lf D=40,row,3.827733333333333,nan,ok,40.240266303714634,nan,Uncertain: background ramp; ΔP from jump
+SLOWN,SLOWN base=3000 lev=1.0 nz=lf D=-150,truth,2.920117470717324,-150,found,-150.25309943779394,True,Uncertain: background ramp; ΔP from jump
+SLOWN,SLOWN base=3000 lev=1.0 nz=lf D=-150,row,2.8762333333333334,nan,ok,-150.25309943779394,nan,Uncertain: background ramp; ΔP from jump
+SLOWN,SLOWN base=3000 lev=1.0 nz=flicker+white D=40,truth,3.306026594186971,40,found,40.88707210725579,True,Uncertain: background ramp; ΔP from jump
+SLOWN,SLOWN base=3000 lev=1.0 nz=flicker+white D=40,row,3.3114333333333335,nan,ok,40.88707210725579,nan,Uncertain: background ramp; ΔP from jump
+SLOWN,SLOWN base=3000 lev=1.0 nz=flicker+white D=40,extra,6.3291,nan,ok,-25.030015590603398,nan,"Uncertain: next candidate too close; background ramp; level change below minimum ΔP (spike, cancelling switches, or a jump at the noise limit); ΔP from jump"
+SLOWN,SLOWN base=3000 lev=1.0 nz=flicker+white D=-150,truth,3.9663567837481897,-150,found,-152.27094815454802,True,Verified
+SLOWN,SLOWN base=3000 lev=1.0 nz=flicker+white D=-150,row,3.9471,nan,ok,-152.27094815454802,nan,Verified
+SLOWN,SLOWN base=3000 lev=2.0 nz=flicker D=0,extra,1.4032,nan,ok,37.08163580875316,nan,"Uncertain: level change below minimum ΔP (spike, cancelling switches, or a jump at the noise limit); ΔP from jump"
+SLOWN,SLOWN base=3000 lev=2.0 nz=flicker D=0,extra,1.9867,nan,ok,-39.76148718619652,nan,Uncertain: next candidate too close; background ramp; ΔP from jump
+SLOWN,SLOWN base=3000 lev=2.0 nz=flicker D=0,extra,3.0037333333333334,nan,ok,38.37825380688946,nan,Uncertain: next candidate too close; background ramp; unsteady pre-window; ΔP from jump
+SLOWN,SLOWN base=3000 lev=2.0 nz=flicker D=0,extra,4.254133333333334,nan,ok,-34.23036853797794,nan,Uncertain: next candidate too close; background ramp; unsteady pre-window; ΔP from jump
+SLOWN,SLOWN base=3000 lev=2.0 nz=flicker D=0,extra,4.4542,nan,ok,43.80178973201464,nan,Uncertain: next candidate too close; ΔP from jump
+SLOWN,SLOWN base=3000 lev=2.0 nz=flicker D=0,extra,5.0544,nan,ok,41.36700221834781,nan,"Uncertain: background ramp; post-switch level not sustained (inrush plateau or continuing change); level change below minimum ΔP (spike, cancelling switches, or a jump at the noise limit); ΔP from jump"
+SLOWN,SLOWN base=3000 lev=2.0 nz=flicker D=0,extra,6.588233333333333,nan,ok,-43.04186360877384,nan,"Uncertain: background ramp; level change below minimum ΔP (spike, cancelling switches, or a jump at the noise limit); ΔP from jump"
+SLOWN,SLOWN base=3000 lev=2.0 nz=flicker D=40,truth,3.1880508493311392,40,lost,nan,nan,
+SLOWN,SLOWN base=3000 lev=2.0 nz=flicker D=40,extra,2.2759,nan,ok,-44.574904773442995,nan,Uncertain: background ramp; ΔP from jump
+SLOWN,SLOWN base=3000 lev=2.0 nz=flicker D=40,extra,3.6430333333333333,nan,ok,44.54221843171945,nan,"Uncertain: background ramp; level change below minimum ΔP (spike, cancelling switches, or a jump at the noise limit); ΔP from jump"
+SLOWN,SLOWN base=3000 lev=2.0 nz=flicker D=-150,truth,2.2853815911713906,-150,found,-137.07730036278554,True,Uncertain: transient after switch (inrush or another switch; ΔP = settled change); post-switch level not sustained (inrush plateau or continuing change)
+SLOWN,SLOWN base=3000 lev=2.0 nz=flicker D=-150,row,2.2858666666666667,nan,ok,-137.07730036278554,nan,Uncertain: transient after switch (inrush or another switch; ΔP = settled change); post-switch level not sustained (inrush plateau or continuing change)
+SLOWN,SLOWN base=3000 lev=2.0 nz=flicker D=-150,extra,2.9694333333333334,nan,ok,-42.61709429897746,nan,Uncertain: next candidate too close; background ramp; possible multiple switches within the transition; ΔP from jump
+SLOWN,SLOWN base=3000 lev=2.0 nz=flicker D=-150,extra,3.186166666666667,nan,ok,43.52687452136024,nan,Uncertain: background ramp; unsteady pre-window; ΔP from jump
+SLOWN,SLOWN base=3000 lev=2.0 nz=lf D=40,truth,2.111026722179984,40,found,44.80311659206245,True,Uncertain: unsteady pre-window; post-switch level not sustained (inrush plateau or continuing change); ΔP from jump
+SLOWN,SLOWN base=3000 lev=2.0 nz=lf D=40,row,2.1373,nan,ok,44.80311659206245,nan,Uncertain: unsteady pre-window; post-switch level not sustained (inrush plateau or continuing change); ΔP from jump
+SLOWN,SLOWN base=3000 lev=2.0 nz=lf D=-150,truth,3.117790398904078,-150,found,-148.8692921534266,True,Uncertain: background ramp; ΔP from jump
+SLOWN,SLOWN base=3000 lev=2.0 nz=lf D=-150,row,3.1213,nan,ok,-148.8692921534266,nan,Uncertain: background ramp; ΔP from jump
+SLOWN,SLOWN base=3000 lev=2.0 nz=flicker+white D=0,extra,3.911,nan,ok,-43.69381444118471,nan,Uncertain: background ramp; unsteady post-window; ΔP from jump
+SLOWN,SLOWN base=3000 lev=2.0 nz=flicker+white D=40,truth,2.1989769756725748,40,found,78.03723420005008,True,Uncertain: ΔP magnitude uncertain (jump and settled change differ beyond 3 W / 10 %); post-switch level not sustained (inrush plateau or continuing change)
+SLOWN,SLOWN base=3000 lev=2.0 nz=flicker+white D=40,row,2.185433333333333,nan,ok,78.03723420005008,nan,Uncertain: ΔP magnitude uncertain (jump and settled change differ beyond 3 W / 10 %); post-switch level not sustained (inrush plateau or continuing change)
+SLOWN,SLOWN base=3000 lev=2.0 nz=flicker+white D=-150,truth,2.0092503462822084,-150,found,-119.3658420343586,True,Uncertain: transient after switch (inrush or another switch; ΔP = settled change); post-switch level not sustained (inrush plateau or continuing change)
+SLOWN,SLOWN base=3000 lev=2.0 nz=flicker+white D=-150,row,2.0050666666666666,nan,ok,-119.3658420343586,nan,Uncertain: transient after switch (inrush or another switch; ΔP = settled change); post-switch level not sustained (inrush plateau or continuing change)
+SLOWN,SLOWN base=3000 lev=2.0 nz=flicker+white D=-150,extra,2.5886,nan,ok,-62.64527061128547,nan,"Uncertain: level change below minimum ΔP (spike, cancelling switches, or a jump at the noise limit); ΔP from jump; contains another switch during settling (split)"
+SLOWN,SLOWN base=3000 lev=2.0 nz=flicker+white D=-150,extra,2.8053333333333335,nan,ok,-50.25889923020577,nan,Uncertain: switch inside transition of previous candidate

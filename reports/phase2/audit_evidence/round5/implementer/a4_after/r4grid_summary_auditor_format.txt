@@ -1,0 +1,49 @@
+
+######## HOLD: runs=240 truths=336
+truth outcomes: {'found': 336}
+found status: {'Verified': 232, 'Uncertain': 104} wrong sign: 0
+bad Verified rows: 0 of Verified 464
+extras: 0 {}
+
+######## PAIR: runs=189 truths=378
+truth outcomes: {'found': 330, 'lost': 46, 'late': 2}
+found status: {'Uncertain': 332} wrong sign: 11
+bad Verified rows: 0 of Verified 0
+wrong-sign truths:
+                                     case  true_dp            dp                                                                                                                                                status
+237            PAIR -60/200 gap=3 nz=none    -60.0  1.400007e+02                   Uncertain: possible multiple switches within the transition; transient after switch (inrush or another switch; ΔP = settled change)
+240           PAIR -60/200 gap=3 nz=white    -60.0  1.399715e+02                   Uncertain: possible multiple switches within the transition; transient after switch (inrush or another switch; ΔP = settled change)
+243   PAIR -60/200 gap=3 nz=flicker+white    -60.0  1.435801e+02  Uncertain: background ramp; possible multiple switches within the transition; transient after switch (inrush or another switch; ΔP = settled change)
+321          PAIR 500/-500 gap=3 nz=white    500.0 -7.477656e-02                                      Uncertain: possible cancelling ON/OFF pair (not an appliance signature; ΔP = net change) (excursion about 500 W)
+324  PAIR 500/-500 gap=3 nz=flicker+white    500.0 -3.159042e+00                                      Uncertain: possible cancelling ON/OFF pair (not an appliance signature; ΔP = net change) (excursion about 497 W)
+330          PAIR 500/-500 gap=4 nz=white    500.0 -1.219496e-02                                      Uncertain: possible cancelling ON/OFF pair (not an appliance signature; ΔP = net change) (excursion about 500 W)
+340          PAIR 500/-500 gap=5 nz=white    500.0 -3.219879e-02                                      Uncertain: possible cancelling ON/OFF pair (not an appliance signature; ΔP = net change) (excursion about 500 W)
+397            PAIR 80/-80 gap=3 nz=white     80.0 -2.902982e-03                                       Uncertain: possible cancelling ON/OFF pair (not an appliance signature; ΔP = net change) (excursion about 80 W)
+406            PAIR 80/-80 gap=4 nz=white     80.0 -1.355325e-02                                       Uncertain: possible cancelling ON/OFF pair (not an appliance signature; ΔP = net change) (excursion about 81 W)
+409    PAIR 80/-80 gap=4 nz=flicker+white     80.0 -6.354465e-01                                       Uncertain: possible cancelling ON/OFF pair (not an appliance signature; ΔP = net change) (excursion about 79 W)
+412             PAIR 80/-80 gap=5 nz=none     80.0 -6.679710e-07                                       Uncertain: possible cancelling ON/OFF pair (not an appliance signature; ΔP = net change) (excursion about 80 W)
+extras: 0 {}
+
+######## RAMPJ: runs=320 truths=320
+truth outcomes: {'found': 303, 'lost': 16, 'late': 1}
+found status: {'Uncertain': 304} wrong sign: 0
+bad Verified rows: 0 of Verified 0
+extras: 5 {'Uncertain': 5}
+
+######## SLOWN: runs=54 truths=54
+truth outcomes: {'found': 49, 'lost': 5}
+found status: {'Uncertain': 31, 'Verified': 18} wrong sign: 0
+bad Verified rows: 0 of Verified 36
+extras: 0 {}
+
+######## SOFT: runs=270 truths=270
+truth outcomes: {'found': 199, 'lost': 69, 'late': 2}
+found status: {'Uncertain': 201} wrong sign: 0
+bad Verified rows: 0 of Verified 0
+extras: 7 {'Uncertain': 7}
+
+######## SOFT2: runs=180 truths=180
+truth outcomes: {'found': 161, 'lost': 15, 'late': 4}
+found status: {'Uncertain': 165} wrong sign: 0
+bad Verified rows: 0 of Verified 0
+extras: 2 {'Uncertain': 2}

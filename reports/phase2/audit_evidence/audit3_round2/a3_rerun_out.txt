@@ -1,0 +1,123 @@
+S1 +500W step (Q=200): true=1 cands=1 shown=1 rejected=0 missed=0 extra=0 sigma=0.000 f_est=60.000 winPASS=True
+   true t=2.0137 dP=+500.0 dQ=+200.0 dI=+4.4371 | got ON t_err=-0.27cyc dP_err=-0.00 dQ_err=+0.00 dI_err=-0.0000 [Verified]
+S2 -800W step (Q=-150 capacitive): true=1 cands=1 shown=1 rejected=0 missed=0 extra=0 sigma=0.000 f_est=60.000 winPASS=True
+   true t=3.3011 dP=-800.0 dQ=+150.0 dI=-6.7701 | got OFF t_err=-0.51cyc dP_err=+0.00 dQ_err=+0.00 dI_err=+0.0000 [Verified]
+S3 small +6W ON/OFF clean: true=2 cands=2 shown=2 rejected=0 missed=0 extra=0 sigma=0.000 f_est=60.000 winPASS=True
+   true t=2.0071 dP=+6.0 dQ=+0.0 dI=+0.0493 | got ON t_err=+0.13cyc dP_err=+0.00 dQ_err=+0.00 dI_err=+0.0000 [Verified]
+   true t=4.0119 dP=-6.0 dQ=+0.0 dI=-0.0493 | got OFF t_err=-0.16cyc dP_err=+0.00 dQ_err=+0.00 dI_err=+0.0000 [Verified]
+S3 small +10W ON/OFF clean: true=2 cands=2 shown=2 rejected=0 missed=0 extra=0 sigma=0.000 f_est=60.000 winPASS=True
+   true t=2.0071 dP=+10.0 dQ=+0.0 dI=+0.0822 | got ON t_err=+0.13cyc dP_err=+0.00 dQ_err=-0.00 dI_err=-0.0000 [Verified]
+   true t=4.0119 dP=-10.0 dQ=+0.0 dI=-0.0822 | got OFF t_err=-0.16cyc dP_err=+0.00 dQ_err=-0.00 dI_err=+0.0000 [Verified]
+S3 small +12W ON/OFF clean: true=2 cands=2 shown=2 rejected=0 missed=0 extra=0 sigma=0.000 f_est=60.000 winPASS=True
+   true t=2.0071 dP=+12.0 dQ=+0.0 dI=+0.0987 | got ON t_err=+0.13cyc dP_err=+0.00 dQ_err=+0.00 dI_err=+0.0000 [Verified]
+   true t=4.0119 dP=-12.0 dQ=+0.0 dI=-0.0987 | got OFF t_err=-0.16cyc dP_err=+0.00 dQ_err=+0.00 dI_err=+0.0000 [Verified]
+S3 small +15W ON/OFF clean: true=2 cands=2 shown=2 rejected=0 missed=0 extra=0 sigma=0.000 f_est=60.000 winPASS=True
+   true t=2.0071 dP=+15.0 dQ=+0.0 dI=+0.1234 | got ON t_err=+0.13cyc dP_err=+0.00 dQ_err=+0.00 dI_err=-0.0000 [Verified]
+   true t=4.0119 dP=-15.0 dQ=+0.0 dI=-0.1234 | got OFF t_err=-0.16cyc dP_err=+0.00 dQ_err=+0.00 dI_err=+0.0000 [Verified]
+S3 small +20W ON/OFF clean: true=2 cands=2 shown=2 rejected=0 missed=0 extra=0 sigma=0.000 f_est=60.000 winPASS=True
+   true t=2.0071 dP=+20.0 dQ=+0.0 dI=+0.1645 | got ON t_err=+0.13cyc dP_err=+0.00 dQ_err=+0.00 dI_err=-0.0000 [Verified]
+   true t=4.0119 dP=-20.0 dQ=+0.0 dI=-0.1645 | got OFF t_err=-0.16cyc dP_err=+0.00 dQ_err=+0.00 dI_err=+0.0000 [Verified]
+S4 small 10W noisy seed0: true=2 cands=2 shown=2 rejected=0 missed=0 extra=0 sigma=0.307 f_est=59.999 winPASS=True
+   true t=2.0071 dP=+10.0 dQ=+0.0 dI=+0.0822 | got ON t_err=+0.13cyc dP_err=+0.08 dQ_err=-0.13 dI_err=+0.0016 [Verified]
+   true t=4.0119 dP=-10.0 dQ=+0.0 dI=-0.0822 | got OFF t_err=-0.16cyc dP_err=-0.05 dQ_err=+0.05 dI_err=-0.0009 [Verified]
+S4 small 10W noisy seed1: true=2 cands=2 shown=2 rejected=0 missed=0 extra=0 sigma=0.327 f_est=60.000 winPASS=True
+   true t=2.0071 dP=+10.0 dQ=+0.0 dI=+0.0822 | got ON t_err=+0.13cyc dP_err=+0.04 dQ_err=-0.06 dI_err=+0.0007 [Verified]
+   true t=4.0119 dP=-10.0 dQ=+0.0 dI=-0.0822 | got OFF t_err=-0.16cyc dP_err=+0.05 dQ_err=-0.05 dI_err=+0.0000 [Verified]
+S4 small 10W noisy seed2: true=2 cands=2 shown=2 rejected=0 missed=0 extra=0 sigma=0.358 f_est=60.000 winPASS=True
+   true t=2.0071 dP=+10.0 dQ=+0.0 dI=+0.0822 | got ON t_err=+0.13cyc dP_err=-0.12 dQ_err=-0.04 dI_err=-0.0012 [Verified]
+   true t=4.0119 dP=-10.0 dQ=+0.0 dI=-0.0822 | got OFF t_err=-0.16cyc dP_err=-0.25 dQ_err=-0.06 dI_err=-0.0024 [Verified]
+S4 small 15W noisy seed0: true=2 cands=2 shown=2 rejected=0 missed=0 extra=0 sigma=0.308 f_est=59.999 winPASS=True
+   true t=2.0071 dP=+15.0 dQ=+0.0 dI=+0.1234 | got ON t_err=+0.13cyc dP_err=+0.08 dQ_err=-0.13 dI_err=+0.0016 [Verified]
+   true t=4.0119 dP=-15.0 dQ=+0.0 dI=-0.1234 | got OFF t_err=-0.16cyc dP_err=-0.05 dQ_err=+0.05 dI_err=-0.0009 [Verified]
+S4 small 15W noisy seed1: true=2 cands=2 shown=2 rejected=0 missed=0 extra=0 sigma=0.327 f_est=60.000 winPASS=True
+   true t=2.0071 dP=+15.0 dQ=+0.0 dI=+0.1234 | got ON t_err=+0.13cyc dP_err=+0.04 dQ_err=-0.06 dI_err=+0.0007 [Verified]
+   true t=4.0119 dP=-15.0 dQ=+0.0 dI=-0.1234 | got OFF t_err=-0.16cyc dP_err=+0.05 dQ_err=-0.05 dI_err=+0.0001 [Verified]
+S4 small 15W noisy seed2: true=2 cands=2 shown=2 rejected=0 missed=0 extra=0 sigma=0.360 f_est=60.000 winPASS=True
+   true t=2.0071 dP=+15.0 dQ=+0.0 dI=+0.1234 | got ON t_err=+0.13cyc dP_err=-0.12 dQ_err=-0.04 dI_err=-0.0012 [Verified]
+   true t=4.0119 dP=-15.0 dQ=+0.0 dI=-0.1234 | got OFF t_err=-0.16cyc dP_err=-0.25 dQ_err=-0.06 dI_err=-0.0024 [Verified]
+S4 small 20W noisy seed0: true=2 cands=2 shown=2 rejected=0 missed=0 extra=0 sigma=0.308 f_est=59.999 winPASS=True
+   true t=2.0071 dP=+20.0 dQ=+0.0 dI=+0.1645 | got ON t_err=+0.13cyc dP_err=+0.08 dQ_err=-0.13 dI_err=+0.0016 [Verified]
+   true t=4.0119 dP=-20.0 dQ=+0.0 dI=-0.1645 | got OFF t_err=-0.16cyc dP_err=-0.05 dQ_err=+0.05 dI_err=-0.0009 [Verified]
+S4 small 20W noisy seed1: true=2 cands=2 shown=2 rejected=0 missed=0 extra=0 sigma=0.327 f_est=60.000 winPASS=True
+   true t=2.0071 dP=+20.0 dQ=+0.0 dI=+0.1645 | got ON t_err=+0.13cyc dP_err=+0.04 dQ_err=-0.06 dI_err=+0.0007 [Verified]
+   true t=4.0119 dP=-20.0 dQ=+0.0 dI=-0.1645 | got OFF t_err=-0.16cyc dP_err=+0.05 dQ_err=-0.05 dI_err=+0.0001 [Verified]
+S4 small 20W noisy seed2: true=2 cands=2 shown=2 rejected=0 missed=0 extra=0 sigma=0.360 f_est=60.000 winPASS=True
+   true t=2.0071 dP=+20.0 dQ=+0.0 dI=+0.1645 | got ON t_err=+0.13cyc dP_err=-0.12 dQ_err=-0.04 dI_err=-0.0012 [Verified]
+   true t=4.0119 dP=-20.0 dQ=+0.0 dI=-0.1645 | got OFF t_err=-0.16cyc dP_err=-0.25 dQ_err=-0.06 dI_err=-0.0024 [Verified]
+S6 multiple 6 events noisy: true=6 cands=6 shown=6 rejected=0 missed=0 extra=0 sigma=0.356 f_est=59.999 winPASS=True
+   true t=0.7000 dP=+1200.0 dQ=+300.0 dI=+10.2891 | got ON t_err=-0.45cyc dP_err=+0.07 dQ_err=-0.04 dI_err=-0.0015 [Verified]
+   true t=1.5000 dP=+60.0 dQ=+25.0 dI=+0.5358 | got ON t_err=-0.45cyc dP_err=-0.07 dQ_err=+0.22 dI_err=+0.0004 [Verified]
+   true t=2.4000 dP=+400.0 dQ=+0.0 dI=+3.2601 | got ON t_err=-0.45cyc dP_err=-0.10 dQ_err=+0.08 dI_err=+0.0003 [Verified]
+   true t=3.3000 dP=-60.0 dQ=-25.0 dI=-0.5302 | got OFF t_err=-0.45cyc dP_err=+0.01 dQ_err=+0.32 dI_err=-0.0002 [Verified]
+   true t=4.1000 dP=-1200.0 dQ=-300.0 dI=-10.2215 | got OFF t_err=-0.45cyc dP_err=+0.14 dQ_err=-0.19 dI_err=+0.0011 [Verified]
+   true t=5.2000 dP=-400.0 dQ=+0.0 dI=-3.3333 | got OFF t_err=-0.45cyc dP_err=-0.07 dQ_err=-0.01 dI_err=+0.0010 [Verified]
+S6b harmonic load ON/OFF: true=2 cands=2 shown=2 rejected=0 missed=0 extra=0 sigma=0.000 f_est=60.000 winPASS=True
+   true t=1.5000 dP=+200.0 dQ=+80.0 dI=+1.8268 | got ON t_err=-0.45cyc dP_err=-0.00 dQ_err=+0.00 dI_err=-0.0000 [Verified]
+   true t=4.0000 dP=-200.0 dQ=-80.0 dI=-1.8268 | got OFF t_err=-0.45cyc dP_err=+0.00 dQ_err=-0.00 dI_err=+0.0000 [Verified]
+S7 boundary start t=0.05: true=1 cands=1 shown=1 rejected=0 missed=0 extra=0 sigma=0.000 f_est=60.000 winPASS=True
+   true t=0.0500 dP=+300.0 dQ=+0.0 dI=+2.5000 | got ON t_err=+0.55cyc dP_err=+0.00 dQ_err=+0.00 dI_err=+0.0000 [Uncertain: near boundary]
+S7 boundary start t=0.15: true=1 cands=1 shown=1 rejected=0 missed=0 extra=0 sigma=0.000 f_est=60.000 winPASS=True
+   true t=0.1500 dP=+300.0 dQ=+0.0 dI=+2.5000 | got ON t_err=+0.55cyc dP_err=+0.00 dQ_err=+0.00 dI_err=+0.0000 [Uncertain: near boundary]
+S7 boundary start t=0.3: true=1 cands=1 shown=1 rejected=0 missed=0 extra=0 sigma=0.000 f_est=60.000 winPASS=True
+   true t=0.3000 dP=+300.0 dQ=+0.0 dI=+2.5000 | got ON t_err=-0.45cyc dP_err=+0.00 dQ_err=-0.00 dI_err=+0.0000 [Verified]
+S7 boundary start t=0.45: true=1 cands=1 shown=1 rejected=0 missed=0 extra=0 sigma=0.000 f_est=60.000 winPASS=True
+   true t=0.4500 dP=+300.0 dQ=+0.0 dI=+2.5000 | got ON t_err=-0.45cyc dP_err=+0.00 dQ_err=-0.00 dI_err=+0.0000 [Verified]
+S7 boundary end t=5.95: true=1 cands=1 shown=1 rejected=0 missed=0 extra=0 sigma=0.000 f_est=60.000 winPASS=True
+   true t=5.9500 dP=+300.0 dQ=+0.0 dI=+2.5000 | got ON t_err=-0.45cyc dP_err=+0.00 dQ_err=+0.00 dI_err=+0.0000 [Uncertain: near boundary]
+S7 boundary end t=5.9: true=1 cands=1 shown=1 rejected=0 missed=0 extra=0 sigma=0.000 f_est=60.000 winPASS=True
+   true t=5.9000 dP=+300.0 dQ=+0.0 dI=+2.5000 | got ON t_err=-0.45cyc dP_err=+0.00 dQ_err=+0.00 dI_err=+0.0000 [Uncertain: near boundary]
+S7 boundary end t=5.8: true=1 cands=1 shown=1 rejected=0 missed=0 extra=0 sigma=0.000 f_est=60.000 winPASS=True
+   true t=5.8000 dP=+300.0 dQ=+0.0 dI=+2.5000 | got ON t_err=-0.45cyc dP_err=+0.00 dQ_err=+0.00 dI_err=+0.0000 [Uncertain: near boundary]
+S8 spike 1 cycles 900W: true=2 cands=1 shown=0 rejected=1 missed=2 extra=0 sigma=0.000 f_est=60.000 winPASS=True
+   true t=2.0000 dP=+900.0  MISSED
+   true t=2.0167 dP=-900.0  MISSED
+S8 spike 3 cycles 900W: true=2 cands=1 shown=0 rejected=1 missed=2 extra=0 sigma=0.000 f_est=60.000 winPASS=True
+   true t=2.0000 dP=+900.0  MISSED
+   true t=2.0500 dP=-900.0  MISSED
+S8 spike 8 cycles 900W: true=2 cands=1 shown=0 rejected=1 missed=2 extra=0 sigma=0.000 f_est=60.000 winPASS=True
+   true t=2.0000 dP=+900.0  MISSED
+   true t=2.1333 dP=-900.0  MISSED
+S9 two ON steps gap 3 cyc: true=2 cands=1 shown=1 rejected=0 missed=1 extra=0 sigma=0.000 f_est=60.000 winPASS=True
+   true t=2.0000 dP=+300.0 dQ=+0.0 dI=+2.5000 | got ON t_err=-0.45cyc dP_err=+200.00 dQ_err=-0.00 dI_err=+1.6667 [Uncertain: unsettled transition (possible multiple steps)]
+   true t=2.0500 dP=+200.0  MISSED
+S9 two ON steps gap 8 cyc: true=2 cands=1 shown=2 rejected=0 missed=0 extra=0 sigma=0.000 f_est=60.000 winPASS=True
+   true t=2.0000 dP=+300.0 dQ=+0.0 dI=+2.5000 | got ON t_err=-0.45cyc dP_err=-0.00 dQ_err=-0.00 dI_err=-0.0000 [Uncertain: contains another switch during settling (split)]
+   true t=2.1333 dP=+200.0 dQ=+0.0 dI=+1.6667 | got ON t_err=-0.45cyc dP_err=+0.00 dQ_err=+0.00 dI_err=+0.0000 [Uncertain: switch inside transition of previous candidate]
+S9 two ON steps gap 15 cyc: true=2 cands=2 shown=2 rejected=0 missed=0 extra=0 sigma=0.000 f_est=60.000 winPASS=True
+   true t=2.0000 dP=+300.0 dQ=+0.0 dI=+2.5000 | got ON t_err=-0.45cyc dP_err=+0.00 dQ_err=-0.00 dI_err=+0.0000 [Uncertain: closely spaced switches (ΔP from jump)]
+   true t=2.2500 dP=+200.0 dQ=+0.0 dI=+1.6667 | got ON t_err=-0.45cyc dP_err=+0.00 dQ_err=+0.00 dI_err=+0.0000 [Uncertain: closely spaced switches (ΔP from jump)]
+S9 two ON steps gap 17 cyc: true=2 cands=2 shown=2 rejected=0 missed=0 extra=0 sigma=0.000 f_est=60.000 winPASS=True
+   true t=2.0000 dP=+300.0 dQ=+0.0 dI=+2.5000 | got ON t_err=-0.45cyc dP_err=+0.00 dQ_err=+0.00 dI_err=+0.0000 [Verified]
+   true t=2.2833 dP=+200.0 dQ=+0.0 dI=+1.6667 | got ON t_err=-0.45cyc dP_err=+0.00 dQ_err=-0.00 dI_err=+0.0000 [Verified]
+S9 two ON steps gap 20 cyc: true=2 cands=2 shown=2 rejected=0 missed=0 extra=0 sigma=0.000 f_est=60.000 winPASS=True
+   true t=2.0000 dP=+300.0 dQ=+0.0 dI=+2.5000 | got ON t_err=-0.45cyc dP_err=+0.00 dQ_err=+0.00 dI_err=+0.0000 [Verified]
+   true t=2.3333 dP=+200.0 dQ=+0.0 dI=+1.6667 | got ON t_err=-0.45cyc dP_err=-0.00 dQ_err=-0.00 dI_err=+0.0000 [Verified]
+S9 two ON steps gap 25 cyc: true=2 cands=2 shown=2 rejected=0 missed=0 extra=0 sigma=0.000 f_est=60.000 winPASS=True
+   true t=2.0000 dP=+300.0 dQ=+0.0 dI=+2.5000 | got ON t_err=-0.45cyc dP_err=+0.00 dQ_err=+0.00 dI_err=+0.0000 [Verified]
+   true t=2.4167 dP=+200.0 dQ=+0.0 dI=+1.6667 | got ON t_err=-0.45cyc dP_err=-0.00 dQ_err=-0.00 dI_err=+0.0000 [Verified]
+S9 two ON steps gap 30 cyc: true=2 cands=2 shown=2 rejected=0 missed=0 extra=0 sigma=0.000 f_est=60.000 winPASS=True
+   true t=2.0000 dP=+300.0 dQ=+0.0 dI=+2.5000 | got ON t_err=-0.45cyc dP_err=+0.00 dQ_err=+0.00 dI_err=+0.0000 [Verified]
+   true t=2.5000 dP=+200.0 dQ=+0.0 dI=+1.6667 | got ON t_err=-0.45cyc dP_err=+0.00 dQ_err=-0.00 dI_err=+0.0000 [Verified]
+S9 two ON steps gap 45 cyc: true=2 cands=2 shown=2 rejected=0 missed=0 extra=0 sigma=0.000 f_est=60.000 winPASS=True
+   true t=2.0000 dP=+300.0 dQ=+0.0 dI=+2.5000 | got ON t_err=-0.45cyc dP_err=+0.00 dQ_err=+0.00 dI_err=+0.0000 [Verified]
+   true t=2.7500 dP=+200.0 dQ=+0.0 dI=+1.6667 | got ON t_err=-0.45cyc dP_err=-0.00 dQ_err=-0.00 dI_err=-0.0000 [Verified]
+S9 two ON steps gap 70 cyc: true=2 cands=2 shown=2 rejected=0 missed=0 extra=0 sigma=0.000 f_est=60.000 winPASS=True
+   true t=2.0000 dP=+300.0 dQ=+0.0 dI=+2.5000 | got ON t_err=-0.45cyc dP_err=+0.00 dQ_err=+0.00 dI_err=+0.0000 [Verified]
+   true t=3.1667 dP=+200.0 dQ=+0.0 dI=+1.6667 | got ON t_err=-0.45cyc dP_err=+0.00 dQ_err=-0.00 dI_err=+0.0000 [Verified]
+S9b ON then OFF of same load 20 cyc apart: true=2 cands=2 shown=2 rejected=0 missed=0 extra=0 sigma=0.000 f_est=60.000 winPASS=True
+   true t=2.0000 dP=+300.0 dQ=+0.0 dI=+2.5000 | got ON t_err=-0.45cyc dP_err=+0.00 dQ_err=+0.00 dI_err=+0.0000 [Verified]
+   true t=2.3333 dP=-300.0 dQ=+0.0 dI=-2.5000 | got OFF t_err=-0.45cyc dP_err=-0.00 dQ_err=-0.00 dI_err=+0.0000 [Verified]
+S10 59.95 Hz: true=2 cands=2 shown=2 rejected=0 missed=0 extra=0 sigma=0.209 f_est=59.950 winPASS=True
+   true t=2.0000 dP=+400.0 dQ=+100.0 dI=+3.4158 | got ON t_err=-0.35cyc dP_err=-0.17 dQ_err=-0.00 dI_err=-0.0007 [Verified]
+   true t=4.0000 dP=-400.0 dQ=-100.0 dI=-3.4158 | got OFF t_err=-0.25cyc dP_err=-0.43 dQ_err=+0.00 dI_err=-0.0017 [Verified]
+S10 50 Hz: true=2 cands=2 shown=2 rejected=0 missed=0 extra=0 sigma=0.000 f_est=50.000 winPASS=True
+   true t=2.0000 dP=+400.0 dQ=+100.0 dI=+3.4158 | got ON t_err=-0.44cyc dP_err=+0.00 dQ_err=-0.00 dI_err=+0.0000 [Verified]
+   true t=4.0000 dP=-400.0 dQ=-100.0 dI=-3.4158 | got OFF t_err=-0.45cyc dP_err=-0.00 dQ_err=+0.00 dI_err=-0.0000 [Verified]
+S11 slow ramp 120->90 W over 3 s (no switching): true=0 cands=5 shown=0 rejected=5 missed=0 extra=0 sigma=0.022 f_est=60.000 winPASS=True
+S11b slow ramp 0->40 W over 2 s (no switching): true=0 cands=4 shown=0 rejected=4 missed=0 extra=0 sigma=0.000 f_est=60.000 winPASS=True
+
+== False alarms on long flat signals (60 s each)
+  white noise si=0.05 sv=0.3: 5 x 60 s = 18000 cycles -> CUSUM candidates=0, reported events=0, sigma(last)=0.349
+  white si=0.2: 5 x 60 s = 18000 cycles -> CUSUM candidates=0, reported events=0, sigma(last)=1.082
+  wander 0.3% + white: 5 x 60 s = 18000 cycles -> CUSUM candidates=2, reported events=0, sigma(last)=0.570
+  clean: 5 x 60 s = 18000 cycles -> CUSUM candidates=0, reported events=0, sigma(last)=0.000

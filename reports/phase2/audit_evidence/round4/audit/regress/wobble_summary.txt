@@ -1,0 +1,25 @@
+A_W period_s noise -> runs_with_listed_events / runs ; listed statuses
+  10  0.8 clean  -> 0/1  {}
+  10  0.8 noisy  -> 0/4  {}
+  10  1.2 clean  -> 1/1  {'Uncertain: background ramp; ΔP from jump': 1}
+  10  1.2 noisy  -> 4/4  {'Uncertain: background ramp; ΔP from jump': 2, 'Uncertain: background ramp; unsteady pre-window; ΔP from jump': 2}
+  10  1.6 clean  -> 0/1  {}
+  10  1.6 noisy  -> 0/4  {}
+  10  2.0 clean  -> 0/1  {}
+  10  2.0 noisy  -> 0/4  {}
+  25  0.8 clean  -> 0/1  {}
+  25  0.8 noisy  -> 0/4  {}
+  25  1.2 clean  -> 1/1  {'Uncertain: background ramp; unsteady pre-window; ΔP from jump': 1}
+  25  1.2 noisy  -> 4/4  {'Uncertain: background ramp; unsteady pre-window; ΔP from jump': 4}
+  25  1.6 clean  -> 0/1  {}
+  25  1.6 noisy  -> 0/4  {}
+  25  2.0 clean  -> 0/1  {}
+  25  2.0 noisy  -> 0/4  {}
+  50  0.8 clean  -> 0/1  {}
+  50  0.8 noisy  -> 0/4  {}
+  50  1.2 clean  -> 1/1  {'Uncertain: background ramp; unsteady pre-window; ΔP from jump': 1}
+  50  1.2 noisy  -> 4/4  {'Uncertain: background ramp; unsteady pre-window; ΔP from jump': 4}
+  50  1.6 clean  -> 0/1  {}
+  50  1.6 noisy  -> 0/4  {}
+  50  2.0 clean  -> 0/1  {}
+  50  2.0 noisy  -> 0/4  {}

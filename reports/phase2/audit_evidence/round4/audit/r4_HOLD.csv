@@ -1,0 +1,673 @@
+fam,case,kind,t,true_dp,outcome,dp,sign_ok,status
+HOLD,HOLD D=30 then step_opp at +0.1s nz=none,truth,2.001951264756772,30,found,30.00749396714059,True,Uncertain: contains another switch during settling (split)
+HOLD,HOLD D=30 then step_opp at +0.1s nz=none,truth,2.101951264756772,-7.5,found,-7.499994426985154,True,Uncertain: switch inside transition of previous candidate
+HOLD,HOLD D=30 then step_opp at +0.1s nz=none,row,1.9900666666666667,nan,ok,30.00749396714059,nan,Uncertain: contains another switch during settling (split)
+HOLD,HOLD D=30 then step_opp at +0.1s nz=none,row,2.0901,nan,ok,-7.499994426985154,nan,Uncertain: switch inside transition of previous candidate
+HOLD,HOLD D=30 then step_opp at +0.1s nz=white,truth,2.001951264756772,30,found,30.09725822261396,True,Uncertain: contains another switch during settling (split)
+HOLD,HOLD D=30 then step_opp at +0.1s nz=white,truth,2.101951264756772,-7.5,found,-7.592260367839572,True,Uncertain: switch inside transition of previous candidate
+HOLD,HOLD D=30 then step_opp at +0.1s nz=white,row,1.9900666666666667,nan,ok,30.09725822261396,nan,Uncertain: contains another switch during settling (split)
+HOLD,HOLD D=30 then step_opp at +0.1s nz=white,row,2.0901,nan,ok,-7.592260367839572,nan,Uncertain: switch inside transition of previous candidate
+HOLD,HOLD D=30 then step_same at +0.1s nz=none,truth,2.0095747014571153,30,found,30.0124838758976,True,Uncertain: contains another switch during settling (split)
+HOLD,HOLD D=30 then step_same at +0.1s nz=none,truth,2.1095747014571153,7.5,found,7.500019553026846,True,Uncertain: switch inside transition of previous candidate
+HOLD,HOLD D=30 then step_same at +0.1s nz=none,row,2.0088333333333335,nan,ok,30.0124838758976,nan,Uncertain: contains another switch during settling (split)
+HOLD,HOLD D=30 then step_same at +0.1s nz=none,row,2.1088666666666667,nan,ok,7.500019553026846,nan,Uncertain: switch inside transition of previous candidate
+HOLD,HOLD D=30 then step_same at +0.1s nz=white,truth,2.0095747014571153,30,found,29.411718879016917,True,Uncertain: contains another switch during settling (split)
+HOLD,HOLD D=30 then step_same at +0.1s nz=white,truth,2.1095747014571153,7.5,found,8.14559176793989,True,Uncertain: switch inside transition of previous candidate
+HOLD,HOLD D=30 then step_same at +0.1s nz=white,row,2.0088333333333335,nan,ok,29.411718879016917,nan,Uncertain: contains another switch during settling (split)
+HOLD,HOLD D=30 then step_same at +0.1s nz=white,row,2.1088666666666667,nan,ok,8.14559176793989,nan,Uncertain: switch inside transition of previous candidate
+HOLD,HOLD D=30 then ramp at +0.1s nz=none,truth,2.0038972182806427,30,found,30.08474133972402,True,Verified
+HOLD,HOLD D=30 then ramp at +0.1s nz=none,row,1.9963333333333333,nan,ok,30.08474133972402,nan,Verified
+HOLD,HOLD D=30 then ramp at +0.1s nz=white,truth,2.0038972182806427,30,found,29.99760617145546,True,Verified
+HOLD,HOLD D=30 then ramp at +0.1s nz=white,row,1.9963333333333333,nan,ok,29.99760617145546,nan,Verified
+HOLD,HOLD D=30 then expo at +0.1s nz=none,truth,2.0134775454686,30,found,30.08972780888007,True,Verified
+HOLD,HOLD D=30 then expo at +0.1s nz=none,row,1.9992666666666667,nan,ok,30.08972780888007,nan,Verified
+HOLD,HOLD D=30 then expo at +0.1s nz=white,truth,2.0134775454686,30,found,30.372921179037917,True,Verified
+HOLD,HOLD D=30 then expo at +0.1s nz=white,row,1.9992666666666667,nan,ok,30.372921179037917,nan,Verified
+HOLD,HOLD D=30 then none at +0.1s nz=none,truth,2.000701828343236,30,found,30.010002943977952,True,Verified
+HOLD,HOLD D=30 then none at +0.1s nz=none,row,2.0016333333333334,nan,ok,30.010002943977952,nan,Verified
+HOLD,HOLD D=30 then none at +0.1s nz=white,truth,2.000701828343236,30,found,30.187284636615004,True,Verified
+HOLD,HOLD D=30 then none at +0.1s nz=white,row,2.0016333333333334,nan,ok,30.187284636615004,nan,Verified
+HOLD,HOLD D=30 then step_opp at +0.2s nz=none,truth,2.011286242941483,30,found,29.9999578506812,True,Uncertain: closely spaced switches (ΔP from jump)
+HOLD,HOLD D=30 then step_opp at +0.2s nz=none,truth,2.2112862429414832,-7.5,found,-7.500012016363712,True,Uncertain: closely spaced switches (ΔP from jump)
+HOLD,HOLD D=30 then step_opp at +0.2s nz=none,row,2.0039333333333333,nan,ok,29.9999578506812,nan,Uncertain: closely spaced switches (ΔP from jump)
+HOLD,HOLD D=30 then step_opp at +0.2s nz=none,row,2.204,nan,ok,-7.500012016363712,nan,Uncertain: closely spaced switches (ΔP from jump)
+HOLD,HOLD D=30 then step_opp at +0.2s nz=white,truth,2.011286242941483,30,found,30.269526212421397,True,Uncertain: closely spaced switches (ΔP from jump)
+HOLD,HOLD D=30 then step_opp at +0.2s nz=white,truth,2.2112862429414832,-7.5,found,-8.364369830090027,True,Uncertain: closely spaced switches (ΔP from jump)
+HOLD,HOLD D=30 then step_opp at +0.2s nz=white,row,2.0039333333333333,nan,ok,30.269526212421397,nan,Uncertain: closely spaced switches (ΔP from jump)
+HOLD,HOLD D=30 then step_opp at +0.2s nz=white,row,2.204,nan,ok,-8.364369830090027,nan,Uncertain: closely spaced switches (ΔP from jump)
+HOLD,HOLD D=30 then step_same at +0.2s nz=none,truth,2.006227731577421,30,found,29.999963055669014,True,Uncertain: closely spaced switches (ΔP from jump)
+HOLD,HOLD D=30 then step_same at +0.2s nz=none,truth,2.206227731577421,7.5,found,7.4999813081326465,True,Uncertain: closely spaced switches (ΔP from jump)
+HOLD,HOLD D=30 then step_same at +0.2s nz=none,row,1.9917,nan,ok,29.999963055669014,nan,Uncertain: closely spaced switches (ΔP from jump)
+HOLD,HOLD D=30 then step_same at +0.2s nz=none,row,2.1917666666666666,nan,ok,7.4999813081326465,nan,Uncertain: closely spaced switches (ΔP from jump)
+HOLD,HOLD D=30 then step_same at +0.2s nz=white,truth,2.006227731577421,30,found,29.789973392906518,True,Uncertain: closely spaced switches (ΔP from jump)
+HOLD,HOLD D=30 then step_same at +0.2s nz=white,truth,2.206227731577421,7.5,found,7.86740651786522,True,Uncertain: closely spaced switches (ΔP from jump)
+HOLD,HOLD D=30 then step_same at +0.2s nz=white,row,1.9917,nan,ok,29.789973392906518,nan,Uncertain: closely spaced switches (ΔP from jump)
+HOLD,HOLD D=30 then step_same at +0.2s nz=white,row,2.1917666666666666,nan,ok,7.86740651786522,nan,Uncertain: closely spaced switches (ΔP from jump)
+HOLD,HOLD D=30 then ramp at +0.2s nz=none,truth,2.006164733660224,30,found,30.010004225053535,True,Verified
+HOLD,HOLD D=30 then ramp at +0.2s nz=none,row,2.0069333333333335,nan,ok,30.010004225053535,nan,Verified
+HOLD,HOLD D=30 then ramp at +0.2s nz=white,truth,2.006164733660224,30,found,30.050708198851453,True,Verified
+HOLD,HOLD D=30 then ramp at +0.2s nz=white,row,2.0069333333333335,nan,ok,30.050708198851453,nan,Verified
+HOLD,HOLD D=30 then expo at +0.2s nz=none,truth,2.017272461326551,30,found,30.010005959064756,True,Verified
+HOLD,HOLD D=30 then expo at +0.2s nz=none,row,2.0119,nan,ok,30.010005959064756,nan,Verified
+HOLD,HOLD D=30 then expo at +0.2s nz=white,truth,2.017272461326551,30,found,29.833733553163825,True,Verified
+HOLD,HOLD D=30 then expo at +0.2s nz=white,row,2.0119,nan,ok,29.833733553163825,nan,Verified
+HOLD,HOLD D=30 then none at +0.2s nz=none,truth,2.003038444574712,30,found,30.010005943283772,True,Verified
+HOLD,HOLD D=30 then none at +0.2s nz=none,row,2.0028333333333332,nan,ok,30.010005943283772,nan,Verified
+HOLD,HOLD D=30 then none at +0.2s nz=white,truth,2.003038444574712,30,found,29.989392301275984,True,Verified
+HOLD,HOLD D=30 then none at +0.2s nz=white,row,2.0028333333333332,nan,ok,29.989392301275984,nan,Verified
+HOLD,HOLD D=30 then step_opp at +0.33s nz=none,truth,2.017535312066687,30,found,30.01000239017094,True,Verified
+HOLD,HOLD D=30 then step_opp at +0.33s nz=none,truth,2.347535312066687,-7.5,found,-7.50250028735968,True,Verified
+HOLD,HOLD D=30 then step_opp at +0.33s nz=none,row,2.0181,nan,ok,30.01000239017094,nan,Verified
+HOLD,HOLD D=30 then step_opp at +0.33s nz=none,row,2.3515333333333333,nan,ok,-7.50250028735968,nan,Verified
+HOLD,HOLD D=30 then step_opp at +0.33s nz=white,truth,2.017535312066687,30,found,29.929512682845825,True,Verified
+HOLD,HOLD D=30 then step_opp at +0.33s nz=white,truth,2.347535312066687,-7.5,found,-7.6152617898047765,True,Verified
+HOLD,HOLD D=30 then step_opp at +0.33s nz=white,row,2.0181,nan,ok,29.929512682845825,nan,Verified
+HOLD,HOLD D=30 then step_opp at +0.33s nz=white,row,2.3515333333333333,nan,ok,-7.6152617898047765,nan,Verified
+HOLD,HOLD D=30 then step_same at +0.33s nz=none,truth,2.000412862216848,30,found,30.01000589988314,True,Verified
+HOLD,HOLD D=30 then step_same at +0.33s nz=none,truth,2.330412862216848,7.5,found,7.50249948755345,True,Verified
+HOLD,HOLD D=30 then step_same at +0.33s nz=none,row,1.9985333333333333,nan,ok,30.01000589988314,nan,Verified
+HOLD,HOLD D=30 then step_same at +0.33s nz=none,row,2.332,nan,ok,7.50249948755345,nan,Verified
+HOLD,HOLD D=30 then step_same at +0.33s nz=white,truth,2.000412862216848,30,found,30.0772833823396,True,Verified
+HOLD,HOLD D=30 then step_same at +0.33s nz=white,truth,2.330412862216848,7.5,found,7.776999466815369,True,Verified
+HOLD,HOLD D=30 then step_same at +0.33s nz=white,row,1.9985333333333333,nan,ok,30.0772833823396,nan,Verified
+HOLD,HOLD D=30 then step_same at +0.33s nz=white,row,2.3319666666666667,nan,ok,7.776999466815369,nan,Verified
+HOLD,HOLD D=30 then ramp at +0.33s nz=none,truth,2.0035636240739967,30,found,30.01000541125211,True,Verified
+HOLD,HOLD D=30 then ramp at +0.33s nz=none,row,1.9965,nan,ok,30.01000541125211,nan,Verified
+HOLD,HOLD D=30 then ramp at +0.33s nz=white,truth,2.0035636240739967,30,found,29.794174087894362,True,Verified
+HOLD,HOLD D=30 then ramp at +0.33s nz=white,row,1.9965,nan,ok,29.794174087894362,nan,Verified
+HOLD,HOLD D=30 then expo at +0.33s nz=none,truth,2.01640850030236,30,found,30.010004769048578,True,Verified
+HOLD,HOLD D=30 then expo at +0.33s nz=none,row,2.0029333333333335,nan,ok,30.010004769048578,nan,Verified
+HOLD,HOLD D=30 then expo at +0.33s nz=white,truth,2.01640850030236,30,found,29.866676274973315,True,Verified
+HOLD,HOLD D=30 then expo at +0.33s nz=white,row,2.0029333333333335,nan,ok,29.866676274973315,nan,Verified
+HOLD,HOLD D=30 then none at +0.33s nz=none,truth,2.002990193044102,30,found,30.01000505302943,True,Verified
+HOLD,HOLD D=30 then none at +0.33s nz=none,row,2.0035,nan,ok,30.01000505302943,nan,Verified
+HOLD,HOLD D=30 then none at +0.33s nz=white,truth,2.002990193044102,30,found,30.067343610880812,True,Verified
+HOLD,HOLD D=30 then none at +0.33s nz=white,row,2.0035,nan,ok,30.067343610880812,nan,Verified
+HOLD,HOLD D=30 then step_opp at +0.5s nz=none,truth,2.011437859591942,30,found,30.010004871809656,True,Verified
+HOLD,HOLD D=30 then step_opp at +0.5s nz=none,truth,2.511437859591942,-7.5,found,-7.502499217025388,True,Verified
+HOLD,HOLD D=30 then step_opp at +0.5s nz=none,row,2.0058,nan,ok,30.010004871809656,nan,Verified
+HOLD,HOLD D=30 then step_opp at +0.5s nz=none,row,2.5059666666666667,nan,ok,-7.502499217025388,nan,Verified
+HOLD,HOLD D=30 then step_opp at +0.5s nz=white,truth,2.011437859591942,30,found,30.22376353642028,True,Verified
+HOLD,HOLD D=30 then step_opp at +0.5s nz=white,truth,2.511437859591942,-7.5,found,-7.448669598124411,True,Verified
+HOLD,HOLD D=30 then step_opp at +0.5s nz=white,row,2.0058,nan,ok,30.22376353642028,nan,Verified
+HOLD,HOLD D=30 then step_opp at +0.5s nz=white,row,2.5059666666666667,nan,ok,-7.448669598124411,nan,Verified
+HOLD,HOLD D=30 then step_same at +0.5s nz=none,truth,2.012536876898254,30,found,30.010005150532038,True,Verified
+HOLD,HOLD D=30 then step_same at +0.5s nz=none,truth,2.512536876898254,7.5,found,7.502502564405063,True,Verified
+HOLD,HOLD D=30 then step_same at +0.5s nz=none,row,2.0079,nan,ok,30.010005150532038,nan,Verified
+HOLD,HOLD D=30 then step_same at +0.5s nz=none,row,2.5080666666666667,nan,ok,7.502502564405063,nan,Verified
+HOLD,HOLD D=30 then step_same at +0.5s nz=white,truth,2.012536876898254,30,found,30.0623562731314,True,Verified
+HOLD,HOLD D=30 then step_same at +0.5s nz=white,truth,2.512536876898254,7.5,found,7.513090929905047,True,Verified
+HOLD,HOLD D=30 then step_same at +0.5s nz=white,row,2.0079,nan,ok,30.0623562731314,nan,Verified
+HOLD,HOLD D=30 then step_same at +0.5s nz=white,row,2.5080666666666667,nan,ok,7.513090929905047,nan,Verified
+HOLD,HOLD D=30 then ramp at +0.5s nz=none,truth,2.0041984510194277,30,found,30.010003200934307,True,Verified
+HOLD,HOLD D=30 then ramp at +0.5s nz=none,row,2.0032666666666668,nan,ok,30.010003200934307,nan,Verified
+HOLD,HOLD D=30 then ramp at +0.5s nz=white,truth,2.0041984510194277,30,found,29.980385691653282,True,Verified
+HOLD,HOLD D=30 then ramp at +0.5s nz=white,row,2.0032666666666668,nan,ok,29.980385691653282,nan,Verified
+HOLD,HOLD D=30 then expo at +0.5s nz=none,truth,2.0143303586882277,30,found,30.01000168355938,True,Verified
+HOLD,HOLD D=30 then expo at +0.5s nz=none,row,2.0107,nan,ok,30.01000168355938,nan,Verified
+HOLD,HOLD D=30 then expo at +0.5s nz=white,truth,2.0143303586882277,30,found,30.07999823223406,True,Verified
+HOLD,HOLD D=30 then expo at +0.5s nz=white,row,2.0107,nan,ok,30.07999823223406,nan,Verified
+HOLD,HOLD D=30 then none at +0.5s nz=none,truth,2.0111263513886914,30,found,30.01000631300792,True,Verified
+HOLD,HOLD D=30 then none at +0.5s nz=none,row,2.0103333333333335,nan,ok,30.01000631300792,nan,Verified
+HOLD,HOLD D=30 then none at +0.5s nz=white,truth,2.0111263513886914,30,found,30.031297434326007,True,Verified
+HOLD,HOLD D=30 then none at +0.5s nz=white,row,2.0103333333333335,nan,ok,30.031297434326007,nan,Verified
+HOLD,HOLD D=-30 then step_opp at +0.1s nz=none,truth,2.0132935981433886,-30,found,-30.007563010311173,True,Uncertain: contains another switch during settling (split)
+HOLD,HOLD D=-30 then step_opp at +0.1s nz=none,truth,2.1132935981433887,7.5,found,7.500057621389601,True,Uncertain: switch inside transition of previous candidate
+HOLD,HOLD D=-30 then step_opp at +0.1s nz=none,row,2.0127,nan,ok,-30.007563010311173,nan,Uncertain: contains another switch during settling (split)
+HOLD,HOLD D=-30 then step_opp at +0.1s nz=none,row,2.1127333333333334,nan,ok,7.500057621389601,nan,Uncertain: switch inside transition of previous candidate
+HOLD,HOLD D=-30 then step_opp at +0.1s nz=white,truth,2.0132935981433886,-30,found,-30.547090020721157,True,Uncertain: contains another switch during settling (split)
+HOLD,HOLD D=-30 then step_opp at +0.1s nz=white,truth,2.1132935981433887,7.5,found,8.02306541628684,True,Uncertain: switch inside transition of previous candidate
+HOLD,HOLD D=-30 then step_opp at +0.1s nz=white,row,2.0126666666666666,nan,ok,-30.547090020721157,nan,Uncertain: contains another switch during settling (split)
+HOLD,HOLD D=-30 then step_opp at +0.1s nz=white,row,2.1127333333333334,nan,ok,8.02306541628684,nan,Uncertain: switch inside transition of previous candidate
+HOLD,HOLD D=-30 then step_same at +0.1s nz=none,truth,2.0152548490425493,-30,found,-30.01250097240927,True,Uncertain: contains another switch during settling (split)
+HOLD,HOLD D=-30 then step_same at +0.1s nz=none,truth,2.1152548490425493,-7.5,found,-7.50000388465628,True,Uncertain: switch inside transition of previous candidate
+HOLD,HOLD D=-30 then step_same at +0.1s nz=none,row,2.0043333333333333,nan,ok,-30.01250097240927,nan,Uncertain: contains another switch during settling (split)
+HOLD,HOLD D=-30 then step_same at +0.1s nz=none,row,2.1043666666666665,nan,ok,-7.50000388465628,nan,Uncertain: switch inside transition of previous candidate
+HOLD,HOLD D=-30 then step_same at +0.1s nz=white,truth,2.0152548490425493,-30,found,-29.675716973158274,True,Uncertain: contains another switch during settling (split)
+HOLD,HOLD D=-30 then step_same at +0.1s nz=white,truth,2.1152548490425493,-7.5,found,-7.962183441985985,True,Uncertain: switch inside transition of previous candidate
+HOLD,HOLD D=-30 then step_same at +0.1s nz=white,row,2.0043333333333333,nan,ok,-29.675716973158274,nan,Uncertain: contains another switch during settling (split)
+HOLD,HOLD D=-30 then step_same at +0.1s nz=white,row,2.1210333333333335,nan,ok,-7.962183441985985,nan,Uncertain: switch inside transition of previous candidate
+HOLD,HOLD D=-30 then ramp at +0.1s nz=none,truth,2.005782468833677,-30,found,-29.892858910115706,True,Verified
+HOLD,HOLD D=-30 then ramp at +0.1s nz=none,row,1.9945666666666666,nan,ok,-29.892858910115706,nan,Verified
+HOLD,HOLD D=-30 then ramp at +0.1s nz=white,truth,2.005782468833677,-30,found,-29.745304359917554,True,Verified
+HOLD,HOLD D=-30 then ramp at +0.1s nz=white,row,1.9945666666666666,nan,ok,-29.745304359917554,nan,Verified
+HOLD,HOLD D=-30 then expo at +0.1s nz=none,truth,2.00840175849297,-30,found,-29.805405486503105,True,Verified
+HOLD,HOLD D=-30 then expo at +0.1s nz=none,row,2.0058,nan,ok,-29.805405486503105,nan,Verified
+HOLD,HOLD D=-30 then expo at +0.1s nz=white,truth,2.00840175849297,-30,found,-29.487412117995177,True,Verified
+HOLD,HOLD D=-30 then expo at +0.1s nz=white,row,2.0058,nan,ok,-29.487412117995177,nan,Verified
+HOLD,HOLD D=-30 then none at +0.1s nz=none,truth,2.012673224851031,-30,found,-30.01000275884769,True,Verified
+HOLD,HOLD D=-30 then none at +0.1s nz=none,row,2.011833333333333,nan,ok,-30.01000275884769,nan,Verified
+HOLD,HOLD D=-30 then none at +0.1s nz=white,truth,2.012673224851031,-30,found,-29.870656272539577,True,Verified
+HOLD,HOLD D=-30 then none at +0.1s nz=white,row,2.011833333333333,nan,ok,-29.870656272539577,nan,Verified
+HOLD,HOLD D=-30 then step_opp at +0.2s nz=none,truth,2.0181417709473295,-30,found,-29.999994008026647,True,Uncertain: closely spaced switches (ΔP from jump)
+HOLD,HOLD D=-30 then step_opp at +0.2s nz=none,truth,2.2181417709473297,7.5,found,7.499975556417894,True,Uncertain: closely spaced switches (ΔP from jump)
+HOLD,HOLD D=-30 then step_opp at +0.2s nz=none,row,2.014666666666667,nan,ok,-29.999994008026647,nan,Uncertain: closely spaced switches (ΔP from jump)
+HOLD,HOLD D=-30 then step_opp at +0.2s nz=none,row,2.214733333333333,nan,ok,7.499975556417894,nan,Uncertain: closely spaced switches (ΔP from jump)
+HOLD,HOLD D=-30 then step_opp at +0.2s nz=white,truth,2.0181417709473295,-30,found,-29.65377045360276,True,Uncertain: closely spaced switches (ΔP from jump)
+HOLD,HOLD D=-30 then step_opp at +0.2s nz=white,truth,2.2181417709473297,7.5,found,7.528072834923023,True,Uncertain: closely spaced switches (ΔP from jump)
+HOLD,HOLD D=-30 then step_opp at +0.2s nz=white,row,2.014666666666667,nan,ok,-29.65377045360276,nan,Uncertain: closely spaced switches (ΔP from jump)
+HOLD,HOLD D=-30 then step_opp at +0.2s nz=white,row,2.214733333333333,nan,ok,7.528072834923023,nan,Uncertain: closely spaced switches (ΔP from jump)
+HOLD,HOLD D=-30 then step_same at +0.2s nz=none,truth,2.0156829162582417,-30,found,-29.999957431650728,True,Uncertain: closely spaced switches (ΔP from jump)
+HOLD,HOLD D=-30 then step_same at +0.2s nz=none,truth,2.215682916258242,-7.5,found,-7.499976273286848,True,Uncertain: closely spaced switches (ΔP from jump)
+HOLD,HOLD D=-30 then step_same at +0.2s nz=none,row,2.0091666666666668,nan,ok,-29.999957431650728,nan,Uncertain: closely spaced switches (ΔP from jump)
+HOLD,HOLD D=-30 then step_same at +0.2s nz=none,row,2.209233333333333,nan,ok,-7.499976273286848,nan,Uncertain: closely spaced switches (ΔP from jump)
+HOLD,HOLD D=-30 then step_same at +0.2s nz=white,truth,2.0156829162582417,-30,found,-30.727407935240194,True,Uncertain: closely spaced switches (ΔP from jump)
+HOLD,HOLD D=-30 then step_same at +0.2s nz=white,truth,2.215682916258242,-7.5,found,-7.021943711050312,True,Uncertain: closely spaced switches (ΔP from jump)
+HOLD,HOLD D=-30 then step_same at +0.2s nz=white,row,2.0091666666666668,nan,ok,-30.727407935240194,nan,Uncertain: closely spaced switches (ΔP from jump)
+HOLD,HOLD D=-30 then step_same at +0.2s nz=white,row,2.209233333333333,nan,ok,-7.021943711050312,nan,Uncertain: closely spaced switches (ΔP from jump)
+HOLD,HOLD D=-30 then ramp at +0.2s nz=none,truth,2.008474687408725,-30,found,-30.0100050664405,True,Verified
+HOLD,HOLD D=-30 then ramp at +0.2s nz=none,row,2.005733333333333,nan,ok,-30.0100050664405,nan,Verified
+HOLD,HOLD D=-30 then ramp at +0.2s nz=white,truth,2.008474687408725,-30,found,-29.941283148407365,True,Verified
+HOLD,HOLD D=-30 then ramp at +0.2s nz=white,row,2.005733333333333,nan,ok,-29.941283148407365,nan,Verified
+HOLD,HOLD D=-30 then expo at +0.2s nz=none,truth,2.0133868806089215,-30,found,-30.010003384011384,True,Verified
+HOLD,HOLD D=-30 then expo at +0.2s nz=none,row,2.0031666666666665,nan,ok,-30.010003384011384,nan,Verified
+HOLD,HOLD D=-30 then expo at +0.2s nz=white,truth,2.0133868806089215,-30,found,-30.177313973161063,True,Verified
+HOLD,HOLD D=-30 then expo at +0.2s nz=white,row,2.0031666666666665,nan,ok,-30.177313973161063,nan,Verified
+HOLD,HOLD D=-30 then none at +0.2s nz=none,truth,2.0180003459169162,-30,found,-30.010004295958538,True,Verified
+HOLD,HOLD D=-30 then none at +0.2s nz=none,row,2.0165333333333333,nan,ok,-30.010004295958538,nan,Verified
+HOLD,HOLD D=-30 then none at +0.2s nz=white,truth,2.0180003459169162,-30,found,-29.927109048572902,True,Verified
+HOLD,HOLD D=-30 then none at +0.2s nz=white,row,2.0165333333333333,nan,ok,-29.927109048572902,nan,Verified
+HOLD,HOLD D=-30 then step_opp at +0.33s nz=none,truth,2.0115777729581423,-30,found,-30.010008499598484,True,Verified
+HOLD,HOLD D=-30 then step_opp at +0.33s nz=none,truth,2.3415777729581424,7.5,found,7.502498307436326,True,Verified
+HOLD,HOLD D=-30 then step_opp at +0.33s nz=none,row,2.0134333333333334,nan,ok,-30.010008499598484,nan,Verified
+HOLD,HOLD D=-30 then step_opp at +0.33s nz=none,row,2.3302,nan,ok,7.502498307436326,nan,Verified
+HOLD,HOLD D=-30 then step_opp at +0.33s nz=white,truth,2.0115777729581423,-30,found,-29.921963124186163,True,Verified
+HOLD,HOLD D=-30 then step_opp at +0.33s nz=white,truth,2.3415777729581424,7.5,found,7.331877172540771,True,Verified
+HOLD,HOLD D=-30 then step_opp at +0.33s nz=white,row,2.0134333333333334,nan,ok,-29.921963124186163,nan,Verified
+HOLD,HOLD D=-30 then step_opp at +0.33s nz=white,row,2.3302,nan,ok,7.331877172540771,nan,Verified
+HOLD,HOLD D=-30 then step_same at +0.33s nz=none,truth,2.002624570554512,-30,found,-30.010005833166247,True,Verified
+HOLD,HOLD D=-30 then step_same at +0.33s nz=none,truth,2.332624570554512,-7.5,found,-7.502496250861668,True,Verified
+HOLD,HOLD D=-30 then step_same at +0.33s nz=none,row,2.0023,nan,ok,-30.010005833166247,nan,Verified
+HOLD,HOLD D=-30 then step_same at +0.33s nz=none,row,2.335733333333333,nan,ok,-7.502496250861668,nan,Verified
+HOLD,HOLD D=-30 then step_same at +0.33s nz=white,truth,2.002624570554512,-30,found,-29.975832980127166,True,Verified
+HOLD,HOLD D=-30 then step_same at +0.33s nz=white,truth,2.332624570554512,-7.5,found,-7.5926188755211115,True,Verified
+HOLD,HOLD D=-30 then step_same at +0.33s nz=white,row,2.0023,nan,ok,-29.975832980127166,nan,Verified
+HOLD,HOLD D=-30 then step_same at +0.33s nz=white,row,2.335733333333333,nan,ok,-7.5926188755211115,nan,Verified
+HOLD,HOLD D=-30 then ramp at +0.33s nz=none,truth,2.005853920305104,-30,found,-30.010002443400936,True,Verified
+HOLD,HOLD D=-30 then ramp at +0.33s nz=none,row,1.998,nan,ok,-30.010002443400936,nan,Verified
+HOLD,HOLD D=-30 then ramp at +0.33s nz=white,truth,2.005853920305104,-30,found,-29.936307748877766,True,Verified
+HOLD,HOLD D=-30 then ramp at +0.33s nz=white,row,1.998,nan,ok,-29.936307748877766,nan,Verified
+HOLD,HOLD D=-30 then expo at +0.33s nz=none,truth,2.0029778436204633,-30,found,-30.010005388431864,True,Verified
+HOLD,HOLD D=-30 then expo at +0.33s nz=none,row,1.9933,nan,ok,-30.010005388431864,nan,Verified
+HOLD,HOLD D=-30 then expo at +0.33s nz=white,truth,2.0029778436204633,-30,found,-30.198627290548416,True,Verified
+HOLD,HOLD D=-30 then expo at +0.33s nz=white,row,1.9933,nan,ok,-30.198627290548416,nan,Verified
+HOLD,HOLD D=-30 then none at +0.33s nz=none,truth,2.0013446378040944,-30,found,-30.01000306655419,True,Verified
+HOLD,HOLD D=-30 then none at +0.33s nz=none,row,2.0006333333333335,nan,ok,-30.01000306655419,nan,Verified
+HOLD,HOLD D=-30 then none at +0.33s nz=white,truth,2.0013446378040944,-30,found,-30.105888806971507,True,Verified
+HOLD,HOLD D=-30 then none at +0.33s nz=white,row,2.0006333333333335,nan,ok,-30.105888806971507,nan,Verified
+HOLD,HOLD D=-30 then step_opp at +0.5s nz=none,truth,2.0050190644566324,-30,found,-30.010002435338265,True,Verified
+HOLD,HOLD D=-30 then step_opp at +0.5s nz=none,truth,2.5050190644566324,7.5,found,7.502501702518657,True,Verified
+HOLD,HOLD D=-30 then step_opp at +0.5s nz=none,row,1.9950333333333334,nan,ok,-30.010002435338265,nan,Verified
+HOLD,HOLD D=-30 then step_opp at +0.5s nz=none,row,2.4952,nan,ok,7.502501702518657,nan,Verified
+HOLD,HOLD D=-30 then step_opp at +0.5s nz=white,truth,2.0050190644566324,-30,found,-29.98235424760128,True,Verified
+HOLD,HOLD D=-30 then step_opp at +0.5s nz=white,truth,2.5050190644566324,7.5,found,7.29433660565428,True,Verified
+HOLD,HOLD D=-30 then step_opp at +0.5s nz=white,row,1.9950666666666668,nan,ok,-29.98235424760128,nan,Verified
+HOLD,HOLD D=-30 then step_opp at +0.5s nz=white,row,2.4952,nan,ok,7.29433660565428,nan,Verified
+HOLD,HOLD D=-30 then step_same at +0.5s nz=none,truth,2.007576019544899,-30,found,-30.010003160362885,True,Verified
+HOLD,HOLD D=-30 then step_same at +0.5s nz=none,truth,2.507576019544899,-7.5,found,-7.502500680013554,True,Verified
+HOLD,HOLD D=-30 then step_same at +0.5s nz=none,row,1.9976666666666667,nan,ok,-30.010003160362885,nan,Verified
+HOLD,HOLD D=-30 then step_same at +0.5s nz=none,row,2.4978333333333333,nan,ok,-7.502500680013554,nan,Verified
+HOLD,HOLD D=-30 then step_same at +0.5s nz=white,truth,2.007576019544899,-30,found,-29.933158521217138,True,Verified
+HOLD,HOLD D=-30 then step_same at +0.5s nz=white,truth,2.507576019544899,-7.5,found,-7.7549281452184005,True,Verified
+HOLD,HOLD D=-30 then step_same at +0.5s nz=white,row,1.9976666666666667,nan,ok,-29.933158521217138,nan,Verified
+HOLD,HOLD D=-30 then step_same at +0.5s nz=white,row,2.4978333333333333,nan,ok,-7.7549281452184005,nan,Verified
+HOLD,HOLD D=-30 then ramp at +0.5s nz=none,truth,2.006212402179295,-30,found,-30.01000258746535,True,Verified
+HOLD,HOLD D=-30 then ramp at +0.5s nz=none,row,2.0056,nan,ok,-30.01000258746535,nan,Verified
+HOLD,HOLD D=-30 then ramp at +0.5s nz=white,truth,2.006212402179295,-30,found,-29.9723441552718,True,Verified
+HOLD,HOLD D=-30 then ramp at +0.5s nz=white,row,2.0056333333333334,nan,ok,-29.9723441552718,nan,Verified
+HOLD,HOLD D=-30 then expo at +0.5s nz=none,truth,2.009528559596803,-30,found,-30.010006789645217,True,Verified
+HOLD,HOLD D=-30 then expo at +0.5s nz=none,row,2.0092666666666665,nan,ok,-30.010006789645217,nan,Verified
+HOLD,HOLD D=-30 then expo at +0.5s nz=white,truth,2.009528559596803,-30,found,-30.180873068152096,True,Verified
+HOLD,HOLD D=-30 then expo at +0.5s nz=white,row,2.0092666666666665,nan,ok,-30.180873068152096,nan,Verified
+HOLD,HOLD D=-30 then none at +0.5s nz=none,truth,2.0137740906419976,-30,found,-30.010008431410256,True,Verified
+HOLD,HOLD D=-30 then none at +0.5s nz=none,row,2.009,nan,ok,-30.010008431410256,nan,Verified
+HOLD,HOLD D=-30 then none at +0.5s nz=white,truth,2.0137740906419976,-30,found,-29.938926848383744,True,Verified
+HOLD,HOLD D=-30 then none at +0.5s nz=white,row,2.009,nan,ok,-29.938926848383744,nan,Verified
+HOLD,HOLD D=100 then step_opp at +0.1s nz=none,truth,2.0164867214994513,100,found,100.02509810134802,True,Uncertain: contains another switch during settling (split)
+HOLD,HOLD D=100 then step_opp at +0.1s nz=none,truth,2.1164867214994514,-25.0,found,-25.00009230866999,True,Uncertain: switch inside transition of previous candidate
+HOLD,HOLD D=100 then step_opp at +0.1s nz=none,row,2.0052,nan,ok,100.02509810134802,nan,Uncertain: contains another switch during settling (split)
+HOLD,HOLD D=100 then step_opp at +0.1s nz=none,row,2.1052333333333335,nan,ok,-25.00009230866999,nan,Uncertain: switch inside transition of previous candidate
+HOLD,HOLD D=100 then step_opp at +0.1s nz=white,truth,2.0164867214994513,100,found,99.09904907020677,True,Uncertain: contains another switch during settling (split)
+HOLD,HOLD D=100 then step_opp at +0.1s nz=white,truth,2.1164867214994514,-25.0,found,-24.190252503673264,True,Uncertain: switch inside transition of previous candidate
+HOLD,HOLD D=100 then step_opp at +0.1s nz=white,row,2.0052,nan,ok,99.09904907020677,nan,Uncertain: contains another switch during settling (split)
+HOLD,HOLD D=100 then step_opp at +0.1s nz=white,row,2.1052333333333335,nan,ok,-24.190252503673264,nan,Uncertain: switch inside transition of previous candidate
+HOLD,HOLD D=100 then step_same at +0.1s nz=none,truth,2.001447750900192,100,found,100.04169970268924,True,Uncertain: contains another switch during settling (split)
+HOLD,HOLD D=100 then step_same at +0.1s nz=none,truth,2.101447750900192,25.0,found,24.999983331787234,True,Uncertain: switch inside transition of previous candidate
+HOLD,HOLD D=100 then step_same at +0.1s nz=none,row,2.0014333333333334,nan,ok,100.04169970268924,nan,Uncertain: contains another switch during settling (split)
+HOLD,HOLD D=100 then step_same at +0.1s nz=none,row,2.1014666666666666,nan,ok,24.999983331787234,nan,Uncertain: switch inside transition of previous candidate
+HOLD,HOLD D=100 then step_same at +0.1s nz=white,truth,2.001447750900192,100,found,99.58930565612036,True,Uncertain: contains another switch during settling (split)
+HOLD,HOLD D=100 then step_same at +0.1s nz=white,truth,2.101447750900192,25.0,found,25.490382955374457,True,Uncertain: switch inside transition of previous candidate
+HOLD,HOLD D=100 then step_same at +0.1s nz=white,row,2.0014333333333334,nan,ok,99.58930565612036,nan,Uncertain: contains another switch during settling (split)
+HOLD,HOLD D=100 then step_same at +0.1s nz=white,row,2.1014666666666666,nan,ok,25.490382955374457,nan,Uncertain: switch inside transition of previous candidate
+HOLD,HOLD D=100 then ramp at +0.1s nz=none,truth,2.000804156912285,100,found,100.54193950426634,True,Verified
+HOLD,HOLD D=100 then ramp at +0.1s nz=none,row,1.9877666666666667,nan,ok,100.54193950426634,nan,Verified
+HOLD,HOLD D=100 then ramp at +0.1s nz=white,truth,2.000804156912285,100,found,100.62568281598374,True,Verified
+HOLD,HOLD D=100 then ramp at +0.1s nz=white,row,1.9877666666666667,nan,ok,100.62568281598374,nan,Verified
+HOLD,HOLD D=100 then expo at +0.1s nz=none,truth,2.0122016810198806,100,found,101.34725478029702,True,Verified
+HOLD,HOLD D=100 then expo at +0.1s nz=none,row,2.006466666666667,nan,ok,101.34725478029702,nan,Verified
+HOLD,HOLD D=100 then expo at +0.1s nz=white,truth,2.0122016810198806,100,found,101.20656390742681,True,Verified
+HOLD,HOLD D=100 then expo at +0.1s nz=white,row,2.006466666666667,nan,ok,101.20656390742681,nan,Verified
+HOLD,HOLD D=100 then none at +0.1s nz=none,truth,2.0076598222122435,100,found,100.0333475274955,True,Verified
+HOLD,HOLD D=100 then none at +0.1s nz=none,row,1.9986333333333333,nan,ok,100.0333475274955,nan,Verified
+HOLD,HOLD D=100 then none at +0.1s nz=white,truth,2.0076598222122435,100,found,100.1159117781765,True,Verified
+HOLD,HOLD D=100 then none at +0.1s nz=white,row,1.9986333333333333,nan,ok,100.1159117781765,nan,Verified
+HOLD,HOLD D=100 then step_opp at +0.2s nz=none,truth,2.014307189972854,100,found,99.99990319668484,True,Uncertain: closely spaced switches (ΔP from jump)
+HOLD,HOLD D=100 then step_opp at +0.2s nz=none,truth,2.214307189972854,-25.0,found,-24.99999610322959,True,Uncertain: closely spaced switches (ΔP from jump)
+HOLD,HOLD D=100 then step_opp at +0.2s nz=none,row,2.0078,nan,ok,99.99990319668484,nan,Uncertain: closely spaced switches (ΔP from jump)
+HOLD,HOLD D=100 then step_opp at +0.2s nz=none,row,2.207866666666667,nan,ok,-24.99999610322959,nan,Uncertain: closely spaced switches (ΔP from jump)
+HOLD,HOLD D=100 then step_opp at +0.2s nz=white,truth,2.014307189972854,100,found,100.63036139639507,True,Uncertain: closely spaced switches (ΔP from jump)
+HOLD,HOLD D=100 then step_opp at +0.2s nz=white,truth,2.214307189972854,-25.0,found,-25.572915785005193,True,Uncertain: closely spaced switches (ΔP from jump)
+HOLD,HOLD D=100 then step_opp at +0.2s nz=white,row,2.0078,nan,ok,100.63036139639507,nan,Uncertain: closely spaced switches (ΔP from jump)
+HOLD,HOLD D=100 then step_opp at +0.2s nz=white,row,2.207866666666667,nan,ok,-25.572915785005193,nan,Uncertain: closely spaced switches (ΔP from jump)
+HOLD,HOLD D=100 then step_same at +0.2s nz=none,truth,2.006859649578023,100,found,99.99994339099135,True,Uncertain: closely spaced switches (ΔP from jump)
+HOLD,HOLD D=100 then step_same at +0.2s nz=none,truth,2.206859649578023,25.0,found,25.00000659907903,True,Uncertain: closely spaced switches (ΔP from jump)
+HOLD,HOLD D=100 then step_same at +0.2s nz=none,row,2.002266666666667,nan,ok,99.99994339099135,nan,Uncertain: closely spaced switches (ΔP from jump)
+HOLD,HOLD D=100 then step_same at +0.2s nz=none,row,2.2023333333333333,nan,ok,25.00000659907903,nan,Uncertain: closely spaced switches (ΔP from jump)
+HOLD,HOLD D=100 then step_same at +0.2s nz=white,truth,2.006859649578023,100,found,99.90421389141966,True,Uncertain: closely spaced switches (ΔP from jump)
+HOLD,HOLD D=100 then step_same at +0.2s nz=white,truth,2.206859649578023,25.0,found,24.199551370780227,True,Uncertain: closely spaced switches (ΔP from jump)
+HOLD,HOLD D=100 then step_same at +0.2s nz=white,row,2.002266666666667,nan,ok,99.90421389141966,nan,Uncertain: closely spaced switches (ΔP from jump)
+HOLD,HOLD D=100 then step_same at +0.2s nz=white,row,2.2023333333333333,nan,ok,24.199551370780227,nan,Uncertain: closely spaced switches (ΔP from jump)
+HOLD,HOLD D=100 then ramp at +0.2s nz=none,truth,2.0007419229518444,100,found,100.03334606082535,True,Verified
+HOLD,HOLD D=100 then ramp at +0.2s nz=none,row,1.9883333333333333,nan,ok,100.03334606082535,nan,Verified
+HOLD,HOLD D=100 then ramp at +0.2s nz=white,truth,2.0007419229518444,100,found,99.75394862491737,True,Verified
+HOLD,HOLD D=100 then ramp at +0.2s nz=white,row,1.9883333333333333,nan,ok,99.75394862491737,nan,Verified
+HOLD,HOLD D=100 then expo at +0.2s nz=none,truth,2.0077488448181056,100,found,100.03334458777101,True,Verified
+HOLD,HOLD D=100 then expo at +0.2s nz=none,row,1.9942333333333333,nan,ok,100.03334458777101,nan,Verified
+HOLD,HOLD D=100 then expo at +0.2s nz=white,truth,2.0077488448181056,100,found,99.87160775795485,True,Verified
+HOLD,HOLD D=100 then expo at +0.2s nz=white,row,1.9942333333333333,nan,ok,99.87160775795485,nan,Verified
+HOLD,HOLD D=100 then none at +0.2s nz=none,truth,2.0141663127792064,100,found,100.03334614465166,True,Verified
+HOLD,HOLD D=100 then none at +0.2s nz=none,row,2.0113,nan,ok,100.03334614465166,nan,Verified
+HOLD,HOLD D=100 then none at +0.2s nz=white,truth,2.0141663127792064,100,found,100.19149347284383,True,Verified
+HOLD,HOLD D=100 then none at +0.2s nz=white,row,2.0113,nan,ok,100.19149347284383,nan,Verified
+HOLD,HOLD D=100 then step_opp at +0.33s nz=none,truth,2.0195642711821074,100,found,100.03334453515754,True,Verified
+HOLD,HOLD D=100 then step_opp at +0.33s nz=none,truth,2.3495642711821074,-25.0,found,-25.00833611778296,True,Verified
+HOLD,HOLD D=100 then step_opp at +0.33s nz=none,row,2.0209,nan,ok,100.03334453515754,nan,Verified
+HOLD,HOLD D=100 then step_opp at +0.33s nz=none,row,2.337666666666667,nan,ok,-25.00833611778296,nan,Verified
+HOLD,HOLD D=100 then step_opp at +0.33s nz=white,truth,2.0195642711821074,100,found,100.09133219162709,True,Verified
+HOLD,HOLD D=100 then step_opp at +0.33s nz=white,truth,2.3495642711821074,-25.0,found,-25.027397959695463,True,Verified
+HOLD,HOLD D=100 then step_opp at +0.33s nz=white,row,2.0209,nan,ok,100.09133219162709,nan,Verified
+HOLD,HOLD D=100 then step_opp at +0.33s nz=white,row,2.337666666666667,nan,ok,-25.027397959695463,nan,Verified
+HOLD,HOLD D=100 then step_same at +0.33s nz=none,truth,2.0104344963109204,100,found,100.03334759957613,True,Verified
+HOLD,HOLD D=100 then step_same at +0.33s nz=none,truth,2.3404344963109205,25.0,found,25.00833459544583,True,Verified
+HOLD,HOLD D=100 then step_same at +0.33s nz=none,row,2.0016333333333334,nan,ok,100.03334759957613,nan,Verified
+HOLD,HOLD D=100 then step_same at +0.33s nz=none,row,2.3351,nan,ok,25.00833459544583,nan,Verified
+HOLD,HOLD D=100 then step_same at +0.33s nz=white,truth,2.0104344963109204,100,found,100.03163908162287,True,Verified
+HOLD,HOLD D=100 then step_same at +0.33s nz=white,truth,2.3404344963109205,25.0,found,24.8345134643007,True,Verified
+HOLD,HOLD D=100 then step_same at +0.33s nz=white,row,2.0016333333333334,nan,ok,100.03163908162287,nan,Verified
+HOLD,HOLD D=100 then step_same at +0.33s nz=white,row,2.3351,nan,ok,24.8345134643007,nan,Verified
+HOLD,HOLD D=100 then ramp at +0.33s nz=none,truth,2.0042636199629715,100,found,100.03334367151524,True,Verified
+HOLD,HOLD D=100 then ramp at +0.33s nz=none,row,1.9904333333333333,nan,ok,100.03334367151524,nan,Verified
+HOLD,HOLD D=100 then ramp at +0.33s nz=white,truth,2.0042636199629715,100,found,99.96503727087315,True,Verified
+HOLD,HOLD D=100 then ramp at +0.33s nz=white,row,1.9904,nan,ok,99.96503727087315,nan,Verified
+HOLD,HOLD D=100 then expo at +0.33s nz=none,truth,2.0046857966283493,100,found,100.03334244187386,True,Verified
+HOLD,HOLD D=100 then expo at +0.33s nz=none,row,2.0005,nan,ok,100.03334244187386,nan,Verified
+HOLD,HOLD D=100 then expo at +0.33s nz=white,truth,2.0046857966283493,100,found,100.04656609046083,True,Verified
+HOLD,HOLD D=100 then expo at +0.33s nz=white,row,2.0005,nan,ok,100.04656609046083,nan,Verified
+HOLD,HOLD D=100 then none at +0.33s nz=none,truth,2.009588442560824,100,found,100.03335065713713,True,Verified
+HOLD,HOLD D=100 then none at +0.33s nz=none,row,1.9969666666666666,nan,ok,100.03335065713713,nan,Verified
+HOLD,HOLD D=100 then none at +0.33s nz=white,truth,2.009588442560824,100,found,100.14019480303614,True,Verified
+HOLD,HOLD D=100 then none at +0.33s nz=white,row,1.9969666666666666,nan,ok,100.14019480303614,nan,Verified
+HOLD,HOLD D=100 then step_opp at +0.5s nz=none,truth,2.0190910264482573,100,found,100.03334128977735,True,Verified
+HOLD,HOLD D=100 then step_opp at +0.5s nz=none,truth,2.5190910264482573,-25.0,found,-25.008339409879113,True,Verified
+HOLD,HOLD D=100 then step_opp at +0.5s nz=none,row,2.020166666666667,nan,ok,100.03334128977735,nan,Verified
+HOLD,HOLD D=100 then step_opp at +0.5s nz=none,row,2.5203333333333333,nan,ok,-25.008339409879113,nan,Verified
+HOLD,HOLD D=100 then step_opp at +0.5s nz=white,truth,2.0190910264482573,100,found,100.17941684881771,True,Verified
+HOLD,HOLD D=100 then step_opp at +0.5s nz=white,truth,2.5190910264482573,-25.0,found,-25.09315001575783,True,Verified
+HOLD,HOLD D=100 then step_opp at +0.5s nz=white,row,2.020166666666667,nan,ok,100.17941684881771,nan,Verified
+HOLD,HOLD D=100 then step_opp at +0.5s nz=white,row,2.5203333333333333,nan,ok,-25.09315001575783,nan,Verified
+HOLD,HOLD D=100 then step_same at +0.5s nz=none,truth,2.012758309013246,100,found,100.03334504917245,True,Verified
+HOLD,HOLD D=100 then step_same at +0.5s nz=none,truth,2.512758309013246,25.0,found,25.008336555932942,True,Verified
+HOLD,HOLD D=100 then step_same at +0.5s nz=none,row,2.0052666666666665,nan,ok,100.03334504917245,nan,Verified
+HOLD,HOLD D=100 then step_same at +0.5s nz=none,row,2.5054333333333334,nan,ok,25.008336555932942,nan,Verified
+HOLD,HOLD D=100 then step_same at +0.5s nz=white,truth,2.012758309013246,100,found,100.11799013184714,True,Verified
+HOLD,HOLD D=100 then step_same at +0.5s nz=white,truth,2.512758309013246,25.0,found,24.882231225286773,True,Verified
+HOLD,HOLD D=100 then step_same at +0.5s nz=white,row,2.0052666666666665,nan,ok,100.11799013184714,nan,Verified
+HOLD,HOLD D=100 then step_same at +0.5s nz=white,row,2.5054333333333334,nan,ok,24.882231225286773,nan,Verified
+HOLD,HOLD D=100 then ramp at +0.5s nz=none,truth,2.0067986977028758,100,found,100.03334553729087,True,Verified
+HOLD,HOLD D=100 then ramp at +0.5s nz=none,row,2.005933333333333,nan,ok,100.03334553729087,nan,Verified
+HOLD,HOLD D=100 then ramp at +0.5s nz=white,truth,2.0067986977028758,100,found,100.12482484897896,True,Verified
+HOLD,HOLD D=100 then ramp at +0.5s nz=white,row,2.0059666666666667,nan,ok,100.12482484897896,nan,Verified
+HOLD,HOLD D=100 then expo at +0.5s nz=none,truth,2.003723086150185,100,found,100.03334274206657,True,Verified
+HOLD,HOLD D=100 then expo at +0.5s nz=none,row,1.9955333333333334,nan,ok,100.03334274206657,nan,Verified
+HOLD,HOLD D=100 then expo at +0.5s nz=white,truth,2.003723086150185,100,found,100.16318455584917,True,Verified
+HOLD,HOLD D=100 then expo at +0.5s nz=white,row,1.9955333333333334,nan,ok,100.16318455584917,nan,Verified
+HOLD,HOLD D=100 then none at +0.5s nz=none,truth,2.0157945794837957,100,found,100.03334185280755,True,Verified
+HOLD,HOLD D=100 then none at +0.5s nz=none,row,2.0075666666666665,nan,ok,100.03334185280755,nan,Verified
+HOLD,HOLD D=100 then none at +0.5s nz=white,truth,2.0157945794837957,100,found,99.79300365907443,True,Verified
+HOLD,HOLD D=100 then none at +0.5s nz=white,row,2.0075666666666665,nan,ok,99.79300365907443,nan,Verified
+HOLD,HOLD D=-100 then step_opp at +0.1s nz=none,truth,2.0013389557851786,-100,found,-100.02497053142781,True,Uncertain: contains another switch during settling (split)
+HOLD,HOLD D=-100 then step_opp at +0.1s nz=none,truth,2.1013389557851787,25.0,found,24.999963858283536,True,Uncertain: switch inside transition of previous candidate
+HOLD,HOLD D=-100 then step_opp at +0.1s nz=none,row,1.9952666666666667,nan,ok,-100.02497053142781,nan,Uncertain: contains another switch during settling (split)
+HOLD,HOLD D=-100 then step_opp at +0.1s nz=none,row,2.0953,nan,ok,24.999963858283536,nan,Uncertain: switch inside transition of previous candidate
+HOLD,HOLD D=-100 then step_opp at +0.1s nz=white,truth,2.0013389557851786,-100,found,-99.59289202783111,True,Uncertain: contains another switch during settling (split)
+HOLD,HOLD D=-100 then step_opp at +0.1s nz=white,truth,2.1013389557851787,25.0,found,24.636136966741674,True,Uncertain: switch inside transition of previous candidate
+HOLD,HOLD D=-100 then step_opp at +0.1s nz=white,row,1.9953,nan,ok,-99.59289202783111,nan,Uncertain: contains another switch during settling (split)
+HOLD,HOLD D=-100 then step_opp at +0.1s nz=white,row,2.0953,nan,ok,24.636136966741674,nan,Uncertain: switch inside transition of previous candidate
+HOLD,HOLD D=-100 then step_same at +0.1s nz=none,truth,2.0057790224679413,-100,found,-100.04167385729852,True,Uncertain: contains another switch during settling (split)
+HOLD,HOLD D=-100 then step_same at +0.1s nz=none,truth,2.1057790224679414,-25.0,found,-25.000000753600943,True,Uncertain: switch inside transition of previous candidate
+HOLD,HOLD D=-100 then step_same at +0.1s nz=none,row,1.9944333333333333,nan,ok,-100.04167385729852,nan,Uncertain: contains another switch during settling (split)
+HOLD,HOLD D=-100 then step_same at +0.1s nz=none,row,2.0944666666666665,nan,ok,-25.000000753600943,nan,Uncertain: switch inside transition of previous candidate
+HOLD,HOLD D=-100 then step_same at +0.1s nz=white,truth,2.0057790224679413,-100,found,-99.59174500757717,True,Uncertain: contains another switch during settling (split)
+HOLD,HOLD D=-100 then step_same at +0.1s nz=white,truth,2.1057790224679414,-25.0,found,-25.47893870622852,True,Uncertain: switch inside transition of previous candidate
+HOLD,HOLD D=-100 then step_same at +0.1s nz=white,row,1.9944333333333333,nan,ok,-99.59174500757717,nan,Uncertain: contains another switch during settling (split)
+HOLD,HOLD D=-100 then step_same at +0.1s nz=white,row,2.0944666666666665,nan,ok,-25.47893870622852,nan,Uncertain: switch inside transition of previous candidate
+HOLD,HOLD D=-100 then ramp at +0.1s nz=none,truth,2.0149457812883407,-100,found,-99.78748008145942,True,Verified
+HOLD,HOLD D=-100 then ramp at +0.1s nz=none,row,2.0072,nan,ok,-99.78748008145942,nan,Verified
+HOLD,HOLD D=-100 then ramp at +0.1s nz=white,truth,2.0149457812883407,-100,found,-99.6274114898348,True,Verified
+HOLD,HOLD D=-100 then ramp at +0.1s nz=white,row,2.0072,nan,ok,-99.6274114898348,nan,Verified
+HOLD,HOLD D=-100 then expo at +0.1s nz=none,truth,2.000713876020151,-100,found,-98.88688737213454,True,Verified
+HOLD,HOLD D=-100 then expo at +0.1s nz=none,row,1.9913333333333334,nan,ok,-98.88688737213454,nan,Verified
+HOLD,HOLD D=-100 then expo at +0.1s nz=white,truth,2.000713876020151,-100,found,-98.81146370533895,True,Verified
+HOLD,HOLD D=-100 then expo at +0.1s nz=white,row,1.9913333333333334,nan,ok,-98.81146370533895,nan,Verified
+HOLD,HOLD D=-100 then none at +0.1s nz=none,truth,2.018774905117933,-100,found,-100.0333472959203,True,Verified
+HOLD,HOLD D=-100 then none at +0.1s nz=none,row,2.0183,nan,ok,-100.0333472959203,nan,Verified
+HOLD,HOLD D=-100 then none at +0.1s nz=white,truth,2.018774905117933,-100,found,-100.07685858895638,True,Verified
+HOLD,HOLD D=-100 then none at +0.1s nz=white,row,2.0183,nan,ok,-100.07685858895638,nan,Verified
+HOLD,HOLD D=-100 then step_opp at +0.2s nz=none,truth,2.0047622170473884,-100,found,-99.99980788069786,True,Uncertain: closely spaced switches (ΔP from jump)
+HOLD,HOLD D=-100 then step_opp at +0.2s nz=none,truth,2.2047622170473886,25.0,found,24.9999728841118,True,Uncertain: closely spaced switches (ΔP from jump)
+HOLD,HOLD D=-100 then step_opp at +0.2s nz=none,row,1.9999,nan,ok,-99.99980788069786,nan,Uncertain: closely spaced switches (ΔP from jump)
+HOLD,HOLD D=-100 then step_opp at +0.2s nz=none,row,2.1999666666666666,nan,ok,24.9999728841118,nan,Uncertain: closely spaced switches (ΔP from jump)
+HOLD,HOLD D=-100 then step_opp at +0.2s nz=white,truth,2.0047622170473884,-100,found,-100.27879456150617,True,Uncertain: closely spaced switches (ΔP from jump)
+HOLD,HOLD D=-100 then step_opp at +0.2s nz=white,truth,2.2047622170473886,25.0,found,25.040784167410038,True,Uncertain: closely spaced switches (ΔP from jump)
+HOLD,HOLD D=-100 then step_opp at +0.2s nz=white,row,1.9999,nan,ok,-100.27879456150617,nan,Uncertain: closely spaced switches (ΔP from jump)
+HOLD,HOLD D=-100 then step_opp at +0.2s nz=white,row,2.1999666666666666,nan,ok,25.040784167410038,nan,Uncertain: closely spaced switches (ΔP from jump)
+HOLD,HOLD D=-100 then step_same at +0.2s nz=none,truth,2.0031488382072076,-100,found,-99.99989102773327,True,Uncertain: closely spaced switches (ΔP from jump)
+HOLD,HOLD D=-100 then step_same at +0.2s nz=none,truth,2.2031488382072077,-25.0,found,-24.999954616634454,True,Uncertain: closely spaced switches (ΔP from jump)
+HOLD,HOLD D=-100 then step_same at +0.2s nz=none,row,2.0019666666666667,nan,ok,-99.99989102773327,nan,Uncertain: closely spaced switches (ΔP from jump)
+HOLD,HOLD D=-100 then step_same at +0.2s nz=none,row,2.2020333333333335,nan,ok,-24.999954616634454,nan,Uncertain: closely spaced switches (ΔP from jump)
+HOLD,HOLD D=-100 then step_same at +0.2s nz=white,truth,2.0031488382072076,-100,found,-99.62699011784639,True,Uncertain: closely spaced switches (ΔP from jump)
+HOLD,HOLD D=-100 then step_same at +0.2s nz=white,truth,2.2031488382072077,-25.0,found,-25.041289470675906,True,Uncertain: closely spaced switches (ΔP from jump)
+HOLD,HOLD D=-100 then step_same at +0.2s nz=white,row,2.0019666666666667,nan,ok,-99.62699011784639,nan,Uncertain: closely spaced switches (ΔP from jump)
+HOLD,HOLD D=-100 then step_same at +0.2s nz=white,row,2.2020333333333335,nan,ok,-25.041289470675906,nan,Uncertain: closely spaced switches (ΔP from jump)
+HOLD,HOLD D=-100 then ramp at +0.2s nz=none,truth,2.016652688780163,-100,found,-100.03334199366645,True,Verified
+HOLD,HOLD D=-100 then ramp at +0.2s nz=none,row,2.0104333333333333,nan,ok,-100.03334199366645,nan,Verified
+HOLD,HOLD D=-100 then ramp at +0.2s nz=white,truth,2.016652688780163,-100,found,-99.989777367736,True,Verified
+HOLD,HOLD D=-100 then ramp at +0.2s nz=white,row,2.0104333333333333,nan,ok,-99.989777367736,nan,Verified
+HOLD,HOLD D=-100 then expo at +0.2s nz=none,truth,2.0046703595750714,-100,found,-100.0333384364069,True,Verified
+HOLD,HOLD D=-100 then expo at +0.2s nz=none,row,1.9926,nan,ok,-100.0333384364069,nan,Verified
+HOLD,HOLD D=-100 then expo at +0.2s nz=white,truth,2.0046703595750714,-100,found,-100.03412549759582,True,Verified
+HOLD,HOLD D=-100 then expo at +0.2s nz=white,row,1.9926,nan,ok,-100.03412549759582,nan,Verified
+HOLD,HOLD D=-100 then none at +0.2s nz=none,truth,2.0194520371508076,-100,found,-100.03334223206207,True,Verified
+HOLD,HOLD D=-100 then none at +0.2s nz=none,row,2.0076666666666667,nan,ok,-100.03334223206207,nan,Verified
+HOLD,HOLD D=-100 then none at +0.2s nz=white,truth,2.0194520371508076,-100,found,-99.99086327656084,True,Verified
+HOLD,HOLD D=-100 then none at +0.2s nz=white,row,2.0076666666666667,nan,ok,-99.99086327656084,nan,Verified
+HOLD,HOLD D=-100 then step_opp at +0.33s nz=none,truth,2.017003369051995,-100,found,-100.03333861414626,True,Verified
+HOLD,HOLD D=-100 then step_opp at +0.33s nz=none,truth,2.347003369051995,25.0,found,25.008333186635923,True,Verified
+HOLD,HOLD D=-100 then step_opp at +0.33s nz=none,row,2.011,nan,ok,-100.03333861414626,nan,Verified
+HOLD,HOLD D=-100 then step_opp at +0.33s nz=none,row,2.3444666666666665,nan,ok,25.008333186635923,nan,Verified
+HOLD,HOLD D=-100 then step_opp at +0.33s nz=white,truth,2.017003369051995,-100,found,-100.19758941282703,True,Verified
+HOLD,HOLD D=-100 then step_opp at +0.33s nz=white,truth,2.347003369051995,25.0,found,24.979017908964124,True,Verified
+HOLD,HOLD D=-100 then step_opp at +0.33s nz=white,row,2.011,nan,ok,-100.19758941282703,nan,Verified
+HOLD,HOLD D=-100 then step_opp at +0.33s nz=white,row,2.3444666666666665,nan,ok,24.979017908964124,nan,Verified
+HOLD,HOLD D=-100 then step_same at +0.33s nz=none,truth,2.003392167385413,-100,found,-100.03335074871757,True,Verified
+HOLD,HOLD D=-100 then step_same at +0.33s nz=none,truth,2.333392167385413,-25.0,found,-25.00833340272868,True,Verified
+HOLD,HOLD D=-100 then step_same at +0.33s nz=none,row,1.9964666666666666,nan,ok,-100.03335074871757,nan,Verified
+HOLD,HOLD D=-100 then step_same at +0.33s nz=none,row,2.3299,nan,ok,-25.00833340272868,nan,Verified
+HOLD,HOLD D=-100 then step_same at +0.33s nz=white,truth,2.003392167385413,-100,found,-99.82677557420118,True,Verified
+HOLD,HOLD D=-100 then step_same at +0.33s nz=white,truth,2.333392167385413,-25.0,found,-24.917564908554823,True,Verified
+HOLD,HOLD D=-100 then step_same at +0.33s nz=white,row,1.9964666666666666,nan,ok,-99.82677557420118,nan,Verified
+HOLD,HOLD D=-100 then step_same at +0.33s nz=white,row,2.3299,nan,ok,-24.917564908554823,nan,Verified
+HOLD,HOLD D=-100 then ramp at +0.33s nz=none,truth,2.0156373334679016,-100,found,-100.03334648270584,True,Verified
+HOLD,HOLD D=-100 then ramp at +0.33s nz=none,row,2.0034,nan,ok,-100.03334648270584,nan,Verified
+HOLD,HOLD D=-100 then ramp at +0.33s nz=white,truth,2.0156373334679016,-100,found,-100.01229715443628,True,Verified
+HOLD,HOLD D=-100 then ramp at +0.33s nz=white,row,2.0034,nan,ok,-100.01229715443628,nan,Verified
+HOLD,HOLD D=-100 then expo at +0.33s nz=none,truth,2.00700802653926,-100,found,-100.03334239375397,True,Verified
+HOLD,HOLD D=-100 then expo at +0.33s nz=none,row,1.9924666666666666,nan,ok,-100.03334239375397,nan,Verified
+HOLD,HOLD D=-100 then expo at +0.33s nz=white,truth,2.00700802653926,-100,found,-99.89388812007678,True,Verified
+HOLD,HOLD D=-100 then expo at +0.33s nz=white,row,1.9924666666666666,nan,ok,-99.89388812007678,nan,Verified
+HOLD,HOLD D=-100 then none at +0.33s nz=none,truth,2.006292134374706,-100,found,-100.03334458616462,True,Verified
+HOLD,HOLD D=-100 then none at +0.33s nz=none,row,2.0024333333333333,nan,ok,-100.03334458616462,nan,Verified
+HOLD,HOLD D=-100 then none at +0.33s nz=white,truth,2.006292134374706,-100,found,-100.05981618382543,True,Verified
+HOLD,HOLD D=-100 then none at +0.33s nz=white,row,2.0024333333333333,nan,ok,-100.05981618382543,nan,Verified
+HOLD,HOLD D=-100 then step_opp at +0.5s nz=none,truth,2.0153931482498773,-100,found,-100.03334499287485,True,Verified
+HOLD,HOLD D=-100 then step_opp at +0.5s nz=none,truth,2.5153931482498773,25.0,found,25.008335915706766,True,Verified
+HOLD,HOLD D=-100 then step_opp at +0.5s nz=none,row,2.0138,nan,ok,-100.03334499287485,nan,Verified
+HOLD,HOLD D=-100 then step_opp at +0.5s nz=none,row,2.5139666666666667,nan,ok,25.008335915706766,nan,Verified
+HOLD,HOLD D=-100 then step_opp at +0.5s nz=white,truth,2.0153931482498773,-100,found,-99.97150268606822,True,Verified
+HOLD,HOLD D=-100 then step_opp at +0.5s nz=white,truth,2.5153931482498773,25.0,found,24.971662087317554,True,Verified
+HOLD,HOLD D=-100 then step_opp at +0.5s nz=white,row,2.0138,nan,ok,-99.97150268606822,nan,Verified
+HOLD,HOLD D=-100 then step_opp at +0.5s nz=white,row,2.5139666666666667,nan,ok,24.971662087317554,nan,Verified
+HOLD,HOLD D=-100 then step_same at +0.5s nz=none,truth,2.0195214937427326,-100,found,-100.03334292118882,True,Verified
+HOLD,HOLD D=-100 then step_same at +0.5s nz=none,truth,2.5195214937427326,-25.0,found,-25.00833770616282,True,Verified
+HOLD,HOLD D=-100 then step_same at +0.5s nz=none,row,2.0039,nan,ok,-100.03334292118882,nan,Verified
+HOLD,HOLD D=-100 then step_same at +0.5s nz=none,row,2.520766666666667,nan,ok,-25.00833770616282,nan,Verified
+HOLD,HOLD D=-100 then step_same at +0.5s nz=white,truth,2.0195214937427326,-100,found,-100.03434956261651,True,Verified
+HOLD,HOLD D=-100 then step_same at +0.5s nz=white,truth,2.5195214937427326,-25.0,found,-25.05660770365489,True,Verified
+HOLD,HOLD D=-100 then step_same at +0.5s nz=white,row,2.020566666666667,nan,ok,-100.03434956261651,nan,Verified
+HOLD,HOLD D=-100 then step_same at +0.5s nz=white,row,2.520766666666667,nan,ok,-25.05660770365489,nan,Verified
+HOLD,HOLD D=-100 then ramp at +0.5s nz=none,truth,2.0120706639346864,-100,found,-100.0333474118296,True,Verified
+HOLD,HOLD D=-100 then ramp at +0.5s nz=none,row,2.0042666666666666,nan,ok,-100.0333474118296,nan,Verified
+HOLD,HOLD D=-100 then ramp at +0.5s nz=white,truth,2.0120706639346864,-100,found,-100.04361738468447,True,Verified
+HOLD,HOLD D=-100 then ramp at +0.5s nz=white,row,2.0042666666666666,nan,ok,-100.04361738468447,nan,Verified
+HOLD,HOLD D=-100 then expo at +0.5s nz=none,truth,2.019850909327945,-100,found,-100.0333442279732,True,Verified
+HOLD,HOLD D=-100 then expo at +0.5s nz=none,row,2.0103666666666666,nan,ok,-100.0333442279732,nan,Verified
+HOLD,HOLD D=-100 then expo at +0.5s nz=white,truth,2.019850909327945,-100,found,-100.16395161361913,True,Verified
+HOLD,HOLD D=-100 then expo at +0.5s nz=white,row,2.0103666666666666,nan,ok,-100.16395161361913,nan,Verified
+HOLD,HOLD D=-100 then none at +0.5s nz=none,truth,2.001116872281647,-100,found,-100.03334873592121,True,Verified
+HOLD,HOLD D=-100 then none at +0.5s nz=none,row,2.0020333333333333,nan,ok,-100.03334873592121,nan,Verified
+HOLD,HOLD D=-100 then none at +0.5s nz=white,truth,2.001116872281647,-100,found,-100.1095190478153,True,Verified
+HOLD,HOLD D=-100 then none at +0.5s nz=white,row,2.0020333333333333,nan,ok,-100.1095190478153,nan,Verified
+HOLD,HOLD D=400 then step_opp at +0.1s nz=none,truth,2.0074201243556153,400,found,400.09998096807885,True,Uncertain: contains another switch during settling (split)
+HOLD,HOLD D=400 then step_opp at +0.1s nz=none,truth,2.1074201243556154,-100.0,found,-99.99994424975944,True,Uncertain: switch inside transition of previous candidate
+HOLD,HOLD D=400 then step_opp at +0.1s nz=none,row,2.0050666666666666,nan,ok,400.09998096807885,nan,Uncertain: contains another switch during settling (split)
+HOLD,HOLD D=400 then step_opp at +0.1s nz=none,row,2.1051,nan,ok,-99.99994424975944,nan,Uncertain: switch inside transition of previous candidate
+HOLD,HOLD D=400 then step_opp at +0.1s nz=white,truth,2.0074201243556153,400,found,399.86592669826064,True,Uncertain: contains another switch during settling (split)
+HOLD,HOLD D=400 then step_opp at +0.1s nz=white,truth,2.1074201243556154,-100.0,found,-99.94476221430114,True,Uncertain: switch inside transition of previous candidate
+HOLD,HOLD D=400 then step_opp at +0.1s nz=white,row,2.0050666666666666,nan,ok,399.86592669826064,nan,Uncertain: contains another switch during settling (split)
+HOLD,HOLD D=400 then step_opp at +0.1s nz=white,row,2.1051,nan,ok,-99.94476221430114,nan,Uncertain: switch inside transition of previous candidate
+HOLD,HOLD D=400 then step_same at +0.1s nz=none,truth,2.0084822461161007,400,found,400.16625919300714,True,Uncertain: contains another switch during settling (split)
+HOLD,HOLD D=400 then step_same at +0.1s nz=none,truth,2.108482246116101,100.0,found,100.00046552531285,True,Uncertain: switch inside transition of previous candidate
+HOLD,HOLD D=400 then step_same at +0.1s nz=none,row,1.9934333333333334,nan,ok,400.16625919300714,nan,Uncertain: contains another switch during settling (split)
+HOLD,HOLD D=400 then step_same at +0.1s nz=none,row,2.0934666666666666,nan,ok,100.00046552531285,nan,Uncertain: switch inside transition of previous candidate
+HOLD,HOLD D=400 then step_same at +0.1s nz=white,truth,2.0084822461161007,400,found,399.2802250645582,True,Uncertain: contains another switch during settling (split)
+HOLD,HOLD D=400 then step_same at +0.1s nz=white,truth,2.108482246116101,100.0,found,100.89916158931578,True,Uncertain: switch inside transition of previous candidate
+HOLD,HOLD D=400 then step_same at +0.1s nz=white,row,1.9934333333333334,nan,ok,399.2802250645582,nan,Uncertain: contains another switch during settling (split)
+HOLD,HOLD D=400 then step_same at +0.1s nz=white,row,2.0934666666666666,nan,ok,100.89916158931578,nan,Uncertain: switch inside transition of previous candidate
+HOLD,HOLD D=400 then ramp at +0.1s nz=none,truth,2.0195474101074153,400,found,479.6488296828404,True,Uncertain: gradual or multi-step change
+HOLD,HOLD D=400 then ramp at +0.1s nz=none,row,2.0174,nan,ok,479.6488296828404,nan,Uncertain: gradual or multi-step change
+HOLD,HOLD D=400 then ramp at +0.1s nz=white,truth,2.0195474101074153,400,found,461.70240935946777,True,Uncertain: gradual or multi-step change
+HOLD,HOLD D=400 then ramp at +0.1s nz=white,row,2.0174,nan,ok,461.70240935946777,nan,Uncertain: gradual or multi-step change
+HOLD,HOLD D=400 then expo at +0.1s nz=none,truth,2.007875094866787,400,found,435.8184257386374,True,Uncertain: unsettled transition (possible multiple steps)
+HOLD,HOLD D=400 then expo at +0.1s nz=none,row,1.9954,nan,ok,435.8184257386374,nan,Uncertain: unsettled transition (possible multiple steps)
+HOLD,HOLD D=400 then expo at +0.1s nz=white,truth,2.007875094866787,400,found,441.6003309776952,True,Uncertain: unsettled transition (possible multiple steps)
+HOLD,HOLD D=400 then expo at +0.1s nz=white,row,1.9954,nan,ok,441.6003309776952,nan,Uncertain: unsettled transition (possible multiple steps)
+HOLD,HOLD D=400 then none at +0.1s nz=none,truth,2.00220146427645,400,found,400.13337863644824,True,Verified
+HOLD,HOLD D=400 then none at +0.1s nz=none,row,1.9884666666666666,nan,ok,400.13337863644824,nan,Verified
+HOLD,HOLD D=400 then none at +0.1s nz=white,truth,2.00220146427645,400,found,399.8193355486344,True,Verified
+HOLD,HOLD D=400 then none at +0.1s nz=white,row,1.9884666666666666,nan,ok,399.8193355486344,nan,Verified
+HOLD,HOLD D=400 then step_opp at +0.2s nz=none,truth,2.0029577857127077,400,found,400.0015155950614,True,Uncertain: closely spaced switches (ΔP from jump)
+HOLD,HOLD D=400 then step_opp at +0.2s nz=none,truth,2.202957785712708,-100.0,found,-100.00040196779537,True,Uncertain: closely spaced switches (ΔP from jump)
+HOLD,HOLD D=400 then step_opp at +0.2s nz=none,row,1.9999333333333333,nan,ok,400.0015155950614,nan,Uncertain: closely spaced switches (ΔP from jump)
+HOLD,HOLD D=400 then step_opp at +0.2s nz=none,row,2.2,nan,ok,-100.00040196779537,nan,Uncertain: closely spaced switches (ΔP from jump)
+HOLD,HOLD D=400 then step_opp at +0.2s nz=white,truth,2.0029577857127077,400,found,398.7611271096695,True,Uncertain: closely spaced switches (ΔP from jump)
+HOLD,HOLD D=400 then step_opp at +0.2s nz=white,truth,2.202957785712708,-100.0,found,-99.95993141935833,True,Uncertain: closely spaced switches (ΔP from jump)
+HOLD,HOLD D=400 then step_opp at +0.2s nz=white,row,1.9999333333333333,nan,ok,398.7611271096695,nan,Uncertain: closely spaced switches (ΔP from jump)
+HOLD,HOLD D=400 then step_opp at +0.2s nz=white,row,2.2,nan,ok,-99.95993141935833,nan,Uncertain: closely spaced switches (ΔP from jump)
+HOLD,HOLD D=400 then step_same at +0.2s nz=none,truth,2.0017716010942483,400,found,399.9997044579295,True,Uncertain: closely spaced switches (ΔP from jump)
+HOLD,HOLD D=400 then step_same at +0.2s nz=none,truth,2.2017716010942485,100.0,found,99.99995853763721,True,Uncertain: closely spaced switches (ΔP from jump)
+HOLD,HOLD D=400 then step_same at +0.2s nz=none,row,1.9904333333333333,nan,ok,399.9997044579295,nan,Uncertain: closely spaced switches (ΔP from jump)
+HOLD,HOLD D=400 then step_same at +0.2s nz=none,row,2.1905,nan,ok,99.99995853763721,nan,Uncertain: closely spaced switches (ΔP from jump)
+HOLD,HOLD D=400 then step_same at +0.2s nz=white,truth,2.0017716010942483,400,found,400.19351815958817,True,Uncertain: closely spaced switches (ΔP from jump)
+HOLD,HOLD D=400 then step_same at +0.2s nz=white,truth,2.2017716010942485,100.0,found,100.04396225475557,True,Uncertain: closely spaced switches (ΔP from jump)
+HOLD,HOLD D=400 then step_same at +0.2s nz=white,row,1.9904333333333333,nan,ok,400.19351815958817,nan,Uncertain: closely spaced switches (ΔP from jump)
+HOLD,HOLD D=400 then step_same at +0.2s nz=white,row,2.1905,nan,ok,100.04396225475557,nan,Uncertain: closely spaced switches (ΔP from jump)
+HOLD,HOLD D=400 then ramp at +0.2s nz=none,truth,2.0172832761223405,400,found,400.1333835978912,True,Verified
+HOLD,HOLD D=400 then ramp at +0.2s nz=none,row,2.007833333333333,nan,ok,400.1333835978912,nan,Verified
+HOLD,HOLD D=400 then ramp at +0.2s nz=white,truth,2.0172832761223405,400,found,400.545796323745,True,Verified
+HOLD,HOLD D=400 then ramp at +0.2s nz=white,row,2.007833333333333,nan,ok,400.545796323745,nan,Verified
+HOLD,HOLD D=400 then expo at +0.2s nz=none,truth,2.005163328783727,400,found,400.1333826766295,True,Verified
+HOLD,HOLD D=400 then expo at +0.2s nz=none,row,1.9972333333333334,nan,ok,400.1333826766295,nan,Verified
+HOLD,HOLD D=400 then expo at +0.2s nz=white,truth,2.005163328783727,400,found,400.2965655247699,True,Verified
+HOLD,HOLD D=400 then expo at +0.2s nz=white,row,1.9972333333333334,nan,ok,400.2965655247699,nan,Verified
+HOLD,HOLD D=400 then none at +0.2s nz=none,truth,2.0033980038843135,400,found,400.1333772473033,True,Verified
+HOLD,HOLD D=400 then none at +0.2s nz=none,row,1.9911,nan,ok,400.1333772473033,nan,Verified
+HOLD,HOLD D=400 then none at +0.2s nz=white,truth,2.0033980038843135,400,found,399.94435997449125,True,Verified
+HOLD,HOLD D=400 then none at +0.2s nz=white,row,1.9911,nan,ok,399.94435997449125,nan,Verified
+HOLD,HOLD D=400 then step_opp at +0.33s nz=none,truth,2.001077102657684,400,found,400.1333842415213,True,Verified
+HOLD,HOLD D=400 then step_opp at +0.33s nz=none,truth,2.331077102657684,-100.0,found,-100.03334770193169,True,Verified
+HOLD,HOLD D=400 then step_opp at +0.33s nz=none,row,1.9944666666666666,nan,ok,400.1333842415213,nan,Verified
+HOLD,HOLD D=400 then step_opp at +0.33s nz=none,row,2.327933333333333,nan,ok,-100.03334770193169,nan,Verified
+HOLD,HOLD D=400 then step_opp at +0.33s nz=white,truth,2.001077102657684,400,found,399.85737898853347,True,Verified
+HOLD,HOLD D=400 then step_opp at +0.33s nz=white,truth,2.331077102657684,-100.0,found,-99.97407706174386,True,Verified
+HOLD,HOLD D=400 then step_opp at +0.33s nz=white,row,1.9944666666666666,nan,ok,399.85737898853347,nan,Verified
+HOLD,HOLD D=400 then step_opp at +0.33s nz=white,row,2.3279,nan,ok,-99.97407706174386,nan,Verified
+HOLD,HOLD D=400 then step_same at +0.33s nz=none,truth,2.004417274894948,400,found,400.1333752701189,True,Verified
+HOLD,HOLD D=400 then step_same at +0.33s nz=none,truth,2.334417274894948,100.0,found,100.03335437822193,True,Verified
+HOLD,HOLD D=400 then step_same at +0.33s nz=none,row,1.9959666666666667,nan,ok,400.1333752701189,nan,Verified
+HOLD,HOLD D=400 then step_same at +0.33s nz=none,row,2.3294,nan,ok,100.03335437822193,nan,Verified
+HOLD,HOLD D=400 then step_same at +0.33s nz=white,truth,2.004417274894948,400,found,399.8992538073435,True,Verified
+HOLD,HOLD D=400 then step_same at +0.33s nz=white,truth,2.334417274894948,100.0,found,100.11353984605967,True,Verified
+HOLD,HOLD D=400 then step_same at +0.33s nz=white,row,1.9959666666666667,nan,ok,399.8992538073435,nan,Verified
+HOLD,HOLD D=400 then step_same at +0.33s nz=white,row,2.3294,nan,ok,100.11353984605967,nan,Verified
+HOLD,HOLD D=400 then ramp at +0.33s nz=none,truth,2.0055196921054432,400,found,400.13337759332853,True,Verified
+HOLD,HOLD D=400 then ramp at +0.33s nz=none,row,1.9906666666666666,nan,ok,400.13337759332853,nan,Verified
+HOLD,HOLD D=400 then ramp at +0.33s nz=white,truth,2.0055196921054432,400,found,400.11112341536034,True,Verified
+HOLD,HOLD D=400 then ramp at +0.33s nz=white,row,1.9906666666666666,nan,ok,400.11112341536034,nan,Verified
+HOLD,HOLD D=400 then expo at +0.33s nz=none,truth,2.0002567693822333,400,found,400.13337181782526,True,Verified
+HOLD,HOLD D=400 then expo at +0.33s nz=none,row,2.0009333333333332,nan,ok,400.13337181782526,nan,Verified
+HOLD,HOLD D=400 then expo at +0.33s nz=white,truth,2.0002567693822333,400,found,400.0137079170329,True,Verified
+HOLD,HOLD D=400 then expo at +0.33s nz=white,row,2.0009333333333332,nan,ok,400.0137079170329,nan,Verified
+HOLD,HOLD D=400 then none at +0.33s nz=none,truth,2.010960508507546,400,found,400.1333765029349,True,Verified
+HOLD,HOLD D=400 then none at +0.33s nz=none,row,1.9967,nan,ok,400.1333765029349,nan,Verified
+HOLD,HOLD D=400 then none at +0.33s nz=white,truth,2.010960508507546,400,found,399.9592872311317,True,Verified
+HOLD,HOLD D=400 then none at +0.33s nz=white,row,1.9967,nan,ok,399.9592872311317,nan,Verified
+HOLD,HOLD D=400 then step_opp at +0.5s nz=none,truth,2.002537317749291,400,found,400.13337628593126,True,Verified
+HOLD,HOLD D=400 then step_opp at +0.5s nz=none,truth,2.502537317749291,-100.0,found,-100.03334743411688,True,Verified
+HOLD,HOLD D=400 then step_opp at +0.5s nz=none,row,1.9916666666666667,nan,ok,400.13337628593126,nan,Verified
+HOLD,HOLD D=400 then step_opp at +0.5s nz=none,row,2.491833333333333,nan,ok,-100.03334743411688,nan,Verified
+HOLD,HOLD D=400 then step_opp at +0.5s nz=white,truth,2.002537317749291,400,found,400.2733859388761,True,Verified
+HOLD,HOLD D=400 then step_opp at +0.5s nz=white,truth,2.502537317749291,-100.0,found,-100.07093272001566,True,Verified
+HOLD,HOLD D=400 then step_opp at +0.5s nz=white,row,1.9916666666666667,nan,ok,400.2733859388761,nan,Verified
+HOLD,HOLD D=400 then step_opp at +0.5s nz=white,row,2.491833333333333,nan,ok,-100.07093272001566,nan,Verified
+HOLD,HOLD D=400 then step_same at +0.5s nz=none,truth,2.007017016142951,400,found,400.1333773182787,True,Verified
+HOLD,HOLD D=400 then step_same at +0.5s nz=none,truth,2.507017016142951,100.0,found,100.03334282530705,True,Verified
+HOLD,HOLD D=400 then step_same at +0.5s nz=none,row,2.0052,nan,ok,400.1333773182787,nan,Verified
+HOLD,HOLD D=400 then step_same at +0.5s nz=none,row,2.5053666666666667,nan,ok,100.03334282530705,nan,Verified
+HOLD,HOLD D=400 then step_same at +0.5s nz=white,truth,2.007017016142951,400,found,400.29911842957245,True,Verified
+HOLD,HOLD D=400 then step_same at +0.5s nz=white,truth,2.507017016142951,100.0,found,100.03604232371822,True,Verified
+HOLD,HOLD D=400 then step_same at +0.5s nz=white,row,2.0052,nan,ok,400.29911842957245,nan,Verified
+HOLD,HOLD D=400 then step_same at +0.5s nz=white,row,2.5053666666666667,nan,ok,100.03604232371822,nan,Verified
+HOLD,HOLD D=400 then ramp at +0.5s nz=none,truth,2.0020974008820165,400,found,400.13338550670346,True,Verified
+HOLD,HOLD D=400 then ramp at +0.5s nz=none,row,1.9894333333333334,nan,ok,400.13338550670346,nan,Verified
+HOLD,HOLD D=400 then ramp at +0.5s nz=white,truth,2.0020974008820165,400,found,400.1636388371418,True,Verified
+HOLD,HOLD D=400 then ramp at +0.5s nz=white,row,1.9894333333333334,nan,ok,400.1636388371418,nan,Verified
+HOLD,HOLD D=400 then expo at +0.5s nz=none,truth,2.0189799786617444,400,found,400.1333777646703,True,Verified
+HOLD,HOLD D=400 then expo at +0.5s nz=none,row,2.0183,nan,ok,400.1333777646703,nan,Verified
+HOLD,HOLD D=400 then expo at +0.5s nz=white,truth,2.0189799786617444,400,found,400.2636465470782,True,Verified
+HOLD,HOLD D=400 then expo at +0.5s nz=white,row,2.0183,nan,ok,400.2636465470782,nan,Verified
+HOLD,HOLD D=400 then none at +0.5s nz=none,truth,2.010346764033842,400,found,400.1333740446445,True,Verified
+HOLD,HOLD D=400 then none at +0.5s nz=none,row,2.0089333333333332,nan,ok,400.1333740446445,nan,Verified
+HOLD,HOLD D=400 then none at +0.5s nz=white,truth,2.010346764033842,400,found,400.0848836054763,True,Verified
+HOLD,HOLD D=400 then none at +0.5s nz=white,row,2.0089,nan,ok,400.0848836054763,nan,Verified
+HOLD,HOLD D=-400 then step_opp at +0.1s nz=none,truth,2.001709384626753,-400,found,-400.099961453206,True,Uncertain: contains another switch during settling (split)
+HOLD,HOLD D=-400 then step_opp at +0.1s nz=none,truth,2.101709384626753,100.0,found,99.99992509288495,True,Uncertain: switch inside transition of previous candidate
+HOLD,HOLD D=-400 then step_opp at +0.1s nz=none,row,1.9867666666666666,nan,ok,-400.099961453206,nan,Uncertain: contains another switch during settling (split)
+HOLD,HOLD D=-400 then step_opp at +0.1s nz=none,row,2.0868,nan,ok,99.99992509288495,nan,Uncertain: switch inside transition of previous candidate
+HOLD,HOLD D=-400 then step_opp at +0.1s nz=white,truth,2.001709384626753,-400,found,-400.3150722588796,True,Uncertain: contains another switch during settling (split)
+HOLD,HOLD D=-400 then step_opp at +0.1s nz=white,truth,2.101709384626753,100.0,found,100.18710867139134,True,Uncertain: switch inside transition of previous candidate
+HOLD,HOLD D=-400 then step_opp at +0.1s nz=white,row,1.9700666666666666,nan,ok,-400.3150722588796,nan,Uncertain: contains another switch during settling (split)
+HOLD,HOLD D=-400 then step_opp at +0.1s nz=white,row,2.0868,nan,ok,100.18710867139134,nan,Uncertain: switch inside transition of previous candidate
+HOLD,HOLD D=-400 then step_same at +0.1s nz=none,truth,2.018587487972144,-400,found,-400.1668091834954,True,Uncertain: contains another switch during settling (split)
+HOLD,HOLD D=-400 then step_same at +0.1s nz=none,truth,2.1185874879721442,-100.0,found,-99.99991888938848,True,Uncertain: switch inside transition of previous candidate
+HOLD,HOLD D=-400 then step_same at +0.1s nz=none,row,2.0183,nan,ok,-400.1668091834954,nan,Uncertain: contains another switch during settling (split)
+HOLD,HOLD D=-400 then step_same at +0.1s nz=none,row,2.118333333333333,nan,ok,-99.99991888938848,nan,Uncertain: switch inside transition of previous candidate
+HOLD,HOLD D=-400 then step_same at +0.1s nz=white,truth,2.018587487972144,-400,found,-399.9157499143108,True,Uncertain: contains another switch during settling (split)
+HOLD,HOLD D=-400 then step_same at +0.1s nz=white,truth,2.1185874879721442,-100.0,found,-100.25387670273426,True,Uncertain: switch inside transition of previous candidate
+HOLD,HOLD D=-400 then step_same at +0.1s nz=white,row,2.0183,nan,ok,-399.9157499143108,nan,Uncertain: contains another switch during settling (split)
+HOLD,HOLD D=-400 then step_same at +0.1s nz=white,row,2.1016666666666666,nan,ok,-100.25387670273426,nan,Uncertain: switch inside transition of previous candidate
+HOLD,HOLD D=-400 then ramp at +0.1s nz=none,truth,2.0095056178143853,-400,found,-321.0651880155931,True,Uncertain: transient after switch (inrush or another switch; ΔP = settled change)
+HOLD,HOLD D=-400 then ramp at +0.1s nz=none,row,1.998,nan,ok,-321.0651880155931,nan,Uncertain: transient after switch (inrush or another switch; ΔP = settled change)
+HOLD,HOLD D=-400 then ramp at +0.1s nz=white,truth,2.0095056178143853,-400,found,-320.9904708457425,True,Uncertain: transient after switch (inrush or another switch; ΔP = settled change)
+HOLD,HOLD D=-400 then ramp at +0.1s nz=white,row,1.998,nan,ok,-320.9904708457425,nan,Uncertain: transient after switch (inrush or another switch; ΔP = settled change)
+HOLD,HOLD D=-400 then expo at +0.1s nz=none,truth,2.00119455424078,-400,found,-359.7242981164824,True,Uncertain: transient after switch (inrush or another switch; ΔP = settled change); unsteady post-window
+HOLD,HOLD D=-400 then expo at +0.1s nz=none,row,1.9954666666666667,nan,ok,-359.7242981164824,nan,Uncertain: transient after switch (inrush or another switch; ΔP = settled change); unsteady post-window
+HOLD,HOLD D=-400 then expo at +0.1s nz=white,truth,2.00119455424078,-400,found,-358.718913975609,True,Uncertain: transient after switch (inrush or another switch; ΔP = settled change); unsteady post-window
+HOLD,HOLD D=-400 then expo at +0.1s nz=white,row,1.9954666666666667,nan,ok,-358.718913975609,nan,Uncertain: transient after switch (inrush or another switch; ΔP = settled change); unsteady post-window
+HOLD,HOLD D=-400 then none at +0.1s nz=none,truth,2.0155299129222524,-400,found,-400.1333704902039,True,Verified
+HOLD,HOLD D=-400 then none at +0.1s nz=none,row,2.0033666666666665,nan,ok,-400.1333704902039,nan,Verified
+HOLD,HOLD D=-400 then none at +0.1s nz=white,truth,2.0155299129222524,-400,found,-400.21711995458577,True,Verified
+HOLD,HOLD D=-400 then none at +0.1s nz=white,row,2.0033666666666665,nan,ok,-400.21711995458577,nan,Verified
+HOLD,HOLD D=-400 then step_opp at +0.2s nz=none,truth,2.0017757032919112,-400,found,-399.9996925366893,True,Uncertain: closely spaced switches (ΔP from jump)
+HOLD,HOLD D=-400 then step_opp at +0.2s nz=none,truth,2.2017757032919114,100.0,found,99.99990040420232,True,Uncertain: closely spaced switches (ΔP from jump)
+HOLD,HOLD D=-400 then step_opp at +0.2s nz=none,row,1.9900333333333333,nan,ok,-399.9996925366893,nan,Uncertain: closely spaced switches (ΔP from jump)
+HOLD,HOLD D=-400 then step_opp at +0.2s nz=none,row,2.1901,nan,ok,99.99990040420232,nan,Uncertain: closely spaced switches (ΔP from jump)
+HOLD,HOLD D=-400 then step_opp at +0.2s nz=white,truth,2.0017757032919112,-400,found,-399.83731227002136,True,Uncertain: closely spaced switches (ΔP from jump)
+HOLD,HOLD D=-400 then step_opp at +0.2s nz=white,truth,2.2017757032919114,100.0,found,99.71235054425199,True,Uncertain: closely spaced switches (ΔP from jump)
+HOLD,HOLD D=-400 then step_opp at +0.2s nz=white,row,1.9900333333333333,nan,ok,-399.83731227002136,nan,Uncertain: closely spaced switches (ΔP from jump)
+HOLD,HOLD D=-400 then step_opp at +0.2s nz=white,row,2.1901,nan,ok,99.71235054425199,nan,Uncertain: closely spaced switches (ΔP from jump)
+HOLD,HOLD D=-400 then step_same at +0.2s nz=none,truth,2.009426231323167,-400,found,-399.99969434966033,True,Uncertain: closely spaced switches (ΔP from jump)
+HOLD,HOLD D=-400 then step_same at +0.2s nz=none,truth,2.209426231323167,-100.0,found,-99.9999349336698,True,Uncertain: closely spaced switches (ΔP from jump)
+HOLD,HOLD D=-400 then step_same at +0.2s nz=none,row,2.000966666666667,nan,ok,-399.99969434966033,nan,Uncertain: closely spaced switches (ΔP from jump)
+HOLD,HOLD D=-400 then step_same at +0.2s nz=none,row,2.201033333333333,nan,ok,-99.9999349336698,nan,Uncertain: closely spaced switches (ΔP from jump)
+HOLD,HOLD D=-400 then step_same at +0.2s nz=white,truth,2.009426231323167,-400,found,-399.53241986853095,True,Uncertain: closely spaced switches (ΔP from jump)
+HOLD,HOLD D=-400 then step_same at +0.2s nz=white,truth,2.209426231323167,-100.0,found,-99.73462386512142,True,Uncertain: closely spaced switches (ΔP from jump)
+HOLD,HOLD D=-400 then step_same at +0.2s nz=white,row,2.000966666666667,nan,ok,-399.53241986853095,nan,Uncertain: closely spaced switches (ΔP from jump)
+HOLD,HOLD D=-400 then step_same at +0.2s nz=white,row,2.201033333333333,nan,ok,-99.73462386512142,nan,Uncertain: closely spaced switches (ΔP from jump)
+HOLD,HOLD D=-400 then ramp at +0.2s nz=none,truth,2.012472902331771,-400,found,-400.1333739225008,True,Verified
+HOLD,HOLD D=-400 then ramp at +0.2s nz=none,row,2.0065333333333335,nan,ok,-400.1333739225008,nan,Verified
+HOLD,HOLD D=-400 then ramp at +0.2s nz=white,truth,2.012472902331771,-400,found,-399.76933655905964,True,Verified
+HOLD,HOLD D=-400 then ramp at +0.2s nz=white,row,2.0065333333333335,nan,ok,-399.76933655905964,nan,Verified
+HOLD,HOLD D=-400 then expo at +0.2s nz=none,truth,2.01245177149647,-400,found,-400.1333785217448,True,Verified
+HOLD,HOLD D=-400 then expo at +0.2s nz=none,row,2.0031,nan,ok,-400.1333785217448,nan,Verified
+HOLD,HOLD D=-400 then expo at +0.2s nz=white,truth,2.01245177149647,-400,found,-400.2359746690554,True,Verified
+HOLD,HOLD D=-400 then expo at +0.2s nz=white,row,1.9864,nan,ok,-400.2359746690554,nan,Verified
+HOLD,HOLD D=-400 then none at +0.2s nz=none,truth,2.0001814277810017,-400,found,-400.1333801592714,True,Verified
+HOLD,HOLD D=-400 then none at +0.2s nz=none,row,1.9916333333333334,nan,ok,-400.1333801592714,nan,Verified
+HOLD,HOLD D=-400 then none at +0.2s nz=white,truth,2.0001814277810017,-400,found,-400.31472775070324,True,Verified
+HOLD,HOLD D=-400 then none at +0.2s nz=white,row,1.9916,nan,ok,-400.31472775070324,nan,Verified
+HOLD,HOLD D=-400 then step_opp at +0.33s nz=none,truth,2.0055888585641677,-400,found,-400.13337257658486,True,Verified
+HOLD,HOLD D=-400 then step_opp at +0.33s nz=none,truth,2.3355888585641678,100.0,found,100.0333420912225,True,Verified
+HOLD,HOLD D=-400 then step_opp at +0.33s nz=none,row,2.0018333333333334,nan,ok,-400.13337257658486,nan,Verified
+HOLD,HOLD D=-400 then step_opp at +0.33s nz=none,row,2.3353,nan,ok,100.0333420912225,nan,Verified
+HOLD,HOLD D=-400 then step_opp at +0.33s nz=white,truth,2.0055888585641677,-400,found,-399.86518775547427,True,Verified
+HOLD,HOLD D=-400 then step_opp at +0.33s nz=white,truth,2.3355888585641678,100.0,found,99.90668719592622,True,Verified
+HOLD,HOLD D=-400 then step_opp at +0.33s nz=white,row,2.0018333333333334,nan,ok,-399.86518775547427,nan,Verified
+HOLD,HOLD D=-400 then step_opp at +0.33s nz=white,row,2.3352666666666666,nan,ok,99.90668719592622,nan,Verified
+HOLD,HOLD D=-400 then step_same at +0.33s nz=none,truth,2.000110651200645,-400,found,-400.13337750249457,True,Verified
+HOLD,HOLD D=-400 then step_same at +0.33s nz=none,truth,2.330110651200645,-100.0,found,-100.03334529205165,True,Verified
+HOLD,HOLD D=-400 then step_same at +0.33s nz=none,row,1.9814333333333334,nan,ok,-400.13337750249457,nan,Verified
+HOLD,HOLD D=-400 then step_same at +0.33s nz=none,row,2.331566666666667,nan,ok,-100.03334529205165,nan,Verified
+HOLD,HOLD D=-400 then step_same at +0.33s nz=white,truth,2.000110651200645,-400,found,-400.32607112133087,True,Verified
+HOLD,HOLD D=-400 then step_same at +0.33s nz=white,truth,2.330110651200645,-100.0,found,-100.13771093735022,True,Verified
+HOLD,HOLD D=-400 then step_same at +0.33s nz=white,row,1.9981333333333333,nan,ok,-400.32607112133087,nan,Verified
+HOLD,HOLD D=-400 then step_same at +0.33s nz=white,row,2.331566666666667,nan,ok,-100.13771093735022,nan,Verified
+HOLD,HOLD D=-400 then ramp at +0.33s nz=none,truth,2.015073835420785,-400,found,-400.1333739259852,True,Verified
+HOLD,HOLD D=-400 then ramp at +0.33s nz=none,row,2.0154,nan,ok,-400.1333739259852,nan,Verified
+HOLD,HOLD D=-400 then ramp at +0.33s nz=white,truth,2.015073835420785,-400,found,-400.1453073409906,True,Verified
+HOLD,HOLD D=-400 then ramp at +0.33s nz=white,row,2.0154,nan,ok,-400.1453073409906,nan,Verified
+HOLD,HOLD D=-400 then expo at +0.33s nz=none,truth,2.004565192241917,-400,found,-400.13337481658925,True,Verified
+HOLD,HOLD D=-400 then expo at +0.33s nz=none,row,1.9995,nan,ok,-400.13337481658925,nan,Verified
+HOLD,HOLD D=-400 then expo at +0.33s nz=white,truth,2.004565192241917,-400,found,-400.0664316602815,True,Verified
+HOLD,HOLD D=-400 then expo at +0.33s nz=white,row,1.9995,nan,ok,-400.0664316602815,nan,Verified
+HOLD,HOLD D=-400 then none at +0.33s nz=none,truth,2.003163947340564,-400,found,-400.1333749904527,True,Verified
+HOLD,HOLD D=-400 then none at +0.33s nz=none,row,1.9885333333333333,nan,ok,-400.1333749904527,nan,Verified
+HOLD,HOLD D=-400 then none at +0.33s nz=white,truth,2.003163947340564,-400,found,-400.1764795881361,True,Verified
+HOLD,HOLD D=-400 then none at +0.33s nz=white,row,1.9885333333333333,nan,ok,-400.1764795881361,nan,Verified
+HOLD,HOLD D=-400 then step_opp at +0.5s nz=none,truth,2.011535674925549,-400,found,-400.13337536388906,True,Verified
+HOLD,HOLD D=-400 then step_opp at +0.5s nz=none,truth,2.511535674925549,100.0,found,100.03334663524038,True,Verified
+HOLD,HOLD D=-400 then step_opp at +0.5s nz=none,row,2.0056333333333334,nan,ok,-400.13337536388906,nan,Verified
+HOLD,HOLD D=-400 then step_opp at +0.5s nz=none,row,2.5058,nan,ok,100.03334663524038,nan,Verified
+HOLD,HOLD D=-400 then step_opp at +0.5s nz=white,truth,2.011535674925549,-400,found,-400.2241985831272,True,Verified
+HOLD,HOLD D=-400 then step_opp at +0.5s nz=white,truth,2.511535674925549,100.0,found,100.06657992334578,True,Verified
+HOLD,HOLD D=-400 then step_opp at +0.5s nz=white,row,1.9889666666666668,nan,ok,-400.2241985831272,nan,Verified
+HOLD,HOLD D=-400 then step_opp at +0.5s nz=white,row,2.5058,nan,ok,100.06657992334578,nan,Verified
+HOLD,HOLD D=-400 then step_same at +0.5s nz=none,truth,2.017995693819865,-400,found,-400.13337593320034,True,Verified
+HOLD,HOLD D=-400 then step_same at +0.5s nz=none,truth,2.517995693819865,-100.0,found,-100.03334298398647,True,Verified
+HOLD,HOLD D=-400 then step_same at +0.5s nz=none,row,2.014466666666667,nan,ok,-400.13337593320034,nan,Verified
+HOLD,HOLD D=-400 then step_same at +0.5s nz=none,row,2.5146333333333333,nan,ok,-100.03334298398647,nan,Verified
+HOLD,HOLD D=-400 then step_same at +0.5s nz=white,truth,2.017995693819865,-400,found,-400.17189083657627,True,Verified
+HOLD,HOLD D=-400 then step_same at +0.5s nz=white,truth,2.517995693819865,-100.0,found,-100.26321673006714,True,Verified
+HOLD,HOLD D=-400 then step_same at +0.5s nz=white,row,2.014466666666667,nan,ok,-400.17189083657627,nan,Verified
+HOLD,HOLD D=-400 then step_same at +0.5s nz=white,row,2.5146333333333333,nan,ok,-100.26321673006714,nan,Verified
+HOLD,HOLD D=-400 then ramp at +0.5s nz=none,truth,2.012874451093799,-400,found,-400.133377749062,True,Verified
+HOLD,HOLD D=-400 then ramp at +0.5s nz=none,row,2.0027666666666666,nan,ok,-400.133377749062,nan,Verified
+HOLD,HOLD D=-400 then ramp at +0.5s nz=white,truth,2.012874451093799,-400,found,-399.96542770964993,True,Verified
+HOLD,HOLD D=-400 then ramp at +0.5s nz=white,row,2.0027666666666666,nan,ok,-399.96542770964993,nan,Verified
+HOLD,HOLD D=-400 then expo at +0.5s nz=none,truth,2.0062481918518325,-400,found,-400.1333779473264,True,Verified
+HOLD,HOLD D=-400 then expo at +0.5s nz=none,row,2.0018333333333334,nan,ok,-400.1333779473264,nan,Verified
+HOLD,HOLD D=-400 then expo at +0.5s nz=white,truth,2.0062481918518325,-400,found,-400.02850959963007,True,Verified
+HOLD,HOLD D=-400 then expo at +0.5s nz=white,row,2.0018333333333334,nan,ok,-400.02850959963007,nan,Verified
+HOLD,HOLD D=-400 then none at +0.5s nz=none,truth,2.0116304663972744,-400,found,-400.13337495868984,True,Verified
+HOLD,HOLD D=-400 then none at +0.5s nz=none,row,2.0014,nan,ok,-400.13337495868984,nan,Verified
+HOLD,HOLD D=-400 then none at +0.5s nz=white,truth,2.0116304663972744,-400,found,-399.92764314141834,True,Verified
+HOLD,HOLD D=-400 then none at +0.5s nz=white,row,2.0014,nan,ok,-399.92764314141834,nan,Verified

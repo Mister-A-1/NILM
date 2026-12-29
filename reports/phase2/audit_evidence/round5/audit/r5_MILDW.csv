@@ -1,0 +1,392 @@
+fam,case,kind,t,true_dp,outcome,dp,sign_ok,status
+MILDW,MILDW base=500 wander=0.05% D=20 f=60.05 rep=0,truth,1.5333809836927987,20,found,19.899207487039575,True,Verified
+MILDW,MILDW base=500 wander=0.05% D=20 f=60.05 rep=0,row,1.5214666666666667,nan,ok,19.899207487039575,nan,Verified
+MILDW,MILDW base=500 wander=0.05% D=20 f=60.05 rep=1,truth,3.6567319613031026,20,found,19.771369245721132,True,Verified
+MILDW,MILDW base=500 wander=0.05% D=20 f=60.05 rep=1,row,3.6551,nan,ok,19.771369245721132,nan,Verified
+MILDW,MILDW base=500 wander=0.05% D=20 f=49.97 rep=0,truth,2.493381573452986,20,found,19.76653308511152,True,Verified
+MILDW,MILDW base=500 wander=0.05% D=20 f=49.97 rep=0,row,2.4848,nan,ok,19.76653308511152,nan,Verified
+MILDW,MILDW base=500 wander=0.05% D=20 f=49.97 rep=1,truth,4.299265990860079,20,found,20.11122463413699,True,Verified
+MILDW,MILDW base=500 wander=0.05% D=20 f=49.97 rep=1,row,4.283733333333333,nan,ok,20.11122463413699,nan,Verified
+MILDW,MILDW base=500 wander=0.05% D=-20 f=60.05 rep=0,truth,1.8144743228559812,-20,found,-20.25676405961849,True,Verified
+MILDW,MILDW base=500 wander=0.05% D=-20 f=60.05 rep=0,row,1.8044,nan,ok,-20.25676405961849,nan,Verified
+MILDW,MILDW base=500 wander=0.05% D=-20 f=60.05 rep=1,truth,3.499309920331328,-20,found,-19.852946946929706,True,Verified
+MILDW,MILDW base=500 wander=0.05% D=-20 f=60.05 rep=1,row,3.4972666666666665,nan,ok,-19.852946946929706,nan,Verified
+MILDW,MILDW base=500 wander=0.05% D=-20 f=49.97 rep=0,truth,3.9577617804186085,-20,found,-20.39725869212839,True,Verified
+MILDW,MILDW base=500 wander=0.05% D=-20 f=49.97 rep=0,row,3.9489666666666667,nan,ok,-20.39725869212839,nan,Verified
+MILDW,MILDW base=500 wander=0.05% D=-20 f=49.97 rep=1,truth,3.5747007298232223,-20,found,-20.140118251527497,True,Verified
+MILDW,MILDW base=500 wander=0.05% D=-20 f=49.97 rep=1,row,3.574133333333333,nan,ok,-20.140118251527497,nan,Verified
+MILDW,MILDW base=500 wander=0.05% D=50 f=60.05 rep=0,truth,4.494885704066634,50,found,50.464731128533,True,Verified
+MILDW,MILDW base=500 wander=0.05% D=50 f=60.05 rep=0,row,4.492966666666667,nan,ok,50.464731128533,nan,Verified
+MILDW,MILDW base=500 wander=0.05% D=50 f=60.05 rep=1,truth,3.8063735087411192,50,found,50.07258885510129,True,Verified
+MILDW,MILDW base=500 wander=0.05% D=50 f=60.05 rep=1,row,3.8019666666666665,nan,ok,50.07258885510129,nan,Verified
+MILDW,MILDW base=500 wander=0.05% D=50 f=49.97 rep=0,truth,2.3754822094862016,50,found,49.86956594788194,True,Verified
+MILDW,MILDW base=500 wander=0.05% D=50 f=49.97 rep=0,row,2.3701,nan,ok,49.86956594788194,nan,Verified
+MILDW,MILDW base=500 wander=0.05% D=50 f=49.97 rep=1,truth,2.403948754525212,50,found,49.743402342722334,True,Verified
+MILDW,MILDW base=500 wander=0.05% D=50 f=49.97 rep=1,row,2.4015333333333335,nan,ok,49.743402342722334,nan,Verified
+MILDW,MILDW base=500 wander=0.05% D=-50 f=60.05 rep=0,truth,3.2995308478125076,-50,found,-50.114555494852084,True,Verified
+MILDW,MILDW base=500 wander=0.05% D=-50 f=60.05 rep=0,row,3.2937,nan,ok,-50.114555494852084,nan,Verified
+MILDW,MILDW base=500 wander=0.05% D=-50 f=60.05 rep=1,truth,3.388544547194223,-50,found,-49.90602612103919,True,Verified
+MILDW,MILDW base=500 wander=0.05% D=-50 f=60.05 rep=1,row,3.3834333333333335,nan,ok,-49.90602612103919,nan,Verified
+MILDW,MILDW base=500 wander=0.05% D=-50 f=49.97 rep=0,truth,2.0463915630692218,-50,found,-50.061712461131435,True,Verified
+MILDW,MILDW base=500 wander=0.05% D=-50 f=49.97 rep=0,row,2.0361,nan,ok,-50.061712461131435,nan,Verified
+MILDW,MILDW base=500 wander=0.05% D=-50 f=49.97 rep=1,truth,3.84179469706952,-50,found,-49.487228270834294,True,Verified
+MILDW,MILDW base=500 wander=0.05% D=-50 f=49.97 rep=1,row,3.8438666666666665,nan,ok,-49.487228270834294,nan,Verified
+MILDW,MILDW base=500 wander=0.05% D=100 f=60.05 rep=0,truth,4.190426036203668,100,found,100.24915650762068,True,Verified
+MILDW,MILDW base=500 wander=0.05% D=100 f=60.05 rep=0,row,4.190833333333333,nan,ok,100.24915650762068,nan,Verified
+MILDW,MILDW base=500 wander=0.05% D=100 f=60.05 rep=1,truth,3.6137638640277094,100,found,99.75179991913024,True,Verified
+MILDW,MILDW base=500 wander=0.05% D=100 f=60.05 rep=1,row,3.6123,nan,ok,99.75179991913024,nan,Verified
+MILDW,MILDW base=500 wander=0.05% D=100 f=49.97 rep=0,truth,1.7404152957074321,100,found,100.17139314125654,True,Verified
+MILDW,MILDW base=500 wander=0.05% D=100 f=49.97 rep=0,row,1.7409666666666668,nan,ok,100.17139314125654,nan,Verified
+MILDW,MILDW base=500 wander=0.05% D=100 f=49.97 rep=1,truth,3.9170027356020616,100,found,99.95932383944921,True,Verified
+MILDW,MILDW base=500 wander=0.05% D=100 f=49.97 rep=1,row,3.9079,nan,ok,99.95932383944921,nan,Verified
+MILDW,MILDW base=500 wander=0.05% D=-100 f=60.05 rep=0,truth,2.6216564029778686,-100,found,-100.1109493836035,True,Verified
+MILDW,MILDW base=500 wander=0.05% D=-100 f=60.05 rep=0,row,2.6224666666666665,nan,ok,-100.1109493836035,nan,Verified
+MILDW,MILDW base=500 wander=0.05% D=-100 f=60.05 rep=1,truth,1.7431542775130053,-100,found,-99.73797765458141,True,Verified
+MILDW,MILDW base=500 wander=0.05% D=-100 f=60.05 rep=1,row,1.7383666666666666,nan,ok,-99.73797765458141,nan,Verified
+MILDW,MILDW base=500 wander=0.05% D=-100 f=49.97 rep=0,truth,1.561061841458912,-100,found,-99.98816309874564,True,Verified
+MILDW,MILDW base=500 wander=0.05% D=-100 f=49.97 rep=0,row,1.5570666666666666,nan,ok,-99.98816309874564,nan,Verified
+MILDW,MILDW base=500 wander=0.05% D=-100 f=49.97 rep=1,truth,3.5652351613811994,-100,found,-100.06054383838887,True,Verified
+MILDW,MILDW base=500 wander=0.05% D=-100 f=49.97 rep=1,row,3.5644,nan,ok,-100.06054383838887,nan,Verified
+MILDW,MILDW base=500 wander=0.05% D=200 f=60.05 rep=0,truth,4.170061362272728,200,found,199.55548802019695,True,Verified
+MILDW,MILDW base=500 wander=0.05% D=200 f=60.05 rep=0,row,4.170266666666667,nan,ok,199.55548802019695,nan,Verified
+MILDW,MILDW base=500 wander=0.05% D=200 f=60.05 rep=1,truth,3.911296274711768,200,found,199.85761332916195,True,Verified
+MILDW,MILDW base=500 wander=0.05% D=200 f=60.05 rep=1,row,3.906,nan,ok,199.85761332916195,nan,Verified
+MILDW,MILDW base=500 wander=0.05% D=200 f=49.97 rep=0,truth,3.0099820487879114,200,found,200.44781489890522,True,Verified
+MILDW,MILDW base=500 wander=0.05% D=200 f=49.97 rep=0,row,3.0034666666666667,nan,ok,200.44781489890522,nan,Verified
+MILDW,MILDW base=500 wander=0.05% D=200 f=49.97 rep=1,truth,4.167663867166518,200,found,199.8654847321405,True,Verified
+MILDW,MILDW base=500 wander=0.05% D=200 f=49.97 rep=1,row,4.1619,nan,ok,199.8654847321405,nan,Verified
+MILDW,MILDW base=500 wander=0.05% D=-200 f=60.05 rep=0,truth,4.474198442210178,-200,found,-200.157210495946,True,Verified
+MILDW,MILDW base=500 wander=0.05% D=-200 f=60.05 rep=0,row,4.473633333333333,nan,ok,-200.157210495946,nan,Verified
+MILDW,MILDW base=500 wander=0.05% D=-200 f=60.05 rep=1,truth,2.555234136242722,-200,found,-199.92560478912594,True,Verified
+MILDW,MILDW base=500 wander=0.05% D=-200 f=60.05 rep=1,row,2.552,nan,ok,-199.92560478912594,nan,Verified
+MILDW,MILDW base=500 wander=0.05% D=-200 f=49.97 rep=0,truth,1.823858913929795,-200,found,-199.9328191799395,True,Verified
+MILDW,MILDW base=500 wander=0.05% D=-200 f=49.97 rep=0,row,1.8199666666666667,nan,ok,-199.9328191799395,nan,Verified
+MILDW,MILDW base=500 wander=0.05% D=-200 f=49.97 rep=1,truth,4.23945114651174,-200,found,-199.79091118464208,True,Verified
+MILDW,MILDW base=500 wander=0.05% D=-200 f=49.97 rep=1,row,4.239333333333334,nan,ok,-199.79091118464208,nan,Verified
+MILDW,MILDW base=500 wander=0.10% D=20 f=60.05 rep=0,truth,2.963811279466823,20,found,20.243956316395952,True,Verified
+MILDW,MILDW base=500 wander=0.10% D=20 f=60.05 rep=0,row,2.958666666666667,nan,ok,20.243956316395952,nan,Verified
+MILDW,MILDW base=500 wander=0.10% D=20 f=60.05 rep=1,truth,4.449301156129609,20,found,20.737411905476677,True,Verified
+MILDW,MILDW base=500 wander=0.10% D=20 f=60.05 rep=1,row,4.4425333333333334,nan,ok,20.737411905476677,nan,Verified
+MILDW,MILDW base=500 wander=0.10% D=20 f=49.97 rep=0,truth,3.7107505966455196,20,found,19.36560488141606,True,Verified
+MILDW,MILDW base=500 wander=0.10% D=20 f=49.97 rep=0,row,3.7005,nan,ok,19.36560488141606,nan,Verified
+MILDW,MILDW base=500 wander=0.10% D=20 f=49.97 rep=1,truth,1.6332912397861377,20,found,20.18254646065128,True,Verified
+MILDW,MILDW base=500 wander=0.10% D=20 f=49.97 rep=1,row,1.6329666666666667,nan,ok,20.18254646065128,nan,Verified
+MILDW,MILDW base=500 wander=0.10% D=-20 f=60.05 rep=0,truth,3.975496550926337,-20,found,-20.497793428689533,True,Verified
+MILDW,MILDW base=500 wander=0.10% D=-20 f=60.05 rep=0,row,3.971233333333333,nan,ok,-20.497793428689533,nan,Verified
+MILDW,MILDW base=500 wander=0.10% D=-20 f=60.05 rep=1,truth,3.38092374364728,-20,found,-20.197516297826382,True,Verified
+MILDW,MILDW base=500 wander=0.10% D=-20 f=60.05 rep=1,row,3.3698333333333332,nan,ok,-20.197516297826382,nan,Verified
+MILDW,MILDW base=500 wander=0.10% D=-20 f=49.97 rep=0,truth,2.9247424280638414,-20,found,-19.748302326215537,True,Verified
+MILDW,MILDW base=500 wander=0.10% D=-20 f=49.97 rep=0,row,2.917466666666667,nan,ok,-19.748302326215537,nan,Verified
+MILDW,MILDW base=500 wander=0.10% D=-20 f=49.97 rep=1,truth,3.508509909226016,-20,found,-19.775326363941247,True,Verified
+MILDW,MILDW base=500 wander=0.10% D=-20 f=49.97 rep=1,row,3.507833333333333,nan,ok,-19.775326363941247,nan,Verified
+MILDW,MILDW base=500 wander=0.10% D=50 f=60.05 rep=0,truth,3.330309586606591,50,found,50.29976185050134,True,Verified
+MILDW,MILDW base=500 wander=0.10% D=50 f=60.05 rep=0,row,3.321,nan,ok,50.29976185050134,nan,Verified
+MILDW,MILDW base=500 wander=0.10% D=50 f=60.05 rep=1,truth,3.0357294909290395,50,found,49.856019643418676,True,Verified
+MILDW,MILDW base=500 wander=0.10% D=50 f=60.05 rep=1,row,3.0237666666666665,nan,ok,49.856019643418676,nan,Verified
+MILDW,MILDW base=500 wander=0.10% D=50 f=49.97 rep=0,truth,2.899986155190646,50,found,50.37019981044136,True,Verified
+MILDW,MILDW base=500 wander=0.10% D=50 f=49.97 rep=0,row,2.895766666666667,nan,ok,50.37019981044136,nan,Verified
+MILDW,MILDW base=500 wander=0.10% D=50 f=49.97 rep=1,truth,1.7683664662486993,50,found,49.79814019693595,True,Verified
+MILDW,MILDW base=500 wander=0.10% D=50 f=49.97 rep=1,row,1.7589,nan,ok,49.79814019693595,nan,Verified
+MILDW,MILDW base=500 wander=0.10% D=-50 f=60.05 rep=0,truth,1.7175114304567365,-50,found,-49.7010041278196,True,Verified
+MILDW,MILDW base=500 wander=0.10% D=-50 f=60.05 rep=0,row,1.7036666666666667,nan,ok,-49.7010041278196,nan,Verified
+MILDW,MILDW base=500 wander=0.10% D=-50 f=60.05 rep=1,truth,4.194373092357667,-50,found,-49.94447014028037,True,Verified
+MILDW,MILDW base=500 wander=0.10% D=-50 f=60.05 rep=1,row,4.1843,nan,ok,-49.94447014028037,nan,Verified
+MILDW,MILDW base=500 wander=0.10% D=-50 f=49.97 rep=0,truth,3.0776297496256952,-50,found,-49.9607122377073,True,Verified
+MILDW,MILDW base=500 wander=0.10% D=-50 f=49.97 rep=0,row,3.063,nan,ok,-49.9607122377073,nan,Verified
+MILDW,MILDW base=500 wander=0.10% D=-50 f=49.97 rep=1,truth,3.9217753308261463,-50,found,-49.73929144123076,True,Verified
+MILDW,MILDW base=500 wander=0.10% D=-50 f=49.97 rep=1,row,3.9076,nan,ok,-49.73929144123076,nan,Verified
+MILDW,MILDW base=500 wander=0.10% D=100 f=60.05 rep=0,truth,3.8471083432723683,100,found,99.72583625173667,True,Verified
+MILDW,MILDW base=500 wander=0.10% D=100 f=60.05 rep=0,row,3.833266666666667,nan,ok,99.72583625173667,nan,Verified
+MILDW,MILDW base=500 wander=0.10% D=100 f=60.05 rep=1,truth,3.464298645266615,100,found,99.50464399921384,True,Verified
+MILDW,MILDW base=500 wander=0.10% D=100 f=60.05 rep=1,row,3.4535666666666667,nan,ok,99.50464399921384,nan,Verified
+MILDW,MILDW base=500 wander=0.10% D=100 f=49.97 rep=0,truth,3.323509831637384,100,found,99.91102644317772,True,Verified
+MILDW,MILDW base=500 wander=0.10% D=100 f=49.97 rep=0,row,3.3078333333333334,nan,ok,99.91102644317772,nan,Verified
+MILDW,MILDW base=500 wander=0.10% D=100 f=49.97 rep=1,truth,3.611713033192109,100,found,98.87914122226346,True,Verified
+MILDW,MILDW base=500 wander=0.10% D=100 f=49.97 rep=1,row,3.6128666666666667,nan,ok,98.87914122226346,nan,Verified
+MILDW,MILDW base=500 wander=0.10% D=-100 f=60.05 rep=0,truth,2.6640457789130054,-100,found,-100.30770504576844,True,Verified
+MILDW,MILDW base=500 wander=0.10% D=-100 f=60.05 rep=0,row,2.655133333333333,nan,ok,-100.30770504576844,nan,Verified
+MILDW,MILDW base=500 wander=0.10% D=-100 f=60.05 rep=1,truth,4.4416650966216,-100,found,-100.69060086645027,True,Verified
+MILDW,MILDW base=500 wander=0.10% D=-100 f=60.05 rep=1,row,4.442666666666667,nan,ok,-100.69060086645027,nan,Verified
+MILDW,MILDW base=500 wander=0.10% D=-100 f=49.97 rep=0,truth,3.0388306003148973,-100,found,-100.25912175784583,True,Verified
+MILDW,MILDW base=500 wander=0.10% D=-100 f=49.97 rep=0,row,3.0225666666666666,nan,ok,-100.25912175784583,nan,Verified
+MILDW,MILDW base=500 wander=0.10% D=-100 f=49.97 rep=1,truth,3.724618271589771,-100,found,-99.52604772585846,True,Verified
+MILDW,MILDW base=500 wander=0.10% D=-100 f=49.97 rep=1,row,3.7116333333333333,nan,ok,-99.52604772585846,nan,Verified
+MILDW,MILDW base=500 wander=0.10% D=200 f=60.05 rep=0,truth,4.492733544463129,200,found,199.68267185176774,True,Verified
+MILDW,MILDW base=500 wander=0.10% D=200 f=60.05 rep=0,row,4.486766666666667,nan,ok,199.68267185176774,nan,Verified
+MILDW,MILDW base=500 wander=0.10% D=200 f=60.05 rep=1,truth,2.346799220373566,200,found,199.92017472378143,True,Verified
+MILDW,MILDW base=500 wander=0.10% D=200 f=60.05 rep=1,row,2.3377333333333334,nan,ok,199.92017472378143,nan,Verified
+MILDW,MILDW base=500 wander=0.10% D=200 f=49.97 rep=0,truth,2.7595650913331746,200,found,199.35956992821264,True,Verified
+MILDW,MILDW base=500 wander=0.10% D=200 f=49.97 rep=0,row,2.7480333333333333,nan,ok,199.35956992821264,nan,Verified
+MILDW,MILDW base=500 wander=0.10% D=200 f=49.97 rep=1,truth,2.788181226006222,200,found,199.9397945042532,True,Verified
+MILDW,MILDW base=500 wander=0.10% D=200 f=49.97 rep=1,row,2.770766666666667,nan,ok,199.9397945042532,nan,Verified
+MILDW,MILDW base=500 wander=0.10% D=-200 f=60.05 rep=0,truth,2.012814834407133,-200,found,-200.47662005551194,True,Verified
+MILDW,MILDW base=500 wander=0.10% D=-200 f=60.05 rep=0,row,2.0077333333333334,nan,ok,-200.47662005551194,nan,Verified
+MILDW,MILDW base=500 wander=0.10% D=-200 f=60.05 rep=1,truth,3.3241096332312208,-200,found,-200.55956295983833,True,Verified
+MILDW,MILDW base=500 wander=0.10% D=-200 f=60.05 rep=1,row,3.3153,nan,ok,-200.55956295983833,nan,Verified
+MILDW,MILDW base=500 wander=0.10% D=-200 f=49.97 rep=0,truth,2.7595273265824565,-200,found,-200.607037343956,True,Verified
+MILDW,MILDW base=500 wander=0.10% D=-200 f=49.97 rep=0,row,2.7443,nan,ok,-200.607037343956,nan,Verified
+MILDW,MILDW base=500 wander=0.10% D=-200 f=49.97 rep=1,truth,4.1052939847429535,-200,found,-199.20061954378434,True,Verified
+MILDW,MILDW base=500 wander=0.10% D=-200 f=49.97 rep=1,row,4.0896333333333335,nan,ok,-199.20061954378434,nan,Verified
+MILDW,MILDW base=500 wander=0.20% D=20 f=60.05 rep=0,truth,2.7519696678575274,20,found,19.61706473725212,True,Verified
+MILDW,MILDW base=500 wander=0.20% D=20 f=60.05 rep=0,row,2.751,nan,ok,19.61706473725212,nan,Verified
+MILDW,MILDW base=500 wander=0.20% D=20 f=60.05 rep=1,truth,1.8035400817644527,20,found,20.75792114384194,True,Verified
+MILDW,MILDW base=500 wander=0.20% D=20 f=60.05 rep=1,row,1.7979333333333334,nan,ok,20.75792114384194,nan,Verified
+MILDW,MILDW base=500 wander=0.20% D=20 f=49.97 rep=0,truth,2.622135407155065,20,found,20.247495360349603,True,Uncertain: background ramp; ΔP from jump
+MILDW,MILDW base=500 wander=0.20% D=20 f=49.97 rep=0,row,2.6062333333333334,nan,ok,20.247495360349603,nan,Uncertain: background ramp; ΔP from jump
+MILDW,MILDW base=500 wander=0.20% D=20 f=49.97 rep=1,truth,2.405100508609796,20,found,20.686865561147442,True,Verified
+MILDW,MILDW base=500 wander=0.20% D=20 f=49.97 rep=1,row,2.3923,nan,ok,20.686865561147442,nan,Verified
+MILDW,MILDW base=500 wander=0.20% D=-20 f=60.05 rep=0,truth,1.8903520076167062,-20,found,-20.971992323166774,True,Verified
+MILDW,MILDW base=500 wander=0.20% D=-20 f=60.05 rep=0,row,1.8885333333333334,nan,ok,-20.971992323166774,nan,Verified
+MILDW,MILDW base=500 wander=0.20% D=-20 f=60.05 rep=1,truth,3.4871801985141793,-20,found,-19.82192061818398,True,Verified
+MILDW,MILDW base=500 wander=0.20% D=-20 f=60.05 rep=1,row,3.4808666666666666,nan,ok,-19.82192061818398,nan,Verified
+MILDW,MILDW base=500 wander=0.20% D=-20 f=49.97 rep=0,truth,2.487420084129875,-20,found,-21.233751301552047,True,Verified
+MILDW,MILDW base=500 wander=0.20% D=-20 f=49.97 rep=0,row,2.4764666666666666,nan,ok,-21.233751301552047,nan,Verified
+MILDW,MILDW base=500 wander=0.20% D=-20 f=49.97 rep=1,truth,3.61277260660904,-20,found,-19.374599712563736,True,Verified
+MILDW,MILDW base=500 wander=0.20% D=-20 f=49.97 rep=1,row,3.6142333333333334,nan,ok,-19.374599712563736,nan,Verified
+MILDW,MILDW base=500 wander=0.20% D=50 f=60.05 rep=0,truth,1.9610267526058056,50,found,51.296590364211056,True,Verified
+MILDW,MILDW base=500 wander=0.20% D=50 f=60.05 rep=0,row,1.9615333333333334,nan,ok,51.296590364211056,nan,Verified
+MILDW,MILDW base=500 wander=0.20% D=50 f=60.05 rep=1,truth,4.057653597840101,50,found,50.41205573118623,True,Verified
+MILDW,MILDW base=500 wander=0.20% D=50 f=60.05 rep=1,row,4.0475,nan,ok,50.41205573118623,nan,Verified
+MILDW,MILDW base=500 wander=0.20% D=50 f=49.97 rep=0,truth,3.738025523345375,50,found,49.86524408172352,True,Verified
+MILDW,MILDW base=500 wander=0.20% D=50 f=49.97 rep=0,row,3.7281333333333335,nan,ok,49.86524408172352,nan,Verified
+MILDW,MILDW base=500 wander=0.20% D=50 f=49.97 rep=1,truth,1.9935516074415178,50,found,49.2893568877455,True,Verified
+MILDW,MILDW base=500 wander=0.20% D=50 f=49.97 rep=1,row,1.9796333333333334,nan,ok,49.2893568877455,nan,Verified
+MILDW,MILDW base=500 wander=0.20% D=-50 f=60.05 rep=0,truth,1.956861148302725,-50,found,-49.6349541602965,True,Verified
+MILDW,MILDW base=500 wander=0.20% D=-50 f=60.05 rep=0,row,1.9538,nan,ok,-49.6349541602965,nan,Verified
+MILDW,MILDW base=500 wander=0.20% D=-50 f=60.05 rep=1,truth,4.179419567747956,-50,found,-51.61853993208797,True,Verified
+MILDW,MILDW base=500 wander=0.20% D=-50 f=60.05 rep=1,row,4.166966666666666,nan,ok,-51.61853993208797,nan,Verified
+MILDW,MILDW base=500 wander=0.20% D=-50 f=49.97 rep=0,truth,2.080414967093609,-50,found,-50.79270563275827,True,Verified
+MILDW,MILDW base=500 wander=0.20% D=-50 f=49.97 rep=0,row,2.068,nan,ok,-50.79270563275827,nan,Verified
+MILDW,MILDW base=500 wander=0.20% D=-50 f=49.97 rep=1,truth,1.8246880177254503,-50,found,-51.06375008882469,True,Verified
+MILDW,MILDW base=500 wander=0.20% D=-50 f=49.97 rep=1,row,1.8141666666666667,nan,ok,-51.06375008882469,nan,Verified
+MILDW,MILDW base=500 wander=0.20% D=100 f=60.05 rep=0,truth,2.5604792610189473,100,found,100.67685671867832,True,Verified
+MILDW,MILDW base=500 wander=0.20% D=100 f=60.05 rep=0,row,2.556966666666667,nan,ok,100.67685671867832,nan,Verified
+MILDW,MILDW base=500 wander=0.20% D=100 f=60.05 rep=1,truth,4.448515526872804,100,found,100.58709800322976,True,Verified
+MILDW,MILDW base=500 wander=0.20% D=100 f=60.05 rep=1,row,4.4452,nan,ok,100.58709800322976,nan,Verified
+MILDW,MILDW base=500 wander=0.20% D=100 f=49.97 rep=0,truth,4.219273890169372,100,found,100.30936516241667,True,Verified
+MILDW,MILDW base=500 wander=0.20% D=100 f=49.97 rep=0,row,4.219966666666667,nan,ok,100.30936516241667,nan,Verified
+MILDW,MILDW base=500 wander=0.20% D=100 f=49.97 rep=1,truth,1.6551504983576675,100,found,99.99313321883074,True,Verified
+MILDW,MILDW base=500 wander=0.20% D=100 f=49.97 rep=1,row,1.651,nan,ok,99.99313321883074,nan,Verified
+MILDW,MILDW base=500 wander=0.20% D=-100 f=60.05 rep=0,truth,1.5387906106413918,-100,found,-99.58342358447243,True,Verified
+MILDW,MILDW base=500 wander=0.20% D=-100 f=60.05 rep=0,row,1.5394,nan,ok,-99.58342358447243,nan,Verified
+MILDW,MILDW base=500 wander=0.20% D=-100 f=60.05 rep=1,truth,2.3756993478322714,-100,found,-99.041871501532,True,Verified
+MILDW,MILDW base=500 wander=0.20% D=-100 f=60.05 rep=1,row,2.3632333333333335,nan,ok,-99.041871501532,nan,Verified
+MILDW,MILDW base=500 wander=0.20% D=-100 f=49.97 rep=0,truth,1.5043934815852775,-100,found,-99.97096196844939,True,Verified
+MILDW,MILDW base=500 wander=0.20% D=-100 f=49.97 rep=0,row,1.4938,nan,ok,-99.97096196844939,nan,Verified
+MILDW,MILDW base=500 wander=0.20% D=-100 f=49.97 rep=1,truth,2.4010342587756686,-100,found,-99.58459559855612,True,Verified
+MILDW,MILDW base=500 wander=0.20% D=-100 f=49.97 rep=1,row,2.3827,nan,ok,-99.58459559855612,nan,Verified
+MILDW,MILDW base=500 wander=0.20% D=200 f=60.05 rep=0,truth,4.2061873418080635,200,found,201.00240005105223,True,Verified
+MILDW,MILDW base=500 wander=0.20% D=200 f=60.05 rep=0,row,4.2005333333333335,nan,ok,201.00240005105223,nan,Verified
+MILDW,MILDW base=500 wander=0.20% D=200 f=60.05 rep=1,truth,2.46603155206139,200,found,198.35845602329687,True,Verified
+MILDW,MILDW base=500 wander=0.20% D=200 f=60.05 rep=1,row,2.458,nan,ok,198.35845602329687,nan,Verified
+MILDW,MILDW base=500 wander=0.20% D=200 f=49.97 rep=0,truth,4.00859039174393,200,found,200.8348853028142,True,Verified
+MILDW,MILDW base=500 wander=0.20% D=200 f=49.97 rep=0,row,3.9919333333333333,nan,ok,200.8348853028142,nan,Verified
+MILDW,MILDW base=500 wander=0.20% D=200 f=49.97 rep=1,truth,3.9270953044901526,200,found,198.86812644924032,True,Verified
+MILDW,MILDW base=500 wander=0.20% D=200 f=49.97 rep=1,row,3.9281,nan,ok,198.86812644924032,nan,Verified
+MILDW,MILDW base=500 wander=0.20% D=-200 f=60.05 rep=0,truth,3.235194554873746,-200,found,-200.71896454549722,True,Verified
+MILDW,MILDW base=500 wander=0.20% D=-200 f=60.05 rep=0,row,3.2262666666666666,nan,ok,-200.71896454549722,nan,Verified
+MILDW,MILDW base=500 wander=0.20% D=-200 f=60.05 rep=1,truth,1.630888325134074,-200,found,-199.32638002194687,True,Verified
+MILDW,MILDW base=500 wander=0.20% D=-200 f=60.05 rep=1,row,1.6266333333333334,nan,ok,-199.32638002194687,nan,Verified
+MILDW,MILDW base=500 wander=0.20% D=-200 f=49.97 rep=0,truth,2.3518246678469024,-200,found,-198.83432835432154,True,Verified
+MILDW,MILDW base=500 wander=0.20% D=-200 f=49.97 rep=0,row,2.342633333333333,nan,ok,-198.83432835432154,nan,Verified
+MILDW,MILDW base=500 wander=0.20% D=-200 f=49.97 rep=1,truth,2.975201811755712,-200,found,-201.43820096808315,True,Verified
+MILDW,MILDW base=500 wander=0.20% D=-200 f=49.97 rep=1,row,2.9579666666666666,nan,ok,-201.43820096808315,nan,Verified
+MILDW,MILDW base=2000 wander=0.05% D=20 f=60.05 rep=0,truth,1.6811966127932922,20,found,20.370330130766206,True,Verified
+MILDW,MILDW base=2000 wander=0.05% D=20 f=60.05 rep=0,row,1.6797,nan,ok,20.370330130766206,nan,Verified
+MILDW,MILDW base=2000 wander=0.05% D=20 f=60.05 rep=1,truth,3.605987350859043,20,found,19.844920463631297,True,Verified
+MILDW,MILDW base=2000 wander=0.05% D=20 f=60.05 rep=1,row,3.6007,nan,ok,19.844920463631297,nan,Verified
+MILDW,MILDW base=2000 wander=0.05% D=20 f=49.97 rep=0,truth,1.9994641779312725,20,found,18.52637849020357,True,Verified
+MILDW,MILDW base=2000 wander=0.05% D=20 f=49.97 rep=0,row,1.9958,nan,ok,18.52637849020357,nan,Verified
+MILDW,MILDW base=2000 wander=0.05% D=20 f=49.97 rep=1,truth,3.184877660633554,20,found,20.600951491703654,True,Verified
+MILDW,MILDW base=2000 wander=0.05% D=20 f=49.97 rep=1,row,3.1860666666666666,nan,ok,20.600951491703654,nan,Verified
+MILDW,MILDW base=2000 wander=0.05% D=-20 f=60.05 rep=0,truth,3.088881872074772,-20,found,-18.29340404794675,True,Verified
+MILDW,MILDW base=2000 wander=0.05% D=-20 f=60.05 rep=0,row,3.0798666666666668,nan,ok,-18.29340404794675,nan,Verified
+MILDW,MILDW base=2000 wander=0.05% D=-20 f=60.05 rep=1,truth,4.231589334005679,-20,found,-19.237729117396157,True,Verified
+MILDW,MILDW base=2000 wander=0.05% D=-20 f=60.05 rep=1,row,4.225966666666666,nan,ok,-19.237729117396157,nan,Verified
+MILDW,MILDW base=2000 wander=0.05% D=-20 f=49.97 rep=0,truth,4.474612076009406,-20,found,-21.09688385263712,True,Verified
+MILDW,MILDW base=2000 wander=0.05% D=-20 f=49.97 rep=0,row,4.4674,nan,ok,-21.09688385263712,nan,Verified
+MILDW,MILDW base=2000 wander=0.05% D=-20 f=49.97 rep=1,truth,1.6592015113272538,-20,found,-19.728204072761855,True,Verified
+MILDW,MILDW base=2000 wander=0.05% D=-20 f=49.97 rep=1,row,1.6557,nan,ok,-19.728204072761855,nan,Verified
+MILDW,MILDW base=2000 wander=0.05% D=50 f=60.05 rep=0,truth,2.547430114385989,50,found,47.91735916729908,True,Verified
+MILDW,MILDW base=2000 wander=0.05% D=50 f=60.05 rep=0,row,2.5431666666666666,nan,ok,47.91735916729908,nan,Verified
+MILDW,MILDW base=2000 wander=0.05% D=50 f=60.05 rep=1,truth,2.9118107053322726,50,found,50.96559838014491,True,Verified
+MILDW,MILDW base=2000 wander=0.05% D=50 f=60.05 rep=1,row,2.9066666666666667,nan,ok,50.96559838014491,nan,Verified
+MILDW,MILDW base=2000 wander=0.05% D=50 f=49.97 rep=0,truth,2.002486676820233,50,found,50.31402639310136,True,Uncertain: background ramp; ΔP from jump
+MILDW,MILDW base=2000 wander=0.05% D=50 f=49.97 rep=0,row,1.9849333333333334,nan,ok,50.31402639310136,nan,Uncertain: background ramp; ΔP from jump
+MILDW,MILDW base=2000 wander=0.05% D=50 f=49.97 rep=1,truth,2.0583434565047742,50,found,50.47290815774204,True,Verified
+MILDW,MILDW base=2000 wander=0.05% D=50 f=49.97 rep=1,row,2.0502666666666665,nan,ok,50.47290815774204,nan,Verified
+MILDW,MILDW base=2000 wander=0.05% D=-50 f=60.05 rep=0,truth,3.162504548941811,-50,found,-49.71198916831008,True,Verified
+MILDW,MILDW base=2000 wander=0.05% D=-50 f=60.05 rep=0,row,3.1517666666666666,nan,ok,-49.71198916831008,nan,Verified
+MILDW,MILDW base=2000 wander=0.05% D=-50 f=60.05 rep=1,truth,3.1765933501611907,-50,found,-49.64199520100237,True,Verified
+MILDW,MILDW base=2000 wander=0.05% D=-50 f=60.05 rep=1,row,3.1774666666666667,nan,ok,-49.64199520100237,nan,Verified
+MILDW,MILDW base=2000 wander=0.05% D=-50 f=49.97 rep=0,truth,3.212739857129169,-50,found,-49.63682305736529,True,Verified
+MILDW,MILDW base=2000 wander=0.05% D=-50 f=49.97 rep=0,row,3.2135,nan,ok,-49.63682305736529,nan,Verified
+MILDW,MILDW base=2000 wander=0.05% D=-50 f=49.97 rep=1,truth,3.8042740638802197,-50,found,-50.33132645879323,True,Verified
+MILDW,MILDW base=2000 wander=0.05% D=-50 f=49.97 rep=1,row,3.7881666666666667,nan,ok,-50.33132645879323,nan,Verified
+MILDW,MILDW base=2000 wander=0.05% D=100 f=60.05 rep=0,truth,1.7954307788034818,100,found,99.9335371074119,True,Verified
+MILDW,MILDW base=2000 wander=0.05% D=100 f=60.05 rep=0,row,1.7874333333333334,nan,ok,99.9335371074119,nan,Verified
+MILDW,MILDW base=2000 wander=0.05% D=100 f=60.05 rep=1,truth,3.845137251833914,100,found,98.86970080440597,True,Verified
+MILDW,MILDW base=2000 wander=0.05% D=100 f=60.05 rep=1,row,3.8461,nan,ok,98.86970080440597,nan,Verified
+MILDW,MILDW base=2000 wander=0.05% D=100 f=49.97 rep=0,truth,1.8139555759362371,100,found,99.65662192901391,True,Verified
+MILDW,MILDW base=2000 wander=0.05% D=100 f=49.97 rep=0,row,1.7996333333333334,nan,ok,99.65662192901391,nan,Verified
+MILDW,MILDW base=2000 wander=0.05% D=100 f=49.97 rep=1,truth,3.1622422439788425,100,found,101.20866166653491,True,Verified
+MILDW,MILDW base=2000 wander=0.05% D=100 f=49.97 rep=1,row,3.1489666666666665,nan,ok,101.20866166653491,nan,Verified
+MILDW,MILDW base=2000 wander=0.05% D=-100 f=60.05 rep=0,truth,3.2520774912388077,-100,found,-99.64187150210591,True,Verified
+MILDW,MILDW base=2000 wander=0.05% D=-100 f=60.05 rep=0,row,3.2443666666666666,nan,ok,-99.64187150210591,nan,Verified
+MILDW,MILDW base=2000 wander=0.05% D=-100 f=60.05 rep=1,truth,2.6307900673781512,-100,found,-101.47767334395417,True,Verified
+MILDW,MILDW base=2000 wander=0.05% D=-100 f=60.05 rep=1,row,2.615666666666667,nan,ok,-101.47767334395417,nan,Verified
+MILDW,MILDW base=2000 wander=0.05% D=-100 f=49.97 rep=0,truth,4.101771354648006,-100,found,-98.22132159915259,True,Verified
+MILDW,MILDW base=2000 wander=0.05% D=-100 f=49.97 rep=0,row,4.084866666666667,nan,ok,-98.22132159915259,nan,Verified
+MILDW,MILDW base=2000 wander=0.05% D=-100 f=49.97 rep=1,truth,3.9003965703448666,-100,found,-98.9629602305381,True,Verified
+MILDW,MILDW base=2000 wander=0.05% D=-100 f=49.97 rep=1,row,3.8946666666666667,nan,ok,-98.9629602305381,nan,Verified
+MILDW,MILDW base=2000 wander=0.05% D=200 f=60.05 rep=0,truth,1.5287592556680654,200,found,200.21512892569763,True,Verified
+MILDW,MILDW base=2000 wander=0.05% D=200 f=60.05 rep=0,row,1.5217666666666667,nan,ok,200.21512892569763,nan,Verified
+MILDW,MILDW base=2000 wander=0.05% D=200 f=60.05 rep=1,truth,4.294762347450918,200,found,199.67763483039312,True,Verified
+MILDW,MILDW base=2000 wander=0.05% D=200 f=60.05 rep=1,row,4.282533333333333,nan,ok,199.67763483039312,nan,Verified
+MILDW,MILDW base=2000 wander=0.05% D=200 f=49.97 rep=0,truth,2.0523627390823713,200,found,198.9289890596658,True,Verified
+MILDW,MILDW base=2000 wander=0.05% D=200 f=49.97 rep=0,row,2.0393333333333334,nan,ok,198.9289890596658,nan,Verified
+MILDW,MILDW base=2000 wander=0.05% D=200 f=49.97 rep=1,truth,1.7077401521492783,200,found,199.28124037619955,True,Verified
+MILDW,MILDW base=2000 wander=0.05% D=200 f=49.97 rep=1,row,1.7042666666666666,nan,ok,199.28124037619955,nan,Verified
+MILDW,MILDW base=2000 wander=0.05% D=-200 f=60.05 rep=0,truth,3.4070436907351933,-200,found,-199.90297937341438,True,Verified
+MILDW,MILDW base=2000 wander=0.05% D=-200 f=60.05 rep=0,row,3.405466666666667,nan,ok,-199.90297937341438,nan,Verified
+MILDW,MILDW base=2000 wander=0.05% D=-200 f=60.05 rep=1,truth,1.789794624547457,-200,found,-198.02355834658692,True,Verified
+MILDW,MILDW base=2000 wander=0.05% D=-200 f=60.05 rep=1,row,1.7758333333333334,nan,ok,-198.02355834658692,nan,Verified
+MILDW,MILDW base=2000 wander=0.05% D=-200 f=49.97 rep=0,truth,3.7596074752788637,-200,found,-199.72852910909978,True,Verified
+MILDW,MILDW base=2000 wander=0.05% D=-200 f=49.97 rep=0,row,3.7579,nan,ok,-199.72852910909978,nan,Verified
+MILDW,MILDW base=2000 wander=0.05% D=-200 f=49.97 rep=1,truth,2.3521454843144918,-200,found,-200.43925630354738,True,Verified
+MILDW,MILDW base=2000 wander=0.05% D=-200 f=49.97 rep=1,row,2.3528,nan,ok,-200.43925630354738,nan,Verified
+MILDW,MILDW base=2000 wander=0.10% D=20 f=60.05 rep=0,truth,2.707399718431652,20,found,20.649321511192056,True,Verified
+MILDW,MILDW base=2000 wander=0.10% D=20 f=60.05 rep=0,row,2.6963666666666666,nan,ok,20.649321511192056,nan,Verified
+MILDW,MILDW base=2000 wander=0.10% D=20 f=60.05 rep=1,truth,4.159980075039045,20,found,21.486709860403153,True,Verified
+MILDW,MILDW base=2000 wander=0.10% D=20 f=60.05 rep=1,row,4.146,nan,ok,21.486709860403153,nan,Verified
+MILDW,MILDW base=2000 wander=0.10% D=20 f=49.97 rep=0,truth,1.9197815544866672,20,found,19.13286398218952,True,Uncertain: next candidate too close; measurement scatter too large for the tolerance (noise or load wander); background ramp; possible multiple switches within the transition; ΔP from jump
+MILDW,MILDW base=2000 wander=0.10% D=20 f=49.97 rep=0,row,1.9026666666666667,nan,ok,19.13286398218952,nan,Uncertain: next candidate too close; measurement scatter too large for the tolerance (noise or load wander); background ramp; possible multiple switches within the transition; ΔP from jump
+MILDW,MILDW base=2000 wander=0.10% D=20 f=49.97 rep=1,truth,2.5532152219453064,20,found,20.347065864117894,True,Verified
+MILDW,MILDW base=2000 wander=0.10% D=20 f=49.97 rep=1,row,2.553733333333333,nan,ok,20.347065864117894,nan,Verified
+MILDW,MILDW base=2000 wander=0.10% D=-20 f=60.05 rep=0,truth,2.854685229247494,-20,found,-17.91897978250927,True,Uncertain: transient after switch (inrush or another switch; ΔP = settled change)
+MILDW,MILDW base=2000 wander=0.10% D=-20 f=60.05 rep=0,row,2.8467666666666664,nan,ok,-17.91897978250927,nan,Uncertain: transient after switch (inrush or another switch; ΔP = settled change)
+MILDW,MILDW base=2000 wander=0.10% D=-20 f=60.05 rep=1,truth,2.724364095442788,-20,found,-22.25804157044513,True,Verified
+MILDW,MILDW base=2000 wander=0.10% D=-20 f=60.05 rep=1,row,2.7204333333333333,nan,ok,-22.25804157044513,nan,Verified
+MILDW,MILDW base=2000 wander=0.10% D=-20 f=49.97 rep=0,truth,1.5275584580678487,-20,found,-20.259731117729416,True,Uncertain: measurement scatter too large for the tolerance (noise or load wander); background ramp
+MILDW,MILDW base=2000 wander=0.10% D=-20 f=49.97 rep=0,row,1.5131,nan,ok,-20.259731117729416,nan,Uncertain: measurement scatter too large for the tolerance (noise or load wander); background ramp
+MILDW,MILDW base=2000 wander=0.10% D=-20 f=49.97 rep=1,truth,2.4730196047980333,-20,found,-18.995944332576755,True,Uncertain: background ramp; ΔP from jump
+MILDW,MILDW base=2000 wander=0.10% D=-20 f=49.97 rep=1,row,2.4667333333333334,nan,ok,-18.995944332576755,nan,Uncertain: background ramp; ΔP from jump
+MILDW,MILDW base=2000 wander=0.10% D=50 f=60.05 rep=0,truth,2.434417133301803,50,found,49.05375256280854,True,Verified
+MILDW,MILDW base=2000 wander=0.10% D=50 f=60.05 rep=0,row,2.4265333333333334,nan,ok,49.05375256280854,nan,Verified
+MILDW,MILDW base=2000 wander=0.10% D=50 f=60.05 rep=1,truth,2.9689866998993595,50,found,50.85148942142723,True,Verified
+MILDW,MILDW base=2000 wander=0.10% D=50 f=60.05 rep=1,row,2.9559,nan,ok,50.85148942142723,nan,Verified
+MILDW,MILDW base=2000 wander=0.10% D=50 f=49.97 rep=0,truth,3.764547210403028,50,found,51.26147779508619,True,Verified
+MILDW,MILDW base=2000 wander=0.10% D=50 f=49.97 rep=0,row,3.765,nan,ok,51.26147779508619,nan,Verified
+MILDW,MILDW base=2000 wander=0.10% D=50 f=49.97 rep=1,truth,4.354011138007185,50,found,49.488438303679914,True,Uncertain: background ramp; ΔP from jump
+MILDW,MILDW base=2000 wander=0.10% D=50 f=49.97 rep=1,row,4.3423,nan,ok,49.488438303679914,nan,Uncertain: background ramp; ΔP from jump
+MILDW,MILDW base=2000 wander=0.10% D=-50 f=60.05 rep=0,truth,3.374968104137147,-50,found,-50.05636138113232,True,Uncertain: background ramp; ΔP from jump
+MILDW,MILDW base=2000 wander=0.10% D=-50 f=60.05 rep=0,row,3.3727,nan,ok,-50.05636138113232,nan,Uncertain: background ramp; ΔP from jump
+MILDW,MILDW base=2000 wander=0.10% D=-50 f=60.05 rep=1,truth,3.259270684725667,-50,found,-49.80981467101583,True,Uncertain: background ramp; ΔP from jump
+MILDW,MILDW base=2000 wander=0.10% D=-50 f=60.05 rep=1,row,3.2511,nan,ok,-49.80981467101583,nan,Uncertain: background ramp; ΔP from jump
+MILDW,MILDW base=2000 wander=0.10% D=-50 f=49.97 rep=0,truth,1.808714626348022,-50,found,-47.68453666072628,True,Verified
+MILDW,MILDW base=2000 wander=0.10% D=-50 f=49.97 rep=0,row,1.7955333333333334,nan,ok,-47.68453666072628,nan,Verified
+MILDW,MILDW base=2000 wander=0.10% D=-50 f=49.97 rep=1,truth,2.4798256766809663,-50,found,-46.035769669838146,True,Verified
+MILDW,MILDW base=2000 wander=0.10% D=-50 f=49.97 rep=1,row,2.4763333333333333,nan,ok,-46.035769669838146,nan,Verified
+MILDW,MILDW base=2000 wander=0.10% D=100 f=60.05 rep=0,truth,3.6725622351267697,100,found,101.07624037437199,True,Verified
+MILDW,MILDW base=2000 wander=0.10% D=100 f=60.05 rep=0,row,3.6671666666666667,nan,ok,101.07624037437199,nan,Verified
+MILDW,MILDW base=2000 wander=0.10% D=100 f=60.05 rep=1,truth,2.164543074511972,100,found,100.04189072366262,True,Uncertain: background ramp; ΔP from jump
+MILDW,MILDW base=2000 wander=0.10% D=100 f=60.05 rep=1,row,2.1553333333333335,nan,ok,100.04189072366262,nan,Uncertain: background ramp; ΔP from jump
+MILDW,MILDW base=2000 wander=0.10% D=100 f=49.97 rep=0,truth,1.877276180304974,100,found,103.01900261014907,True,Verified
+MILDW,MILDW base=2000 wander=0.10% D=100 f=49.97 rep=0,row,1.8776,nan,ok,103.01900261014907,nan,Verified
+MILDW,MILDW base=2000 wander=0.10% D=100 f=49.97 rep=1,truth,2.3883687862648606,100,found,101.29409912851452,True,Verified
+MILDW,MILDW base=2000 wander=0.10% D=100 f=49.97 rep=1,row,2.3819333333333335,nan,ok,101.29409912851452,nan,Verified
+MILDW,MILDW base=2000 wander=0.10% D=-100 f=60.05 rep=0,truth,3.1088750149400837,-100,found,-99.94769913388654,True,Uncertain: background ramp; ΔP from jump
+MILDW,MILDW base=2000 wander=0.10% D=-100 f=60.05 rep=0,row,3.0959333333333334,nan,ok,-99.94769913388654,nan,Uncertain: background ramp; ΔP from jump
+MILDW,MILDW base=2000 wander=0.10% D=-100 f=60.05 rep=1,truth,3.7820877397866823,-100,found,-99.86122423565303,True,Verified
+MILDW,MILDW base=2000 wander=0.10% D=-100 f=60.05 rep=1,row,3.7706,nan,ok,-99.86122423565303,nan,Verified
+MILDW,MILDW base=2000 wander=0.10% D=-100 f=49.97 rep=0,truth,3.3220908982537685,-100,found,-100.66109737192346,True,Verified
+MILDW,MILDW base=2000 wander=0.10% D=-100 f=49.97 rep=0,row,3.3158333333333334,nan,ok,-100.66109737192346,nan,Verified
+MILDW,MILDW base=2000 wander=0.10% D=-100 f=49.97 rep=1,truth,2.0521480290871668,-100,found,-100.20600972298598,True,Uncertain: background ramp; ΔP from jump
+MILDW,MILDW base=2000 wander=0.10% D=-100 f=49.97 rep=1,row,2.0385,nan,ok,-100.20600972298598,nan,Uncertain: background ramp; ΔP from jump
+MILDW,MILDW base=2000 wander=0.10% D=200 f=60.05 rep=0,truth,3.4874200535298785,200,found,198.9140703972439,True,Verified
+MILDW,MILDW base=2000 wander=0.10% D=200 f=60.05 rep=0,row,3.4793,nan,ok,198.9140703972439,nan,Verified
+MILDW,MILDW base=2000 wander=0.10% D=200 f=60.05 rep=1,truth,4.045072234831698,200,found,201.15908811867644,True,Verified
+MILDW,MILDW base=2000 wander=0.10% D=200 f=60.05 rep=1,row,4.0433,nan,ok,201.15908811867644,nan,Verified
+MILDW,MILDW base=2000 wander=0.10% D=200 f=49.97 rep=0,truth,2.8121830133688275,200,found,195.37767514414168,True,Verified
+MILDW,MILDW base=2000 wander=0.10% D=200 f=49.97 rep=0,row,2.8025,nan,ok,195.37767514414168,nan,Verified
+MILDW,MILDW base=2000 wander=0.10% D=200 f=49.97 rep=1,truth,1.5472665698201609,200,found,202.89683472521529,True,Verified
+MILDW,MILDW base=2000 wander=0.10% D=200 f=49.97 rep=1,row,1.5364,nan,ok,202.89683472521529,nan,Verified
+MILDW,MILDW base=2000 wander=0.10% D=-200 f=60.05 rep=0,truth,3.860839947229081,-200,found,-199.67502865009237,True,Verified
+MILDW,MILDW base=2000 wander=0.10% D=-200 f=60.05 rep=0,row,3.8569666666666667,nan,ok,-199.67502865009237,nan,Verified
+MILDW,MILDW base=2000 wander=0.10% D=-200 f=60.05 rep=1,truth,2.214409364207958,-200,found,-199.35854457199434,True,Verified
+MILDW,MILDW base=2000 wander=0.10% D=-200 f=60.05 rep=1,row,2.2027666666666668,nan,ok,-199.35854457199434,nan,Verified
+MILDW,MILDW base=2000 wander=0.10% D=-200 f=49.97 rep=0,truth,2.7077141790762265,-200,found,-201.0325291466961,True,Verified
+MILDW,MILDW base=2000 wander=0.10% D=-200 f=49.97 rep=0,row,2.6946666666666665,nan,ok,-201.0325291466961,nan,Verified
+MILDW,MILDW base=2000 wander=0.10% D=-200 f=49.97 rep=1,truth,3.2490155869122748,-200,found,-200.32384321069958,True,Uncertain: background ramp; ΔP from jump
+MILDW,MILDW base=2000 wander=0.10% D=-200 f=49.97 rep=1,row,3.2325333333333335,nan,ok,-200.32384321069958,nan,Uncertain: background ramp; ΔP from jump
+MILDW,MILDW base=2000 wander=0.20% D=20 f=60.05 rep=0,truth,3.1956190399175832,20,found,16.827795089110396,True,Uncertain: background ramp; transient after switch (inrush or another switch; ΔP = settled change)
+MILDW,MILDW base=2000 wander=0.20% D=20 f=60.05 rep=0,row,3.1932666666666667,nan,ok,16.827795089110396,nan,Uncertain: background ramp; transient after switch (inrush or another switch; ΔP = settled change)
+MILDW,MILDW base=2000 wander=0.20% D=20 f=60.05 rep=1,truth,3.5628028856105716,20,found,19.34642920897909,True,Verified
+MILDW,MILDW base=2000 wander=0.20% D=20 f=60.05 rep=1,row,3.5544333333333333,nan,ok,19.34642920897909,nan,Verified
+MILDW,MILDW base=2000 wander=0.20% D=20 f=60.05 rep=1,extra,4.2039,nan,ok,-11.869852803719368,nan,"Uncertain: next candidate too close; background ramp; possible multiple switches within the transition; level change below minimum ΔP (spike, cancelling switches, or a jump at the noise limit); ΔP from jump"
+MILDW,MILDW base=2000 wander=0.20% D=20 f=49.97 rep=0,truth,4.066846220891335,20,found,15.983775517767526,True,Uncertain: next candidate too close; measurement scatter too large for the tolerance (noise or load wander); transient after switch (inrush or another switch; ΔP = settled change)
+MILDW,MILDW base=2000 wander=0.20% D=20 f=49.97 rep=0,row,4.052833333333333,nan,ok,15.983775517767526,nan,Uncertain: next candidate too close; measurement scatter too large for the tolerance (noise or load wander); transient after switch (inrush or another switch; ΔP = settled change)
+MILDW,MILDW base=2000 wander=0.20% D=20 f=49.97 rep=1,truth,2.057452460956401,20,found,14.9394056705396,True,Uncertain: measurement scatter too large for the tolerance (noise or load wander); transient after switch (inrush or another switch; ΔP = settled change); post-switch level not sustained (inrush plateau or continuing change)
+MILDW,MILDW base=2000 wander=0.20% D=20 f=49.97 rep=1,row,2.056966666666667,nan,ok,14.9394056705396,nan,Uncertain: measurement scatter too large for the tolerance (noise or load wander); transient after switch (inrush or another switch; ΔP = settled change); post-switch level not sustained (inrush plateau or continuing change)
+MILDW,MILDW base=2000 wander=0.20% D=-20 f=60.05 rep=0,truth,3.0296671915137123,-20,found,-23.693419507601675,True,Uncertain: measurement scatter too large for the tolerance (noise or load wander); background ramp; ΔP from jump
+MILDW,MILDW base=2000 wander=0.20% D=-20 f=60.05 rep=0,row,3.0075,nan,ok,-23.693419507601675,nan,Uncertain: measurement scatter too large for the tolerance (noise or load wander); background ramp; ΔP from jump
+MILDW,MILDW base=2000 wander=0.20% D=-20 f=60.05 rep=1,truth,3.632296477563255,-20,late,-25.470063561932193,True,Uncertain: gradual or multi-step change
+MILDW,MILDW base=2000 wander=0.20% D=-20 f=60.05 rep=1,row,3.5820666666666665,nan,ok,-25.470063561932193,nan,Uncertain: gradual or multi-step change
+MILDW,MILDW base=2000 wander=0.20% D=-20 f=49.97 rep=0,truth,1.613582380811001,-20,found,-21.63447132063652,True,Uncertain: measurement scatter too large for the tolerance (noise or load wander); background ramp; ΔP from jump
+MILDW,MILDW base=2000 wander=0.20% D=-20 f=49.97 rep=0,row,1.6051333333333333,nan,ok,-21.63447132063652,nan,Uncertain: measurement scatter too large for the tolerance (noise or load wander); background ramp; ΔP from jump
+MILDW,MILDW base=2000 wander=0.20% D=-20 f=49.97 rep=1,truth,3.4549119900588283,-20,found,-20.242407914931846,True,Uncertain: background ramp; ΔP from jump
+MILDW,MILDW base=2000 wander=0.20% D=-20 f=49.97 rep=1,row,3.4556,nan,ok,-20.242407914931846,nan,Uncertain: background ramp; ΔP from jump
+MILDW,MILDW base=2000 wander=0.20% D=50 f=60.05 rep=0,truth,2.5516222832851696,50,found,51.73391207156919,True,Uncertain: background ramp; ΔP from jump
+MILDW,MILDW base=2000 wander=0.20% D=50 f=60.05 rep=0,row,2.5512333333333332,nan,ok,51.73391207156919,nan,Uncertain: background ramp; ΔP from jump
+MILDW,MILDW base=2000 wander=0.20% D=50 f=60.05 rep=0,extra,5.898433333333333,nan,ok,6.914021887695526,nan,Uncertain: near boundary
+MILDW,MILDW base=2000 wander=0.20% D=50 f=60.05 rep=1,truth,4.192623996332728,50,found,56.56168844580111,True,Uncertain: background ramp; ΔP from jump
+MILDW,MILDW base=2000 wander=0.20% D=50 f=60.05 rep=1,row,4.190833333333333,nan,ok,56.56168844580111,nan,Uncertain: background ramp; ΔP from jump
+MILDW,MILDW base=2000 wander=0.20% D=50 f=49.97 rep=0,truth,2.677463880576354,50,found,52.50061487361131,True,Uncertain: measurement scatter too large for the tolerance (noise or load wander); background ramp; ΔP from jump
+MILDW,MILDW base=2000 wander=0.20% D=50 f=49.97 rep=0,row,2.6723666666666666,nan,ok,52.50061487361131,nan,Uncertain: measurement scatter too large for the tolerance (noise or load wander); background ramp; ΔP from jump
+MILDW,MILDW base=2000 wander=0.20% D=50 f=49.97 rep=1,truth,3.4446248946211107,50,found,50.359843850233574,True,Uncertain: background ramp; ΔP from jump
+MILDW,MILDW base=2000 wander=0.20% D=50 f=49.97 rep=1,row,3.4558666666666666,nan,ok,50.359843850233574,nan,Uncertain: background ramp; ΔP from jump
+MILDW,MILDW base=2000 wander=0.20% D=-50 f=60.05 rep=0,truth,2.98414140038075,-50,found,-47.392160016489925,True,Verified
+MILDW,MILDW base=2000 wander=0.20% D=-50 f=60.05 rep=0,row,2.9861666666666666,nan,ok,-47.392160016489925,nan,Verified
+MILDW,MILDW base=2000 wander=0.20% D=-50 f=60.05 rep=1,truth,2.8355106263630563,-50,found,-52.43510404248423,True,Uncertain: measurement scatter too large for the tolerance (noise or load wander); background ramp; ΔP from jump
+MILDW,MILDW base=2000 wander=0.20% D=-50 f=60.05 rep=1,row,2.8647,nan,ok,-52.43510404248423,nan,Uncertain: measurement scatter too large for the tolerance (noise or load wander); background ramp; ΔP from jump
+MILDW,MILDW base=2000 wander=0.20% D=-50 f=49.97 rep=0,truth,1.803813880159201,-50,found,-51.695898438120366,True,Uncertain: background ramp; ΔP from jump
+MILDW,MILDW base=2000 wander=0.20% D=-50 f=49.97 rep=0,row,1.789,nan,ok,-51.695898438120366,nan,Uncertain: background ramp; ΔP from jump
+MILDW,MILDW base=2000 wander=0.20% D=-50 f=49.97 rep=1,truth,1.7749109016328344,-50,found,-53.019632283410374,True,Uncertain: background ramp; ΔP from jump
+MILDW,MILDW base=2000 wander=0.20% D=-50 f=49.97 rep=1,row,1.7730333333333332,nan,ok,-53.019632283410374,nan,Uncertain: background ramp; ΔP from jump
+MILDW,MILDW base=2000 wander=0.20% D=100 f=60.05 rep=0,truth,2.1052009886365353,100,found,99.03673141643822,True,Uncertain: background ramp; ΔP from jump
+MILDW,MILDW base=2000 wander=0.20% D=100 f=60.05 rep=0,row,2.0939,nan,ok,99.03673141643822,nan,Uncertain: background ramp; ΔP from jump
+MILDW,MILDW base=2000 wander=0.20% D=100 f=60.05 rep=1,truth,2.2204135688182927,100,found,98.13850073556273,True,Uncertain: background ramp; ΔP from jump
+MILDW,MILDW base=2000 wander=0.20% D=100 f=60.05 rep=1,row,2.2065,nan,ok,98.13850073556273,nan,Uncertain: background ramp; ΔP from jump
+MILDW,MILDW base=2000 wander=0.20% D=100 f=60.05 rep=1,extra,3.4388,nan,ok,0.9988742286609522,nan,Uncertain: possible cancelling ON/OFF pair (not an appliance signature; ΔP = net change) (excursion about 6 W)
+MILDW,MILDW base=2000 wander=0.20% D=100 f=49.97 rep=0,truth,1.8970474684750478,100,found,103.72332259237896,True,Uncertain: background ramp; ΔP from jump
+MILDW,MILDW base=2000 wander=0.20% D=100 f=49.97 rep=0,row,1.8809,nan,ok,103.72332259237896,nan,Uncertain: background ramp; ΔP from jump
+MILDW,MILDW base=2000 wander=0.20% D=100 f=49.97 rep=0,extra,5.022766666666667,nan,ok,7.356159751558607,nan,"Uncertain: measurement scatter too large for the tolerance (noise or load wander); background ramp; post-switch level not sustained (inrush plateau or continuing change); level change below minimum ΔP (spike, cancelling switches, or a jump at the noise limit); ΔP from jump"
+MILDW,MILDW base=2000 wander=0.20% D=100 f=49.97 rep=0,extra,5.8232333333333335,nan,ok,-6.402849668388626,nan,Uncertain: near boundary; measurement scatter too large for the tolerance (noise or load wander); background ramp; ΔP from jump
+MILDW,MILDW base=2000 wander=0.20% D=100 f=49.97 rep=1,truth,1.6481067421107514,100,found,98.95505995915573,True,Uncertain: background ramp; ΔP from jump
+MILDW,MILDW base=2000 wander=0.20% D=100 f=49.97 rep=1,row,1.6308666666666667,nan,ok,98.95505995915573,nan,Uncertain: background ramp; ΔP from jump
+MILDW,MILDW base=2000 wander=0.20% D=-100 f=60.05 rep=0,truth,2.7674250433099172,-100,found,-103.22223848128897,True,Uncertain: background ramp; ΔP from jump
+MILDW,MILDW base=2000 wander=0.20% D=-100 f=60.05 rep=0,row,2.7603666666666666,nan,ok,-103.22223848128897,nan,Uncertain: background ramp; ΔP from jump
+MILDW,MILDW base=2000 wander=0.20% D=-100 f=60.05 rep=1,truth,2.7963946547252005,-100,found,-101.32932769370677,True,Uncertain: background ramp; ΔP from jump
+MILDW,MILDW base=2000 wander=0.20% D=-100 f=60.05 rep=1,row,2.7872333333333335,nan,ok,-101.32932769370677,nan,Uncertain: background ramp; ΔP from jump
+MILDW,MILDW base=2000 wander=0.20% D=-100 f=49.97 rep=0,truth,1.509887655551175,-100,found,-103.40592304406596,True,Verified
+MILDW,MILDW base=2000 wander=0.20% D=-100 f=49.97 rep=0,row,1.5107333333333333,nan,ok,-103.40592304406596,nan,Verified
+MILDW,MILDW base=2000 wander=0.20% D=-100 f=49.97 rep=0,extra,5.4331,nan,ok,10.286275315830835,nan,"Uncertain: background ramp; possible multiple switches within the transition; level change below minimum ΔP (spike, cancelling switches, or a jump at the noise limit); ΔP from jump"
+MILDW,MILDW base=2000 wander=0.20% D=-100 f=49.97 rep=1,truth,2.8270803553749273,-100,found,-97.67457926094494,True,Uncertain: background ramp; ΔP from jump
+MILDW,MILDW base=2000 wander=0.20% D=-100 f=49.97 rep=1,row,2.8171333333333335,nan,ok,-97.67457926094494,nan,Uncertain: background ramp; ΔP from jump
+MILDW,MILDW base=2000 wander=0.20% D=-100 f=49.97 rep=1,extra,5.8989666666666665,nan,ok,-8.527625775876686,nan,Uncertain: near boundary
+MILDW,MILDW base=2000 wander=0.20% D=200 f=60.05 rep=0,truth,2.5827426246613223,200,found,201.62028704757677,True,Verified
+MILDW,MILDW base=2000 wander=0.20% D=200 f=60.05 rep=0,row,2.5678,nan,ok,201.62028704757677,nan,Verified
+MILDW,MILDW base=2000 wander=0.20% D=200 f=60.05 rep=1,truth,2.626638865946309,200,found,197.46606540576659,True,Uncertain: next candidate too close; background ramp; ΔP from jump
+MILDW,MILDW base=2000 wander=0.20% D=200 f=60.05 rep=1,row,2.6125666666666665,nan,ok,197.46606540576659,nan,Uncertain: next candidate too close; background ramp; ΔP from jump
+MILDW,MILDW base=2000 wander=0.20% D=200 f=49.97 rep=0,truth,3.163688482856556,200,found,205.05160578265304,True,Verified
+MILDW,MILDW base=2000 wander=0.20% D=200 f=49.97 rep=0,row,3.1453,nan,ok,205.05160578265304,nan,Verified
+MILDW,MILDW base=2000 wander=0.20% D=200 f=49.97 rep=1,truth,4.460850611256564,200,found,196.58720700804201,True,Uncertain: background ramp; ΔP from jump
+MILDW,MILDW base=2000 wander=0.20% D=200 f=49.97 rep=1,row,4.450833333333334,nan,ok,196.58720700804201,nan,Uncertain: background ramp; ΔP from jump
+MILDW,MILDW base=2000 wander=0.20% D=-200 f=60.05 rep=0,truth,3.742007495505472,-200,found,-197.35798606153685,True,Uncertain: next candidate too close; background ramp; ΔP from jump
+MILDW,MILDW base=2000 wander=0.20% D=-200 f=60.05 rep=0,row,3.7287333333333335,nan,ok,-197.35798606153685,nan,Uncertain: next candidate too close; background ramp; ΔP from jump
+MILDW,MILDW base=2000 wander=0.20% D=-200 f=60.05 rep=1,truth,1.660413759712481,-200,found,-199.1214325935034,True,Verified
+MILDW,MILDW base=2000 wander=0.20% D=-200 f=60.05 rep=1,row,1.6495333333333333,nan,ok,-199.1214325935034,nan,Verified
+MILDW,MILDW base=2000 wander=0.20% D=-200 f=49.97 rep=0,truth,2.97608658611332,-200,found,-198.10458111815979,True,Verified
+MILDW,MILDW base=2000 wander=0.20% D=-200 f=49.97 rep=0,row,2.9674666666666667,nan,ok,-198.10458111815979,nan,Verified
+MILDW,MILDW base=2000 wander=0.20% D=-200 f=49.97 rep=1,truth,1.7541024558784,-200,found,-206.38402697799575,True,Uncertain: background ramp; ΔP from jump
+MILDW,MILDW base=2000 wander=0.20% D=-200 f=49.97 rep=1,row,1.7502,nan,ok,-206.38402697799575,nan,Uncertain: background ramp; ΔP from jump

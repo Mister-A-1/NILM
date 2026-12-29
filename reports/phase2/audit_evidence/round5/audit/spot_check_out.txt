@@ -1,0 +1,81 @@
+
+### 1880 n=300000 fs=30000.0 flags=[] labels=['Incandescent Light Bulb', 'Air Conditioner']
+  marker app0 Incandescent Light ON  sample  102105 t=  3.4035  P pre     48.7 post     87.4 dP    +38.7  -> TP det 3.4033 ON +154.7 [Uncertain: background ramp; unsteady pre] dt=-0.2 ms
+  marker app0 Incandescent Light OFF sample  182541 t=  6.0847  P pre     39.2 post      0.2 dP    -39.0  -> TP det 6.0714 OFF -39.0 [Verified] dt=-13.3 ms
+  marker app1 Air Conditioner    ON  sample   35176 t=  1.1725  P pre      0.1 post     65.1 dP    +65.0  -> TP det 1.1687 ON +65.0 [Verified] dt=-3.8 ms
+  marker app1 Air Conditioner    OFF sample  157437 t=  5.2479  P pre     82.3 post     39.3 dP    -43.0  -> TP det 5.2377 OFF -43.0 [Verified] dt=-10.2 ms
+
+### 1937 n=300000 fs=30000.0 flags=[] labels=['Hair Iron', 'Laptop']
+  marker app0 Hair Iron          ON  sample   44144 t=  1.4715  P pre     -0.1 post     71.5 dP    +71.6  -> TP det 1.4629 ON +71.7 [Verified] dt=-8.6 ms
+  marker app0 Hair Iron          OFF sample  258122 t=  8.6041  P pre     67.3 post      4.1 dP    -63.2  -> TP det 8.5952 OFF -63.3 [Uncertain: unsettled transition (possibl] dt=-8.9 ms
+  marker app1 Laptop             ON  sample  134298 t=  4.4766  P pre     66.2 post     65.9 dP     -0.3  -> FN
+  marker app1 Laptop             OFF sample  295219 t=  9.8406  P pre      3.7 post      nan dP     +nan  -> FN
+  FP det 4.4625 OFF -0.3 [Uncertain: possible cancelling ON/OFF pair (n] measured dP -0.2
+  FP det 5.9123 ON +0.3 [Uncertain: possible cancelling ON/OFF pair (n] measured dP +0.4
+
+### 1994 n=450000 fs=30000.0 flags=[] labels=['Compact Fluorescent Lamp', 'Water kettle', 'Air Conditioner']
+  marker app0 Compact Fluorescen ON  sample   40081 t=  1.3360  P pre      0.1 post      4.4 dP     +4.2  -> TP det 1.3319 ON +13.4 [Uncertain: closely spaced opposite switc] dt=-4.1 ms
+  marker app0 Compact Fluorescen OFF sample  252957 t=  8.4319  P pre    569.7 post    564.5 dP     -5.1  -> FN
+  marker app1 Water kettle       ON  sample  107058 t=  3.5686  P pre      4.1 post    531.1 dP   +527.0  -> TP det 3.5645 ON +527.0 [Verified] dt=-4.1 ms
+  marker app1 Water kettle       OFF sample  290198 t=  9.6733  P pre    562.7 post     41.5 dP   -521.2  -> TP det 9.6625 OFF -521.4 [Verified] dt=-10.8 ms
+  marker app2 Air Conditioner    ON  sample  166096 t=  5.5365  P pre    530.7 post    574.6 dP    +43.9  -> TP det 5.5306 ON +43.9 [Verified] dt=-5.9 ms
+  marker app2 Air Conditioner    OFF sample  329508 t= 10.9836  P pre     39.2 post      0.3 dP    -38.9  -> TP det 10.9787 OFF -39.0 [Verified] dt=-4.9 ms
+  FP det 1.3485 OFF -9.2 [Uncertain: closely spaced opposite switches (] measured dP +4.2
+
+### 2051 n=300000 fs=30000.0 flags=[] labels=['Incandescent Light Bulb', 'Coffee maker']
+  marker app0 Incandescent Light ON  sample   36265 t=  1.2088  P pre      0.6 post     40.9 dP    +40.3  -> TP det 1.2087 ON +39.4 [Uncertain: transient after switch (inrus] dt=-0.1 ms
+  marker app0 Incandescent Light OFF sample  207203 t=  6.9068  P pre    414.8 post    377.7 dP    -37.1  -> TP det 6.8930 OFF -37.1 [Verified] dt=-13.8 ms
+  marker app1 Coffee maker       ON  sample   90870 t=  3.0290  P pre     39.7 post    420.1 dP   +380.3  -> TP det 3.0257 ON +380.3 [Verified] dt=-3.3 ms
+  marker app1 Coffee maker       OFF sample  259036 t=  8.6345  P pre    377.0 post      0.5 dP   -376.5  -> TP det 8.6265 OFF -376.5 [Verified] dt=-8.0 ms
+
+### 2120 n=300000 fs=30000.0 flags=[] labels=['Fan', 'Hair Iron']
+  marker app0 Fan                ON  sample   97576 t=  3.2525  P pre     64.3 post    115.6 dP    +51.3  -> TP det 3.2504 ON +51.3 [Verified] dt=-2.1 ms
+  marker app0 Fan                OFF sample  234243 t=  7.8081  P pre     46.5 post     -0.0 dP    -46.5  -> TP det 7.8001 OFF -46.5 [Verified] dt=-8.0 ms
+  marker app1 Hair Iron          ON  sample   51267 t=  1.7089  P pre     -0.1 post     67.5 dP    +67.6  -> TP det 1.7004 ON +67.6 [Verified] dt=-8.5 ms
+  marker app1 Hair Iron          OFF sample  189272 t=  6.3091  P pre    108.8 post     46.8 dP    -62.0  -> TP det 6.3002 OFF -62.1 [Verified] dt=-8.9 ms
+
+### 2300 n=600000 fs=30000.0 flags=['status_event_count_mismatch'] labels=['Blender', 'Fridge defroster']
+  marker app0 Blender            ON  sample  121979 t=  4.0660  P pre    127.2 post    126.9 dP     -0.3  -> FN
+  marker app0 Blender            OFF sample  180391 t=  6.0130  P pre    403.1 post    402.4 dP     -0.8  -> FN
+  marker app1 Fridge defroster   ON  sample   61997 t=  2.0666  P pre      3.9 post      3.8 dP     -0.0  -> FN
+  marker app1 Fridge defroster   OFF sample  217149 t=  7.2383  P pre    127.6 post    125.7 dP     -1.9  -> FN
+  FP det 1.3179 ON +8.6 [Uncertain: possible multiple switches within ] measured dP +4.0
+  FP det 2.6512 ON +125.8 [Uncertain: transient after switch (inrush or ] measured dP +226.5
+  FP det 4.3345 ON +286.1 [Uncertain: transient after switch (inrush or ] measured dP +303.6
+  FP det 6.9677 OFF -274.2 [Uncertain: unsettled transition (possible mul] measured dP -273.1
+  FP det 8.4176 ON +35.6 [Uncertain: transient after switch (inrush or ] measured dP +40.8
+  FP det 8.5676 OFF -155.6 [Uncertain: switch inside transition of previo] measured dP -152.2
+
+### 1934 n=400000 fs=30000.0 flags=['status_event_count_mismatch'] labels=['Compact Fluorescent Lamp', 'Iron solder']
+  marker app0 Compact Fluorescen ON  sample   37849 t=  1.2616  P pre     -0.1 post      4.3 dP     +4.4  -> FN
+  marker app0 Compact Fluorescen OFF sample  358801 t= 11.9600  P pre      4.1 post     -0.1 dP     -4.1  -> FN
+  marker app1 Iron solder        ON  sample   79294 t=  2.6431  P pre      4.1 post      6.3 dP     +2.2  -> FN
+  marker app1 Iron solder        ON  sample  265470 t=  8.8490  P pre      6.3 post     23.4 dP    +17.1  -> TP det 8.8398 ON +17.1 [Verified] dt=-9.2 ms
+  marker app1 Iron solder        OFF sample  310159 t= 10.3386  P pre     22.8 post      4.3 dP    -18.5  -> TP det 10.3235 OFF -18.6 [Verified] dt=-15.1 ms
+
+### 2010 n=450000 fs=30000.0 flags=[] labels=['Water kettle', 'Laptop', 'Vacuum']
+  marker app0 Water kettle       ON  sample   32062 t=  1.0687  P pre      0.0 post    521.6 dP   +521.6  -> TP det 1.0683 ON +521.6 [Verified] dt=-0.4 ms
+  marker app0 Water kettle       OFF sample  219366 t=  7.3122  P pre    933.9 post    493.1 dP   -440.7  -> TP det 7.3048 OFF -444.2 [Uncertain: unsettled transition (possibl] dt=-7.4 ms
+  marker app1 Laptop             ON  sample   70227 t=  2.3409  P pre    522.0 post    521.7 dP     -0.3  -> FN
+  marker app1 Laptop             OFF sample  257526 t=  8.5842  P pre    481.7 post    470.2 dP    -11.5  -> TP det 8.5721 OFF -11.5 [Verified] dt=-12.1 ms
+  marker app2 Vacuum             ON  sample  154099 t=  5.1366  P pre    526.4 post   1338.8 dP   +812.4  -> TP det 5.1371 ON +419.2 [Uncertain: background ramp; transient af] dt=+0.5 ms
+  marker app2 Vacuum             OFF sample  333349 t= 11.1116  P pre    469.7 post     -0.0 dP   -469.7  -> TP det 11.1066 OFF -469.6 [Verified] dt=-5.0 ms
+  FP det 3.8198 ON +1.4 [Uncertain: possible cancelling ON/OFF pair (n] measured dP +1.4
+  FP det 6.7712 ON +5.3 [Verified] measured dP +5.2
+
+### 2232 n=300000 fs=30000.0 flags=['on_off_index_out_of_range'] labels=['Fan', 'Iron solder']
+  marker app0 Fan                ON  sample   48877 t=  1.6292  P pre      0.0 post    577.6 dP   +577.6  -> FN
+  marker app0 Fan                OFF sample  417848 t= 13.9283  P pre      0.0 post      nan dP     +nan  -> INVALID(out of range)
+  marker app1 Iron solder        ON  sample  117171 t=  3.9057  P pre     50.1 post     50.2 dP     +0.1  -> FN
+  marker app1 Iron solder        ON  sample  302642 t= 10.0881  P pre      0.0 post      nan dP     +nan  -> INVALID(out of range)
+  marker app1 Iron solder        OFF sample  367205 t= 12.2402  P pre      0.0 post      nan dP     +nan  -> INVALID(out of range)
+  FP det 1.5141 ON +54.7 [Uncertain: transient after switch (inrush or ] measured dP +614.9
+  FP det 4.1472 ON +8.5 [Uncertain: possible multiple switches within ] measured dP +4.9
+  FP det 7.5468 OFF -52.3 [Verified] measured dP -52.3
+
+### 2401 n=450000 fs=30000.0 flags=['status_event_count_mismatch'] labels=['Air Conditioner', 'Iron solder']
+  marker app0 Air Conditioner    ON  sample   47972 t=  1.5991  P pre      0.1 post     52.2 dP    +52.0  -> TP det 1.5972 ON +52.0 [Verified] dt=-1.9 ms
+  marker app0 Air Conditioner    OFF sample  291476 t=  9.7159  P pre     57.7 post     18.2 dP    -39.5  -> TP det 9.7001 OFF -39.5 [Verified] dt=-15.8 ms
+  marker app1 Iron solder        ON  sample   55358 t=  1.8453  P pre     52.2 post     54.1 dP     +1.9  -> FN
+  marker app1 Iron solder        ON  sample  241049 t=  8.0350  P pre     40.8 post     58.5 dP    +17.7  -> TP det 8.0328 ON +17.7 [Verified] dt=-2.2 ms
+  marker app1 Iron solder        OFF sample  319493 t= 10.6498  P pre     17.9 post      0.2 dP    -17.7  -> TP det 10.6504 OFF -17.7 [Verified] dt=+0.6 ms

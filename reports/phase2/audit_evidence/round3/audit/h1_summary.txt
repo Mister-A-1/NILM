@@ -1,0 +1,3 @@
+{('clean', 'total'): 540, ('clean', 'Verified'): 180, ('clean', 'extras'): 0, ('noisy', 'total'): 180, ('noisy', 'Verified'): 53, ('noisy', 'extras'): 1, ('clean', 'Uncertain'): 360, ('noisy', 'Uncertain'): 126, ('noisy', 'missed'): 1}
+LOST / WRONG: 1
+   (-10, 0.5, 100, 'late', 'noisy', 'Uncertain: unsteady pre-window; ΔP from jump')

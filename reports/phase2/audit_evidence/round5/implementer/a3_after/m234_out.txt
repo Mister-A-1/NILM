@@ -1,0 +1,832 @@
+M2 soft 10W 0.2s clean
+  [+10W@2.007] ON terr=+0.13 dP=+10.00 <Uncertain: soft transition over 12 cycles>
+M2 expo-drift 10W tau=0.067 clean
+M2 ramp-in-drift 10W 0.2s clean
+M2 wobble A=5.0W period=0.8s clean
+M2 ramp 10W 0.4s clean
+  EXTRA t=2.009 ON dP=+10.00 <Uncertain: soft transition over 24 cycles>
+M2 soft 10W 0.2s n1s0
+  [+10W@2.007] ON terr=+0.13 dP=+9.91 <Uncertain: soft transition over 10 cycles>
+M2 expo-drift 10W tau=0.067 n1s0
+M2 ramp-in-drift 10W 0.2s n1s0
+M2 wobble A=5.0W period=0.8s n1s0
+M2 ramp 10W 0.4s n1s0
+  EXTRA t=2.009 ON dP=+9.76 <Uncertain: soft transition over 20 cycles>
+M2 soft 10W 0.2s n1s1
+  [+10W@2.007] ON terr=+0.13 dP=+10.14 <Uncertain: soft transition over 11 cycles>
+M2 expo-drift 10W tau=0.067 n1s1
+M2 ramp-in-drift 10W 0.2s n1s1
+M2 wobble A=5.0W period=0.8s n1s1
+M2 ramp 10W 0.4s n1s1
+  EXTRA t=2.009 ON dP=+10.09 <Uncertain: soft transition over 22 cycles>
+M2 soft 10W 0.2s n1s2
+  [+10W@2.007] ON terr=+0.13 dP=+9.80 <Uncertain: soft transition over 11 cycles>
+M2 expo-drift 10W tau=0.067 n1s2
+M2 ramp-in-drift 10W 0.2s n1s2
+M2 wobble A=5.0W period=0.8s n1s2
+M2 ramp 10W 0.4s n1s2
+  EXTRA t=2.009 ON dP=+9.77 <Uncertain: soft transition over 21 cycles>
+M2 soft 10W 0.2s n2s0
+  [+10W@2.007] MISSED <Rejected: gradual change>
+M2 expo-drift 10W tau=0.067 n2s0
+M2 ramp-in-drift 10W 0.2s n2s0
+M2 wobble A=5.0W period=0.8s n2s0
+M2 ramp 10W 0.4s n2s0
+M2 soft 10W 0.3s clean
+  [+10W@2.007] ON terr=+0.13 dP=+10.00 <Uncertain: soft transition over 18 cycles>
+M2 expo-drift 10W tau=0.100 clean
+M2 ramp-in-drift 10W 0.3s clean
+M2 wobble A=5.0W period=1.2s clean
+M2 ramp 10W 0.6s clean
+M2 soft 10W 0.3s n1s0
+  [+10W@2.007] ON terr=+0.13 dP=+9.98 <Uncertain: soft transition over 16 cycles>
+M2 expo-drift 10W tau=0.100 n1s0
+M2 ramp-in-drift 10W 0.3s n1s0
+M2 wobble A=5.0W period=1.2s n1s0
+M2 ramp 10W 0.6s n1s0
+M2 soft 10W 0.3s n1s1
+  [+10W@2.007] ON terr=+1.13 dP=+10.01 <Uncertain: soft transition over 15 cycles>
+M2 expo-drift 10W tau=0.100 n1s1
+  EXTRA t=1.976 ON dP=+9.42 <Uncertain: soft transition over 13 cycles>
+M2 ramp-in-drift 10W 0.3s n1s1
+M2 wobble A=5.0W period=1.2s n1s1
+M2 ramp 10W 0.6s n1s1
+  EXTRA t=2.009 ON dP=+9.54 <Uncertain: soft transition over 30 cycles>
+M2 soft 10W 0.3s n1s2
+  [+10W@2.007] ON terr=+2.13 dP=+9.66 <Uncertain: soft transition over 14 cycles>
+M2 expo-drift 10W tau=0.100 n1s2
+M2 ramp-in-drift 10W 0.3s n1s2
+M2 wobble A=5.0W period=1.2s n1s2
+M2 ramp 10W 0.6s n1s2
+M2 soft 10W 0.3s n2s0
+  [+10W@2.007] MISSED <no candidate>
+M2 expo-drift 10W tau=0.100 n2s0
+M2 ramp-in-drift 10W 0.3s n2s0
+M2 wobble A=5.0W period=1.2s n2s0
+M2 ramp 10W 0.6s n2s0
+M2 soft 10W 0.4s clean
+  [+10W@2.007] ON terr=+0.13 dP=+10.00 <Uncertain: soft transition over 24 cycles>
+M2 expo-drift 10W tau=0.133 clean
+M2 ramp-in-drift 10W 0.4s clean
+M2 wobble A=5.0W period=1.6s clean
+M2 ramp 10W 0.8s clean
+M2 soft 10W 0.4s n1s0
+  [+10W@2.007] ON terr=+0.13 dP=+9.76 <Uncertain: soft transition over 20 cycles>
+M2 expo-drift 10W tau=0.133 n1s0
+M2 ramp-in-drift 10W 0.4s n1s0
+M2 wobble A=5.0W period=1.6s n1s0
+M2 ramp 10W 0.8s n1s0
+M2 soft 10W 0.4s n1s1
+  [+10W@2.007] ON terr=+0.13 dP=+10.09 <Uncertain: soft transition over 22 cycles>
+M2 expo-drift 10W tau=0.133 n1s1
+  EXTRA t=1.993 ON dP=+9.05 <Uncertain: soft transition over 14 cycles>
+M2 ramp-in-drift 10W 0.4s n1s1
+M2 wobble A=5.0W period=1.6s n1s1
+M2 ramp 10W 0.8s n1s1
+M2 soft 10W 0.4s n1s2
+  [+10W@2.007] ON terr=+0.13 dP=+9.77 <Uncertain: soft transition over 21 cycles>
+M2 expo-drift 10W tau=0.133 n1s2
+  EXTRA t=1.993 ON dP=+8.61 <Uncertain: soft transition over 13 cycles>
+M2 ramp-in-drift 10W 0.4s n1s2
+M2 wobble A=5.0W period=1.6s n1s2
+M2 ramp 10W 0.8s n1s2
+M2 soft 10W 0.4s n2s0
+  [+10W@2.007] MISSED <no candidate>
+M2 expo-drift 10W tau=0.133 n2s0
+M2 ramp-in-drift 10W 0.4s n2s0
+M2 wobble A=5.0W period=1.6s n2s0
+M2 ramp 10W 0.8s n2s0
+M2 soft 10W 0.5s clean
+  [+10W@2.007] ON terr=+0.13 dP=+10.00 <Uncertain: soft transition over 30 cycles>
+M2 expo-drift 10W tau=0.167 clean
+M2 ramp-in-drift 10W 0.5s clean
+M2 wobble A=5.0W period=2.0s clean
+M2 ramp 10W 1.0s clean
+M2 soft 10W 0.5s n1s0
+  [+10W@2.007] ON terr=-1.87 dP=+10.07 <Uncertain: soft transition over 28 cycles>
+M2 expo-drift 10W tau=0.167 n1s0
+M2 ramp-in-drift 10W 0.5s n1s0
+M2 wobble A=5.0W period=2.0s n1s0
+M2 ramp 10W 1.0s n1s0
+M2 soft 10W 0.5s n1s1
+  [+10W@2.007] ON terr=+1.13 dP=+9.69 <Uncertain: soft transition over 25 cycles>
+M2 expo-drift 10W tau=0.167 n1s1
+M2 ramp-in-drift 10W 0.5s n1s1
+M2 wobble A=5.0W period=2.0s n1s1
+M2 ramp 10W 1.0s n1s1
+M2 soft 10W 0.5s n1s2
+  [+10W@2.007] ON terr=-0.87 dP=+9.82 <Uncertain: soft transition over 28 cycles>
+M2 expo-drift 10W tau=0.167 n1s2
+M2 ramp-in-drift 10W 0.5s n1s2
+M2 wobble A=5.0W period=2.0s n1s2
+M2 ramp 10W 1.0s n1s2
+M2 soft 10W 0.5s n2s0
+  [+10W@2.007] MISSED <no candidate>
+M2 expo-drift 10W tau=0.167 n2s0
+  EXTRA t=1.976 ON dP=+9.94 <Uncertain: soft transition over 21 cycles>
+M2 ramp-in-drift 10W 0.5s n2s0
+M2 wobble A=5.0W period=2.0s n2s0
+M2 ramp 10W 1.0s n2s0
+M2 soft 50W 0.2s clean
+  [+50W@2.007] ON terr=+0.13 dP=+50.00 <Uncertain: soft transition over 12 cycles>
+M2 expo-drift 50W tau=0.067 clean
+  EXTRA t=2.009 ON dP=+49.10 <Uncertain: gradual or multi-step change; possible multiple switches within the transition>
+M2 ramp-in-drift 50W 0.2s clean
+  EXTRA t=2.009 ON dP=+51.10 <Uncertain: soft transition over 12 cycles>
+M2 wobble A=25.0W period=0.8s clean
+M2 ramp 50W 0.4s clean
+  EXTRA t=2.009 ON dP=+50.00 <Uncertain: soft transition over 24 cycles>
+M2 soft 50W 0.2s n1s0
+  [+50W@2.007] ON terr=+0.13 dP=+50.02 <Uncertain: soft transition over 12 cycles>
+M2 expo-drift 50W tau=0.067 n1s0
+  EXTRA t=2.009 ON dP=+49.69 <Uncertain: gradual or multi-step change; possible multiple switches within the transition>
+M2 ramp-in-drift 50W 0.2s n1s0
+  EXTRA t=1.993 ON dP=+51.25 <Uncertain: soft transition over 13 cycles>
+M2 wobble A=25.0W period=0.8s n1s0
+M2 ramp 50W 0.4s n1s0
+  EXTRA t=2.009 ON dP=+50.09 <Uncertain: soft transition over 24 cycles>
+M2 soft 50W 0.2s n1s1
+  [+50W@2.007] ON terr=+0.13 dP=+50.10 <Uncertain: soft transition over 12 cycles>
+M2 expo-drift 50W tau=0.067 n1s1
+  EXTRA t=2.009 ON dP=+49.36 <Uncertain: gradual or multi-step change; possible multiple switches within the transition>
+M2 ramp-in-drift 50W 0.2s n1s1
+  EXTRA t=2.009 ON dP=+51.23 <Uncertain: soft transition over 12 cycles>
+M2 wobble A=25.0W period=0.8s n1s1
+M2 ramp 50W 0.4s n1s1
+  EXTRA t=2.009 ON dP=+50.09 <Uncertain: soft transition over 23 cycles>
+M2 soft 50W 0.2s n1s2
+  [+50W@2.007] ON terr=+0.13 dP=+49.87 <Uncertain: soft transition over 12 cycles>
+M2 expo-drift 50W tau=0.067 n1s2
+  EXTRA t=2.009 ON dP=+48.63 <Uncertain: gradual or multi-step change; possible multiple switches within the transition>
+M2 ramp-in-drift 50W 0.2s n1s2
+  EXTRA t=1.993 ON dP=+51.15 <Uncertain: soft transition over 13 cycles>
+M2 wobble A=25.0W period=0.8s n1s2
+M2 ramp 50W 0.4s n1s2
+  EXTRA t=2.009 ON dP=+49.90 <Uncertain: soft transition over 23 cycles>
+M2 soft 50W 0.2s n2s0
+  [+50W@2.007] ON terr=+0.13 dP=+50.08 <Uncertain: soft transition over 12 cycles>
+M2 expo-drift 50W tau=0.067 n2s0
+  EXTRA t=2.009 ON dP=+50.37 <Uncertain: gradual or multi-step change; possible multiple switches within the transition>
+M2 ramp-in-drift 50W 0.2s n2s0
+  EXTRA t=1.926 ON dP=+51.68 <Uncertain: soft transition over 17 cycles>
+M2 wobble A=25.0W period=0.8s n2s0
+M2 ramp 50W 0.4s n2s0
+  EXTRA t=2.009 ON dP=+50.11 <Uncertain: soft transition over 23 cycles>
+M2 soft 50W 0.3s clean
+  [+50W@2.007] ON terr=+0.13 dP=+50.00 <Uncertain: soft transition over 18 cycles>
+M2 expo-drift 50W tau=0.100 clean
+  EXTRA t=2.009 ON dP=+48.74 <Uncertain: gradual or multi-step change; possible multiple switches within the transition>
+M2 ramp-in-drift 50W 0.3s clean
+  EXTRA t=2.009 ON dP=+51.40 <Uncertain: soft transition over 18 cycles>
+M2 wobble A=25.0W period=1.2s clean
+M2 ramp 50W 0.6s clean
+M2 soft 50W 0.3s n1s0
+  [+50W@2.007] ON terr=+0.13 dP=+50.08 <Uncertain: soft transition over 18 cycles>
+M2 expo-drift 50W tau=0.100 n1s0
+  EXTRA t=2.009 ON dP=+48.79 <Uncertain: gradual or multi-step change; possible multiple switches within the transition>
+M2 ramp-in-drift 50W 0.3s n1s0
+  EXTRA t=2.009 ON dP=+51.46 <Uncertain: soft transition over 19 cycles>
+M2 wobble A=25.0W period=1.2s n1s0
+M2 ramp 50W 0.6s n1s0
+M2 soft 50W 0.3s n1s1
+  [+50W@2.007] ON terr=+0.13 dP=+50.18 <Uncertain: soft transition over 18 cycles>
+M2 expo-drift 50W tau=0.100 n1s1
+M2 ramp-in-drift 50W 0.3s n1s1
+  EXTRA t=2.009 ON dP=+51.63 <Uncertain: soft transition over 18 cycles>
+M2 wobble A=25.0W period=1.2s n1s1
+M2 ramp 50W 0.6s n1s1
+M2 soft 50W 0.3s n1s2
+  [+50W@2.007] ON terr=+0.13 dP=+49.85 <Uncertain: soft transition over 18 cycles>
+M2 expo-drift 50W tau=0.100 n1s2
+M2 ramp-in-drift 50W 0.3s n1s2
+  EXTRA t=2.009 ON dP=+51.26 <Uncertain: soft transition over 18 cycles>
+M2 wobble A=25.0W period=1.2s n1s2
+M2 ramp 50W 0.6s n1s2
+M2 soft 50W 0.3s n2s0
+  [+50W@2.007] ON terr=+0.13 dP=+50.11 <Uncertain: soft transition over 17 cycles>
+M2 expo-drift 50W tau=0.100 n2s0
+  EXTRA t=2.009 ON dP=+48.39 <Uncertain: gradual or multi-step change; possible multiple switches within the transition>
+M2 ramp-in-drift 50W 0.3s n2s0
+  EXTRA t=1.926 ON dP=+51.89 <Uncertain: soft transition over 22 cycles>
+M2 wobble A=25.0W period=1.2s n2s0
+M2 ramp 50W 0.6s n2s0
+M2 soft 50W 0.4s clean
+  [+50W@2.007] ON terr=+0.13 dP=+50.00 <Uncertain: soft transition over 24 cycles>
+M2 expo-drift 50W tau=0.133 clean
+M2 ramp-in-drift 50W 0.4s clean
+  EXTRA t=2.009 ON dP=+51.70 <Uncertain: soft transition over 24 cycles>
+M2 wobble A=25.0W period=1.6s clean
+M2 ramp 50W 0.8s clean
+M2 soft 50W 0.4s n1s0
+  [+50W@2.007] ON terr=+0.13 dP=+50.09 <Uncertain: soft transition over 24 cycles>
+M2 expo-drift 50W tau=0.133 n1s0
+M2 ramp-in-drift 50W 0.4s n1s0
+  EXTRA t=2.009 ON dP=+51.73 <Uncertain: soft transition over 24 cycles>
+M2 wobble A=25.0W period=1.6s n1s0
+M2 ramp 50W 0.8s n1s0
+M2 soft 50W 0.4s n1s1
+  [+50W@2.007] ON terr=+0.13 dP=+50.09 <Uncertain: soft transition over 23 cycles>
+M2 expo-drift 50W tau=0.133 n1s1
+M2 ramp-in-drift 50W 0.4s n1s1
+  EXTRA t=2.009 ON dP=+51.67 <Uncertain: soft transition over 23 cycles>
+M2 wobble A=25.0W period=1.6s n1s1
+M2 ramp 50W 0.8s n1s1
+M2 soft 50W 0.4s n1s2
+  [+50W@2.007] ON terr=+0.13 dP=+49.90 <Uncertain: soft transition over 23 cycles>
+M2 expo-drift 50W tau=0.133 n1s2
+M2 ramp-in-drift 50W 0.4s n1s2
+  EXTRA t=2.009 ON dP=+51.77 <Uncertain: soft transition over 24 cycles>
+M2 wobble A=25.0W period=1.6s n1s2
+M2 ramp 50W 0.8s n1s2
+M2 soft 50W 0.4s n2s0
+  [+50W@2.007] ON terr=+0.13 dP=+50.11 <Uncertain: soft transition over 23 cycles>
+M2 expo-drift 50W tau=0.133 n2s0
+M2 ramp-in-drift 50W 0.4s n2s0
+  EXTRA t=1.926 ON dP=+52.17 <Uncertain: soft transition over 28 cycles>
+M2 wobble A=25.0W period=1.6s n2s0
+M2 ramp 50W 0.8s n2s0
+M2 soft 50W 0.5s clean
+  [+50W@2.007] ON terr=+0.13 dP=+50.00 <Uncertain: soft transition over 30 cycles>
+M2 expo-drift 50W tau=0.167 clean
+M2 ramp-in-drift 50W 0.5s clean
+  EXTRA t=2.009 ON dP=+52.00 <Uncertain: soft transition over 30 cycles>
+M2 wobble A=25.0W period=2.0s clean
+M2 ramp 50W 1.0s clean
+M2 soft 50W 0.5s n1s0
+  [+50W@2.007] ON terr=+0.13 dP=+50.13 <Uncertain: soft transition over 29 cycles>
+M2 expo-drift 50W tau=0.167 n1s0
+M2 ramp-in-drift 50W 0.5s n1s0
+  EXTRA t=2.009 ON dP=+51.96 <Uncertain: soft transition over 29 cycles>
+M2 wobble A=25.0W period=2.0s n1s0
+M2 ramp 50W 1.0s n1s0
+M2 soft 50W 0.5s n1s1
+  [+50W@2.007] ON terr=+0.13 dP=+49.99 <Uncertain: soft transition over 29 cycles>
+M2 expo-drift 50W tau=0.167 n1s1
+M2 ramp-in-drift 50W 0.5s n1s1
+  EXTRA t=2.009 ON dP=+52.09 <Uncertain: soft transition over 30 cycles>
+M2 wobble A=25.0W period=2.0s n1s1
+M2 ramp 50W 1.0s n1s1
+M2 soft 50W 0.5s n1s2
+  [+50W@2.007] ON terr=-0.87 dP=+50.04 <Uncertain: soft transition over 30 cycles>
+M2 expo-drift 50W tau=0.167 n1s2
+M2 ramp-in-drift 50W 0.5s n1s2
+  EXTRA t=1.993 ON dP=+52.09 <Uncertain: soft transition over 30 cycles>
+M2 wobble A=25.0W period=2.0s n1s2
+M2 ramp 50W 1.0s n1s2
+M2 soft 50W 0.5s n2s0
+  [+50W@2.007] ON terr=-1.87 dP=+50.66 <Uncertain: soft transition over 30 cycles>
+M2 expo-drift 50W tau=0.167 n2s0
+M2 ramp-in-drift 50W 0.5s n2s0
+M2 wobble A=25.0W period=2.0s n2s0
+M2 ramp 50W 1.0s n2s0
+M2 soft 300W 0.2s clean
+  [+300W@2.007] ON terr=+0.13 dP=+300.00 <Uncertain: soft transition over 12 cycles>
+M2 expo-drift 300W tau=0.067 clean
+  EXTRA t=2.009 ON dP=+298.46 <Uncertain: gradual or multi-step change; possible multiple switches within the transition>
+M2 ramp-in-drift 300W 0.2s clean
+  EXTRA t=2.009 ON dP=+301.10 <Uncertain: soft transition over 12 cycles>
+M2 wobble A=150.0W period=0.8s clean
+M2 ramp 300W 0.4s clean
+  EXTRA t=2.009 ON dP=+300.00 <Uncertain: soft transition over 24 cycles>
+M2 soft 300W 0.2s n1s0
+  [+300W@2.007] ON terr=+0.13 dP=+300.04 <Uncertain: soft transition over 12 cycles>
+M2 expo-drift 300W tau=0.067 n1s0
+  EXTRA t=2.009 ON dP=+298.50 <Uncertain: gradual or multi-step change; possible multiple switches within the transition>
+M2 ramp-in-drift 300W 0.2s n1s0
+  EXTRA t=2.009 ON dP=+301.12 <Uncertain: soft transition over 12 cycles>
+M2 wobble A=150.0W period=0.8s n1s0
+M2 ramp 300W 0.4s n1s0
+  EXTRA t=2.009 ON dP=+300.06 <Uncertain: soft transition over 24 cycles>
+M2 soft 300W 0.2s n1s1
+  [+300W@2.007] ON terr=+0.13 dP=+300.08 <Uncertain: soft transition over 12 cycles>
+M2 expo-drift 300W tau=0.067 n1s1
+  EXTRA t=2.009 ON dP=+298.40 <Uncertain: gradual or multi-step change; possible multiple switches within the transition>
+M2 ramp-in-drift 300W 0.2s n1s1
+  EXTRA t=2.009 ON dP=+301.22 <Uncertain: soft transition over 12 cycles>
+M2 wobble A=150.0W period=0.8s n1s1
+M2 ramp 300W 0.4s n1s1
+  EXTRA t=2.009 ON dP=+300.07 <Uncertain: soft transition over 24 cycles>
+M2 soft 300W 0.2s n1s2
+  [+300W@2.007] ON terr=+0.13 dP=+299.88 <Uncertain: soft transition over 12 cycles>
+M2 expo-drift 300W tau=0.067 n1s2
+  EXTRA t=2.009 ON dP=+298.08 <Uncertain: gradual or multi-step change; possible multiple switches within the transition>
+M2 ramp-in-drift 300W 0.2s n1s2
+  EXTRA t=2.009 ON dP=+301.04 <Uncertain: soft transition over 12 cycles>
+M2 wobble A=150.0W period=0.8s n1s2
+M2 ramp 300W 0.4s n1s2
+  EXTRA t=2.009 ON dP=+299.92 <Uncertain: soft transition over 24 cycles>
+M2 soft 300W 0.2s n2s0
+  [+300W@2.007] ON terr=+0.13 dP=+300.09 <Uncertain: soft transition over 12 cycles>
+M2 expo-drift 300W tau=0.067 n2s0
+  EXTRA t=2.009 ON dP=+298.79 <Uncertain: gradual or multi-step change; possible multiple switches within the transition>
+M2 ramp-in-drift 300W 0.2s n2s0
+  EXTRA t=1.926 ON dP=+301.68 <Uncertain: soft transition over 17 cycles>
+M2 wobble A=150.0W period=0.8s n2s0
+M2 ramp 300W 0.4s n2s0
+  EXTRA t=2.009 ON dP=+300.27 <Uncertain: soft transition over 24 cycles>
+M2 soft 300W 0.3s clean
+  [+300W@2.007] ON terr=+0.13 dP=+300.00 <Uncertain: soft transition over 18 cycles>
+M2 expo-drift 300W tau=0.100 clean
+  EXTRA t=2.009 ON dP=+297.23 <Uncertain: gradual or multi-step change; possible multiple switches within the transition>
+M2 ramp-in-drift 300W 0.3s clean
+  EXTRA t=2.009 ON dP=+301.40 <Uncertain: soft transition over 18 cycles>
+M2 wobble A=150.0W period=1.2s clean
+M2 ramp 300W 0.6s clean
+M2 soft 300W 0.3s n1s0
+  [+300W@2.007] ON terr=+0.13 dP=+300.09 <Uncertain: soft transition over 18 cycles>
+M2 expo-drift 300W tau=0.100 n1s0
+  EXTRA t=2.009 ON dP=+297.68 <Uncertain: gradual or multi-step change; possible multiple switches within the transition>
+M2 ramp-in-drift 300W 0.3s n1s0
+  EXTRA t=2.009 ON dP=+301.43 <Uncertain: soft transition over 18 cycles>
+M2 wobble A=150.0W period=1.2s n1s0
+M2 ramp 300W 0.6s n1s0
+M2 soft 300W 0.3s n1s1
+  [+300W@2.007] ON terr=+0.13 dP=+300.16 <Uncertain: soft transition over 18 cycles>
+M2 expo-drift 300W tau=0.100 n1s1
+  EXTRA t=2.009 ON dP=+297.44 <Uncertain: gradual or multi-step change; possible multiple switches within the transition>
+M2 ramp-in-drift 300W 0.3s n1s1
+  EXTRA t=2.009 ON dP=+301.63 <Uncertain: soft transition over 18 cycles>
+M2 wobble A=150.0W period=1.2s n1s1
+M2 ramp 300W 0.6s n1s1
+M2 soft 300W 0.3s n1s2
+  [+300W@2.007] ON terr=+0.13 dP=+299.86 <Uncertain: soft transition over 18 cycles>
+M2 expo-drift 300W tau=0.100 n1s2
+  EXTRA t=2.009 ON dP=+297.40 <Uncertain: gradual or multi-step change; possible multiple switches within the transition>
+M2 ramp-in-drift 300W 0.3s n1s2
+  EXTRA t=2.009 ON dP=+301.26 <Uncertain: soft transition over 18 cycles>
+M2 wobble A=150.0W period=1.2s n1s2
+M2 ramp 300W 0.6s n1s2
+M2 soft 300W 0.3s n2s0
+  [+300W@2.007] ON terr=+0.13 dP=+300.25 <Uncertain: soft transition over 18 cycles>
+M2 expo-drift 300W tau=0.100 n2s0
+  EXTRA t=2.009 ON dP=+298.37 <Uncertain: gradual or multi-step change; possible multiple switches within the transition>
+M2 ramp-in-drift 300W 0.3s n2s0
+  EXTRA t=2.009 ON dP=+301.71 <Uncertain: soft transition over 19 cycles>
+M2 wobble A=150.0W period=1.2s n2s0
+M2 ramp 300W 0.6s n2s0
+M2 soft 300W 0.4s clean
+  [+300W@2.007] ON terr=+0.13 dP=+300.00 <Uncertain: soft transition over 24 cycles>
+M2 expo-drift 300W tau=0.133 clean
+M2 ramp-in-drift 300W 0.4s clean
+  EXTRA t=2.009 ON dP=+301.70 <Uncertain: soft transition over 24 cycles>
+M2 wobble A=150.0W period=1.6s clean
+M2 ramp 300W 0.8s clean
+M2 soft 300W 0.4s n1s0
+  [+300W@2.007] ON terr=+0.13 dP=+300.06 <Uncertain: soft transition over 24 cycles>
+M2 expo-drift 300W tau=0.133 n1s0
+M2 ramp-in-drift 300W 0.4s n1s0
+  EXTRA t=2.009 ON dP=+301.75 <Uncertain: soft transition over 24 cycles>
+M2 wobble A=150.0W period=1.6s n1s0
+M2 ramp 300W 0.8s n1s0
+M2 soft 300W 0.4s n1s1
+  [+300W@2.007] ON terr=+0.13 dP=+300.07 <Uncertain: soft transition over 24 cycles>
+M2 expo-drift 300W tau=0.133 n1s1
+M2 ramp-in-drift 300W 0.4s n1s1
+  EXTRA t=2.009 ON dP=+301.79 <Uncertain: soft transition over 24 cycles>
+M2 wobble A=150.0W period=1.6s n1s1
+M2 ramp 300W 0.8s n1s1
+M2 soft 300W 0.4s n1s2
+  [+300W@2.007] ON terr=+0.13 dP=+299.92 <Uncertain: soft transition over 24 cycles>
+M2 expo-drift 300W tau=0.133 n1s2
+M2 ramp-in-drift 300W 0.4s n1s2
+  EXTRA t=2.009 ON dP=+301.80 <Uncertain: soft transition over 24 cycles>
+M2 wobble A=150.0W period=1.6s n1s2
+M2 ramp 300W 0.8s n1s2
+M2 soft 300W 0.4s n2s0
+  [+300W@2.007] ON terr=+0.13 dP=+300.27 <Uncertain: soft transition over 24 cycles>
+M2 expo-drift 300W tau=0.133 n2s0
+M2 ramp-in-drift 300W 0.4s n2s0
+  EXTRA t=2.009 ON dP=+301.79 <Uncertain: soft transition over 24 cycles>
+M2 wobble A=150.0W period=1.6s n2s0
+M2 ramp 300W 0.8s n2s0
+M2 soft 300W 0.5s clean
+  [+300W@2.007] ON terr=+0.13 dP=+300.00 <Uncertain: soft transition over 30 cycles>
+M2 expo-drift 300W tau=0.167 clean
+M2 ramp-in-drift 300W 0.5s clean
+  EXTRA t=2.009 ON dP=+302.00 <Uncertain: soft transition over 30 cycles>
+M2 wobble A=150.0W period=2.0s clean
+M2 ramp 300W 1.0s clean
+M2 soft 300W 0.5s n1s0
+  [+300W@2.007] ON terr=+0.13 dP=+300.15 <Uncertain: soft transition over 30 cycles>
+M2 expo-drift 300W tau=0.167 n1s0
+M2 ramp-in-drift 300W 0.5s n1s0
+  EXTRA t=2.009 ON dP=+302.09 <Uncertain: soft transition over 30 cycles>
+M2 wobble A=150.0W period=2.0s n1s0
+M2 ramp 300W 1.0s n1s0
+M2 soft 300W 0.5s n1s1
+  [+300W@2.007] ON terr=+0.13 dP=+300.01 <Uncertain: soft transition over 30 cycles>
+M2 expo-drift 300W tau=0.167 n1s1
+M2 ramp-in-drift 300W 0.5s n1s1
+  EXTRA t=2.009 ON dP=+302.08 <Uncertain: soft transition over 30 cycles>
+M2 wobble A=150.0W period=2.0s n1s1
+M2 ramp 300W 1.0s n1s1
+M2 soft 300W 0.5s n1s2
+  [+300W@2.007] ON terr=+0.13 dP=+300.04 <Uncertain: soft transition over 30 cycles>
+M2 expo-drift 300W tau=0.167 n1s2
+M2 ramp-in-drift 300W 0.5s n1s2
+  EXTRA t=2.009 ON dP=+302.08 <Uncertain: soft transition over 30 cycles>
+M2 wobble A=150.0W period=2.0s n1s2
+M2 ramp 300W 1.0s n1s2
+M2 soft 300W 0.5s n2s0
+  [+300W@2.007] ON terr=+0.13 dP=+300.52 <Uncertain: soft transition over 30 cycles>
+M2 expo-drift 300W tau=0.167 n2s0
+M2 ramp-in-drift 300W 0.5s n2s0
+  EXTRA t=2.009 ON dP=+302.42 <Uncertain: soft transition over 30 cycles>
+M2 wobble A=150.0W period=2.0s n2s0
+M2 ramp 300W 1.0s n2s0
+M3 inrush300 + +10W at +10cyc clean
+  [+300W@2.007] ON terr=-0.87 dP=+312.10 <Uncertain: transient after switch (inrush or another switch; ΔP = settled change)>
+  [+10W@2.174] MISSED <no candidate>
+M3 inrush300 + -10W at +10cyc clean
+  [+300W@2.007] ON terr=-0.87 dP=+292.10 <Uncertain: transient after switch (inrush or another switch; ΔP = settled change)>
+  [-10W@2.174] MISSED <no candidate>
+M3 inrush300 + +30W at +10cyc clean
+  [+300W@2.007] ON terr=-0.87 dP=+332.48 <Uncertain: transient after switch (inrush or another switch; ΔP = settled change)>
+  [+30W@2.174] MISSED <no candidate>
+M3 inrush300 + -30W at +10cyc clean
+  [+300W@2.007] ON terr=-0.87 dP=+272.10 <Uncertain: transient after switch (inrush or another switch; ΔP = settled change)>
+  [-30W@2.174] MISSED <no candidate>
+M3 inrush300 + +100W at +10cyc clean
+  [+300W@2.007] ON terr=-0.87 dP=+310.84 <Uncertain: transient after switch (inrush or another switch; ΔP = settled change); contains another switch during settling (split)>
+  [+100W@2.174] ON terr=+0.13 dP=+92.08 <Uncertain: switch inside transition of previous candidate>
+M3 inrush300 + -100W at +10cyc clean
+  [+300W@2.007] ON terr=-0.87 dP=+202.10 <Uncertain: transient after switch (inrush or another switch; ΔP = settled change)>
+  [-100W@2.174] MISSED <no candidate>
+M3 inrush300 + +10W at +14cyc clean
+  [+300W@2.007] ON terr=-0.87 dP=+312.10 <Uncertain: transient after switch (inrush or another switch; ΔP = settled change)>
+  [+10W@2.240] MISSED <no candidate>
+M3 inrush300 + -10W at +14cyc clean
+  [+300W@2.007] ON terr=-0.87 dP=+292.10 <Uncertain: transient after switch (inrush or another switch; ΔP = settled change)>
+  [-10W@2.240] MISSED <no candidate>
+M3 inrush300 + +30W at +14cyc clean
+  [+300W@2.007] ON terr=-0.87 dP=+332.48 <Uncertain: transient after switch (inrush or another switch; ΔP = settled change)>
+  [+30W@2.240] MISSED <no candidate>
+M3 inrush300 + -30W at +14cyc clean
+  [+300W@2.007] ON terr=-0.87 dP=+272.10 <Uncertain: transient after switch (inrush or another switch; ΔP = settled change)>
+  [-30W@2.240] MISSED <no candidate>
+M3 inrush300 + +100W at +14cyc clean
+  [+300W@2.007] ON terr=-0.87 dP=+297.63 <Uncertain: transient after switch (inrush or another switch; ΔP = settled change); contains another switch during settling (split)>
+  [+100W@2.240] ON terr=-0.87 dP=+105.30 <Uncertain: switch inside transition of previous candidate>
+M3 inrush300 + -100W at +14cyc clean
+  [+300W@2.007] ON terr=-0.87 dP=+292.70 <Uncertain: transient after switch (inrush or another switch; ΔP = settled change); contains another switch during settling (split)>
+  [-100W@2.240] OFF terr=+0.13 dP=-90.61 <Uncertain: switch inside transition of previous candidate>
+M3 inrush300 + +10W at +18cyc clean
+  [+300W@2.007] ON terr=-0.87 dP=+312.10 <Uncertain: transient after switch (inrush or another switch; ΔP = settled change)>
+  [+10W@2.307] MISSED <no candidate>
+M3 inrush300 + -10W at +18cyc clean
+  [+300W@2.007] ON terr=-0.87 dP=+292.10 <Uncertain: transient after switch (inrush or another switch; ΔP = settled change)>
+  [-10W@2.307] MISSED <no candidate>
+M3 inrush300 + +30W at +18cyc clean
+  [+300W@2.007] ON terr=-0.87 dP=+299.76 <Uncertain: transient after switch (inrush or another switch; ΔP = settled change); contains another switch during settling (split)>
+  [+30W@2.307] ON terr=-0.87 dP=+32.72 <Uncertain: switch inside transition of previous candidate>
+M3 inrush300 + -30W at +18cyc clean
+  [+300W@2.007] ON terr=-0.87 dP=+298.32 <Uncertain: transient after switch (inrush or another switch; ΔP = settled change); contains another switch during settling (split)>
+  [-30W@2.307] OFF terr=+0.13 dP=-26.22 <Uncertain: switch inside transition of previous candidate>
+M3 inrush300 + +100W at +18cyc clean
+  [+300W@2.007] ON terr=-0.87 dP=+300.21 <Uncertain: transient after switch (inrush or another switch; ΔP = settled change); contains another switch during settling (split)>
+  [+100W@2.307] ON terr=-0.87 dP=+102.72 <Uncertain: switch inside transition of previous candidate>
+M3 inrush300 + -100W at +18cyc clean
+  [+300W@2.007] ON terr=-0.87 dP=+299.38 <Uncertain: transient after switch (inrush or another switch; ΔP = settled change); contains another switch during settling (split)>
+  [-100W@2.307] OFF terr=-0.87 dP=-97.28 <Uncertain: switch inside transition of previous candidate>
+M3 inrush300 + +10W at +25cyc clean
+  [+300W@2.007] ON terr=-0.87 dP=+301.25 <Uncertain: transient after switch (inrush or another switch; ΔP = settled change); contains another switch during settling (split)>
+  [+10W@2.424] ON terr=-0.87 dP=+10.85 <Uncertain: switch inside transition of previous candidate>
+M3 inrush300 + -10W at +25cyc clean
+  [+300W@2.007] ON terr=-0.87 dP=+301.25 <Uncertain: transient after switch (inrush or another switch; ΔP = settled change); contains another switch during settling (split)>
+  [-10W@2.424] OFF terr=-0.87 dP=-9.15 <Uncertain: switch inside transition of previous candidate>
+M3 inrush300 + +30W at +25cyc clean
+  [+300W@2.007] ON terr=-0.87 dP=+301.63 <Uncertain: transient after switch (inrush or another switch; ΔP = settled change); contains another switch during settling (split)>
+  [+30W@2.424] ON terr=-0.87 dP=+30.85 <Uncertain: switch inside transition of previous candidate>
+M3 inrush300 + -30W at +25cyc clean
+  [+300W@2.007] ON terr=-0.87 dP=+301.25 <Uncertain: transient after switch (inrush or another switch; ΔP = settled change); contains another switch during settling (split)>
+  [-30W@2.424] OFF terr=-0.87 dP=-29.15 <Uncertain: switch inside transition of previous candidate>
+M3 inrush300 + +100W at +25cyc clean
+  [+300W@2.007] ON terr=-0.87 dP=+302.08 <Uncertain: transient after switch (inrush or another switch; ΔP = settled change); contains another switch during settling (split)>
+  [+100W@2.424] ON terr=-0.87 dP=+100.85 <Uncertain: switch inside transition of previous candidate>
+M3 inrush300 + -100W at +25cyc clean
+  [+300W@2.007] ON terr=-0.87 dP=+301.25 <Uncertain: transient after switch (inrush or another switch; ΔP = settled change); contains another switch during settling (split)>
+  [-100W@2.424] OFF terr=-0.87 dP=-99.15 <Uncertain: switch inside transition of previous candidate>
+M3 inrush300 + +10W at +40cyc clean
+  [+300W@2.007] ON terr=-0.87 dP=+300.40 <Uncertain: transient after switch (inrush or another switch; ΔP = settled change); contains another switch during settling (split)>
+  [+10W@2.674] ON terr=-0.87 dP=+10.07 <Uncertain: switch inside transition of previous candidate>
+M3 inrush300 + -10W at +40cyc clean
+  [+300W@2.007] ON terr=-0.87 dP=+300.40 <Uncertain: transient after switch (inrush or another switch; ΔP = settled change); contains another switch during settling (split)>
+  [-10W@2.674] OFF terr=-0.87 dP=-9.93 <Uncertain: switch inside transition of previous candidate>
+M3 inrush300 + +30W at +40cyc clean
+  [+300W@2.007] ON terr=-0.87 dP=+300.40 <Uncertain: transient after switch (inrush or another switch; ΔP = settled change); contains another switch during settling (split)>
+  [+30W@2.674] ON terr=-0.87 dP=+30.07 <Uncertain: switch inside transition of previous candidate>
+M3 inrush300 + -30W at +40cyc clean
+  [+300W@2.007] ON terr=-0.87 dP=+300.40 <Uncertain: transient after switch (inrush or another switch; ΔP = settled change); contains another switch during settling (split)>
+  [-30W@2.674] OFF terr=-0.87 dP=-29.93 <Uncertain: switch inside transition of previous candidate>
+M3 inrush300 + +100W at +40cyc clean
+  [+300W@2.007] ON terr=-0.87 dP=+300.40 <Uncertain: transient after switch (inrush or another switch; ΔP = settled change); contains another switch during settling (split)>
+  [+100W@2.674] ON terr=-0.87 dP=+100.07 <Uncertain: switch inside transition of previous candidate>
+M3 inrush300 + -100W at +40cyc clean
+  [+300W@2.007] ON terr=-0.87 dP=+300.40 <Uncertain: transient after switch (inrush or another switch; ΔP = settled change); contains another switch during settling (split)>
+  [-100W@2.674] OFF terr=-0.87 dP=-99.93 <Uncertain: switch inside transition of previous candidate>
+M3 inrush300 + +10W at +10cyc noisy
+  [+300W@2.007] ON terr=-0.87 dP=+312.41 <Uncertain: transient after switch (inrush or another switch; ΔP = settled change)>
+  [+10W@2.174] MISSED <no candidate>
+M3 inrush300 + -10W at +10cyc noisy
+  [+300W@2.007] ON terr=-0.87 dP=+292.41 <Uncertain: transient after switch (inrush or another switch; ΔP = settled change)>
+  [-10W@2.174] MISSED <no candidate>
+M3 inrush300 + +30W at +10cyc noisy
+  [+300W@2.007] ON terr=-0.87 dP=+332.41 <Uncertain: transient after switch (inrush or another switch; ΔP = settled change)>
+  [+30W@2.174] MISSED <no candidate>
+M3 inrush300 + -30W at +10cyc noisy
+  [+300W@2.007] ON terr=-0.87 dP=+272.41 <Uncertain: transient after switch (inrush or another switch; ΔP = settled change)>
+  [-30W@2.174] MISSED <no candidate>
+M3 inrush300 + +100W at +10cyc noisy
+  [+300W@2.007] ON terr=-0.87 dP=+309.70 <Uncertain: transient after switch (inrush or another switch; ΔP = settled change); contains another switch during settling (split)>
+  [+100W@2.174] ON terr=+0.13 dP=+93.04 <Uncertain: switch inside transition of previous candidate>
+M3 inrush300 + -100W at +10cyc noisy
+  [+300W@2.007] ON terr=-0.87 dP=+202.41 <Uncertain: transient after switch (inrush or another switch; ΔP = settled change)>
+  [-100W@2.174] MISSED <no candidate>
+M3 inrush300 + +10W at +14cyc noisy
+  [+300W@2.007] ON terr=-0.87 dP=+312.41 <Uncertain: transient after switch (inrush or another switch; ΔP = settled change)>
+  [+10W@2.240] MISSED <no candidate>
+M3 inrush300 + -10W at +14cyc noisy
+  [+300W@2.007] ON terr=-0.87 dP=+292.41 <Uncertain: transient after switch (inrush or another switch; ΔP = settled change)>
+  [-10W@2.240] MISSED <no candidate>
+M3 inrush300 + +30W at +14cyc noisy
+  [+300W@2.007] ON terr=-0.87 dP=+332.41 <Uncertain: transient after switch (inrush or another switch; ΔP = settled change)>
+  [+30W@2.240] MISSED <no candidate>
+M3 inrush300 + -30W at +14cyc noisy
+  [+300W@2.007] ON terr=-0.87 dP=+272.41 <Uncertain: transient after switch (inrush or another switch; ΔP = settled change)>
+  [-30W@2.240] MISSED <no candidate>
+M3 inrush300 + +100W at +14cyc noisy
+  [+300W@2.007] ON terr=-0.87 dP=+293.81 <Uncertain: transient after switch (inrush or another switch; ΔP = settled change); contains another switch during settling (split)>
+  [+100W@2.240] ON terr=+0.13 dP=+108.93 <Uncertain: switch inside transition of previous candidate>
+M3 inrush300 + -100W at +14cyc noisy
+  [+300W@2.007] ON terr=-0.87 dP=+297.11 <Uncertain: transient after switch (inrush or another switch; ΔP = settled change); contains another switch during settling (split)>
+  [-100W@2.240] OFF terr=-0.87 dP=-94.70 <Uncertain: switch inside transition of previous candidate>
+M3 inrush300 + +10W at +18cyc noisy
+  [+300W@2.007] ON terr=-0.87 dP=+312.41 <Uncertain: transient after switch (inrush or another switch; ΔP = settled change)>
+  [+10W@2.307] MISSED <no candidate>
+M3 inrush300 + -10W at +18cyc noisy
+  [+300W@2.007] ON terr=-0.87 dP=+292.41 <Uncertain: transient after switch (inrush or another switch; ΔP = settled change)>
+  [-10W@2.307] MISSED <no candidate>
+M3 inrush300 + +30W at +18cyc noisy
+  [+300W@2.007] ON terr=-0.87 dP=+299.37 <Uncertain: transient after switch (inrush or another switch; ΔP = settled change); contains another switch during settling (split)>
+  [+30W@2.307] ON terr=-0.87 dP=+33.04 <Uncertain: switch inside transition of previous candidate>
+M3 inrush300 + -30W at +18cyc noisy
+  [+300W@2.007] ON terr=-0.87 dP=+299.36 <Uncertain: transient after switch (inrush or another switch; ΔP = settled change); contains another switch during settling (split)>
+  [-30W@2.307] OFF terr=-0.87 dP=-26.95 <Uncertain: switch inside transition of previous candidate>
+M3 inrush300 + +100W at +18cyc noisy
+  [+300W@2.007] ON terr=-0.87 dP=+299.71 <Uncertain: transient after switch (inrush or another switch; ΔP = settled change); contains another switch during settling (split)>
+  [+100W@2.307] ON terr=-0.87 dP=+103.04 <Uncertain: switch inside transition of previous candidate>
+M3 inrush300 + -100W at +18cyc noisy
+  [+300W@2.007] ON terr=-0.87 dP=+299.36 <Uncertain: transient after switch (inrush or another switch; ΔP = settled change); contains another switch during settling (split)>
+  [-100W@2.307] OFF terr=-0.87 dP=-96.95 <Uncertain: switch inside transition of previous candidate>
+M3 inrush300 + +10W at +25cyc noisy
+  [+300W@2.007] ON terr=-0.87 dP=+312.41 <Uncertain: transient after switch (inrush or another switch; ΔP = settled change)>
+  [+10W@2.424] MISSED <no candidate>
+M3 inrush300 + -10W at +25cyc noisy
+  [+300W@2.007] ON terr=-0.87 dP=+292.41 <Uncertain: transient after switch (inrush or another switch; ΔP = settled change)>
+  [-10W@2.424] MISSED <no candidate>
+M3 inrush300 + +30W at +25cyc noisy
+  [+300W@2.007] ON terr=-0.87 dP=+301.06 <Uncertain: transient after switch (inrush or another switch; ΔP = settled change); contains another switch during settling (split)>
+  [+30W@2.424] ON terr=+0.13 dP=+31.36 <Uncertain: switch inside transition of previous candidate>
+M3 inrush300 + -30W at +25cyc noisy
+  [+300W@2.007] ON terr=-0.87 dP=+301.65 <Uncertain: transient after switch (inrush or another switch; ΔP = settled change); contains another switch during settling (split)>
+  [-30W@2.424] OFF terr=-0.87 dP=-29.24 <Uncertain: switch inside transition of previous candidate>
+M3 inrush300 + +100W at +25cyc noisy
+  [+300W@2.007] ON terr=-0.87 dP=+301.98 <Uncertain: transient after switch (inrush or another switch; ΔP = settled change); contains another switch during settling (split)>
+  [+100W@2.424] ON terr=-0.87 dP=+100.76 <Uncertain: switch inside transition of previous candidate>
+M3 inrush300 + -100W at +25cyc noisy
+  [+300W@2.007] ON terr=-0.87 dP=+301.66 <Uncertain: transient after switch (inrush or another switch; ΔP = settled change); contains another switch during settling (split)>
+  [-100W@2.424] OFF terr=-0.87 dP=-99.25 <Uncertain: switch inside transition of previous candidate>
+M3 inrush300 + +10W at +40cyc noisy
+  [+300W@2.007] ON terr=-0.87 dP=+301.03 <Uncertain: transient after switch (inrush or another switch; ΔP = settled change); contains another switch during settling (split)>
+  [+10W@2.674] ON terr=-0.87 dP=+9.50 <Uncertain: switch inside transition of previous candidate>
+M3 inrush300 + -10W at +40cyc noisy
+  [+300W@2.007] ON terr=-0.87 dP=+301.00 <Uncertain: transient after switch (inrush or another switch; ΔP = settled change); contains another switch during settling (split)>
+  [-10W@2.674] OFF terr=+0.13 dP=-10.50 <Uncertain: switch inside transition of previous candidate>
+M3 inrush300 + +30W at +40cyc noisy
+  [+300W@2.007] ON terr=-0.87 dP=+301.03 <Uncertain: transient after switch (inrush or another switch; ΔP = settled change); contains another switch during settling (split)>
+  [+30W@2.674] ON terr=-0.87 dP=+29.50 <Uncertain: switch inside transition of previous candidate>
+M3 inrush300 + -30W at +40cyc noisy
+  [+300W@2.007] ON terr=-0.87 dP=+301.03 <Uncertain: transient after switch (inrush or another switch; ΔP = settled change); contains another switch during settling (split)>
+  [-30W@2.674] OFF terr=-0.87 dP=-30.50 <Uncertain: switch inside transition of previous candidate>
+M3 inrush300 + +100W at +40cyc noisy
+  [+300W@2.007] ON terr=-0.87 dP=+301.04 <Uncertain: transient after switch (inrush or another switch; ΔP = settled change); contains another switch during settling (split)>
+  [+100W@2.674] ON terr=-0.87 dP=+99.49 <Uncertain: switch inside transition of previous candidate>
+M3 inrush300 + -100W at +40cyc noisy
+  [+300W@2.007] ON terr=-0.87 dP=+301.03 <Uncertain: transient after switch (inrush or another switch; ΔP = settled change); contains another switch during settling (split)>
+  [-100W@2.674] OFF terr=-0.87 dP=-100.50 <Uncertain: switch inside transition of previous candidate>
+M4 tail 100W tau=0.2 clean
+  [+100W@1.507] ON terr=-0.87 dP=+102.37 <Uncertain: transient after switch (inrush or another switch; ΔP = settled change)>
+M4 tail 100W tau=0.2 + OFF100 during clean
+  [+100W@1.507] ON terr=-0.87 dP=+101.33 <Uncertain: transient after switch (inrush or another switch; ΔP = settled change); contains another switch during settling (split)>
+  [-100W@1.807] OFF terr=-0.87 dP=-99.64 <Uncertain: switch inside transition of previous candidate>
+M4 tail 100W tau=0.2 + OFF100 after clean
+  [+100W@1.507] ON terr=-0.87 dP=+102.37 <Uncertain: transient after switch (inrush or another switch; ΔP = settled change)>
+  [-100W@4.007] OFF terr=-0.87 dP=-100.00 <Verified>
+M4 tail 400W tau=0.2 clean
+  [+400W@1.507] ON terr=-0.87 dP=+407.37 <Uncertain: transient after switch (inrush or another switch; ΔP = settled change); unsteady post-window>
+M4 tail 400W tau=0.2 + OFF100 during clean
+  [+400W@1.507] ON terr=-0.87 dP=+411.76 <Uncertain: transient after switch (inrush or another switch; ΔP = settled change); unsteady post-window; contains another switch during settling (split)>
+  [-100W@1.807] OFF terr=-0.87 dP=-98.55 <Uncertain: switch inside transition of previous candidate>
+M4 tail 400W tau=0.2 + OFF100 after clean
+  [+400W@1.507] ON terr=-0.87 dP=+407.37 <Uncertain: transient after switch (inrush or another switch; ΔP = settled change); unsteady post-window>
+  [-100W@4.007] OFF terr=-0.87 dP=-100.01 <Verified>
+M4 tail 1000W tau=0.2 clean
+  [+1000W@1.507] ON terr=-0.87 dP=+1016.95 <Uncertain: transient after switch (inrush or another switch; ΔP = settled change); unsteady post-window>
+M4 tail 1000W tau=0.2 + OFF100 during clean
+  [+1000W@1.507] ON terr=-0.87 dP=+1029.39 <Uncertain: transient after switch (inrush or another switch; ΔP = settled change); unsteady post-window; contains another switch during settling (split)>
+  [-100W@1.807] OFF terr=-0.87 dP=-96.38 <Uncertain: switch inside transition of previous candidate>
+M4 tail 1000W tau=0.2 + OFF100 after clean
+  [+1000W@1.507] ON terr=-0.87 dP=+1016.95 <Uncertain: transient after switch (inrush or another switch; ΔP = settled change); unsteady post-window>
+  [-100W@4.007] OFF terr=-0.87 dP=-100.02 <Verified>
+M4 tail 100W tau=0.3 clean
+  [+100W@1.507] ON terr=-0.87 dP=+109.51 <Uncertain: transient after switch (inrush or another switch; ΔP = settled change); unsteady post-window>
+M4 tail 100W tau=0.3 + OFF100 during clean
+  [+100W@1.507] ON terr=-0.87 dP=+109.34 <Uncertain: transient after switch (inrush or another switch; ΔP = settled change); unsteady post-window; contains another switch during settling (split)>
+  [-100W@1.807] OFF terr=-0.87 dP=-99.83 <Uncertain: switch inside transition of previous candidate>
+M4 tail 100W tau=0.3 + OFF100 after clean
+  [+100W@1.507] ON terr=-0.87 dP=+109.51 <Uncertain: transient after switch (inrush or another switch; ΔP = settled change); unsteady post-window>
+  [-100W@4.007] OFF terr=-0.87 dP=-100.07 <Verified>
+M4 tail 400W tau=0.3 clean
+  [+400W@1.507] ON terr=-0.87 dP=+438.06 <Uncertain: transient after switch (inrush or another switch; ΔP = settled change); unsteady post-window>
+M4 tail 400W tau=0.3 + OFF100 during clean
+  [+400W@1.507] ON terr=-0.87 dP=+437.36 <Uncertain: transient after switch (inrush or another switch; ΔP = settled change); unsteady post-window; contains another switch during settling (split)>
+  [-100W@1.807] OFF terr=-0.87 dP=-99.30 <Uncertain: switch inside transition of previous candidate>
+M4 tail 400W tau=0.3 + OFF100 after clean
+  [+400W@1.507] ON terr=-0.87 dP=+438.06 <Uncertain: transient after switch (inrush or another switch; ΔP = settled change); unsteady post-window>
+  [-100W@4.007] OFF terr=-0.87 dP=-100.28 <Verified>
+M4 tail 1000W tau=0.3 clean
+  [+1000W@1.507] ON terr=-0.87 dP=+1095.14 <Uncertain: transient after switch (inrush or another switch; ΔP = settled change); unsteady post-window>
+M4 tail 1000W tau=0.3 + OFF100 during clean
+  [+1000W@1.507] ON terr=-0.87 dP=+1093.39 <Uncertain: transient after switch (inrush or another switch; ΔP = settled change); unsteady post-window; contains another switch during settling (split)>
+  [-100W@1.807] OFF terr=-0.87 dP=-98.26 <Uncertain: switch inside transition of previous candidate>
+M4 tail 1000W tau=0.3 + OFF100 after clean
+  [+1000W@1.507] ON terr=-0.87 dP=+1095.14 <Uncertain: transient after switch (inrush or another switch; ΔP = settled change); unsteady post-window>
+  [-100W@4.007] OFF terr=-0.87 dP=-100.70 <Verified>
+M4 tail 100W tau=0.4 clean
+  [+100W@1.507] ON terr=-0.87 dP=+122.54 <Uncertain: transient after switch (inrush or another switch; ΔP = settled change); unsteady post-window>
+M4 tail 100W tau=0.4 + OFF100 during clean
+  [+100W@1.507] ON terr=-0.87 dP=+122.45 <Uncertain: transient after switch (inrush or another switch; ΔP = settled change); unsteady post-window; contains another switch during settling (split)>
+  [-100W@1.807] OFF terr=-0.87 dP=-99.91 <Uncertain: switch inside transition of previous candidate>
+M4 tail 100W tau=0.4 + OFF100 after clean
+  [+100W@1.507] ON terr=-0.87 dP=+122.54 <Uncertain: transient after switch (inrush or another switch; ΔP = settled change); unsteady post-window>
+  [-100W@4.007] OFF terr=-0.87 dP=-100.41 <Verified>
+M4 tail 400W tau=0.4 clean
+  [+400W@1.507] ON terr=-0.87 dP=+490.17 <Uncertain: transient after switch (inrush or another switch; ΔP = settled change); unsteady post-window>
+M4 tail 400W tau=0.4 + OFF100 during clean
+  [+400W@1.507] ON terr=-0.87 dP=+489.80 <Uncertain: transient after switch (inrush or another switch; ΔP = settled change); unsteady post-window; contains another switch during settling (split)>
+  [-100W@1.807] OFF terr=-0.87 dP=-99.62 <Uncertain: switch inside transition of previous candidate>
+M4 tail 400W tau=0.4 + OFF100 after clean
+  [+400W@1.507] ON terr=-0.87 dP=+490.17 <Uncertain: transient after switch (inrush or another switch; ΔP = settled change); unsteady post-window>
+  [-100W@4.007] OFF terr=-0.87 dP=-100.00 <Uncertain: background ramp; ΔP from jump>
+M4 tail 1000W tau=0.4 clean
+  [+1000W@1.507] ON terr=-0.87 dP=+1225.43 <Uncertain: transient after switch (inrush or another switch; ΔP = settled change); unsteady post-window>
+M4 tail 1000W tau=0.4 + OFF100 during clean
+  [+1000W@1.507] ON terr=-0.87 dP=+1224.49 <Uncertain: transient after switch (inrush or another switch; ΔP = settled change); unsteady post-window; contains another switch during settling (split)>
+  [-100W@1.807] OFF terr=-0.87 dP=-99.06 <Uncertain: switch inside transition of previous candidate>
+M4 tail 1000W tau=0.4 + OFF100 after clean
+  [+1000W@1.507] ON terr=-0.87 dP=+1225.43 <Uncertain: transient after switch (inrush or another switch; ΔP = settled change); unsteady post-window>
+  [-100W@4.007] OFF terr=-0.87 dP=-100.00 <Uncertain: background ramp; ΔP from jump>
+M4 tail 100W tau=0.2 n1
+  [+100W@1.507] ON terr=-0.87 dP=+102.88 <Uncertain: transient after switch (inrush or another switch; ΔP = settled change)>
+M4 tail 100W tau=0.2 + OFF100 during n1
+  [+100W@1.507] ON terr=-0.87 dP=+101.40 <Uncertain: transient after switch (inrush or another switch; ΔP = settled change); contains another switch during settling (split)>
+  [-100W@1.807] OFF terr=-0.87 dP=-99.84 <Uncertain: switch inside transition of previous candidate>
+M4 tail 100W tau=0.2 + OFF100 after n1
+  [+100W@1.507] ON terr=-0.87 dP=+102.88 <Uncertain: transient after switch (inrush or another switch; ΔP = settled change)>
+  [-100W@4.007] OFF terr=-0.87 dP=-100.23 <Verified>
+M4 tail 400W tau=0.2 n1
+  [+400W@1.507] ON terr=-0.87 dP=+408.55 <Uncertain: transient after switch (inrush or another switch; ΔP = settled change); unsteady post-window>
+M4 tail 400W tau=0.2 + OFF100 during n1
+  [+400W@1.507] ON terr=-0.87 dP=+411.59 <Uncertain: transient after switch (inrush or another switch; ΔP = settled change); unsteady post-window; contains another switch during settling (split)>
+  [-100W@1.807] OFF terr=-0.87 dP=-98.70 <Uncertain: switch inside transition of previous candidate>
+M4 tail 400W tau=0.2 + OFF100 after n1
+  [+400W@1.507] ON terr=-0.87 dP=+408.55 <Uncertain: transient after switch (inrush or another switch; ΔP = settled change); unsteady post-window>
+  [-100W@4.007] OFF terr=-0.87 dP=-100.23 <Verified>
+M4 tail 1000W tau=0.2 n1
+  [+1000W@1.507] ON terr=-0.87 dP=+1018.53 <Uncertain: transient after switch (inrush or another switch; ΔP = settled change); unsteady post-window>
+M4 tail 1000W tau=0.2 + OFF100 during n1
+  [+1000W@1.507] ON terr=-0.87 dP=+1029.18 <Uncertain: transient after switch (inrush or another switch; ΔP = settled change); unsteady post-window; contains another switch during settling (split)>
+  [-100W@1.807] OFF terr=-0.87 dP=-96.41 <Uncertain: switch inside transition of previous candidate>
+M4 tail 1000W tau=0.2 + OFF100 after n1
+  [+1000W@1.507] ON terr=-0.87 dP=+1018.53 <Uncertain: transient after switch (inrush or another switch; ΔP = settled change); unsteady post-window>
+  [-100W@4.007] OFF terr=-0.87 dP=-100.24 <Verified>
+M4 tail 100W tau=0.3 n1
+  [+100W@1.507] ON terr=-0.87 dP=+110.12 <Uncertain: transient after switch (inrush or another switch; ΔP = settled change); unsteady post-window>
+M4 tail 100W tau=0.3 + OFF100 during n1
+  [+100W@1.507] ON terr=-0.87 dP=+110.12 <Uncertain: transient after switch (inrush or another switch; ΔP = settled change); unsteady post-window; contains another switch during settling (split)>
+  [-100W@1.807] OFF terr=-0.87 dP=-100.02 <Uncertain: switch inside transition of previous candidate>
+M4 tail 100W tau=0.3 + OFF100 after n1
+  [+100W@1.507] ON terr=-0.87 dP=+110.12 <Uncertain: transient after switch (inrush or another switch; ΔP = settled change); unsteady post-window>
+  [-100W@4.007] OFF terr=-0.87 dP=-100.29 <Verified>
+M4 tail 400W tau=0.3 n1
+  [+400W@1.507] ON terr=-0.87 dP=+440.31 <Uncertain: transient after switch (inrush or another switch; ΔP = settled change); unsteady post-window>
+M4 tail 400W tau=0.3 + OFF100 during n1
+  [+400W@1.507] ON terr=-0.87 dP=+439.74 <Uncertain: transient after switch (inrush or another switch; ΔP = settled change); unsteady post-window; contains another switch during settling (split)>
+  [-100W@1.807] OFF terr=-0.87 dP=-99.43 <Uncertain: switch inside transition of previous candidate>
+M4 tail 400W tau=0.3 + OFF100 after n1
+  [+400W@1.507] ON terr=-0.87 dP=+440.31 <Uncertain: transient after switch (inrush or another switch; ΔP = settled change); unsteady post-window>
+  [-100W@4.007] OFF terr=-0.87 dP=-100.43 <Verified>
+M4 tail 1000W tau=0.3 n1
+  [+1000W@1.507] ON terr=-0.87 dP=+1095.23 <Uncertain: transient after switch (inrush or another switch; ΔP = settled change); unsteady post-window>
+M4 tail 1000W tau=0.3 + OFF100 during n1
+  [+1000W@1.507] ON terr=-0.87 dP=+1093.45 <Uncertain: transient after switch (inrush or another switch; ΔP = settled change); unsteady post-window; contains another switch during settling (split)>
+  [-100W@1.807] OFF terr=-0.87 dP=-98.25 <Uncertain: switch inside transition of previous candidate>
+M4 tail 1000W tau=0.3 + OFF100 after n1
+  [+1000W@1.507] ON terr=-0.87 dP=+1095.23 <Uncertain: transient after switch (inrush or another switch; ΔP = settled change); unsteady post-window>
+  [-100W@4.007] OFF terr=-0.87 dP=-100.69 <Verified>
+M4 tail 100W tau=0.4 n1
+  [+100W@1.507] ON terr=-0.87 dP=+123.57 <Uncertain: transient after switch (inrush or another switch; ΔP = settled change); unsteady post-window>
+M4 tail 100W tau=0.4 + OFF100 during n1
+  [+100W@1.507] ON terr=-0.87 dP=+123.67 <Uncertain: transient after switch (inrush or another switch; ΔP = settled change); unsteady post-window; contains another switch during settling (split)>
+  [-100W@1.807] OFF terr=-0.87 dP=-100.10 <Uncertain: switch inside transition of previous candidate>
+M4 tail 100W tau=0.4 + OFF100 after n1
+  [+100W@1.507] ON terr=-0.87 dP=+123.57 <Uncertain: transient after switch (inrush or another switch; ΔP = settled change); unsteady post-window>
+  [-100W@4.007] OFF terr=-0.87 dP=-100.56 <Verified>
+M4 tail 400W tau=0.4 n1
+  [+400W@1.507] ON terr=-0.87 dP=+494.09 <Uncertain: transient after switch (inrush or another switch; ΔP = settled change); unsteady post-window>
+M4 tail 400W tau=0.4 + OFF100 during n1
+  [+400W@1.507] ON terr=-0.87 dP=+493.83 <Uncertain: transient after switch (inrush or another switch; ΔP = settled change); unsteady post-window; contains another switch during settling (split)>
+  [-100W@1.807] OFF terr=-0.87 dP=-99.74 <Uncertain: switch inside transition of previous candidate>
+M4 tail 400W tau=0.4 + OFF100 after n1
+  [+400W@1.507] ON terr=-0.87 dP=+494.09 <Uncertain: transient after switch (inrush or another switch; ΔP = settled change); unsteady post-window>
+  [-100W@4.007] OFF terr=-0.87 dP=-100.13 <Uncertain: background ramp; ΔP from jump>
+M4 tail 1000W tau=0.4 n1
+  [+1000W@1.507] ON terr=-0.87 dP=+1225.55 <Uncertain: transient after switch (inrush or another switch; ΔP = settled change); unsteady post-window>
+M4 tail 1000W tau=0.4 + OFF100 during n1
+  [+1000W@1.507] ON terr=-0.87 dP=+1224.55 <Uncertain: transient after switch (inrush or another switch; ΔP = settled change); unsteady post-window; contains another switch during settling (split)>
+  [-100W@1.807] OFF terr=-0.87 dP=-99.03 <Uncertain: switch inside transition of previous candidate>
+M4 tail 1000W tau=0.4 + OFF100 after n1
+  [+1000W@1.507] ON terr=-0.87 dP=+1225.55 <Uncertain: transient after switch (inrush or another switch; ΔP = settled change); unsteady post-window>
+  [-100W@4.007] OFF terr=-0.87 dP=-100.01 <Uncertain: background ramp; ΔP from jump>
+M4 tail 100W tau=0.2 n2
+  [+100W@1.507] ON terr=-0.87 dP=+103.28 <Uncertain: transient after switch (inrush or another switch; ΔP = settled change)>
+M4 tail 100W tau=0.2 + OFF100 during n2
+  [+100W@1.507] ON terr=-0.87 dP=+103.53 <Uncertain: transient after switch (inrush or another switch; ΔP = settled change); contains another switch during settling (split)>
+  [-100W@1.807] OFF terr=-0.87 dP=-100.27 <Uncertain: switch inside transition of previous candidate>
+M4 tail 100W tau=0.2 + OFF100 after n2
+  [+100W@1.507] ON terr=-0.87 dP=+103.28 <Uncertain: transient after switch (inrush or another switch; ΔP = settled change)>
+  [-100W@4.007] OFF terr=-0.87 dP=-100.71 <Verified>
+M4 tail 400W tau=0.2 n2
+  [+400W@1.507] ON terr=-0.87 dP=+406.14 <Uncertain: transient after switch (inrush or another switch; ΔP = settled change)>
+M4 tail 400W tau=0.2 + OFF100 during n2
+  [+400W@1.507] ON terr=-0.87 dP=+404.99 <Uncertain: transient after switch (inrush or another switch; ΔP = settled change); contains another switch during settling (split)>
+  [-100W@1.807] OFF terr=-0.87 dP=-99.09 <Uncertain: switch inside transition of previous candidate>
+M4 tail 400W tau=0.2 + OFF100 after n2
+  [+400W@1.507] ON terr=-0.87 dP=+406.14 <Uncertain: transient after switch (inrush or another switch; ΔP = settled change)>
+  [-100W@4.007] OFF terr=-0.87 dP=-100.69 <Verified>
+M4 tail 1000W tau=0.2 n2
+  [+1000W@1.507] ON terr=-0.87 dP=+1018.68 <Uncertain: transient after switch (inrush or another switch; ΔP = settled change); unsteady post-window>
+M4 tail 1000W tau=0.2 + OFF100 during n2
+  [+1000W@1.507] ON terr=-0.87 dP=+1028.86 <Uncertain: transient after switch (inrush or another switch; ΔP = settled change); unsteady post-window; contains another switch during settling (split)>
+  [-100W@1.807] OFF terr=-0.87 dP=-96.74 <Uncertain: switch inside transition of previous candidate>
+M4 tail 1000W tau=0.2 + OFF100 after n2
+  [+1000W@1.507] ON terr=-0.87 dP=+1018.68 <Uncertain: transient after switch (inrush or another switch; ΔP = settled change); unsteady post-window>
+  [-100W@4.007] OFF terr=-0.87 dP=-100.68 <Verified>
+M4 tail 100W tau=0.3 n2
+  [+100W@1.507] ON terr=-0.87 dP=+114.18 <Uncertain: transient after switch (inrush or another switch; ΔP = settled change); unsteady post-window>
+M4 tail 100W tau=0.3 + OFF100 during n2
+  [+100W@1.507] ON terr=-0.87 dP=+114.62 <Uncertain: transient after switch (inrush or another switch; ΔP = settled change); unsteady post-window; contains another switch during settling (split)>
+  [-100W@1.807] OFF terr=-0.87 dP=-100.45 <Uncertain: switch inside transition of previous candidate>
+M4 tail 100W tau=0.3 + OFF100 after n2
+  [+100W@1.507] ON terr=-0.87 dP=+114.18 <Uncertain: transient after switch (inrush or another switch; ΔP = settled change); unsteady post-window>
+  [-100W@4.007] OFF terr=-0.87 dP=-100.77 <Verified>
+M4 tail 400W tau=0.3 n2
+  [+400W@1.507] ON terr=-0.87 dP=+440.44 <Uncertain: transient after switch (inrush or another switch; ΔP = settled change); unsteady post-window>
+M4 tail 400W tau=0.3 + OFF100 during n2
+  [+400W@1.507] ON terr=-0.87 dP=+440.25 <Uncertain: transient after switch (inrush or another switch; ΔP = settled change); unsteady post-window; contains another switch during settling (split)>
+  [-100W@1.807] OFF terr=-0.87 dP=-99.82 <Uncertain: switch inside transition of previous candidate>
+M4 tail 400W tau=0.3 + OFF100 after n2
+  [+400W@1.507] ON terr=-0.87 dP=+440.44 <Uncertain: transient after switch (inrush or another switch; ΔP = settled change); unsteady post-window>
+  [-100W@4.007] OFF terr=-0.87 dP=-100.93 <Verified>
+M4 tail 1000W tau=0.3 n2
+  [+1000W@1.507] ON terr=-0.87 dP=+1100.84 <Uncertain: transient after switch (inrush or another switch; ΔP = settled change); unsteady post-window>
+M4 tail 1000W tau=0.3 + OFF100 during n2
+  [+1000W@1.507] ON terr=-0.87 dP=+1099.37 <Uncertain: transient after switch (inrush or another switch; ΔP = settled change); unsteady post-window; contains another switch during settling (split)>
+  [-100W@1.807] OFF terr=-0.87 dP=-98.54 <Uncertain: switch inside transition of previous candidate>
+M4 tail 1000W tau=0.3 + OFF100 after n2
+  [+1000W@1.507] ON terr=-0.87 dP=+1100.84 <Uncertain: transient after switch (inrush or another switch; ΔP = settled change); unsteady post-window>
+  [-100W@4.007] OFF terr=-0.87 dP=-101.17 <Verified>
+M4 tail 100W tau=0.4 n2
+  [+100W@1.507] ON terr=-0.87 dP=+127.51 <Uncertain: transient after switch (inrush or another switch; ΔP = settled change); unsteady post-window>
+M4 tail 100W tau=0.4 + OFF100 during n2
+  [+100W@1.507] ON terr=-0.87 dP=+128.01 <Uncertain: transient after switch (inrush or another switch; ΔP = settled change); unsteady post-window; contains another switch during settling (split)>
+  [-100W@1.807] OFF terr=-0.87 dP=-100.53 <Uncertain: switch inside transition of previous candidate>
+M4 tail 100W tau=0.4 + OFF100 after n2
+  [+100W@1.507] ON terr=-0.87 dP=+127.51 <Uncertain: transient after switch (inrush or another switch; ΔP = settled change); unsteady post-window>
+  [-100W@4.007] OFF terr=-0.87 dP=-101.07 <Verified>
+M4 tail 400W tau=0.4 n2
+  [+400W@1.507] ON terr=-0.87 dP=+494.23 <Uncertain: transient after switch (inrush or another switch; ΔP = settled change); unsteady post-window>
+M4 tail 400W tau=0.4 + OFF100 during n2
+  [+400W@1.507] ON terr=-0.87 dP=+494.34 <Uncertain: transient after switch (inrush or another switch; ΔP = settled change); unsteady post-window; contains another switch during settling (split)>
+  [-100W@1.807] OFF terr=-0.87 dP=-100.12 <Uncertain: switch inside transition of previous candidate>
+M4 tail 400W tau=0.4 + OFF100 after n2
+  [+400W@1.507] ON terr=-0.87 dP=+494.23 <Uncertain: transient after switch (inrush or another switch; ΔP = settled change); unsteady post-window>
+  [-100W@4.007] OFF terr=-0.87 dP=-100.52 <Uncertain: background ramp; ΔP from jump>
+M4 tail 1000W tau=0.4 n2
+  [+1000W@1.507] ON terr=-0.87 dP=+1235.29 <Uncertain: transient after switch (inrush or another switch; ΔP = settled change); unsteady post-window>
+M4 tail 1000W tau=0.4 + OFF100 during n2
+  [+1000W@1.507] ON terr=-0.87 dP=+1234.59 <Uncertain: transient after switch (inrush or another switch; ΔP = settled change); unsteady post-window; contains another switch during settling (split)>
+  [-100W@1.807] OFF terr=-0.87 dP=-99.30 <Uncertain: switch inside transition of previous candidate>
+M4 tail 1000W tau=0.4 + OFF100 after n2
+  [+1000W@1.507] ON terr=-0.87 dP=+1235.29 <Uncertain: transient after switch (inrush or another switch; ΔP = settled change); unsteady post-window>
+  [-100W@4.007] OFF terr=-0.87 dP=-100.32 <Uncertain: background ramp; ΔP from jump>

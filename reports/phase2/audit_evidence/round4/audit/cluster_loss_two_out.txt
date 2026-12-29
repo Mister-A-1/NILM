@@ -1,0 +1,2 @@
+steps with no listed row: 1/540
+rate=-72.7 W/s D=-150 nz=flicker+white ts=1.5548

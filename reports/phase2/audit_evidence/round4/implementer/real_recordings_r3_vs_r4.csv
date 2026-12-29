@@ -1,0 +1,26 @@
+recording,change,Timestamp (s)_r3,Event_r3,ΔP (W)_r3,Status_r3,Timestamp (s)_r4,Event_r4,ΔP (W)_r4,Status_r4
+1877,same,1.3579,ON,51.5,Verified,1.3579,ON,51.5,Verified
+1877,same,2.9421,ON,67.93,Verified,2.9421,ON,67.93,Verified
+1877,removed,5.6603,OFF,-48.61,Verified,,,,
+1877,added,,,,,5.677,OFF,-48.6,Verified
+1877,same,7.1111,OFF,-43.67,Verified,7.1111,OFF,-43.67,Verified
+1878,same,1.224,ON,51.12,Verified,1.224,ON,51.12,Verified
+1878,same,2.9916,ON,482.12,Uncertain: transient after switch (inrush or another switch; ΔP = settled change); unsteady post-window,2.9916,ON,482.12,Uncertain: transient after switch (inrush or another switch; ΔP = settled change); unsteady post-window
+1878,same,5.643,OFF,-472.43,Verified,5.643,OFF,-472.43,Verified
+1878,same,6.8102,OFF,-46.38,Verified,6.8102,OFF,-46.38,Verified
+2000,same,1.6407,ON,373.46,Verified,1.6407,ON,373.46,Verified
+2000,changed,4.3741,ON,63.25,Uncertain: transient after switch (inrush or another switch; ΔP = settled change); unsteady post-window; contains another switch during settling (split),4.3741,ON,46.39,Uncertain: transient after switch (inrush or another switch; ΔP = settled change); unsteady post-window; contains another switch during settling (split)
+2000,changed,4.5074,ON,16.87,Uncertain: switch inside transition of previous candidate,4.5074,ON,14.79,Uncertain: switch inside transition of previous candidate
+2000,removed,4.6907,OFF,-18.94,Uncertain: switch inside transition of previous candidate,,,,
+2000,same,8.274,ON,62.93,Verified,8.274,ON,62.93,Verified
+2000,same,11.7238,OFF,-356.8,Uncertain: unsettled transition (possible multiple steps),11.7238,OFF,-356.8,Uncertain: unsettled transition (possible multiple steps)
+2000,same,14.3569,OFF,-57.84,Verified,14.3569,OFF,-57.84,Verified
+2000,same,16.4401,OFF,-61.05,Verified,16.4401,OFF,-61.05,Verified
+2200,same,1.728,ON,375.67,Verified,1.728,ON,375.67,Verified
+2200,same,4.9299,ON,45.53,Verified,4.9299,ON,45.53,Verified
+2200,same,8.0819,OFF,-42.58,Verified,8.0819,OFF,-42.58,Verified
+2200,same,9.8831,OFF,-368.74,Uncertain: near boundary,9.8831,OFF,-368.74,Uncertain: near boundary
+2452,same,1.5408,ON,523.6,Verified,1.5408,ON,523.6,Verified
+2452,same,6.8416,OFF,-523.07,Verified,6.8416,OFF,-523.07,Verified
+2452,same,10.9423,ON,16.09,Verified,10.9423,ON,16.09,Verified
+2452,same,13.893,OFF,-17.26,Verified,13.893,OFF,-17.26,Verified

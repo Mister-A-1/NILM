@@ -1,0 +1,174 @@
+M2 confusion:
+   ('expo', 10, 0.2, 'listed') 1
+   ('expo', 10, 0.2, 'not') 4
+   ('expo', 10, 0.3, 'not') 5
+   ('expo', 10, 0.4, 'not') 5
+   ('expo', 10, 0.5, 'not') 5
+   ('expo', 300, 0.2, 'listed') 5
+   ('expo', 300, 0.3, 'listed') 5
+   ('expo', 300, 0.4, 'listed') 5
+   ('expo', 300, 0.5, 'listed') 4
+   ('expo', 300, 0.5, 'not') 1
+   ('expo', 50, 0.2, 'listed') 5
+   ('expo', 50, 0.3, 'listed') 4
+   ('expo', 50, 0.3, 'not') 1
+   ('expo', 50, 0.4, 'listed') 3
+   ('expo', 50, 0.4, 'not') 2
+   ('expo', 50, 0.5, 'listed') 3
+   ('expo', 50, 0.5, 'not') 2
+   ('ramp2x', 10, 0.2, 'not') 5
+   ('ramp2x', 10, 0.3, 'not') 5
+   ('ramp2x', 10, 0.4, 'not') 5
+   ('ramp2x', 10, 0.5, 'not') 5
+   ('ramp2x', 300, 0.2, 'listed') 5
+   ('ramp2x', 300, 0.3, 'not') 5
+   ('ramp2x', 300, 0.4, 'not') 5
+   ('ramp2x', 300, 0.5, 'not') 5
+   ('ramp2x', 50, 0.2, 'listed') 4
+   ('ramp2x', 50, 0.2, 'not') 1
+   ('ramp2x', 50, 0.3, 'not') 5
+   ('ramp2x', 50, 0.4, 'not') 5
+   ('ramp2x', 50, 0.5, 'not') 5
+   ('ramp_in_drift', 10, 0.2, 'not') 5
+   ('ramp_in_drift', 10, 0.3, 'listed') 1
+   ('ramp_in_drift', 10, 0.3, 'not') 4
+   ('ramp_in_drift', 10, 0.4, 'not') 5
+   ('ramp_in_drift', 10, 0.5, 'not') 5
+   ('ramp_in_drift', 300, 0.2, 'listed') 1
+   ('ramp_in_drift', 300, 0.2, 'not') 4
+   ('ramp_in_drift', 300, 0.3, 'listed') 1
+   ('ramp_in_drift', 300, 0.3, 'not') 4
+   ('ramp_in_drift', 300, 0.4, 'listed') 1
+   ('ramp_in_drift', 300, 0.4, 'not') 4
+   ('ramp_in_drift', 300, 0.5, 'not') 5
+   ('ramp_in_drift', 50, 0.2, 'listed') 1
+   ('ramp_in_drift', 50, 0.2, 'not') 4
+   ('ramp_in_drift', 50, 0.3, 'listed') 1
+   ('ramp_in_drift', 50, 0.3, 'not') 4
+   ('ramp_in_drift', 50, 0.4, 'listed') 1
+   ('ramp_in_drift', 50, 0.4, 'not') 4
+   ('ramp_in_drift', 50, 0.5, 'not') 5
+   ('soft', 10, 0.2, 'listed') 4
+   ('soft', 10, 0.2, 'missed') 1
+   ('soft', 10, 0.3, 'extra') 1
+   ('soft', 10, 0.3, 'missed') 5
+   ('soft', 10, 0.4, 'missed') 5
+   ('soft', 10, 0.5, 'missed') 5
+   ('soft', 300, 0.2, 'listed') 5
+   ('soft', 300, 0.3, 'listed') 5
+   ('soft', 300, 0.4, 'listed') 5
+   ('soft', 300, 0.5, 'missed') 5
+   ('soft', 50, 0.2, 'listed') 5
+   ('soft', 50, 0.3, 'listed') 5
+   ('soft', 50, 0.4, 'listed') 4
+   ('soft', 50, 0.4, 'missed') 1
+   ('soft', 50, 0.5, 'missed') 5
+   ('wobble', 10, 0.2, 'listed') 1
+   ('wobble', 10, 0.2, 'not') 4
+   ('wobble', 10, 0.3, 'not') 5
+   ('wobble', 10, 0.4, 'not') 5
+   ('wobble', 10, 0.5, 'not') 5
+   ('wobble', 300, 0.2, 'listed') 3
+   ('wobble', 300, 0.2, 'not') 2
+   ('wobble', 300, 0.3, 'not') 5
+   ('wobble', 300, 0.4, 'listed') 5
+   ('wobble', 300, 0.5, 'listed') 5
+   ('wobble', 50, 0.2, 'listed') 1
+   ('wobble', 50, 0.2, 'not') 4
+   ('wobble', 50, 0.3, 'listed') 4
+   ('wobble', 50, 0.3, 'not') 1
+   ('wobble', 50, 0.4, 'listed') 3
+   ('wobble', 50, 0.4, 'not') 2
+   ('wobble', 50, 0.5, 'listed') 1
+   ('wobble', 50, 0.5, 'not') 4
+
+M3 (nz, sep, D2, main_status, second_status, main_dP, second_dP, second_why):
+   ('clean', 10, 10, 'Verified', False, np.float64(312.0957800615896), None, 'no candidate')
+   ('clean', 10, -10, 'Verified', False, np.float64(292.0957800615896), None, 'no candidate')
+   ('clean', 10, 30, 'Verified', False, np.float64(332.47587159883443), None, 'no candidate')
+   ('clean', 10, -30, 'Verified', False, np.float64(272.0957800615896), None, 'no candidate')
+   ('clean', 10, 100, 'Uncertain: contains another switch during settling (split)', 'Uncertain: switch inside transition of previous candidate', np.float64(299.1019946926354), np.float64(103.82290200156581), None)
+   ('clean', 10, -100, 'Verified', False, np.float64(202.0957800615896), None, 'no candidate')
+   ('clean', 14, 10, 'Verified', False, np.float64(312.0957800615896), None, 'no candidate')
+   ('clean', 14, -10, 'Verified', False, np.float64(292.0957800615896), None, 'no candidate')
+   ('clean', 14, 30, 'Verified', False, np.float64(332.47587159883443), None, 'no candidate')
+   ('clean', 14, -30, 'Verified', False, np.float64(272.0957800615896), None, 'no candidate')
+   ('clean', 14, 100, 'Uncertain: contains another switch during settling (split)', 'Uncertain: switch inside transition of previous candidate', np.float64(297.62783339191566), np.float64(105.29706330228555), None)
+   ('clean', 14, -100, 'Verified', False, np.float64(202.0957800615896), None, 'no candidate')
+   ('clean', 18, 10, 'Verified', False, np.float64(312.0957800615896), None, 'no candidate')
+   ('clean', 18, -10, 'Verified', False, np.float64(292.0957800615896), None, 'no candidate')
+   ('clean', 18, 30, 'Uncertain: contains another switch during settling (split)', 'Uncertain: switch inside transition of previous candidate', np.float64(299.75626861884194), np.float64(32.71960297999249), None)
+   ('clean', 18, -30, 'Verified', False, np.float64(272.0957800615896), None, 'no candidate')
+   ('clean', 18, 100, 'Uncertain: contains another switch during settling (split)', 'Uncertain: switch inside transition of previous candidate', np.float64(300.20529371420884), np.float64(102.71960297999237), None)
+   ('clean', 18, -100, 'Verified', False, np.float64(202.0957800615896), None, 'no candidate')
+   ('clean', 25, 10, 'Verified', False, np.float64(312.0957800615896), None, 'no candidate')
+   ('clean', 25, -10, 'Verified', False, np.float64(292.0957800615896), None, 'no candidate')
+   ('clean', 25, 30, 'Uncertain: contains another switch during settling (split)', 'Uncertain: switch inside transition of previous candidate', np.float64(301.6289784630968), np.float64(30.846893135737616), None)
+   ('clean', 25, -30, 'Verified', False, np.float64(272.0957800615896), None, 'no candidate')
+   ('clean', 25, 100, 'Uncertain: contains another switch during settling (split)', 'Uncertain: switch inside transition of previous candidate', np.float64(302.07800355846365), np.float64(100.84689313573756), None)
+   ('clean', 25, -100, 'Verified', False, np.float64(202.0957800615896), None, 'no candidate')
+   ('clean', 40, 10, 'Uncertain: contains another switch during settling (split)', 'Uncertain: switch inside transition of previous candidate', np.float64(300.58311544591334), np.float64(10.069517221880858), None)
+   ('clean', 40, -10, 'Verified', False, np.float64(290.65263266779414), None, 'no candidate')
+   ('clean', 40, 30, 'Uncertain: contains another switch during settling (split)', 'Uncertain: switch inside transition of previous candidate', np.float64(300.58311544591334), np.float64(30.069517221880858), None)
+   ('clean', 40, -30, 'Verified', False, np.float64(270.65263266779414), None, 'no candidate')
+   ('clean', 40, 100, 'Uncertain: contains another switch during settling (split)', 'Uncertain: switch inside transition of previous candidate', np.float64(300.58311544591317), np.float64(100.06951722188086), None)
+   ('clean', 40, -100, 'Verified', False, np.float64(200.65263266779414), None, 'no candidate')
+   ('noisy', 10, 10, 'Verified', False, np.float64(312.32363805554047), None, 'no candidate')
+   ('noisy', 10, -10, 'Verified', False, np.float64(292.34369495789576), None, 'no candidate')
+   ('noisy', 10, 30, 'Verified', False, np.float64(332.3028023925145), None, 'no candidate')
+   ('noisy', 10, -30, 'Verified', False, np.float64(272.3629730995805), None, 'no candidate')
+   ('noisy', 10, 100, 'Uncertain: contains another switch during settling (split)', 'Uncertain: switch inside transition of previous candidate', np.float64(298.3400502387383), np.float64(104.05081525343508), None)
+   ('noisy', 10, -100, 'Verified', False, np.float64(202.35249176993455), None, 'no candidate')
+   ('noisy', 14, 10, 'Verified', False, np.float64(312.32363805554047), None, 'no candidate')
+   ('noisy', 14, -10, 'Verified', False, np.float64(292.34369495789576), None, 'no candidate')
+   ('noisy', 14, 30, 'Verified', False, np.float64(332.3028023925145), None, 'no candidate')
+   ('noisy', 14, -30, 'Verified', False, np.float64(272.3629730995805), None, 'no candidate')
+   ('noisy', 14, 100, 'Uncertain: contains another switch during settling (split)', 'Uncertain: switch inside transition of previous candidate', np.float64(293.4564332637731), np.float64(108.93443222840028), None)
+   ('noisy', 14, -100, 'Verified', False, np.float64(202.35249176993455), None, 'no candidate')
+   ('noisy', 18, 10, 'Verified', False, np.float64(312.32363805554047), None, 'no candidate')
+   ('noisy', 18, -10, 'Verified', False, np.float64(292.34369495789576), None, 'no candidate')
+   ('noisy', 18, 30, 'Uncertain: contains another switch during settling (split)', 'Uncertain: switch inside transition of previous candidate', np.float64(299.2595550507435), np.float64(33.04324734177101), None)
+   ('noisy', 18, -30, 'Verified', False, np.float64(272.3629730995805), None, 'no candidate')
+   ('noisy', 18, 100, 'Uncertain: contains another switch during settling (split)', 'Uncertain: switch inside transition of previous candidate', np.float64(299.35157192885754), np.float64(103.03929356331582), None)
+   ('noisy', 18, -100, 'Verified', False, np.float64(202.35249176993455), None, 'no candidate')
+   ('noisy', 25, 10, 'Verified', False, np.float64(312.32363805554047), None, 'no candidate')
+   ('noisy', 25, -10, 'Verified', False, np.float64(292.34369495789576), None, 'no candidate')
+   ('noisy', 25, 30, 'Uncertain: contains another switch during settling (split)', 'Uncertain: switch inside transition of previous candidate', np.float64(300.9469160629347), np.float64(31.35588632957979), None)
+   ('noisy', 25, -30, 'Verified', False, np.float64(272.3629730995805), None, 'no candidate')
+   ('noisy', 25, 100, 'Uncertain: contains another switch during settling (split)', 'Uncertain: switch inside transition of previous candidate', np.float64(301.6282349169801), np.float64(100.76263057519327), None)
+   ('noisy', 25, -100, 'Verified', False, np.float64(202.35249176993455), None, 'no candidate')
+   ('noisy', 40, 10, 'Uncertain: contains another switch during settling (split)', 'Uncertain: switch inside transition of previous candidate', np.float64(300.86857122681715), np.float64(9.906832860630288), None)
+   ('noisy', 40, -10, 'Verified', False, np.float64(290.7853270518076), None, 'no candidate')
+   ('noisy', 40, 30, 'Uncertain: contains another switch during settling (split)', 'Uncertain: switch inside transition of previous candidate', np.float64(300.8700828589286), np.float64(29.90475344148348), None)
+   ('noisy', 40, -30, 'Verified', False, np.float64(270.80460519349236), None, 'no candidate')
+   ('noisy', 40, 100, 'Uncertain: contains another switch during settling (split)', 'Uncertain: switch inside transition of previous candidate', np.float64(300.87537357131856), np.float64(99.8974754744695), None)
+   ('noisy', 40, -100, 'Verified', False, np.float64(200.79412386384644), None, 'no candidate')
+
+M4 (nz, tau, P, ON_status, n_extra, extra_dPs, OFF_during_status, why, extras, OFF_after_status, extras):
+   ('clean', 0.2, 100, 'Verified', 0, [], False, 'no candidate', 0, 'Verified', 0)
+   ('clean', 0.2, 400, 'Uncertain: unsteady post-window', 0, [], False, 'no candidate', 0, 'Verified', 0)
+   ('clean', 0.2, 1000, 'Uncertain: unsteady post-window', 0, [], False, 'no candidate', 0, 'Verified', 0)
+   ('clean', 0.3, 100, 'Uncertain: unsteady post-window', 0, [], False, 'no candidate', 0, 'Verified', 0)
+   ('clean', 0.3, 400, 'Uncertain: unsteady post-window', 0, [], False, 'no candidate', 0, 'Verified', 0)
+   ('clean', 0.3, 1000, 'Uncertain: unsteady post-window', 0, [], False, 'no candidate', 0, 'Verified', 0)
+   ('clean', 0.4, 100, 'Uncertain: unsteady post-window', 0, [], False, 'no candidate', 0, 'Verified', 0)
+   ('clean', 0.4, 400, 'Uncertain: unsteady post-window', 0, [], False, 'no candidate', 0, 'Verified', 0)
+   ('clean', 0.4, 1000, 'Uncertain: unsteady post-window', 0, [], False, 'no candidate', 0, 'Verified', 0)
+   ('n1', 0.2, 100, 'Verified', 0, [], False, 'no candidate', 0, 'Verified', 0)
+   ('n1', 0.2, 400, 'Uncertain: unsteady post-window', 0, [], False, 'no candidate', 0, 'Verified', 0)
+   ('n1', 0.2, 1000, 'Uncertain: unsteady post-window', 0, [], False, 'no candidate', 0, 'Verified', 0)
+   ('n1', 0.3, 100, 'Uncertain: unsteady post-window', 0, [], False, 'no candidate', 0, 'Verified', 0)
+   ('n1', 0.3, 400, 'Uncertain: unsteady post-window', 0, [], False, 'no candidate', 0, 'Verified', 0)
+   ('n1', 0.3, 1000, 'Uncertain: unsteady post-window', 0, [], False, 'no candidate', 0, 'Verified', 0)
+   ('n1', 0.4, 100, 'Uncertain: unsteady post-window', 0, [], False, 'no candidate', 0, 'Verified', 0)
+   ('n1', 0.4, 400, 'Uncertain: unsteady post-window', 0, [], False, 'no candidate', 0, 'Verified', 0)
+   ('n1', 0.4, 1000, 'Uncertain: unsteady post-window', 0, [], False, 'no candidate', 0, 'Verified', 0)
+   ('n2', 0.2, 100, 'Verified', 0, [], False, 'no candidate', 0, 'Verified', 0)
+   ('n2', 0.2, 400, 'Verified', 0, [], False, 'no candidate', 0, 'Verified', 0)
+   ('n2', 0.2, 1000, 'Uncertain: unsteady post-window', 0, [], False, 'no candidate', 0, 'Verified', 0)
+   ('n2', 0.3, 100, 'Verified', 0, [], False, 'no candidate', 0, 'Verified', 0)
+   ('n2', 0.3, 400, 'Uncertain: unsteady post-window', 0, [], False, 'no candidate', 0, 'Verified', 0)
+   ('n2', 0.3, 1000, 'Uncertain: unsteady post-window', 0, [], False, 'no candidate', 0, 'Verified', 0)
+   ('n2', 0.4, 100, 'Uncertain: unsteady post-window', 0, [], False, 'no candidate', 0, 'Verified', 0)
+   ('n2', 0.4, 400, 'Uncertain: unsteady post-window', 0, [], False, 'no candidate', 0, 'Verified', 0)
+   ('n2', 0.4, 1000, 'Uncertain: unsteady post-window', 0, [], False, 'no candidate', 0, 'Verified', 0)

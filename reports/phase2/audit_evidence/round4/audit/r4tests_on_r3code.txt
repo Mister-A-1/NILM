@@ -1,0 +1,3 @@
+FAILED tests/phase2/test_p2_round4.py::test_r4_motor_run_up_one_on_row_never_verified[runup7]
+23 failed, 144 passed in 15.40s
+C:\Users\Lenovo\AppData\Local\Temp\claude\7e41250e0cd34b5a\f0fd9a93-af73-4fa3-ab03-372e95ef93cc\scratchpad\audit_r4\r3code\phase2\__init__.py

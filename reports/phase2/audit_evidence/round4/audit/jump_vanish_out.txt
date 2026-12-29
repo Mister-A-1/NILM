@@ -1,0 +1,4 @@
+significant (non-excluded, NMS) jumps: 538; without a listed row within 5 cycles: 3
+run 66 f=59.98 base=400.0 nz=flicker+white jump cycle 104 K=-435.4 S=435.2 min_dp=6.2: no listed row; table statuses nearby: ['Rejected: gradual change (within transition of adjacent candidate)']
+run 98 f=60.0 base=2500.0 nz=flicker+white jump cycle 270 K=-7.3 S=7.1 min_dp=5.9: no listed row; table statuses nearby: ['Rejected: below minimum ΔP (jump without CUSUM alarm, steady level unchanged)']
+run 170 f=60.0 base=2500.0 nz=flicker+white jump cycle 313 K=+6.9 S=6.6 min_dp=6.6: no listed row; table statuses nearby: ['Rejected: below minimum ΔP (jump without CUSUM alarm, steady level unchanged)']

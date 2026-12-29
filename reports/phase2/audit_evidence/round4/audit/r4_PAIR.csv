@@ -1,0 +1,719 @@
+fam,case,kind,t,true_dp,outcome,dp,sign_ok,status
+PAIR,PAIR 30/150 gap=3 nz=none,truth,2.4040064166479707,30,found,180.06002400501097,True,Uncertain: possible multiple switches within the transition
+PAIR,PAIR 30/150 gap=3 nz=none,truth,2.4540230888720456,150,lost,nan,nan,
+PAIR,PAIR 30/150 gap=3 nz=none,row,2.4402,nan,ok,180.06002400501097,nan,Uncertain: possible multiple switches within the transition
+PAIR,PAIR 30/150 gap=3 nz=white,truth,2.4074362908430063,30,found,179.82198284457536,True,Uncertain: possible multiple switches within the transition
+PAIR,PAIR 30/150 gap=3 nz=white,truth,2.457452963067081,150,lost,nan,nan,
+PAIR,PAIR 30/150 gap=3 nz=white,row,2.4089666666666667,nan,ok,179.82198284457536,nan,Uncertain: possible multiple switches within the transition
+PAIR,PAIR 30/150 gap=3 nz=flicker+white,truth,2.4052549507041565,30,found,179.053009416362,True,Verified
+PAIR,PAIR 30/150 gap=3 nz=flicker+white,truth,2.4552716229282314,150,lost,nan,nan,
+PAIR,PAIR 30/150 gap=3 nz=flicker+white,row,2.446466666666667,nan,V_dp_err,179.053009416362,nan,Verified
+PAIR,PAIR 30/150 gap=4 nz=none,truth,2.4089936704238215,30,late,180.060020464182,True,Uncertain: gradual or multi-step change
+PAIR,PAIR 30/150 gap=4 nz=none,truth,2.475682566722588,150,lost,nan,nan,
+PAIR,PAIR 30/150 gap=4 nz=none,row,2.466066666666667,nan,ok,180.060020464182,nan,Uncertain: gradual or multi-step change
+PAIR,PAIR 30/150 gap=4 nz=white,truth,2.4095350693799076,30,late,179.79738882537868,True,Uncertain: gradual or multi-step change
+PAIR,PAIR 30/150 gap=4 nz=white,truth,2.476223965678674,150,lost,nan,nan,
+PAIR,PAIR 30/150 gap=4 nz=white,row,2.4684666666666666,nan,ok,179.79738882537868,nan,Uncertain: gradual or multi-step change
+PAIR,PAIR 30/150 gap=4 nz=flicker+white,truth,2.404803484508808,30,found,27.998012910060538,True,Uncertain: background ramp; ΔP from jump; contains another switch during settling (split)
+PAIR,PAIR 30/150 gap=4 nz=flicker+white,truth,2.4714923808075744,150,found,148.18614431080687,True,Uncertain: switch inside transition of previous candidate
+PAIR,PAIR 30/150 gap=4 nz=flicker+white,row,2.3874,nan,ok,27.998012910060538,nan,Uncertain: background ramp; ΔP from jump; contains another switch during settling (split)
+PAIR,PAIR 30/150 gap=4 nz=flicker+white,row,2.4707666666666666,nan,ok,148.18614431080687,nan,Uncertain: switch inside transition of previous candidate
+PAIR,PAIR 30/150 gap=5 nz=none,truth,2.409037390515564,30,found,30.060160456136146,True,Uncertain: contains another switch during settling (split)
+PAIR,PAIR 30/150 gap=5 nz=none,truth,2.492398510889022,150,found,149.99985990911887,True,Uncertain: switch inside transition of previous candidate
+PAIR,PAIR 30/150 gap=5 nz=none,row,2.4085,nan,ok,30.060160456136146,nan,Uncertain: contains another switch during settling (split)
+PAIR,PAIR 30/150 gap=5 nz=none,row,2.4918666666666667,nan,ok,149.99985990911887,nan,Uncertain: switch inside transition of previous candidate
+PAIR,PAIR 30/150 gap=5 nz=white,truth,2.4053346157826354,30,found,30.117171530609767,True,Uncertain: contains another switch during settling (split)
+PAIR,PAIR 30/150 gap=5 nz=white,truth,2.4886957361560933,150,found,149.9192838260201,True,Uncertain: switch inside transition of previous candidate
+PAIR,PAIR 30/150 gap=5 nz=white,row,2.4070666666666667,nan,ok,30.117171530609767,nan,Uncertain: contains another switch during settling (split)
+PAIR,PAIR 30/150 gap=5 nz=white,row,2.4737666666666667,nan,ok,149.9192838260201,nan,Uncertain: switch inside transition of previous candidate
+PAIR,PAIR 30/150 gap=5 nz=flicker+white,truth,2.4031687358034683,30,found,26.63033990113388,True,Uncertain: transient after switch (inrush or another switch; ΔP = settled change); contains another switch during settling (split)
+PAIR,PAIR 30/150 gap=5 nz=flicker+white,truth,2.4865298561769262,150,found,152.05972805901013,True,Uncertain: switch inside transition of previous candidate
+PAIR,PAIR 30/150 gap=5 nz=flicker+white,row,2.395366666666667,nan,ok,26.63033990113388,nan,Uncertain: transient after switch (inrush or another switch; ΔP = settled change); contains another switch during settling (split)
+PAIR,PAIR 30/150 gap=5 nz=flicker+white,row,2.4787333333333335,nan,ok,152.05972805901013,nan,Uncertain: switch inside transition of previous candidate
+PAIR,PAIR 30/150 gap=6 nz=none,truth,2.4097879284913333,30,found,30.06014903822893,True,Uncertain: contains another switch during settling (split)
+PAIR,PAIR 30/150 gap=6 nz=none,truth,2.5098212729394827,150,found,149.9998745782259,True,Uncertain: switch inside transition of previous candidate
+PAIR,PAIR 30/150 gap=6 nz=none,row,2.4029666666666665,nan,ok,30.06014903822893,nan,Uncertain: contains another switch during settling (split)
+PAIR,PAIR 30/150 gap=6 nz=none,row,2.503,nan,ok,149.9998745782259,nan,Uncertain: switch inside transition of previous candidate
+PAIR,PAIR 30/150 gap=6 nz=white,truth,2.406984739414966,30,found,29.45442969060889,True,Uncertain: contains another switch during settling (split)
+PAIR,PAIR 30/150 gap=6 nz=white,truth,2.5070180838631155,150,found,150.51989353262934,True,Uncertain: switch inside transition of previous candidate
+PAIR,PAIR 30/150 gap=6 nz=white,row,2.4015333333333335,nan,ok,29.45442969060889,nan,Uncertain: contains another switch during settling (split)
+PAIR,PAIR 30/150 gap=6 nz=white,row,2.5016,nan,ok,150.51989353262934,nan,Uncertain: switch inside transition of previous candidate
+PAIR,PAIR 30/150 gap=6 nz=flicker+white,truth,2.402417104688726,30,found,32.38251674725552,True,Uncertain: contains another switch during settling (split)
+PAIR,PAIR 30/150 gap=6 nz=flicker+white,truth,2.5024504491368753,150,found,150.54328726390304,True,Uncertain: switch inside transition of previous candidate
+PAIR,PAIR 30/150 gap=6 nz=flicker+white,row,2.3986666666666667,nan,ok,32.38251674725552,nan,Uncertain: contains another switch during settling (split)
+PAIR,PAIR 30/150 gap=6 nz=flicker+white,row,2.4987,nan,ok,150.54328726390304,nan,Uncertain: switch inside transition of previous candidate
+PAIR,PAIR 30/150 gap=7 nz=none,truth,2.403372969929623,30,found,30.060179811972603,True,Uncertain: contains another switch during settling (split)
+PAIR,PAIR 30/150 gap=7 nz=none,truth,2.5200785384524638,150,found,149.9998435810071,True,Uncertain: switch inside transition of previous candidate
+PAIR,PAIR 30/150 gap=7 nz=none,row,2.3966333333333334,nan,ok,30.060179811972603,nan,Uncertain: contains another switch during settling (split)
+PAIR,PAIR 30/150 gap=7 nz=none,row,2.513333333333333,nan,ok,149.9998435810071,nan,Uncertain: switch inside transition of previous candidate
+PAIR,PAIR 30/150 gap=7 nz=white,truth,2.408396397079934,30,found,30.48125338577745,True,Uncertain: contains another switch during settling (split)
+PAIR,PAIR 30/150 gap=7 nz=white,truth,2.525101965602775,150,found,149.43064502870527,True,Uncertain: switch inside transition of previous candidate
+PAIR,PAIR 30/150 gap=7 nz=white,row,2.4030666666666667,nan,ok,30.48125338577745,nan,Uncertain: contains another switch during settling (split)
+PAIR,PAIR 30/150 gap=7 nz=white,row,2.5198,nan,ok,149.43064502870527,nan,Uncertain: switch inside transition of previous candidate
+PAIR,PAIR 30/150 gap=7 nz=flicker+white,truth,2.405852590178087,30,found,29.09978981857148,True,Uncertain: contains another switch during settling (split)
+PAIR,PAIR 30/150 gap=7 nz=flicker+white,truth,2.522558158700928,150,found,149.58250104173953,True,Uncertain: switch inside transition of previous candidate
+PAIR,PAIR 30/150 gap=7 nz=flicker+white,row,2.4036333333333335,nan,ok,29.09978981857148,nan,Uncertain: contains another switch during settling (split)
+PAIR,PAIR 30/150 gap=7 nz=flicker+white,row,2.5203333333333333,nan,ok,149.58250104173953,nan,Uncertain: switch inside transition of previous candidate
+PAIR,PAIR 30/150 gap=8 nz=none,truth,2.406010416994197,30,found,30.060121412682065,True,Uncertain: contains another switch during settling (split)
+PAIR,PAIR 30/150 gap=8 nz=none,truth,2.5393882095917295,150,found,149.99989866140686,True,Uncertain: switch inside transition of previous candidate
+PAIR,PAIR 30/150 gap=8 nz=none,row,2.4059333333333335,nan,ok,30.060121412682065,nan,Uncertain: contains another switch during settling (split)
+PAIR,PAIR 30/150 gap=8 nz=none,row,2.5393333333333334,nan,ok,149.99989866140686,nan,Uncertain: switch inside transition of previous candidate
+PAIR,PAIR 30/150 gap=8 nz=white,truth,2.413247199603016,30,found,30.44741435361516,True,Uncertain: contains another switch during settling (split)
+PAIR,PAIR 30/150 gap=8 nz=white,truth,2.5466249922005484,150,found,149.67282021759183,True,Uncertain: switch inside transition of previous candidate
+PAIR,PAIR 30/150 gap=8 nz=white,row,2.4080333333333335,nan,ok,30.44741435361516,nan,Uncertain: contains another switch during settling (split)
+PAIR,PAIR 30/150 gap=8 nz=white,row,2.5414333333333334,nan,ok,149.67282021759183,nan,Uncertain: switch inside transition of previous candidate
+PAIR,PAIR 30/150 gap=8 nz=flicker+white,truth,2.404273294662913,30,found,31.417799854091186,True,Uncertain: contains another switch during settling (split)
+PAIR,PAIR 30/150 gap=8 nz=flicker+white,truth,2.5376510872604454,150,found,151.92011048996096,True,Uncertain: switch inside transition of previous candidate
+PAIR,PAIR 30/150 gap=8 nz=flicker+white,row,2.4034,nan,ok,31.417799854091186,nan,Uncertain: contains another switch during settling (split)
+PAIR,PAIR 30/150 gap=8 nz=flicker+white,row,2.536766666666667,nan,ok,151.92011048996096,nan,Uncertain: switch inside transition of previous candidate
+PAIR,PAIR 30/150 gap=10 nz=none,truth,2.4115302064072335,30,found,30.060104694389793,True,Uncertain: contains another switch during settling (split)
+PAIR,PAIR 30/150 gap=10 nz=none,truth,2.5782524471541493,150,found,149.99991102070317,True,Uncertain: switch inside transition of previous candidate
+PAIR,PAIR 30/150 gap=10 nz=none,row,2.410833333333333,nan,ok,30.060104694389793,nan,Uncertain: contains another switch during settling (split)
+PAIR,PAIR 30/150 gap=10 nz=none,row,2.577566666666667,nan,ok,149.99991102070317,nan,Uncertain: switch inside transition of previous candidate
+PAIR,PAIR 30/150 gap=10 nz=white,truth,2.4033472356898744,30,found,28.79233436119432,True,Uncertain: contains another switch during settling (split)
+PAIR,PAIR 30/150 gap=10 nz=white,truth,2.57006947643679,150,found,150.90905290741068,True,Uncertain: switch inside transition of previous candidate
+PAIR,PAIR 30/150 gap=10 nz=white,row,2.3938,nan,ok,28.79233436119432,nan,Uncertain: contains another switch during settling (split)
+PAIR,PAIR 30/150 gap=10 nz=white,row,2.5605333333333333,nan,ok,150.90905290741068,nan,Uncertain: switch inside transition of previous candidate
+PAIR,PAIR 30/150 gap=10 nz=flicker+white,truth,2.4147511412051452,30,found,30.36016573644565,True,Uncertain: contains another switch during settling (split)
+PAIR,PAIR 30/150 gap=10 nz=flicker+white,truth,2.581473381952061,150,found,147.1578517233727,True,Uncertain: switch inside transition of previous candidate
+PAIR,PAIR 30/150 gap=10 nz=flicker+white,row,2.4128333333333334,nan,ok,30.36016573644565,nan,Uncertain: contains another switch during settling (split)
+PAIR,PAIR 30/150 gap=10 nz=flicker+white,row,2.5795333333333335,nan,ok,147.1578517233727,nan,Uncertain: switch inside transition of previous candidate
+PAIR,PAIR 150/30 gap=3 nz=none,truth,2.4019082196962973,150,found,180.06002182462703,True,Uncertain: possible multiple switches within the transition
+PAIR,PAIR 150/30 gap=3 nz=none,truth,2.451924891920372,30,lost,nan,nan,
+PAIR,PAIR 150/30 gap=3 nz=none,row,2.4378,nan,ok,180.06002182462703,nan,Uncertain: possible multiple switches within the transition
+PAIR,PAIR 150/30 gap=3 nz=white,truth,2.4121253151270237,150,found,179.77341814470742,True,Uncertain: possible multiple switches within the transition
+PAIR,PAIR 150/30 gap=3 nz=white,truth,2.4621419873510986,30,lost,nan,nan,
+PAIR,PAIR 150/30 gap=3 nz=white,row,2.411366666666667,nan,ok,179.77341814470742,nan,Uncertain: possible multiple switches within the transition
+PAIR,PAIR 150/30 gap=3 nz=flicker+white,truth,2.4085131249522007,150,found,175.6796525475637,True,Uncertain: background ramp; possible multiple switches within the transition; ΔP from jump
+PAIR,PAIR 150/30 gap=3 nz=flicker+white,truth,2.4585297971762756,30,lost,nan,nan,
+PAIR,PAIR 150/30 gap=3 nz=flicker+white,row,2.4059333333333335,nan,ok,175.6796525475637,nan,Uncertain: background ramp; possible multiple switches within the transition; ΔP from jump
+PAIR,PAIR 150/30 gap=4 nz=none,truth,2.401860321241312,150,found,180.06001503668006,True,Uncertain: gradual or multi-step change
+PAIR,PAIR 150/30 gap=4 nz=none,truth,2.4685492175400783,30,lost,nan,nan,
+PAIR,PAIR 150/30 gap=4 nz=none,row,2.3953,nan,ok,180.06001503668006,nan,Uncertain: gradual or multi-step change
+PAIR,PAIR 150/30 gap=4 nz=white,truth,2.407633711403889,150,found,179.93496830286222,True,Uncertain: gradual or multi-step change
+PAIR,PAIR 150/30 gap=4 nz=white,truth,2.474322607702655,30,lost,nan,nan,
+PAIR,PAIR 150/30 gap=4 nz=white,row,2.3981333333333335,nan,ok,179.93496830286222,nan,Uncertain: gradual or multi-step change
+PAIR,PAIR 150/30 gap=4 nz=flicker+white,truth,2.4068451670708604,150,found,144.43939340608813,True,Uncertain: background ramp; ΔP from jump; contains another switch during settling (split)
+PAIR,PAIR 150/30 gap=4 nz=flicker+white,truth,2.473534063369627,30,found,27.684146079949414,True,Uncertain: switch inside transition of previous candidate
+PAIR,PAIR 150/30 gap=4 nz=flicker+white,row,2.3926,nan,ok,144.43939340608813,nan,Uncertain: background ramp; ΔP from jump; contains another switch during settling (split)
+PAIR,PAIR 150/30 gap=4 nz=flicker+white,row,2.4926333333333335,nan,ok,27.684146079949414,nan,Uncertain: switch inside transition of previous candidate
+PAIR,PAIR 150/30 gap=5 nz=none,truth,2.4076315242252297,150,found,150.06001884848126,True,Uncertain: contains another switch during settling (split)
+PAIR,PAIR 150/30 gap=5 nz=none,truth,2.4909926445986876,30,found,29.999999014238256,True,Uncertain: switch inside transition of previous candidate
+PAIR,PAIR 150/30 gap=5 nz=none,row,2.405866666666667,nan,ok,150.06001884848126,nan,Uncertain: contains another switch during settling (split)
+PAIR,PAIR 150/30 gap=5 nz=none,row,2.4892333333333334,nan,ok,29.999999014238256,nan,Uncertain: switch inside transition of previous candidate
+PAIR,PAIR 150/30 gap=5 nz=white,truth,2.4106195765366456,150,found,148.4209228199794,True,Uncertain: contains another switch during settling (split)
+PAIR,PAIR 150/30 gap=5 nz=white,truth,2.4939806969101035,30,found,31.312995141664487,True,Uncertain: switch inside transition of previous candidate
+PAIR,PAIR 150/30 gap=5 nz=white,row,2.4033,nan,ok,148.4209228199794,nan,Uncertain: contains another switch during settling (split)
+PAIR,PAIR 150/30 gap=5 nz=white,row,2.486666666666667,nan,ok,31.312995141664487,nan,Uncertain: switch inside transition of previous candidate
+PAIR,PAIR 150/30 gap=5 nz=flicker+white,truth,2.4081458337511363,150,found,150.9626959193074,True,Uncertain: next candidate too close; contains another switch during settling (split)
+PAIR,PAIR 150/30 gap=5 nz=flicker+white,truth,2.491506954124594,30,found,29.182437842000127,True,Uncertain: switch inside transition of previous candidate
+PAIR,PAIR 150/30 gap=5 nz=flicker+white,row,2.4,nan,ok,150.9626959193074,nan,Uncertain: next candidate too close; contains another switch during settling (split)
+PAIR,PAIR 150/30 gap=5 nz=flicker+white,row,2.4833333333333334,nan,ok,29.182437842000127,nan,Uncertain: switch inside transition of previous candidate
+PAIR,PAIR 150/30 gap=6 nz=none,truth,2.403369544739053,150,found,150.06000988245046,True,Uncertain: contains another switch during settling (split)
+PAIR,PAIR 150/30 gap=6 nz=none,truth,2.5034028891872024,30,found,30.000006389264627,True,Uncertain: switch inside transition of previous candidate
+PAIR,PAIR 150/30 gap=6 nz=none,row,2.3969,nan,ok,150.06000988245046,nan,Uncertain: contains another switch during settling (split)
+PAIR,PAIR 150/30 gap=6 nz=none,row,2.4969333333333332,nan,ok,30.000006389264627,nan,Uncertain: switch inside transition of previous candidate
+PAIR,PAIR 150/30 gap=6 nz=white,truth,2.411550188063463,150,found,150.18675011492792,True,Uncertain: contains another switch during settling (split)
+PAIR,PAIR 150/30 gap=6 nz=white,truth,2.5115835325116125,30,found,30.050143478071277,True,Uncertain: switch inside transition of previous candidate
+PAIR,PAIR 150/30 gap=6 nz=white,row,2.402433333333333,nan,ok,150.18675011492792,nan,Uncertain: contains another switch during settling (split)
+PAIR,PAIR 150/30 gap=6 nz=white,row,2.502466666666667,nan,ok,30.050143478071277,nan,Uncertain: switch inside transition of previous candidate
+PAIR,PAIR 150/30 gap=6 nz=flicker+white,truth,2.407535070930406,150,found,153.6619447326907,True,Uncertain: background ramp; ΔP from jump; contains another switch during settling (split)
+PAIR,PAIR 150/30 gap=6 nz=flicker+white,truth,2.5075684153785556,30,found,30.590599147229568,True,Uncertain: switch inside transition of previous candidate
+PAIR,PAIR 150/30 gap=6 nz=flicker+white,row,2.3981333333333335,nan,ok,153.6619447326907,nan,Uncertain: background ramp; ΔP from jump; contains another switch during settling (split)
+PAIR,PAIR 150/30 gap=6 nz=flicker+white,row,2.4981666666666666,nan,ok,30.590599147229568,nan,Uncertain: switch inside transition of previous candidate
+PAIR,PAIR 150/30 gap=7 nz=none,truth,2.40930337548739,150,found,150.06001043868594,True,Uncertain: contains another switch during settling (split)
+PAIR,PAIR 150/30 gap=7 nz=none,truth,2.526008944010231,30,found,30.00000431210742,True,Uncertain: switch inside transition of previous candidate
+PAIR,PAIR 150/30 gap=7 nz=none,row,2.4101,nan,ok,150.06001043868594,nan,Uncertain: contains another switch during settling (split)
+PAIR,PAIR 150/30 gap=7 nz=none,row,2.5101333333333335,nan,ok,30.00000431210742,nan,Uncertain: switch inside transition of previous candidate
+PAIR,PAIR 150/30 gap=7 nz=white,truth,2.4135599831966172,150,found,149.77331086305958,True,Uncertain: contains another switch during settling (split)
+PAIR,PAIR 150/30 gap=7 nz=white,truth,2.530265551719458,30,found,30.263998986726165,True,Uncertain: switch inside transition of previous candidate
+PAIR,PAIR 150/30 gap=7 nz=white,row,2.400733333333333,nan,ok,149.77331086305958,nan,Uncertain: contains another switch during settling (split)
+PAIR,PAIR 150/30 gap=7 nz=white,row,2.5174666666666665,nan,ok,30.263998986726165,nan,Uncertain: switch inside transition of previous candidate
+PAIR,PAIR 150/30 gap=7 nz=flicker+white,truth,2.404439874577178,150,found,151.79001073520192,True,Uncertain: background ramp; ΔP from jump; contains another switch during settling (split)
+PAIR,PAIR 150/30 gap=7 nz=flicker+white,truth,2.5211454431000186,30,found,32.950070584364084,True,Uncertain: switch inside transition of previous candidate
+PAIR,PAIR 150/30 gap=7 nz=flicker+white,row,2.395166666666667,nan,ok,151.79001073520192,nan,Uncertain: background ramp; ΔP from jump; contains another switch during settling (split)
+PAIR,PAIR 150/30 gap=7 nz=flicker+white,row,2.528566666666667,nan,ok,32.950070584364084,nan,Uncertain: switch inside transition of previous candidate
+PAIR,PAIR 150/30 gap=8 nz=none,truth,2.40704450821455,150,found,150.0600273973953,True,Uncertain: contains another switch during settling (split)
+PAIR,PAIR 150/30 gap=8 nz=none,truth,2.5404223008120823,30,found,29.999992960170175,True,Uncertain: switch inside transition of previous candidate
+PAIR,PAIR 150/30 gap=8 nz=none,row,2.3978,nan,ok,150.0600273973953,nan,Uncertain: contains another switch during settling (split)
+PAIR,PAIR 150/30 gap=8 nz=none,row,2.5311666666666666,nan,ok,29.999992960170175,nan,Uncertain: switch inside transition of previous candidate
+PAIR,PAIR 150/30 gap=8 nz=white,truth,2.402799603217387,150,found,149.66284528903043,True,Uncertain: contains another switch during settling (split)
+PAIR,PAIR 150/30 gap=8 nz=white,truth,2.5361773958149194,30,found,30.453913349281038,True,Uncertain: switch inside transition of previous candidate
+PAIR,PAIR 150/30 gap=8 nz=white,row,2.3890666666666664,nan,ok,149.66284528903043,nan,Uncertain: contains another switch during settling (split)
+PAIR,PAIR 150/30 gap=8 nz=white,row,2.522466666666667,nan,ok,30.453913349281038,nan,Uncertain: switch inside transition of previous candidate
+PAIR,PAIR 150/30 gap=8 nz=flicker+white,truth,2.4003046344389465,150,found,148.998190188227,True,Uncertain: contains another switch during settling (split)
+PAIR,PAIR 150/30 gap=8 nz=flicker+white,truth,2.533682427036479,30,found,31.113620115806043,True,Uncertain: switch inside transition of previous candidate
+PAIR,PAIR 150/30 gap=8 nz=flicker+white,row,2.3927,nan,ok,148.998190188227,nan,Uncertain: contains another switch during settling (split)
+PAIR,PAIR 150/30 gap=8 nz=flicker+white,row,2.5261,nan,ok,31.113620115806043,nan,Uncertain: switch inside transition of previous candidate
+PAIR,PAIR 150/30 gap=10 nz=none,truth,2.403188246742798,150,found,149.99990507507107,True,Uncertain: closely spaced switches (ΔP from jump)
+PAIR,PAIR 150/30 gap=10 nz=none,truth,2.5699104874897136,30,found,29.999941222400594,True,Uncertain: closely spaced switches (ΔP from jump)
+PAIR,PAIR 150/30 gap=10 nz=none,row,2.3924666666666665,nan,ok,149.99990507507107,nan,Uncertain: closely spaced switches (ΔP from jump)
+PAIR,PAIR 150/30 gap=10 nz=none,row,2.5591666666666666,nan,ok,29.999941222400594,nan,Uncertain: closely spaced switches (ΔP from jump)
+PAIR,PAIR 150/30 gap=10 nz=white,truth,2.40489776173539,150,found,150.3832356413418,True,Uncertain: contains another switch during settling (split)
+PAIR,PAIR 150/30 gap=10 nz=white,truth,2.5716200024823057,30,found,30.196813639899574,True,Uncertain: switch inside transition of previous candidate
+PAIR,PAIR 150/30 gap=10 nz=white,row,2.4053333333333335,nan,ok,150.3832356413418,nan,Uncertain: contains another switch during settling (split)
+PAIR,PAIR 150/30 gap=10 nz=white,row,2.5553666666666666,nan,ok,30.196813639899574,nan,Uncertain: switch inside transition of previous candidate
+PAIR,PAIR 150/30 gap=10 nz=flicker+white,truth,2.41103531708998,150,found,153.0496926852859,True,Uncertain: closely spaced switches (ΔP from jump)
+PAIR,PAIR 150/30 gap=10 nz=flicker+white,truth,2.577757557836896,30,found,31.20463432456222,True,Uncertain: closely spaced switches (ΔP from jump)
+PAIR,PAIR 150/30 gap=10 nz=flicker+white,row,2.4015666666666666,nan,ok,153.0496926852859,nan,Uncertain: closely spaced switches (ΔP from jump)
+PAIR,PAIR 150/30 gap=10 nz=flicker+white,row,2.584966666666667,nan,ok,31.20463432456222,nan,Uncertain: closely spaced switches (ΔP from jump)
+PAIR,PAIR 200/-60 gap=3 nz=none,truth,2.413628580185712,200,found,140.04667848281247,True,Uncertain: transient after switch (inrush or another switch; ΔP = settled change)
+PAIR,PAIR 200/-60 gap=3 nz=none,truth,2.463645252409787,-60,lost,nan,nan,
+PAIR,PAIR 200/-60 gap=3 nz=none,row,2.4046,nan,ok,140.04667848281247,nan,Uncertain: transient after switch (inrush or another switch; ΔP = settled change)
+PAIR,PAIR 200/-60 gap=3 nz=white,truth,2.4140401783499548,200,found,140.14360326742758,True,Uncertain: transient after switch (inrush or another switch; ΔP = settled change)
+PAIR,PAIR 200/-60 gap=3 nz=white,truth,2.4640568505740297,-60,lost,nan,nan,
+PAIR,PAIR 200/-60 gap=3 nz=white,row,2.4066,nan,ok,140.14360326742758,nan,Uncertain: transient after switch (inrush or another switch; ΔP = settled change)
+PAIR,PAIR 200/-60 gap=3 nz=flicker+white,truth,2.402619697376778,200,found,140.06166638458274,True,Uncertain: background ramp; transient after switch (inrush or another switch; ΔP = settled change)
+PAIR,PAIR 200/-60 gap=3 nz=flicker+white,truth,2.452636369600853,-60,lost,nan,nan,
+PAIR,PAIR 200/-60 gap=3 nz=flicker+white,row,2.3987666666666665,nan,ok,140.06166638458274,nan,Uncertain: background ramp; transient after switch (inrush or another switch; ΔP = settled change)
+PAIR,PAIR 200/-60 gap=4 nz=none,truth,2.400277596124962,200,found,140.0466826500408,True,Uncertain: transient after switch (inrush or another switch; ΔP = settled change)
+PAIR,PAIR 200/-60 gap=4 nz=none,truth,2.4669664924237282,-60,lost,nan,nan,
+PAIR,PAIR 200/-60 gap=4 nz=none,row,2.3912666666666667,nan,ok,140.0466826500408,nan,Uncertain: transient after switch (inrush or another switch; ΔP = settled change)
+PAIR,PAIR 200/-60 gap=4 nz=white,truth,2.4124470685116766,200,found,140.09299102637578,True,Uncertain: transient after switch (inrush or another switch; ΔP = settled change)
+PAIR,PAIR 200/-60 gap=4 nz=white,truth,2.479135964810443,-60,lost,nan,nan,
+PAIR,PAIR 200/-60 gap=4 nz=white,row,2.4024,nan,ok,140.09299102637578,nan,Uncertain: transient after switch (inrush or another switch; ΔP = settled change)
+PAIR,PAIR 200/-60 gap=4 nz=flicker+white,truth,2.402427585881703,200,found,201.73523348017386,True,Uncertain: background ramp; ΔP from jump; contains another switch during settling (split)
+PAIR,PAIR 200/-60 gap=4 nz=flicker+white,truth,2.4691164821804694,-60,found,-51.94167447694599,True,Uncertain: switch inside transition of previous candidate
+PAIR,PAIR 200/-60 gap=4 nz=flicker+white,row,2.3884666666666665,nan,ok,201.73523348017386,nan,Uncertain: background ramp; ΔP from jump; contains another switch during settling (split)
+PAIR,PAIR 200/-60 gap=4 nz=flicker+white,row,2.4718,nan,ok,-51.94167447694599,nan,Uncertain: switch inside transition of previous candidate
+PAIR,PAIR 200/-60 gap=5 nz=none,truth,2.4046476492449904,200,found,200.04663074301425,True,Uncertain: contains another switch during settling (split)
+PAIR,PAIR 200/-60 gap=5 nz=none,truth,2.4880087696184483,-60,found,-59.99994831195136,True,Uncertain: switch inside transition of previous candidate
+PAIR,PAIR 200/-60 gap=5 nz=none,row,2.3943666666666665,nan,ok,200.04663074301425,nan,Uncertain: contains another switch during settling (split)
+PAIR,PAIR 200/-60 gap=5 nz=none,row,2.4777,nan,ok,-59.99994831195136,nan,Uncertain: switch inside transition of previous candidate
+PAIR,PAIR 200/-60 gap=5 nz=white,truth,2.4056555056991558,200,found,199.46185836688642,True,Uncertain: contains another switch during settling (split)
+PAIR,PAIR 200/-60 gap=5 nz=white,truth,2.4890166260726136,-60,found,-59.62386438528097,True,Uncertain: switch inside transition of previous candidate
+PAIR,PAIR 200/-60 gap=5 nz=white,row,2.3947666666666665,nan,ok,199.46185836688642,nan,Uncertain: contains another switch during settling (split)
+PAIR,PAIR 200/-60 gap=5 nz=white,row,2.4781333333333335,nan,ok,-59.62386438528097,nan,Uncertain: switch inside transition of previous candidate
+PAIR,PAIR 200/-60 gap=5 nz=flicker+white,truth,2.411414606778045,200,found,201.39527245783563,True,Uncertain: contains another switch during settling (split)
+PAIR,PAIR 200/-60 gap=5 nz=flicker+white,truth,2.4947757271515028,-60,found,-58.6095558672514,True,Uncertain: switch inside transition of previous candidate
+PAIR,PAIR 200/-60 gap=5 nz=flicker+white,row,2.4043666666666668,nan,ok,201.39527245783563,nan,Uncertain: contains another switch during settling (split)
+PAIR,PAIR 200/-60 gap=5 nz=flicker+white,row,2.4877333333333334,nan,ok,-58.6095558672514,nan,Uncertain: switch inside transition of previous candidate
+PAIR,PAIR 200/-60 gap=6 nz=none,truth,2.4125769416812,200,found,200.04666456599284,True,Uncertain: contains another switch during settling (split)
+PAIR,PAIR 200/-60 gap=6 nz=none,truth,2.5126102861293496,-60,found,-59.999978165798666,True,Uncertain: switch inside transition of previous candidate
+PAIR,PAIR 200/-60 gap=6 nz=none,row,2.4017666666666666,nan,ok,200.04666456599284,nan,Uncertain: contains another switch during settling (split)
+PAIR,PAIR 200/-60 gap=6 nz=none,row,2.5018,nan,ok,-59.999978165798666,nan,Uncertain: switch inside transition of previous candidate
+PAIR,PAIR 200/-60 gap=6 nz=white,truth,2.413328676567906,200,found,199.69240887133458,True,Uncertain: contains another switch during settling (split)
+PAIR,PAIR 200/-60 gap=6 nz=white,truth,2.5133620210160554,-60,found,-59.93760392307081,True,Uncertain: switch inside transition of previous candidate
+PAIR,PAIR 200/-60 gap=6 nz=white,row,2.407233333333333,nan,ok,199.69240887133458,nan,Uncertain: contains another switch during settling (split)
+PAIR,PAIR 200/-60 gap=6 nz=white,row,2.5072666666666668,nan,ok,-59.93760392307081,nan,Uncertain: switch inside transition of previous candidate
+PAIR,PAIR 200/-60 gap=6 nz=flicker+white,truth,2.4040652311894055,200,found,201.1962643443851,True,Uncertain: contains another switch during settling (split)
+PAIR,PAIR 200/-60 gap=6 nz=flicker+white,truth,2.504098575637555,-60,found,-62.74587109456456,True,Uncertain: switch inside transition of previous candidate
+PAIR,PAIR 200/-60 gap=6 nz=flicker+white,row,2.4006333333333334,nan,ok,201.1962643443851,nan,Uncertain: contains another switch during settling (split)
+PAIR,PAIR 200/-60 gap=6 nz=flicker+white,row,2.5006666666666666,nan,ok,-62.74587109456456,nan,Uncertain: switch inside transition of previous candidate
+PAIR,PAIR 200/-60 gap=7 nz=none,truth,2.400646291092068,200,found,200.04663817438757,True,Uncertain: contains another switch during settling (split)
+PAIR,PAIR 200/-60 gap=7 nz=none,truth,2.5173518596149087,-60,found,-59.999951841269876,True,Uncertain: switch inside transition of previous candidate
+PAIR,PAIR 200/-60 gap=7 nz=none,row,2.3971,nan,ok,200.04663817438757,nan,Uncertain: contains another switch during settling (split)
+PAIR,PAIR 200/-60 gap=7 nz=none,row,2.5138,nan,ok,-59.999951841269876,nan,Uncertain: switch inside transition of previous candidate
+PAIR,PAIR 200/-60 gap=7 nz=white,truth,2.413017432552594,200,found,199.88852386599547,True,Uncertain: contains another switch during settling (split)
+PAIR,PAIR 200/-60 gap=7 nz=white,truth,2.529723001075435,-60,found,-59.765207203377486,True,Uncertain: switch inside transition of previous candidate
+PAIR,PAIR 200/-60 gap=7 nz=white,row,2.4036333333333335,nan,ok,199.88852386599547,nan,Uncertain: contains another switch during settling (split)
+PAIR,PAIR 200/-60 gap=7 nz=white,row,2.5203333333333333,nan,ok,-59.765207203377486,nan,Uncertain: switch inside transition of previous candidate
+PAIR,PAIR 200/-60 gap=7 nz=flicker+white,truth,2.4030226076966237,200,found,207.247440031417,True,Uncertain: contains another switch during settling (split)
+PAIR,PAIR 200/-60 gap=7 nz=flicker+white,truth,2.5197281762194645,-60,found,-61.91749611907312,True,Uncertain: switch inside transition of previous candidate
+PAIR,PAIR 200/-60 gap=7 nz=flicker+white,row,2.388733333333333,nan,ok,207.247440031417,nan,Uncertain: contains another switch during settling (split)
+PAIR,PAIR 200/-60 gap=7 nz=flicker+white,row,2.5054,nan,ok,-61.91749611907312,nan,Uncertain: switch inside transition of previous candidate
+PAIR,PAIR 200/-60 gap=8 nz=none,truth,2.400635926438539,200,found,200.0465939742419,True,Uncertain: contains another switch during settling (split)
+PAIR,PAIR 200/-60 gap=8 nz=none,truth,2.5340137190360714,-60,found,-59.999911567988875,True,Uncertain: switch inside transition of previous candidate
+PAIR,PAIR 200/-60 gap=8 nz=none,row,2.3894,nan,ok,200.0465939742419,nan,Uncertain: contains another switch during settling (split)
+PAIR,PAIR 200/-60 gap=8 nz=none,row,2.5228,nan,ok,-59.999911567988875,nan,Uncertain: switch inside transition of previous candidate
+PAIR,PAIR 200/-60 gap=8 nz=white,truth,2.4111093563569805,200,found,200.53130763436138,True,Uncertain: contains another switch during settling (split)
+PAIR,PAIR 200/-60 gap=8 nz=white,truth,2.544487148954513,-60,found,-60.67195534412576,True,Uncertain: switch inside transition of previous candidate
+PAIR,PAIR 200/-60 gap=8 nz=white,row,2.3956666666666666,nan,ok,200.53130763436138,nan,Uncertain: contains another switch during settling (split)
+PAIR,PAIR 200/-60 gap=8 nz=white,row,2.5290333333333335,nan,ok,-60.67195534412576,nan,Uncertain: switch inside transition of previous candidate
+PAIR,PAIR 200/-60 gap=8 nz=flicker+white,truth,2.406151986541427,200,found,198.79444302614456,True,Uncertain: background ramp; ΔP from jump; contains another switch during settling (split)
+PAIR,PAIR 200/-60 gap=8 nz=flicker+white,truth,2.5395297791389595,-60,found,-60.631250251795336,True,Uncertain: switch inside transition of previous candidate
+PAIR,PAIR 200/-60 gap=8 nz=flicker+white,row,2.391033333333333,nan,ok,198.79444302614456,nan,Uncertain: background ramp; ΔP from jump; contains another switch during settling (split)
+PAIR,PAIR 200/-60 gap=8 nz=flicker+white,row,2.5244,nan,ok,-60.631250251795336,nan,Uncertain: switch inside transition of previous candidate
+PAIR,PAIR 200/-60 gap=10 nz=none,truth,2.408851270541562,200,found,199.99981272048365,True,Uncertain: closely spaced switches (ΔP from jump)
+PAIR,PAIR 200/-60 gap=10 nz=none,truth,2.5755735112884777,-60,found,-59.99996617322722,True,Uncertain: closely spaced switches (ΔP from jump)
+PAIR,PAIR 200/-60 gap=10 nz=none,row,2.3954,nan,ok,199.99981272048365,nan,Uncertain: closely spaced switches (ΔP from jump)
+PAIR,PAIR 200/-60 gap=10 nz=none,row,2.562133333333333,nan,ok,-59.99996617322722,nan,Uncertain: closely spaced switches (ΔP from jump)
+PAIR,PAIR 200/-60 gap=10 nz=white,truth,2.4131793041304452,200,found,200.0521072864094,True,Uncertain: contains another switch during settling (split)
+PAIR,PAIR 200/-60 gap=10 nz=white,truth,2.579901544877361,-60,found,-59.86090052278996,True,Uncertain: switch inside transition of previous candidate
+PAIR,PAIR 200/-60 gap=10 nz=white,row,2.411233333333333,nan,ok,200.0521072864094,nan,Uncertain: contains another switch during settling (split)
+PAIR,PAIR 200/-60 gap=10 nz=white,row,2.5779666666666667,nan,ok,-59.86090052278996,nan,Uncertain: switch inside transition of previous candidate
+PAIR,PAIR 200/-60 gap=10 nz=flicker+white,truth,2.403672215360964,200,found,197.74233574200935,True,Uncertain: closely spaced switches (ΔP from jump)
+PAIR,PAIR 200/-60 gap=10 nz=flicker+white,truth,2.5703944561078798,-60,found,-60.477590583503115,True,Uncertain: closely spaced switches (ΔP from jump)
+PAIR,PAIR 200/-60 gap=10 nz=flicker+white,row,2.3906666666666667,nan,ok,197.74233574200935,nan,Uncertain: closely spaced switches (ΔP from jump)
+PAIR,PAIR 200/-60 gap=10 nz=flicker+white,row,2.557366666666667,nan,ok,-60.477590583503115,nan,Uncertain: closely spaced switches (ΔP from jump)
+PAIR,PAIR -60/200 gap=3 nz=none,truth,2.406760378984146,-60,found,140.04668037796705,False,Uncertain: transient after switch (inrush or another switch; ΔP = settled change)
+PAIR,PAIR -60/200 gap=3 nz=none,truth,2.456777051208221,200,lost,nan,nan,
+PAIR,PAIR -60/200 gap=3 nz=none,row,2.4415,nan,ok,140.04668037796705,nan,Uncertain: transient after switch (inrush or another switch; ΔP = settled change)
+PAIR,PAIR -60/200 gap=3 nz=white,truth,2.4068839735079957,-60,found,140.0304236606405,False,Uncertain: transient after switch (inrush or another switch; ΔP = settled change)
+PAIR,PAIR -60/200 gap=3 nz=white,truth,2.4569006457320706,200,lost,nan,nan,
+PAIR,PAIR -60/200 gap=3 nz=white,row,2.451766666666667,nan,ok,140.0304236606405,nan,Uncertain: transient after switch (inrush or another switch; ΔP = settled change)
+PAIR,PAIR -60/200 gap=3 nz=flicker+white,truth,2.4107161985125085,-60,found,145.19426176469096,False,Uncertain: transient after switch (inrush or another switch; ΔP = settled change)
+PAIR,PAIR -60/200 gap=3 nz=flicker+white,truth,2.4607328707365834,200,lost,nan,nan,
+PAIR,PAIR -60/200 gap=3 nz=flicker+white,row,2.4500333333333333,nan,ok,145.19426176469096,nan,Uncertain: transient after switch (inrush or another switch; ΔP = settled change)
+PAIR,PAIR -60/200 gap=4 nz=none,truth,2.4000813548459323,-60,found,-63.92786563985874,True,Uncertain: possible multiple switches within the transition; ΔP from jump
+PAIR,PAIR -60/200 gap=4 nz=none,truth,2.4667702511446987,200,lost,nan,nan,
+PAIR,PAIR -60/200 gap=4 nz=none,row,2.3854333333333333,nan,ok,-63.92786563985874,nan,Uncertain: possible multiple switches within the transition; ΔP from jump
+PAIR,PAIR -60/200 gap=4 nz=white,truth,2.408623903316503,-60,found,-64.03562334929984,True,Uncertain: possible multiple switches within the transition; ΔP from jump
+PAIR,PAIR -60/200 gap=4 nz=white,truth,2.4753127996152693,200,lost,nan,nan,
+PAIR,PAIR -60/200 gap=4 nz=white,row,2.4105666666666665,nan,ok,-64.03562334929984,nan,Uncertain: possible multiple switches within the transition; ΔP from jump
+PAIR,PAIR -60/200 gap=4 nz=flicker+white,truth,2.4128564659026077,-60,found,-66.50363513550019,True,Uncertain: gradual or multi-step change; contains another switch during settling (split)
+PAIR,PAIR -60/200 gap=4 nz=flicker+white,truth,2.479545362201374,200,found,205.77084014966294,True,Uncertain: switch inside transition of previous candidate
+PAIR,PAIR -60/200 gap=4 nz=flicker+white,row,2.4094,nan,ok,-66.50363513550019,nan,Uncertain: gradual or multi-step change; contains another switch during settling (split)
+PAIR,PAIR -60/200 gap=4 nz=flicker+white,row,2.4761,nan,ok,205.77084014966294,nan,Uncertain: switch inside transition of previous candidate
+PAIR,PAIR -60/200 gap=5 nz=none,truth,2.4158168431967457,-60,found,-59.953114239696106,True,Uncertain: contains another switch during settling (split)
+PAIR,PAIR -60/200 gap=5 nz=none,truth,2.4991779635702036,200,found,199.9998030202396,True,Uncertain: switch inside transition of previous candidate
+PAIR,PAIR -60/200 gap=5 nz=none,row,2.4078,nan,ok,-59.953114239696106,nan,Uncertain: contains another switch during settling (split)
+PAIR,PAIR -60/200 gap=5 nz=none,row,2.4911666666666665,nan,ok,199.9998030202396,nan,Uncertain: switch inside transition of previous candidate
+PAIR,PAIR -60/200 gap=5 nz=white,truth,2.400209111224327,-60,found,-59.69963777219914,True,Uncertain: contains another switch during settling (split)
+PAIR,PAIR -60/200 gap=5 nz=white,truth,2.483570231597785,200,found,199.8480460443493,True,Uncertain: switch inside transition of previous candidate
+PAIR,PAIR -60/200 gap=5 nz=white,row,2.3944666666666667,nan,ok,-59.69963777219914,nan,Uncertain: contains another switch during settling (split)
+PAIR,PAIR -60/200 gap=5 nz=white,row,2.4778333333333333,nan,ok,199.8480460443493,nan,Uncertain: switch inside transition of previous candidate
+PAIR,PAIR -60/200 gap=5 nz=flicker+white,truth,2.405532502088173,-60,found,-62.04689789786107,True,Uncertain: next candidate too close
+PAIR,PAIR -60/200 gap=5 nz=flicker+white,truth,2.4888936224616307,200,found,198.17309785395673,True,Uncertain: unsteady pre-window; ΔP from jump
+PAIR,PAIR -60/200 gap=5 nz=flicker+white,row,2.3966,nan,ok,-62.04689789786107,nan,Uncertain: next candidate too close
+PAIR,PAIR -60/200 gap=5 nz=flicker+white,row,2.4799333333333333,nan,ok,198.17309785395673,nan,Uncertain: unsteady pre-window; ΔP from jump
+PAIR,PAIR -60/200 gap=6 nz=none,truth,2.415668940372183,-60,found,-59.95430370240183,True,Uncertain: contains another switch during settling (split)
+PAIR,PAIR -60/200 gap=6 nz=none,truth,2.5157022848203323,200,found,200.0009833313918,True,Uncertain: switch inside transition of previous candidate
+PAIR,PAIR -60/200 gap=6 nz=none,row,2.4035333333333333,nan,ok,-59.95430370240183,nan,Uncertain: contains another switch during settling (split)
+PAIR,PAIR -60/200 gap=6 nz=none,row,2.5035666666666665,nan,ok,200.0009833313918,nan,Uncertain: switch inside transition of previous candidate
+PAIR,PAIR -60/200 gap=6 nz=white,truth,2.406145229823853,-60,found,-59.426772242488255,True,Uncertain: contains another switch during settling (split)
+PAIR,PAIR -60/200 gap=6 nz=white,truth,2.506178574272002,200,found,199.4116099264537,True,Uncertain: switch inside transition of previous candidate
+PAIR,PAIR -60/200 gap=6 nz=white,row,2.3926,nan,ok,-59.426772242488255,nan,Uncertain: contains another switch during settling (split)
+PAIR,PAIR -60/200 gap=6 nz=white,row,2.4926333333333335,nan,ok,199.4116099264537,nan,Uncertain: switch inside transition of previous candidate
+PAIR,PAIR -60/200 gap=6 nz=flicker+white,truth,2.411532087622065,-60,found,-63.749043528396214,True,Uncertain: background ramp; ΔP from jump; contains another switch during settling (split)
+PAIR,PAIR -60/200 gap=6 nz=flicker+white,truth,2.5115654320702143,200,found,200.98532729005638,True,Uncertain: switch inside transition of previous candidate
+PAIR,PAIR -60/200 gap=6 nz=flicker+white,row,2.4192666666666667,nan,ok,-63.749043528396214,nan,Uncertain: background ramp; ΔP from jump; contains another switch during settling (split)
+PAIR,PAIR -60/200 gap=6 nz=flicker+white,row,2.5026,nan,ok,200.98532729005638,nan,Uncertain: switch inside transition of previous candidate
+PAIR,PAIR -60/200 gap=7 nz=none,truth,2.412997594968677,-60,found,-59.953139222296386,True,Uncertain: contains another switch during settling (split)
+PAIR,PAIR -60/200 gap=7 nz=none,truth,2.5297031634915177,200,found,199.99982137016877,True,Uncertain: switch inside transition of previous candidate
+PAIR,PAIR -60/200 gap=7 nz=none,row,2.4139333333333335,nan,ok,-59.953139222296386,nan,Uncertain: contains another switch during settling (split)
+PAIR,PAIR -60/200 gap=7 nz=none,row,2.5139666666666667,nan,ok,199.99982137016877,nan,Uncertain: switch inside transition of previous candidate
+PAIR,PAIR -60/200 gap=7 nz=white,truth,2.40164285177905,-60,found,-59.19041630951301,True,Uncertain: contains another switch during settling (split)
+PAIR,PAIR -60/200 gap=7 nz=white,truth,2.5183484203018907,200,found,199.25351093751965,True,Uncertain: switch inside transition of previous candidate
+PAIR,PAIR -60/200 gap=7 nz=white,row,2.387366666666667,nan,ok,-59.19041630951301,nan,Uncertain: contains another switch during settling (split)
+PAIR,PAIR -60/200 gap=7 nz=white,row,2.5041,nan,ok,199.25351093751965,nan,Uncertain: switch inside transition of previous candidate
+PAIR,PAIR -60/200 gap=7 nz=flicker+white,truth,2.403054997552733,-60,found,-59.10315831278035,True,Uncertain: background ramp; ΔP from jump; contains another switch during settling (split)
+PAIR,PAIR -60/200 gap=7 nz=flicker+white,truth,2.5197605660755737,200,found,198.9372654603692,True,Uncertain: switch inside transition of previous candidate
+PAIR,PAIR -60/200 gap=7 nz=flicker+white,row,2.4044,nan,ok,-59.10315831278035,nan,Uncertain: background ramp; ΔP from jump; contains another switch during settling (split)
+PAIR,PAIR -60/200 gap=7 nz=flicker+white,row,2.5044333333333335,nan,ok,198.9372654603692,nan,Uncertain: switch inside transition of previous candidate
+PAIR,PAIR -60/200 gap=8 nz=none,truth,2.400097774429642,-60,found,-59.95313732555155,True,Uncertain: contains another switch during settling (split)
+PAIR,PAIR -60/200 gap=8 nz=none,truth,2.5334755670271742,200,found,199.9998198237497,True,Uncertain: switch inside transition of previous candidate
+PAIR,PAIR -60/200 gap=8 nz=none,row,2.3938333333333333,nan,ok,-59.95313732555155,nan,Uncertain: contains another switch during settling (split)
+PAIR,PAIR -60/200 gap=8 nz=none,row,2.5272,nan,ok,199.9998198237497,nan,Uncertain: switch inside transition of previous candidate
+PAIR,PAIR -60/200 gap=8 nz=white,truth,2.407557032876178,-60,found,-60.01454857354588,True,Uncertain: contains another switch during settling (split)
+PAIR,PAIR -60/200 gap=8 nz=white,truth,2.5409348254737103,200,found,199.8515310247226,True,Uncertain: switch inside transition of previous candidate
+PAIR,PAIR -60/200 gap=8 nz=white,row,2.4021666666666666,nan,ok,-60.01454857354588,nan,Uncertain: contains another switch during settling (split)
+PAIR,PAIR -60/200 gap=8 nz=white,row,2.5355333333333334,nan,ok,199.8515310247226,nan,Uncertain: switch inside transition of previous candidate
+PAIR,PAIR -60/200 gap=8 nz=flicker+white,truth,2.401025822560099,-60,found,-64.09262715374734,True,Uncertain: background ramp; ΔP from jump; contains another switch during settling (split)
+PAIR,PAIR -60/200 gap=8 nz=flicker+white,truth,2.5344036151576312,200,found,203.10590614863258,True,Uncertain: switch inside transition of previous candidate
+PAIR,PAIR -60/200 gap=8 nz=flicker+white,row,2.388533333333333,nan,ok,-64.09262715374734,nan,Uncertain: background ramp; ΔP from jump; contains another switch during settling (split)
+PAIR,PAIR -60/200 gap=8 nz=flicker+white,row,2.521933333333333,nan,ok,203.10590614863258,nan,Uncertain: switch inside transition of previous candidate
+PAIR,PAIR -60/200 gap=10 nz=none,truth,2.400894235736842,-60,found,-59.95423784025684,True,Uncertain: contains another switch during settling (split)
+PAIR,PAIR -60/200 gap=10 nz=none,truth,2.567616476483758,200,found,200.0009252723646,True,Uncertain: switch inside transition of previous candidate
+PAIR,PAIR -60/200 gap=10 nz=none,row,2.3935666666666666,nan,ok,-59.95423784025684,nan,Uncertain: contains another switch during settling (split)
+PAIR,PAIR -60/200 gap=10 nz=none,row,2.5603,nan,ok,200.0009252723646,nan,Uncertain: switch inside transition of previous candidate
+PAIR,PAIR -60/200 gap=10 nz=white,truth,2.415619235336669,-60,found,-59.66919682721891,True,Uncertain: contains another switch during settling (split)
+PAIR,PAIR -60/200 gap=10 nz=white,truth,2.5823414760835846,200,found,199.7989580597391,True,Uncertain: switch inside transition of previous candidate
+PAIR,PAIR -60/200 gap=10 nz=white,row,2.4175333333333335,nan,ok,-59.66919682721891,nan,Uncertain: contains another switch during settling (split)
+PAIR,PAIR -60/200 gap=10 nz=white,row,2.5675666666666666,nan,ok,199.7989580597391,nan,Uncertain: switch inside transition of previous candidate
+PAIR,PAIR -60/200 gap=10 nz=flicker+white,truth,2.414994876961227,-60,found,-57.360417536307864,True,Uncertain: contains another switch during settling (split)
+PAIR,PAIR -60/200 gap=10 nz=flicker+white,truth,2.5817171177081426,200,found,199.46321230642548,True,Uncertain: switch inside transition of previous candidate
+PAIR,PAIR -60/200 gap=10 nz=flicker+white,row,2.4122,nan,ok,-57.360417536307864,nan,Uncertain: contains another switch during settling (split)
+PAIR,PAIR -60/200 gap=10 nz=flicker+white,row,2.5789333333333335,nan,ok,199.46321230642548,nan,Uncertain: switch inside transition of previous candidate
+PAIR,PAIR 500/-500 gap=3 nz=none,truth,2.4158266604257737,500,found,500.0024040860766,True,"Uncertain: level change below minimum ΔP (spike, cancelling switches, or a jump at the noise limit); possible multiple switches within the transition; ΔP from jump"
+PAIR,PAIR 500/-500 gap=3 nz=none,truth,2.4658433326498486,-500,lost,nan,nan,
+PAIR,PAIR 500/-500 gap=3 nz=none,row,2.4053,nan,ok,500.0024040860766,nan,"Uncertain: level change below minimum ΔP (spike, cancelling switches, or a jump at the noise limit); possible multiple switches within the transition; ΔP from jump"
+PAIR,PAIR 500/-500 gap=3 nz=white,truth,2.404846003521303,500,found,500.12692289714425,True,"Uncertain: level change below minimum ΔP (spike, cancelling switches, or a jump at the noise limit); possible multiple switches within the transition; ΔP from jump"
+PAIR,PAIR 500/-500 gap=3 nz=white,truth,2.4548626757453778,-500,lost,nan,nan,
+PAIR,PAIR 500/-500 gap=3 nz=white,row,2.4000666666666666,nan,ok,500.12692289714425,nan,"Uncertain: level change below minimum ΔP (spike, cancelling switches, or a jump at the noise limit); possible multiple switches within the transition; ΔP from jump"
+PAIR,PAIR 500/-500 gap=3 nz=flicker+white,truth,2.410456473755348,500,found,501.6594667561088,True,"Uncertain: level change below minimum ΔP (spike, cancelling switches, or a jump at the noise limit); possible multiple switches within the transition; ΔP from jump"
+PAIR,PAIR 500/-500 gap=3 nz=flicker+white,truth,2.460473145979423,-500,lost,nan,nan,
+PAIR,PAIR 500/-500 gap=3 nz=flicker+white,row,2.407233333333333,nan,ok,501.6594667561088,nan,"Uncertain: level change below minimum ΔP (spike, cancelling switches, or a jump at the noise limit); possible multiple switches within the transition; ΔP from jump"
+PAIR,PAIR 500/-500 gap=4 nz=none,truth,2.4138621226087835,500,found,499.99964458598697,True,Uncertain: contains another switch during settling (split)
+PAIR,PAIR 500/-500 gap=4 nz=none,truth,2.48055101890755,-500,found,-499.9996412978221,True,Uncertain: switch inside transition of previous candidate
+PAIR,PAIR 500/-500 gap=4 nz=none,row,2.407966666666667,nan,ok,499.99964458598697,nan,Uncertain: contains another switch during settling (split)
+PAIR,PAIR 500/-500 gap=4 nz=none,row,2.508,nan,ok,-499.9996412978221,nan,Uncertain: switch inside transition of previous candidate
+PAIR,PAIR 500/-500 gap=4 nz=white,truth,2.4076846467697077,500,found,500.7698961859362,True,"Uncertain: level change below minimum ΔP (spike, cancelling switches, or a jump at the noise limit); possible multiple switches within the transition; ΔP from jump"
+PAIR,PAIR 500/-500 gap=4 nz=white,truth,2.474373543068474,-500,lost,nan,nan,
+PAIR,PAIR 500/-500 gap=4 nz=white,row,2.3973666666666666,nan,ok,500.7698961859362,nan,"Uncertain: level change below minimum ΔP (spike, cancelling switches, or a jump at the noise limit); possible multiple switches within the transition; ΔP from jump"
+PAIR,PAIR 500/-500 gap=4 nz=flicker+white,truth,2.415105820240457,500,found,500.5815504572023,True,Uncertain: contains another switch during settling (split)
+PAIR,PAIR 500/-500 gap=4 nz=flicker+white,truth,2.4817947165392233,-500,found,-503.63520955376384,True,Uncertain: switch inside transition of previous candidate
+PAIR,PAIR 500/-500 gap=4 nz=flicker+white,row,2.4079,nan,ok,500.5815504572023,nan,Uncertain: contains another switch during settling (split)
+PAIR,PAIR 500/-500 gap=4 nz=flicker+white,row,2.5079,nan,ok,-503.63520955376384,nan,Uncertain: switch inside transition of previous candidate
+PAIR,PAIR 500/-500 gap=5 nz=none,truth,2.415666910975069,500,found,499.9996254571421,True,Uncertain: contains another switch during settling (split)
+PAIR,PAIR 500/-500 gap=5 nz=none,truth,2.499028031348527,-500,found,-499.999620370813,True,Uncertain: switch inside transition of previous candidate
+PAIR,PAIR 500/-500 gap=5 nz=none,row,2.4112666666666667,nan,ok,499.9996254571421,nan,Uncertain: contains another switch during settling (split)
+PAIR,PAIR 500/-500 gap=5 nz=none,row,2.4946333333333333,nan,ok,-499.999620370813,nan,Uncertain: switch inside transition of previous candidate
+PAIR,PAIR 500/-500 gap=5 nz=white,truth,2.4068461859268084,500,found,499.708182692529,True,Uncertain: contains another switch during settling (split)
+PAIR,PAIR 500/-500 gap=5 nz=white,truth,2.4902073063002663,-500,found,-499.647873001109,True,Uncertain: switch inside transition of previous candidate
+PAIR,PAIR 500/-500 gap=5 nz=white,row,2.3961,nan,ok,499.708182692529,nan,Uncertain: contains another switch during settling (split)
+PAIR,PAIR 500/-500 gap=5 nz=white,row,2.4794666666666667,nan,ok,-499.647873001109,nan,Uncertain: switch inside transition of previous candidate
+PAIR,PAIR 500/-500 gap=5 nz=flicker+white,truth,2.410961521304872,500,found,503.91027314081464,True,Uncertain: contains another switch during settling (split)
+PAIR,PAIR 500/-500 gap=5 nz=flicker+white,truth,2.49432264167833,-500,found,-502.8035570491262,True,Uncertain: switch inside transition of previous candidate
+PAIR,PAIR 500/-500 gap=5 nz=flicker+white,row,2.4074666666666666,nan,ok,503.91027314081464,nan,Uncertain: contains another switch during settling (split)
+PAIR,PAIR 500/-500 gap=5 nz=flicker+white,row,2.4908333333333332,nan,ok,-502.8035570491262,nan,Uncertain: switch inside transition of previous candidate
+PAIR,PAIR 500/-500 gap=6 nz=none,truth,2.4097172065428767,500,found,499.99955341186933,True,Uncertain: contains another switch during settling (split)
+PAIR,PAIR 500/-500 gap=6 nz=none,truth,2.509750550991026,-500,found,-499.99955982610663,True,Uncertain: switch inside transition of previous candidate
+PAIR,PAIR 500/-500 gap=6 nz=none,row,2.4010666666666665,nan,ok,499.99955341186933,nan,Uncertain: contains another switch during settling (split)
+PAIR,PAIR 500/-500 gap=6 nz=none,row,2.5011,nan,ok,-499.99955982610663,nan,Uncertain: switch inside transition of previous candidate
+PAIR,PAIR 500/-500 gap=6 nz=white,truth,2.400138346784288,500,found,499.8971703341066,True,Uncertain: contains another switch during settling (split)
+PAIR,PAIR 500/-500 gap=6 nz=white,truth,2.5001716912324374,-500,found,-499.84120109772266,True,Uncertain: switch inside transition of previous candidate
+PAIR,PAIR 500/-500 gap=6 nz=white,row,2.3968333333333334,nan,ok,499.8971703341066,nan,Uncertain: contains another switch during settling (split)
+PAIR,PAIR 500/-500 gap=6 nz=white,row,2.4968666666666666,nan,ok,-499.84120109772266,nan,Uncertain: switch inside transition of previous candidate
+PAIR,PAIR 500/-500 gap=6 nz=flicker+white,truth,2.414111121929461,500,found,499.8472664361991,True,Uncertain: next candidate too close; background ramp; ΔP from jump; contains another switch during settling (split)
+PAIR,PAIR 500/-500 gap=6 nz=flicker+white,truth,2.5141444663776102,-500,found,-501.6457997884786,True,Uncertain: switch inside transition of previous candidate
+PAIR,PAIR 500/-500 gap=6 nz=flicker+white,row,2.4084666666666665,nan,ok,499.8472664361991,nan,Uncertain: next candidate too close; background ramp; ΔP from jump; contains another switch during settling (split)
+PAIR,PAIR 500/-500 gap=6 nz=flicker+white,row,2.5085,nan,ok,-501.6457997884786,nan,Uncertain: switch inside transition of previous candidate
+PAIR,PAIR 500/-500 gap=7 nz=none,truth,2.4123118975197007,500,found,499.9996313238312,True,Uncertain: contains another switch during settling (split)
+PAIR,PAIR 500/-500 gap=7 nz=none,truth,2.5290174660425415,-500,found,-499.9996313791387,True,Uncertain: switch inside transition of previous candidate
+PAIR,PAIR 500/-500 gap=7 nz=none,row,2.4053333333333335,nan,ok,499.9996313238312,nan,Uncertain: contains another switch during settling (split)
+PAIR,PAIR 500/-500 gap=7 nz=none,row,2.5220333333333333,nan,ok,-499.9996313791387,nan,Uncertain: switch inside transition of previous candidate
+PAIR,PAIR 500/-500 gap=7 nz=white,truth,2.412433236827,500,found,499.74370871558324,True,Uncertain: contains another switch during settling (split)
+PAIR,PAIR 500/-500 gap=7 nz=white,truth,2.5291388053498407,-500,found,-499.71972759469577,True,Uncertain: switch inside transition of previous candidate
+PAIR,PAIR 500/-500 gap=7 nz=white,row,2.4062333333333332,nan,ok,499.74370871558324,nan,Uncertain: contains another switch during settling (split)
+PAIR,PAIR 500/-500 gap=7 nz=white,row,2.5229666666666666,nan,ok,-499.71972759469577,nan,Uncertain: switch inside transition of previous candidate
+PAIR,PAIR 500/-500 gap=7 nz=flicker+white,truth,2.409350342122331,500,found,501.08424645292973,True,Uncertain: background ramp; ΔP from jump; contains another switch during settling (split)
+PAIR,PAIR 500/-500 gap=7 nz=flicker+white,truth,2.5260559106451717,-500,found,-501.78617265674416,True,Uncertain: switch inside transition of previous candidate
+PAIR,PAIR 500/-500 gap=7 nz=flicker+white,row,2.4017666666666666,nan,ok,501.08424645292973,nan,Uncertain: background ramp; ΔP from jump; contains another switch during settling (split)
+PAIR,PAIR 500/-500 gap=7 nz=flicker+white,row,2.518466666666667,nan,ok,-501.78617265674416,nan,Uncertain: switch inside transition of previous candidate
+PAIR,PAIR 500/-500 gap=8 nz=none,truth,2.40277971840653,500,found,500.00234096521035,True,Uncertain: contains another switch during settling (split)
+PAIR,PAIR 500/-500 gap=8 nz=none,truth,2.5361575110040624,-500,found,-500.00234104735387,True,Uncertain: switch inside transition of previous candidate
+PAIR,PAIR 500/-500 gap=8 nz=none,row,2.3923666666666668,nan,ok,500.00234096521035,nan,Uncertain: contains another switch during settling (split)
+PAIR,PAIR 500/-500 gap=8 nz=none,row,2.5257666666666667,nan,ok,-500.00234104735387,nan,Uncertain: switch inside transition of previous candidate
+PAIR,PAIR 500/-500 gap=8 nz=white,truth,2.403246197031436,500,found,500.5588963865987,True,Uncertain: contains another switch during settling (split)
+PAIR,PAIR 500/-500 gap=8 nz=white,truth,2.536623989628968,-500,found,-500.4730661274698,True,Uncertain: switch inside transition of previous candidate
+PAIR,PAIR 500/-500 gap=8 nz=white,row,2.403566666666667,nan,ok,500.5588963865987,nan,Uncertain: contains another switch during settling (split)
+PAIR,PAIR 500/-500 gap=8 nz=white,row,2.5202666666666667,nan,ok,-500.4730661274698,nan,Uncertain: switch inside transition of previous candidate
+PAIR,PAIR 500/-500 gap=8 nz=flicker+white,truth,2.407379434740055,500,found,502.41654424054764,True,Uncertain: contains another switch during settling (split)
+PAIR,PAIR 500/-500 gap=8 nz=flicker+white,truth,2.540757227337587,-500,found,-503.70845806696934,True,Uncertain: switch inside transition of previous candidate
+PAIR,PAIR 500/-500 gap=8 nz=flicker+white,row,2.4017666666666666,nan,ok,502.41654424054764,nan,Uncertain: contains another switch during settling (split)
+PAIR,PAIR 500/-500 gap=8 nz=flicker+white,row,2.5351333333333335,nan,ok,-503.70845806696934,nan,Uncertain: switch inside transition of previous candidate
+PAIR,PAIR 500/-500 gap=10 nz=none,truth,2.4034380707993197,500,found,500.00241744695063,True,Uncertain: contains another switch during settling (split)
+PAIR,PAIR 500/-500 gap=10 nz=none,truth,2.5701603115462355,-500,found,-500.00241612541936,True,Uncertain: switch inside transition of previous candidate
+PAIR,PAIR 500/-500 gap=10 nz=none,row,2.3981333333333335,nan,ok,500.00241744695063,nan,Uncertain: contains another switch during settling (split)
+PAIR,PAIR 500/-500 gap=10 nz=none,row,2.5648666666666666,nan,ok,-500.00241612541936,nan,Uncertain: switch inside transition of previous candidate
+PAIR,PAIR 500/-500 gap=10 nz=white,truth,2.404786204469041,500,found,500.6488837132414,True,Uncertain: contains another switch during settling (split)
+PAIR,PAIR 500/-500 gap=10 nz=white,truth,2.5715084452159567,-500,found,-500.4614614923672,True,Uncertain: switch inside transition of previous candidate
+PAIR,PAIR 500/-500 gap=10 nz=white,row,2.3956,nan,ok,500.6488837132414,nan,Uncertain: contains another switch during settling (split)
+PAIR,PAIR 500/-500 gap=10 nz=white,row,2.562333333333333,nan,ok,-500.4614614923672,nan,Uncertain: switch inside transition of previous candidate
+PAIR,PAIR 500/-500 gap=10 nz=flicker+white,truth,2.408526512525463,500,found,499.8190303130725,True,Uncertain: background ramp; ΔP from jump; contains another switch during settling (split)
+PAIR,PAIR 500/-500 gap=10 nz=flicker+white,truth,2.575248753272379,-500,found,-500.13477528297517,True,Uncertain: switch inside transition of previous candidate
+PAIR,PAIR 500/-500 gap=10 nz=flicker+white,row,2.4035,nan,ok,499.8190303130725,nan,Uncertain: background ramp; ΔP from jump; contains another switch during settling (split)
+PAIR,PAIR 500/-500 gap=10 nz=flicker+white,row,2.5702333333333334,nan,ok,-500.13477528297517,nan,Uncertain: switch inside transition of previous candidate
+PAIR,PAIR 80/-80 gap=3 nz=none,truth,2.4124037142092143,80,found,79.99999049695464,True,Uncertain: contains another switch during settling (split)
+PAIR,PAIR 80/-80 gap=3 nz=none,truth,2.462420386433289,-80,found,-79.99998772695051,True,Uncertain: switch inside transition of previous candidate
+PAIR,PAIR 80/-80 gap=3 nz=none,row,2.406833333333333,nan,ok,79.99999049695464,nan,Uncertain: contains another switch during settling (split)
+PAIR,PAIR 80/-80 gap=3 nz=none,row,2.4902,nan,ok,-79.99998772695051,nan,Uncertain: switch inside transition of previous candidate
+PAIR,PAIR 80/-80 gap=3 nz=white,truth,2.41175638068887,80,found,79.98825567771337,True,"Uncertain: level change below minimum ΔP (spike, cancelling switches, or a jump at the noise limit); possible multiple switches within the transition; ΔP from jump"
+PAIR,PAIR 80/-80 gap=3 nz=white,truth,2.461773052912945,-80,lost,nan,nan,
+PAIR,PAIR 80/-80 gap=3 nz=white,row,2.4011,nan,ok,79.98825567771337,nan,"Uncertain: level change below minimum ΔP (spike, cancelling switches, or a jump at the noise limit); possible multiple switches within the transition; ΔP from jump"
+PAIR,PAIR 80/-80 gap=3 nz=flicker+white,truth,2.413623307872107,80,found,80.3867559234643,True,"Uncertain: level change below minimum ΔP (spike, cancelling switches, or a jump at the noise limit); possible multiple switches within the transition; ΔP from jump"
+PAIR,PAIR 80/-80 gap=3 nz=flicker+white,truth,2.463639980096182,-80,lost,nan,nan,
+PAIR,PAIR 80/-80 gap=3 nz=flicker+white,row,2.4066666666666667,nan,ok,80.3867559234643,nan,"Uncertain: level change below minimum ΔP (spike, cancelling switches, or a jump at the noise limit); possible multiple switches within the transition; ΔP from jump"
+PAIR,PAIR 80/-80 gap=4 nz=none,truth,2.4029232109595537,80,found,79.99118229147643,True,Uncertain: contains another switch during settling (split)
+PAIR,PAIR 80/-80 gap=4 nz=none,truth,2.46961210725832,-80,found,-79.99118060465753,True,Uncertain: switch inside transition of previous candidate
+PAIR,PAIR 80/-80 gap=4 nz=none,row,2.4032333333333336,nan,ok,79.99118229147643,nan,Uncertain: contains another switch during settling (split)
+PAIR,PAIR 80/-80 gap=4 nz=none,row,2.4699,nan,ok,-79.99118060465753,nan,Uncertain: switch inside transition of previous candidate
+PAIR,PAIR 80/-80 gap=4 nz=white,truth,2.40250850488945,80,found,79.89093640501414,True,"Uncertain: level change below minimum ΔP (spike, cancelling switches, or a jump at the noise limit); possible multiple switches within the transition; ΔP from jump"
+PAIR,PAIR 80/-80 gap=4 nz=white,truth,2.4691974011882163,-80,lost,nan,nan,
+PAIR,PAIR 80/-80 gap=4 nz=white,row,2.391766666666667,nan,ok,79.89093640501414,nan,"Uncertain: level change below minimum ΔP (spike, cancelling switches, or a jump at the noise limit); possible multiple switches within the transition; ΔP from jump"
+PAIR,PAIR 80/-80 gap=4 nz=flicker+white,truth,2.4024887134829074,80,found,83.62019400635347,True,Uncertain: contains another switch during settling (split)
+PAIR,PAIR 80/-80 gap=4 nz=flicker+white,truth,2.4691776097816738,-80,found,-84.19439900686223,True,Uncertain: switch inside transition of previous candidate
+PAIR,PAIR 80/-80 gap=4 nz=flicker+white,row,2.4019666666666666,nan,ok,83.62019400635347,nan,Uncertain: contains another switch during settling (split)
+PAIR,PAIR 80/-80 gap=4 nz=flicker+white,row,2.502,nan,ok,-84.19439900686223,nan,Uncertain: switch inside transition of previous candidate
+PAIR,PAIR 80/-80 gap=5 nz=none,truth,2.4112147941084383,80,found,79.99992075261264,True,Uncertain: contains another switch during settling (split)
+PAIR,PAIR 80/-80 gap=5 nz=none,truth,2.494575914481896,-80,found,-79.99992075724344,True,Uncertain: switch inside transition of previous candidate
+PAIR,PAIR 80/-80 gap=5 nz=none,row,2.3982666666666668,nan,ok,79.99992075261264,nan,Uncertain: contains another switch during settling (split)
+PAIR,PAIR 80/-80 gap=5 nz=none,row,2.4816,nan,ok,-79.99992075724344,nan,Uncertain: switch inside transition of previous candidate
+PAIR,PAIR 80/-80 gap=5 nz=white,truth,2.4115025829427705,80,found,80.2719038598591,True,Uncertain: contains another switch during settling (split)
+PAIR,PAIR 80/-80 gap=5 nz=white,truth,2.4948637033162284,-80,found,-80.23196138230105,True,Uncertain: switch inside transition of previous candidate
+PAIR,PAIR 80/-80 gap=5 nz=white,row,2.3988666666666667,nan,ok,80.2719038598591,nan,Uncertain: contains another switch during settling (split)
+PAIR,PAIR 80/-80 gap=5 nz=white,row,2.4822333333333333,nan,ok,-80.23196138230105,nan,Uncertain: switch inside transition of previous candidate
+PAIR,PAIR 80/-80 gap=5 nz=flicker+white,truth,2.4063650647050454,80,found,79.47118045128332,True,Uncertain: background ramp; ΔP from jump; contains another switch during settling (split)
+PAIR,PAIR 80/-80 gap=5 nz=flicker+white,truth,2.4897261850785033,-80,found,-78.69967991486362,True,Uncertain: switch inside transition of previous candidate
+PAIR,PAIR 80/-80 gap=5 nz=flicker+white,row,2.3996333333333335,nan,ok,79.47118045128332,nan,Uncertain: background ramp; ΔP from jump; contains another switch during settling (split)
+PAIR,PAIR 80/-80 gap=5 nz=flicker+white,row,2.483,nan,ok,-78.69967991486362,nan,Uncertain: switch inside transition of previous candidate
+PAIR,PAIR 80/-80 gap=6 nz=none,truth,2.410086521174476,80,found,80.00034619822736,True,Uncertain: contains another switch during settling (split)
+PAIR,PAIR 80/-80 gap=6 nz=none,truth,2.5101198656226256,-80,found,-80.00034886787716,True,Uncertain: switch inside transition of previous candidate
+PAIR,PAIR 80/-80 gap=6 nz=none,row,2.4053666666666667,nan,ok,80.00034619822736,nan,Uncertain: contains another switch during settling (split)
+PAIR,PAIR 80/-80 gap=6 nz=none,row,2.5054,nan,ok,-80.00034886787716,nan,Uncertain: switch inside transition of previous candidate
+PAIR,PAIR 80/-80 gap=6 nz=white,truth,2.4119775982763882,80,found,80.0799839089176,True,Uncertain: contains another switch during settling (split)
+PAIR,PAIR 80/-80 gap=6 nz=white,truth,2.5120109427245376,-80,found,-79.93608706405689,True,Uncertain: switch inside transition of previous candidate
+PAIR,PAIR 80/-80 gap=6 nz=white,row,2.4058,nan,ok,80.0799839089176,nan,Uncertain: contains another switch during settling (split)
+PAIR,PAIR 80/-80 gap=6 nz=white,row,2.5058,nan,ok,-79.93608706405689,nan,Uncertain: switch inside transition of previous candidate
+PAIR,PAIR 80/-80 gap=6 nz=flicker+white,truth,2.4090201025153832,80,found,75.62688842238981,True,Uncertain: contains another switch during settling (split)
+PAIR,PAIR 80/-80 gap=6 nz=flicker+white,truth,2.5090534469635326,-80,found,-79.96248578458437,True,Uncertain: switch inside transition of previous candidate
+PAIR,PAIR 80/-80 gap=6 nz=flicker+white,row,2.3979333333333335,nan,ok,75.62688842238981,nan,Uncertain: contains another switch during settling (split)
+PAIR,PAIR 80/-80 gap=6 nz=flicker+white,row,2.4979666666666667,nan,ok,-79.96248578458437,nan,Uncertain: switch inside transition of previous candidate
+PAIR,PAIR 80/-80 gap=7 nz=none,truth,2.4058376526549248,80,found,79.99996822952312,True,Uncertain: contains another switch during settling (split)
+PAIR,PAIR 80/-80 gap=7 nz=none,truth,2.5225432211777656,-80,found,-79.99996711599874,True,Uncertain: switch inside transition of previous candidate
+PAIR,PAIR 80/-80 gap=7 nz=none,row,2.4029,nan,ok,79.99996822952312,nan,Uncertain: contains another switch during settling (split)
+PAIR,PAIR 80/-80 gap=7 nz=none,row,2.5196,nan,ok,-79.99996711599874,nan,Uncertain: switch inside transition of previous candidate
+PAIR,PAIR 80/-80 gap=7 nz=white,truth,2.4131117090660092,80,found,80.60635643055946,True,Uncertain: contains another switch during settling (split)
+PAIR,PAIR 80/-80 gap=7 nz=white,truth,2.52981727758885,-80,found,-80.42094992467366,True,Uncertain: switch inside transition of previous candidate
+PAIR,PAIR 80/-80 gap=7 nz=white,row,2.4019666666666666,nan,ok,80.60635643055946,nan,Uncertain: contains another switch during settling (split)
+PAIR,PAIR 80/-80 gap=7 nz=white,row,2.518666666666667,nan,ok,-80.42094992467366,nan,Uncertain: switch inside transition of previous candidate
+PAIR,PAIR 80/-80 gap=7 nz=flicker+white,truth,2.4025279449261996,80,found,77.76590696832966,True,Uncertain: contains another switch during settling (split)
+PAIR,PAIR 80/-80 gap=7 nz=flicker+white,truth,2.5192335134490405,-80,found,-80.33980181485049,True,Uncertain: switch inside transition of previous candidate
+PAIR,PAIR 80/-80 gap=7 nz=flicker+white,row,2.4015333333333335,nan,ok,77.76590696832966,nan,Uncertain: contains another switch during settling (split)
+PAIR,PAIR 80/-80 gap=7 nz=flicker+white,row,2.5182333333333333,nan,ok,-80.33980181485049,nan,Uncertain: switch inside transition of previous candidate
+PAIR,PAIR 80/-80 gap=8 nz=none,truth,2.406907206165158,80,found,79.9999505918936,True,Uncertain: contains another switch during settling (split)
+PAIR,PAIR 80/-80 gap=8 nz=none,truth,2.5402849987626905,-80,found,-79.99995059067942,True,Uncertain: switch inside transition of previous candidate
+PAIR,PAIR 80/-80 gap=8 nz=none,row,2.4032666666666667,nan,ok,79.9999505918936,nan,Uncertain: contains another switch during settling (split)
+PAIR,PAIR 80/-80 gap=8 nz=none,row,2.5366333333333335,nan,ok,-79.99995059067942,nan,Uncertain: switch inside transition of previous candidate
+PAIR,PAIR 80/-80 gap=8 nz=white,truth,2.411483560448925,80,found,79.80480829185103,True,Uncertain: contains another switch during settling (split)
+PAIR,PAIR 80/-80 gap=8 nz=white,truth,2.5448613530464574,-80,found,-79.73916068600738,True,Uncertain: switch inside transition of previous candidate
+PAIR,PAIR 80/-80 gap=8 nz=white,row,2.4069333333333334,nan,ok,79.80480829185103,nan,Uncertain: contains another switch during settling (split)
+PAIR,PAIR 80/-80 gap=8 nz=white,row,2.5403,nan,ok,-79.73916068600738,nan,Uncertain: switch inside transition of previous candidate
+PAIR,PAIR 80/-80 gap=8 nz=flicker+white,truth,2.414620093761307,80,found,76.0568610070386,True,Uncertain: contains another switch during settling (split)
+PAIR,PAIR 80/-80 gap=8 nz=flicker+white,truth,2.5479978863588393,-80,found,-79.15746519607774,True,Uncertain: switch inside transition of previous candidate
+PAIR,PAIR 80/-80 gap=8 nz=flicker+white,row,2.4037333333333333,nan,ok,76.0568610070386,nan,Uncertain: contains another switch during settling (split)
+PAIR,PAIR 80/-80 gap=8 nz=flicker+white,row,2.5371,nan,ok,-79.15746519607774,nan,Uncertain: switch inside transition of previous candidate
+PAIR,PAIR 80/-80 gap=10 nz=none,truth,2.4061336643313043,80,found,79.99996503225259,True,Uncertain: contains another switch during settling (split)
+PAIR,PAIR 80/-80 gap=10 nz=none,truth,2.57285590507822,-80,found,-79.99996012932525,True,Uncertain: switch inside transition of previous candidate
+PAIR,PAIR 80/-80 gap=10 nz=none,row,2.4061,nan,ok,79.99996503225259,nan,Uncertain: contains another switch during settling (split)
+PAIR,PAIR 80/-80 gap=10 nz=none,row,2.5728333333333335,nan,ok,-79.99996012932525,nan,Uncertain: switch inside transition of previous candidate
+PAIR,PAIR 80/-80 gap=10 nz=white,truth,2.4040169061362775,80,found,79.73531105456277,True,Uncertain: contains another switch during settling (split)
+PAIR,PAIR 80/-80 gap=10 nz=white,truth,2.5707391468831933,-80,found,-79.78920032955932,True,Uncertain: switch inside transition of previous candidate
+PAIR,PAIR 80/-80 gap=10 nz=white,row,2.4044,nan,ok,79.73531105456277,nan,Uncertain: contains another switch during settling (split)
+PAIR,PAIR 80/-80 gap=10 nz=white,row,2.5544333333333333,nan,ok,-79.78920032955932,nan,Uncertain: switch inside transition of previous candidate
+PAIR,PAIR 80/-80 gap=10 nz=flicker+white,truth,2.411149176916127,80,found,79.89219132792618,True,Uncertain: background ramp; ΔP from jump; contains another switch during settling (split)
+PAIR,PAIR 80/-80 gap=10 nz=flicker+white,truth,2.577871417663043,-80,found,-82.69689392597923,True,Uncertain: switch inside transition of previous candidate
+PAIR,PAIR 80/-80 gap=10 nz=flicker+white,row,2.4033,nan,ok,79.89219132792618,nan,Uncertain: background ramp; ΔP from jump; contains another switch during settling (split)
+PAIR,PAIR 80/-80 gap=10 nz=flicker+white,row,2.57,nan,ok,-82.69689392597923,nan,Uncertain: switch inside transition of previous candidate
+PAIR,PAIR 80/-80 gap=10 nz=flicker+white,extra,4.9875,nan,ok,7.546419131159496,nan,"Uncertain: level change below minimum ΔP (spike, cancelling switches, or a jump at the noise limit); ΔP from jump"
+PAIR,PAIR -300/100 gap=3 nz=none,truth,2.4159992122425074,-300,found,-200.06668821907704,True,Uncertain: transient after switch (inrush or another switch; ΔP = settled change)
+PAIR,PAIR -300/100 gap=3 nz=none,truth,2.4660158844665823,100,lost,nan,nan,
+PAIR,PAIR -300/100 gap=3 nz=none,row,2.4007,nan,ok,-200.06668821907704,nan,Uncertain: transient after switch (inrush or another switch; ΔP = settled change)
+PAIR,PAIR -300/100 gap=3 nz=white,truth,2.4131308809102645,-300,found,-199.8658248577225,True,Uncertain: transient after switch (inrush or another switch; ΔP = settled change)
+PAIR,PAIR -300/100 gap=3 nz=white,truth,2.4631475531343394,100,lost,nan,nan,
+PAIR,PAIR -300/100 gap=3 nz=white,row,2.399766666666667,nan,ok,-199.8658248577225,nan,Uncertain: transient after switch (inrush or another switch; ΔP = settled change)
+PAIR,PAIR -300/100 gap=3 nz=flicker+white,truth,2.4085408113318,-300,found,-203.26606975343316,True,Uncertain: transient after switch (inrush or another switch; ΔP = settled change)
+PAIR,PAIR -300/100 gap=3 nz=flicker+white,truth,2.458557483555875,100,lost,nan,nan,
+PAIR,PAIR -300/100 gap=3 nz=flicker+white,row,2.4065,nan,ok,-203.26606975343316,nan,Uncertain: transient after switch (inrush or another switch; ΔP = settled change)
+PAIR,PAIR -300/100 gap=4 nz=none,truth,2.4107007284383526,-300,found,-300.03782232225944,True,Uncertain: contains another switch during settling (split)
+PAIR,PAIR -300/100 gap=4 nz=none,truth,2.477389624737119,100,found,99.97113858608009,True,Uncertain: switch inside transition of previous candidate
+PAIR,PAIR -300/100 gap=4 nz=none,row,2.4110666666666667,nan,ok,-300.03782232225944,nan,Uncertain: contains another switch during settling (split)
+PAIR,PAIR -300/100 gap=4 nz=none,row,2.4777666666666667,nan,ok,99.97113858608009,nan,Uncertain: switch inside transition of previous candidate
+PAIR,PAIR -300/100 gap=4 nz=white,truth,2.4109305468932067,-300,found,-301.18345595333994,True,Uncertain: contains another switch during settling (split)
+PAIR,PAIR -300/100 gap=4 nz=white,truth,2.477619443191973,100,found,100.82539827712753,True,Uncertain: switch inside transition of previous candidate
+PAIR,PAIR -300/100 gap=4 nz=white,row,2.4099333333333335,nan,ok,-301.18345595333994,nan,Uncertain: contains another switch during settling (split)
+PAIR,PAIR -300/100 gap=4 nz=white,row,2.4766333333333335,nan,ok,100.82539827712753,nan,Uncertain: switch inside transition of previous candidate
+PAIR,PAIR -300/100 gap=4 nz=flicker+white,truth,2.409903231354564,-300,found,-304.18369585434607,True,Uncertain: contains another switch during settling (split)
+PAIR,PAIR -300/100 gap=4 nz=flicker+white,truth,2.4765921276533303,100,found,101.97610069794177,True,Uncertain: switch inside transition of previous candidate
+PAIR,PAIR -300/100 gap=4 nz=flicker+white,row,2.4067333333333334,nan,ok,-304.18369585434607,nan,Uncertain: contains another switch during settling (split)
+PAIR,PAIR -300/100 gap=4 nz=flicker+white,row,2.5067333333333335,nan,ok,101.97610069794177,nan,Uncertain: switch inside transition of previous candidate
+PAIR,PAIR -300/100 gap=5 nz=none,truth,2.4120858786942967,-300,found,-300.06658614567095,True,Uncertain: contains another switch during settling (split)
+PAIR,PAIR -300/100 gap=5 nz=none,truth,2.4954469990677546,100,found,99.99989882419095,True,Uncertain: switch inside transition of previous candidate
+PAIR,PAIR -300/100 gap=5 nz=none,row,2.398433333333333,nan,ok,-300.06658614567095,nan,Uncertain: contains another switch during settling (split)
+PAIR,PAIR -300/100 gap=5 nz=none,row,2.4818,nan,ok,99.99989882419095,nan,Uncertain: switch inside transition of previous candidate
+PAIR,PAIR -300/100 gap=5 nz=white,truth,2.415088643764934,-300,found,-300.61371085697215,True,Uncertain: contains another switch during settling (split)
+PAIR,PAIR -300/100 gap=5 nz=white,truth,2.498449764138392,100,found,100.49895070274727,True,Uncertain: switch inside transition of previous candidate
+PAIR,PAIR -300/100 gap=5 nz=white,row,2.4012333333333333,nan,ok,-300.61371085697215,nan,Uncertain: contains another switch during settling (split)
+PAIR,PAIR -300/100 gap=5 nz=white,row,2.4846,nan,ok,100.49895070274727,nan,Uncertain: switch inside transition of previous candidate
+PAIR,PAIR -300/100 gap=5 nz=flicker+white,truth,2.40050638925111,-300,found,-302.79518171938264,True,Uncertain: background ramp; ΔP from jump; contains another switch during settling (split)
+PAIR,PAIR -300/100 gap=5 nz=flicker+white,truth,2.483867509624568,100,found,99.2993413740769,True,Uncertain: switch inside transition of previous candidate
+PAIR,PAIR -300/100 gap=5 nz=flicker+white,row,2.3846666666666665,nan,ok,-302.79518171938264,nan,Uncertain: background ramp; ΔP from jump; contains another switch during settling (split)
+PAIR,PAIR -300/100 gap=5 nz=flicker+white,row,2.4847,nan,ok,99.2993413740769,nan,Uncertain: switch inside transition of previous candidate
+PAIR,PAIR -300/100 gap=6 nz=none,truth,2.4109449444228024,-300,found,-300.06661526204823,True,Uncertain: contains another switch during settling (split)
+PAIR,PAIR -300/100 gap=6 nz=none,truth,2.5109782888709518,100,found,99.99992810615424,True,Uncertain: switch inside transition of previous candidate
+PAIR,PAIR -300/100 gap=6 nz=none,row,2.408333333333333,nan,ok,-300.06661526204823,nan,Uncertain: contains another switch during settling (split)
+PAIR,PAIR -300/100 gap=6 nz=none,row,2.508366666666667,nan,ok,99.99992810615424,nan,Uncertain: switch inside transition of previous candidate
+PAIR,PAIR -300/100 gap=6 nz=white,truth,2.400628983160414,-300,found,-299.7094829058475,True,Uncertain: contains another switch during settling (split)
+PAIR,PAIR -300/100 gap=6 nz=white,truth,2.5006623276085636,100,found,99.67022973544499,True,Uncertain: switch inside transition of previous candidate
+PAIR,PAIR -300/100 gap=6 nz=white,row,2.382,nan,ok,-299.7094829058475,nan,Uncertain: contains another switch during settling (split)
+PAIR,PAIR -300/100 gap=6 nz=white,row,2.4987333333333335,nan,ok,99.67022973544499,nan,Uncertain: switch inside transition of previous candidate
+PAIR,PAIR -300/100 gap=6 nz=flicker+white,truth,2.4144144058763044,-300,found,-298.9057260634868,True,Uncertain: contains another switch during settling (split)
+PAIR,PAIR -300/100 gap=6 nz=flicker+white,truth,2.514447750324454,100,found,103.95804395080268,True,Uncertain: switch inside transition of previous candidate
+PAIR,PAIR -300/100 gap=6 nz=flicker+white,row,2.4031666666666665,nan,ok,-298.9057260634868,nan,Uncertain: contains another switch during settling (split)
+PAIR,PAIR -300/100 gap=6 nz=flicker+white,row,2.503233333333333,nan,ok,103.95804395080268,nan,Uncertain: switch inside transition of previous candidate
+PAIR,PAIR -300/100 gap=7 nz=none,truth,2.40423920654218,-300,found,-300.06658782997306,True,Uncertain: contains another switch during settling (split)
+PAIR,PAIR -300/100 gap=7 nz=none,truth,2.5209447750650207,100,found,99.99989842126172,True,Uncertain: switch inside transition of previous candidate
+PAIR,PAIR -300/100 gap=7 nz=none,row,2.3912666666666667,nan,ok,-300.06658782997306,nan,Uncertain: contains another switch during settling (split)
+PAIR,PAIR -300/100 gap=7 nz=none,row,2.5079666666666665,nan,ok,99.99989842126172,nan,Uncertain: switch inside transition of previous candidate
+PAIR,PAIR -300/100 gap=7 nz=white,truth,2.4023459582699793,-300,found,-300.61357281887433,True,Uncertain: contains another switch during settling (split)
+PAIR,PAIR -300/100 gap=7 nz=white,truth,2.51905152679282,100,found,100.65814781341965,True,Uncertain: switch inside transition of previous candidate
+PAIR,PAIR -300/100 gap=7 nz=white,row,2.393866666666667,nan,ok,-300.61357281887433,nan,Uncertain: contains another switch during settling (split)
+PAIR,PAIR -300/100 gap=7 nz=white,row,2.5105666666666666,nan,ok,100.65814781341965,nan,Uncertain: switch inside transition of previous candidate
+PAIR,PAIR -300/100 gap=7 nz=flicker+white,truth,2.4061647990085486,-300,found,-298.7177458670134,True,Uncertain: background ramp; ΔP from jump; contains another switch during settling (split)
+PAIR,PAIR -300/100 gap=7 nz=flicker+white,truth,2.5228703675313895,100,found,101.89362793952637,True,Uncertain: switch inside transition of previous candidate
+PAIR,PAIR -300/100 gap=7 nz=flicker+white,row,2.4063666666666665,nan,ok,-298.7177458670134,nan,Uncertain: background ramp; ΔP from jump; contains another switch during settling (split)
+PAIR,PAIR -300/100 gap=7 nz=flicker+white,row,2.523066666666667,nan,ok,101.89362793952637,nan,Uncertain: switch inside transition of previous candidate
+PAIR,PAIR -300/100 gap=8 nz=none,truth,2.402117300248323,-300,found,-300.0666342296299,True,Uncertain: contains another switch during settling (split)
+PAIR,PAIR -300/100 gap=8 nz=none,truth,2.5354950928458555,100,found,99.99994569145542,True,Uncertain: switch inside transition of previous candidate
+PAIR,PAIR -300/100 gap=8 nz=none,row,2.388533333333333,nan,ok,-300.0666342296299,nan,Uncertain: contains another switch during settling (split)
+PAIR,PAIR -300/100 gap=8 nz=none,row,2.521933333333333,nan,ok,99.99994569145542,nan,Uncertain: switch inside transition of previous candidate
+PAIR,PAIR -300/100 gap=8 nz=white,truth,2.4095516729721655,-300,found,-300.4488332351543,True,Uncertain: contains another switch during settling (split)
+PAIR,PAIR -300/100 gap=8 nz=white,truth,2.542929465569698,100,found,100.35474991010051,True,Uncertain: switch inside transition of previous candidate
+PAIR,PAIR -300/100 gap=8 nz=white,row,2.4004333333333334,nan,ok,-300.4488332351543,nan,Uncertain: contains another switch during settling (split)
+PAIR,PAIR -300/100 gap=8 nz=white,row,2.5338333333333334,nan,ok,100.35474991010051,nan,Uncertain: switch inside transition of previous candidate
+PAIR,PAIR -300/100 gap=8 nz=flicker+white,truth,2.4152202575401893,-300,found,-299.3660276255762,True,Uncertain: background ramp; ΔP from jump; contains another switch during settling (split)
+PAIR,PAIR -300/100 gap=8 nz=flicker+white,truth,2.5485980501377217,100,found,104.53781212013064,True,Uncertain: switch inside transition of previous candidate
+PAIR,PAIR -300/100 gap=8 nz=flicker+white,row,2.4106,nan,ok,-299.3660276255762,nan,Uncertain: background ramp; ΔP from jump; contains another switch during settling (split)
+PAIR,PAIR -300/100 gap=8 nz=flicker+white,row,2.5439666666666665,nan,ok,104.53781212013064,nan,Uncertain: switch inside transition of previous candidate
+PAIR,PAIR -300/100 gap=10 nz=none,truth,2.4011605199861243,-300,found,-299.99977363360586,True,Uncertain: closely spaced switches (ΔP from jump)
+PAIR,PAIR -300/100 gap=10 nz=none,truth,2.56788276073304,100,found,99.99995148570315,True,Uncertain: closely spaced switches (ΔP from jump)
+PAIR,PAIR -300/100 gap=10 nz=none,row,2.3876,nan,ok,-299.99977363360586,nan,Uncertain: closely spaced switches (ΔP from jump)
+PAIR,PAIR -300/100 gap=10 nz=none,row,2.554333333333333,nan,ok,99.99995148570315,nan,Uncertain: closely spaced switches (ΔP from jump)
+PAIR,PAIR -300/100 gap=10 nz=white,truth,2.415103716407619,-300,found,-300.54220454031883,True,Uncertain: contains another switch during settling (split)
+PAIR,PAIR -300/100 gap=10 nz=white,truth,2.5818259571545346,100,found,100.75510311772109,True,Uncertain: switch inside transition of previous candidate
+PAIR,PAIR -300/100 gap=10 nz=white,row,2.4074666666666666,nan,ok,-300.54220454031883,nan,Uncertain: contains another switch during settling (split)
+PAIR,PAIR -300/100 gap=10 nz=white,row,2.5742,nan,ok,100.75510311772109,nan,Uncertain: switch inside transition of previous candidate
+PAIR,PAIR -300/100 gap=10 nz=flicker+white,truth,2.4018767572226087,-300,found,-299.51848556890945,True,Uncertain: next candidate too close; background ramp; ΔP from jump
+PAIR,PAIR -300/100 gap=10 nz=flicker+white,truth,2.5685989979695245,100,found,97.91690572631228,True,Uncertain: background ramp; unsteady pre-window; ΔP from jump
+PAIR,PAIR -300/100 gap=10 nz=flicker+white,row,2.3874666666666666,nan,ok,-299.51848556890945,nan,Uncertain: next candidate too close; background ramp; ΔP from jump
+PAIR,PAIR -300/100 gap=10 nz=flicker+white,row,2.570866666666667,nan,ok,97.91690572631228,nan,Uncertain: background ramp; unsteady pre-window; ΔP from jump
+PAIR,PAIR 250/250 gap=3 nz=none,truth,2.4035775482779975,250,found,500.16671491196234,True,Uncertain: possible multiple switches within the transition
+PAIR,PAIR 250/250 gap=3 nz=none,truth,2.4535942205020724,250,lost,nan,nan,
+PAIR,PAIR 250/250 gap=3 nz=none,row,2.401,nan,ok,500.16671491196234,nan,Uncertain: possible multiple switches within the transition
+PAIR,PAIR 250/250 gap=3 nz=white,truth,2.4148367124910717,250,found,500.03803169435673,True,Uncertain: soft transition over 6 cycles
+PAIR,PAIR 250/250 gap=3 nz=white,truth,2.4648533847151466,250,lost,nan,nan,
+PAIR,PAIR 250/250 gap=3 nz=white,row,2.3735333333333335,nan,ok,500.03803169435673,nan,Uncertain: soft transition over 6 cycles
+PAIR,PAIR 250/250 gap=3 nz=flicker+white,truth,2.4124760996341212,250,found,501.33889835051104,True,Uncertain: gradual or multi-step change; possible multiple switches within the transition
+PAIR,PAIR 250/250 gap=3 nz=flicker+white,truth,2.462492771858196,250,lost,nan,nan,
+PAIR,PAIR 250/250 gap=3 nz=flicker+white,row,2.3994333333333335,nan,ok,501.33889835051104,nan,Uncertain: gradual or multi-step change; possible multiple switches within the transition
+PAIR,PAIR 250/250 gap=4 nz=none,truth,2.4035674008754326,250,found,263.35624754421315,True,Uncertain: gradual or multi-step change; possible multiple switches within the transition; contains another switch during settling (split)
+PAIR,PAIR 250/250 gap=4 nz=none,truth,2.470256297174199,250,found,236.8104702911494,True,Uncertain: switch inside transition of previous candidate
+PAIR,PAIR 250/250 gap=4 nz=none,row,2.400733333333333,nan,ok,263.35624754421315,nan,Uncertain: gradual or multi-step change; possible multiple switches within the transition; contains another switch during settling (split)
+PAIR,PAIR 250/250 gap=4 nz=none,row,2.467433333333333,nan,ok,236.8104702911494,nan,Uncertain: switch inside transition of previous candidate
+PAIR,PAIR 250/250 gap=4 nz=white,truth,2.4015052934009926,250,found,500.22873541777335,True,Uncertain: gradual or multi-step change; possible multiple switches within the transition
+PAIR,PAIR 250/250 gap=4 nz=white,truth,2.468194189699759,250,lost,nan,nan,
+PAIR,PAIR 250/250 gap=4 nz=white,row,2.3926,nan,ok,500.22873541777335,nan,Uncertain: gradual or multi-step change; possible multiple switches within the transition
+PAIR,PAIR 250/250 gap=4 nz=flicker+white,truth,2.4054129092844327,250,found,251.48839623796493,True,Uncertain: background ramp; possible multiple switches within the transition; ΔP from jump
+PAIR,PAIR 250/250 gap=4 nz=flicker+white,truth,2.472101805583199,250,lost,nan,nan,
+PAIR,PAIR 250/250 gap=4 nz=flicker+white,row,2.3971666666666667,nan,ok,251.48839623796493,nan,Uncertain: background ramp; possible multiple switches within the transition; ΔP from jump
+PAIR,PAIR 250/250 gap=5 nz=none,truth,2.407405065462767,250,found,250.16688072149805,True,Uncertain: contains another switch during settling (split)
+PAIR,PAIR 250/250 gap=5 nz=none,truth,2.490766185836225,250,found,249.9998337462107,True,Uncertain: switch inside transition of previous candidate
+PAIR,PAIR 250/250 gap=5 nz=none,row,2.4019,nan,ok,250.16688072149805,nan,Uncertain: contains another switch during settling (split)
+PAIR,PAIR 250/250 gap=5 nz=none,row,2.4852666666666665,nan,ok,249.9998337462107,nan,Uncertain: switch inside transition of previous candidate
+PAIR,PAIR 250/250 gap=5 nz=white,truth,2.4142939717838843,250,found,250.2618107702383,True,Uncertain: contains another switch during settling (split)
+PAIR,PAIR 250/250 gap=5 nz=white,truth,2.497655092157342,250,found,249.8061242060321,True,Uncertain: switch inside transition of previous candidate
+PAIR,PAIR 250/250 gap=5 nz=white,row,2.407766666666667,nan,ok,250.2618107702383,nan,Uncertain: contains another switch during settling (split)
+PAIR,PAIR 250/250 gap=5 nz=white,row,2.4911333333333334,nan,ok,249.8061242060321,nan,Uncertain: switch inside transition of previous candidate
+PAIR,PAIR 250/250 gap=5 nz=flicker+white,truth,2.405061951425971,250,found,251.33627774569777,True,Uncertain: background ramp; ΔP from jump; contains another switch during settling (split)
+PAIR,PAIR 250/250 gap=5 nz=flicker+white,truth,2.4884230717994287,250,found,248.785158638427,True,Uncertain: switch inside transition of previous candidate
+PAIR,PAIR 250/250 gap=5 nz=flicker+white,row,2.3956333333333335,nan,ok,251.33627774569777,nan,Uncertain: background ramp; ΔP from jump; contains another switch during settling (split)
+PAIR,PAIR 250/250 gap=5 nz=flicker+white,row,2.4789666666666665,nan,ok,248.785158638427,nan,Uncertain: switch inside transition of previous candidate
+PAIR,PAIR 250/250 gap=6 nz=none,truth,2.414588254315771,250,found,250.16697550352683,True,Uncertain: contains another switch during settling (split)
+PAIR,PAIR 250/250 gap=6 nz=none,truth,2.51462159876392,250,found,249.99975264774253,True,Uncertain: switch inside transition of previous candidate
+PAIR,PAIR 250/250 gap=6 nz=none,row,2.4151666666666665,nan,ok,250.16697550352683,nan,Uncertain: contains another switch during settling (split)
+PAIR,PAIR 250/250 gap=6 nz=none,row,2.4985333333333335,nan,ok,249.99975264774253,nan,Uncertain: switch inside transition of previous candidate
+PAIR,PAIR 250/250 gap=6 nz=white,truth,2.4138914460850036,250,found,250.19606864791785,True,Uncertain: contains another switch during settling (split)
+PAIR,PAIR 250/250 gap=6 nz=white,truth,2.513924790533153,250,found,250.04864355364907,True,Uncertain: switch inside transition of previous candidate
+PAIR,PAIR 250/250 gap=6 nz=white,row,2.4131,nan,ok,250.19606864791785,nan,Uncertain: contains another switch during settling (split)
+PAIR,PAIR 250/250 gap=6 nz=white,row,2.513133333333333,nan,ok,250.04864355364907,nan,Uncertain: switch inside transition of previous candidate
+PAIR,PAIR 250/250 gap=6 nz=flicker+white,truth,2.407541022189256,250,found,254.2658498496137,True,Uncertain: contains another switch during settling (split)
+PAIR,PAIR 250/250 gap=6 nz=flicker+white,truth,2.5075743666374053,250,found,248.17067290270575,True,Uncertain: switch inside transition of previous candidate
+PAIR,PAIR 250/250 gap=6 nz=flicker+white,row,2.4013333333333335,nan,ok,254.2658498496137,nan,Uncertain: contains another switch during settling (split)
+PAIR,PAIR 250/250 gap=6 nz=flicker+white,row,2.5013666666666667,nan,ok,248.17067290270575,nan,Uncertain: switch inside transition of previous candidate
+PAIR,PAIR 250/250 gap=7 nz=none,truth,2.4118093068725157,250,found,250.1654883998101,True,Uncertain: contains another switch during settling (split)
+PAIR,PAIR 250/250 gap=7 nz=none,truth,2.5285148753953566,250,found,250.00122939626453,True,Uncertain: switch inside transition of previous candidate
+PAIR,PAIR 250/250 gap=7 nz=none,row,2.404,nan,ok,250.1654883998101,nan,Uncertain: contains another switch during settling (split)
+PAIR,PAIR 250/250 gap=7 nz=none,row,2.5207,nan,ok,250.00122939626453,nan,Uncertain: switch inside transition of previous candidate
+PAIR,PAIR 250/250 gap=7 nz=white,truth,2.4044827265632818,250,found,249.10119488381133,True,Uncertain: contains another switch during settling (split)
+PAIR,PAIR 250/250 gap=7 nz=white,truth,2.5211882950861226,250,found,250.94986290585484,True,Uncertain: switch inside transition of previous candidate
+PAIR,PAIR 250/250 gap=7 nz=white,row,2.391566666666667,nan,ok,249.10119488381133,nan,Uncertain: contains another switch during settling (split)
+PAIR,PAIR 250/250 gap=7 nz=white,row,2.5082666666666666,nan,ok,250.94986290585484,nan,Uncertain: switch inside transition of previous candidate
+PAIR,PAIR 250/250 gap=7 nz=flicker+white,truth,2.400019602565345,250,found,243.00874001376428,True,Uncertain: contains another switch during settling (split)
+PAIR,PAIR 250/250 gap=7 nz=flicker+white,truth,2.516725171088186,250,found,248.74801281800137,True,Uncertain: switch inside transition of previous candidate
+PAIR,PAIR 250/250 gap=7 nz=flicker+white,row,2.393,nan,ok,243.00874001376428,nan,Uncertain: contains another switch during settling (split)
+PAIR,PAIR 250/250 gap=7 nz=flicker+white,row,2.5097,nan,ok,248.74801281800137,nan,Uncertain: switch inside transition of previous candidate
+PAIR,PAIR 250/250 gap=8 nz=none,truth,2.4014175570419862,250,found,250.16577785502238,True,Uncertain: contains another switch during settling (split)
+PAIR,PAIR 250/250 gap=8 nz=none,truth,2.5347953496395186,250,found,250.00094532670005,True,Uncertain: switch inside transition of previous candidate
+PAIR,PAIR 250/250 gap=8 nz=none,row,2.3996333333333335,nan,ok,250.16577785502238,nan,Uncertain: contains another switch during settling (split)
+PAIR,PAIR 250/250 gap=8 nz=none,row,2.533,nan,ok,250.00094532670005,nan,Uncertain: switch inside transition of previous candidate
+PAIR,PAIR 250/250 gap=8 nz=white,truth,2.41190101709001,250,found,249.7469336224699,True,Uncertain: contains another switch during settling (split)
+PAIR,PAIR 250/250 gap=8 nz=white,truth,2.5452788096875425,250,found,250.26328466776067,True,Uncertain: switch inside transition of previous candidate
+PAIR,PAIR 250/250 gap=8 nz=white,row,2.4040333333333335,nan,ok,249.7469336224699,nan,Uncertain: contains another switch during settling (split)
+PAIR,PAIR 250/250 gap=8 nz=white,row,2.5374,nan,ok,250.26328466776067,nan,Uncertain: switch inside transition of previous candidate
+PAIR,PAIR 250/250 gap=8 nz=flicker+white,truth,2.4093826945202093,250,found,249.4972446529191,True,Uncertain: background ramp; ΔP from jump; contains another switch during settling (split)
+PAIR,PAIR 250/250 gap=8 nz=flicker+white,truth,2.5427604871177416,250,found,248.72890023467653,True,Uncertain: switch inside transition of previous candidate
+PAIR,PAIR 250/250 gap=8 nz=flicker+white,row,2.3996,nan,ok,249.4972446529191,nan,Uncertain: background ramp; ΔP from jump; contains another switch during settling (split)
+PAIR,PAIR 250/250 gap=8 nz=flicker+white,row,2.532966666666667,nan,ok,248.72890023467653,nan,Uncertain: switch inside transition of previous candidate
+PAIR,PAIR 250/250 gap=10 nz=none,truth,2.414481897045734,250,found,250.1669314246642,True,Uncertain: contains another switch during settling (split)
+PAIR,PAIR 250/250 gap=10 nz=none,truth,2.58120413779265,250,found,249.99979516159465,True,Uncertain: switch inside transition of previous candidate
+PAIR,PAIR 250/250 gap=10 nz=none,row,2.4097666666666666,nan,ok,250.1669314246642,nan,Uncertain: contains another switch during settling (split)
+PAIR,PAIR 250/250 gap=10 nz=none,row,2.5765,nan,ok,249.99979516159465,nan,Uncertain: switch inside transition of previous candidate
+PAIR,PAIR 250/250 gap=10 nz=white,truth,2.4041234958037805,250,found,250.11007210329694,True,Uncertain: contains another switch during settling (split)
+PAIR,PAIR 250/250 gap=10 nz=white,truth,2.5708457365506963,250,found,250.30739167682805,True,Uncertain: switch inside transition of previous candidate
+PAIR,PAIR 250/250 gap=10 nz=white,row,2.3888666666666665,nan,ok,250.11007210329694,nan,Uncertain: contains another switch during settling (split)
+PAIR,PAIR 250/250 gap=10 nz=white,row,2.5556,nan,ok,250.30739167682805,nan,Uncertain: switch inside transition of previous candidate
+PAIR,PAIR 250/250 gap=10 nz=flicker+white,truth,2.409739026899658,250,found,253.30264441667475,True,Uncertain: contains another switch during settling (split)
+PAIR,PAIR 250/250 gap=10 nz=flicker+white,truth,2.576461267646574,250,found,252.3868963223249,True,Uncertain: switch inside transition of previous candidate
+PAIR,PAIR 250/250 gap=10 nz=flicker+white,row,2.3989,nan,ok,253.30264441667475,nan,Uncertain: contains another switch during settling (split)
+PAIR,PAIR 250/250 gap=10 nz=flicker+white,row,2.5656,nan,ok,252.3868963223249,nan,Uncertain: switch inside transition of previous candidate
+PAIR,PAIR -120/-40 gap=3 nz=none,truth,2.406308612121315,-120,found,-160.0533513332964,True,Uncertain: gradual or multi-step change
+PAIR,PAIR -120/-40 gap=3 nz=none,truth,2.45632528434539,-40,lost,nan,nan,
+PAIR,PAIR -120/-40 gap=3 nz=none,row,2.3963,nan,ok,-160.0533513332964,nan,Uncertain: gradual or multi-step change
+PAIR,PAIR -120/-40 gap=3 nz=white,truth,2.4085308552502744,-120,found,-160.22209710432378,True,Uncertain: possible multiple switches within the transition
+PAIR,PAIR -120/-40 gap=3 nz=white,truth,2.4585475274743493,-40,lost,nan,nan,
+PAIR,PAIR -120/-40 gap=3 nz=white,row,2.4095333333333335,nan,ok,-160.22209710432378,nan,Uncertain: possible multiple switches within the transition
+PAIR,PAIR -120/-40 gap=3 nz=flicker+white,truth,2.4004599477615245,-120,found,-158.28038113129344,True,Uncertain: gradual or multi-step change; possible multiple switches within the transition
+PAIR,PAIR -120/-40 gap=3 nz=flicker+white,truth,2.4504766199855994,-40,lost,nan,nan,
+PAIR,PAIR -120/-40 gap=3 nz=flicker+white,row,2.4043666666666668,nan,ok,-158.28038113129344,nan,Uncertain: gradual or multi-step change; possible multiple switches within the transition
+PAIR,PAIR -120/-40 gap=4 nz=none,truth,2.4013017171613495,-120,found,-123.31372602012584,True,Uncertain: contains another switch during settling (split)
+PAIR,PAIR -120/-40 gap=4 nz=none,truth,2.467990613460116,-40,found,-36.73962105655255,True,Uncertain: switch inside transition of previous candidate
+PAIR,PAIR -120/-40 gap=4 nz=none,row,2.3991,nan,ok,-123.31372602012584,nan,Uncertain: contains another switch during settling (split)
+PAIR,PAIR -120/-40 gap=4 nz=none,row,2.4658,nan,ok,-36.73962105655255,nan,Uncertain: switch inside transition of previous candidate
+PAIR,PAIR -120/-40 gap=4 nz=white,truth,2.412366656854195,-120,found,-121.94499911204309,True,Uncertain: contains another switch during settling (split)
+PAIR,PAIR -120/-40 gap=4 nz=white,truth,2.4790555531529614,-40,found,-38.24270982945234,True,Uncertain: switch inside transition of previous candidate
+PAIR,PAIR -120/-40 gap=4 nz=white,row,2.3979666666666666,nan,ok,-121.94499911204309,nan,Uncertain: contains another switch during settling (split)
+PAIR,PAIR -120/-40 gap=4 nz=white,row,2.481333333333333,nan,ok,-38.24270982945234,nan,Uncertain: switch inside transition of previous candidate
+PAIR,PAIR -120/-40 gap=4 nz=flicker+white,truth,2.4034773888563232,-120,found,-113.55148543623227,True,Uncertain: background ramp; ΔP from jump
+PAIR,PAIR -120/-40 gap=4 nz=flicker+white,truth,2.4701662851550896,-40,lost,nan,nan,
+PAIR,PAIR -120/-40 gap=4 nz=flicker+white,row,2.3996666666666666,nan,ok,-113.55148543623227,nan,Uncertain: background ramp; ΔP from jump
+PAIR,PAIR -120/-40 gap=5 nz=none,truth,2.4134918451766896,-120,found,-120.05337176605053,True,Uncertain: contains another switch during settling (split)
+PAIR,PAIR -120/-40 gap=5 nz=none,truth,2.4968529655501475,-40,found,-39.99997964185059,True,Uncertain: switch inside transition of previous candidate
+PAIR,PAIR -120/-40 gap=5 nz=none,row,2.4021333333333335,nan,ok,-120.05337176605053,nan,Uncertain: contains another switch during settling (split)
+PAIR,PAIR -120/-40 gap=5 nz=none,row,2.4855,nan,ok,-39.99997964185059,nan,Uncertain: switch inside transition of previous candidate
+PAIR,PAIR -120/-40 gap=5 nz=white,truth,2.4118042963911646,-120,found,-119.6094509937509,True,Uncertain: contains another switch during settling (split)
+PAIR,PAIR -120/-40 gap=5 nz=white,truth,2.4951654167646224,-40,found,-40.51360413348493,True,Uncertain: switch inside transition of previous candidate
+PAIR,PAIR -120/-40 gap=5 nz=white,row,2.4081,nan,ok,-119.6094509937509,nan,Uncertain: contains another switch during settling (split)
+PAIR,PAIR -120/-40 gap=5 nz=white,row,2.5081333333333333,nan,ok,-40.51360413348493,nan,Uncertain: switch inside transition of previous candidate
+PAIR,PAIR -120/-40 gap=5 nz=flicker+white,truth,2.4141710479483103,-120,found,-120.6370953796627,True,Uncertain: background ramp; ΔP from jump; contains another switch during settling (split)
+PAIR,PAIR -120/-40 gap=5 nz=flicker+white,truth,2.497532168321768,-40,found,-39.41446932873532,True,Uncertain: switch inside transition of previous candidate
+PAIR,PAIR -120/-40 gap=5 nz=flicker+white,row,2.4023333333333334,nan,ok,-120.6370953796627,nan,Uncertain: background ramp; ΔP from jump; contains another switch during settling (split)
+PAIR,PAIR -120/-40 gap=5 nz=flicker+white,row,2.4857,nan,ok,-39.41446932873532,nan,Uncertain: switch inside transition of previous candidate
+PAIR,PAIR -120/-40 gap=6 nz=none,truth,2.4133491067205353,-120,found,-120.05319404930447,True,Uncertain: contains another switch during settling (split)
+PAIR,PAIR -120/-40 gap=6 nz=none,truth,2.5133824511686846,-40,found,-40.000160645468895,True,Uncertain: switch inside transition of previous candidate
+PAIR,PAIR -120/-40 gap=6 nz=none,row,2.4094,nan,ok,-120.05319404930447,nan,Uncertain: contains another switch during settling (split)
+PAIR,PAIR -120/-40 gap=6 nz=none,row,2.5094333333333334,nan,ok,-40.000160645468895,nan,Uncertain: switch inside transition of previous candidate
+PAIR,PAIR -120/-40 gap=6 nz=white,truth,2.401048799755703,-120,found,-119.79138941727342,True,Uncertain: contains another switch during settling (split)
+PAIR,PAIR -120/-40 gap=6 nz=white,truth,2.501082144203852,-40,found,-39.97198446478592,True,Uncertain: switch inside transition of previous candidate
+PAIR,PAIR -120/-40 gap=6 nz=white,row,2.388133333333333,nan,ok,-119.79138941727342,nan,Uncertain: contains another switch during settling (split)
+PAIR,PAIR -120/-40 gap=6 nz=white,row,2.488166666666667,nan,ok,-39.97198446478592,nan,Uncertain: switch inside transition of previous candidate
+PAIR,PAIR -120/-40 gap=6 nz=flicker+white,truth,2.4008890393106515,-120,found,-121.63479393683133,True,Uncertain: background ramp; ΔP from jump; contains another switch during settling (split)
+PAIR,PAIR -120/-40 gap=6 nz=flicker+white,truth,2.500922383758801,-40,found,-38.896878024299895,True,Uncertain: switch inside transition of previous candidate
+PAIR,PAIR -120/-40 gap=6 nz=flicker+white,row,2.4022,nan,ok,-121.63479393683133,nan,Uncertain: background ramp; ΔP from jump; contains another switch during settling (split)
+PAIR,PAIR -120/-40 gap=6 nz=flicker+white,row,2.4855666666666667,nan,ok,-38.896878024299895,nan,Uncertain: switch inside transition of previous candidate
+PAIR,PAIR -120/-40 gap=7 nz=none,truth,2.413652781632352,-120,found,-120.05319444391307,True,Uncertain: contains another switch during settling (split)
+PAIR,PAIR -120/-40 gap=7 nz=none,truth,2.530358350155193,-40,found,-40.000159377693876,True,Uncertain: switch inside transition of previous candidate
+PAIR,PAIR -120/-40 gap=7 nz=none,row,2.4079,nan,ok,-120.05319444391307,nan,Uncertain: contains another switch during settling (split)
+PAIR,PAIR -120/-40 gap=7 nz=none,row,2.5246,nan,ok,-40.000159377693876,nan,Uncertain: switch inside transition of previous candidate
+PAIR,PAIR -120/-40 gap=7 nz=white,truth,2.4073228016911643,-120,found,-119.89495768710185,True,Uncertain: contains another switch during settling (split)
+PAIR,PAIR -120/-40 gap=7 nz=white,truth,2.524028370214005,-40,found,-40.16984101787921,True,Uncertain: switch inside transition of previous candidate
+PAIR,PAIR -120/-40 gap=7 nz=white,row,2.4043666666666668,nan,ok,-119.89495768710185,nan,Uncertain: contains another switch during settling (split)
+PAIR,PAIR -120/-40 gap=7 nz=white,row,2.5211,nan,ok,-40.16984101787921,nan,Uncertain: switch inside transition of previous candidate
+PAIR,PAIR -120/-40 gap=7 nz=flicker+white,truth,2.4044665081257643,-120,found,-122.33741013224403,True,Uncertain: background ramp; ΔP from jump; contains another switch during settling (split)
+PAIR,PAIR -120/-40 gap=7 nz=flicker+white,truth,2.521172076648605,-40,found,-36.71684043190726,True,Uncertain: switch inside transition of previous candidate
+PAIR,PAIR -120/-40 gap=7 nz=flicker+white,row,2.398066666666667,nan,ok,-122.33741013224403,nan,Uncertain: background ramp; ΔP from jump; contains another switch during settling (split)
+PAIR,PAIR -120/-40 gap=7 nz=flicker+white,row,2.5147333333333335,nan,ok,-36.71684043190726,nan,Uncertain: switch inside transition of previous candidate
+PAIR,PAIR -120/-40 gap=8 nz=none,truth,2.400186827461898,-120,found,-120.05337776221688,True,Uncertain: contains another switch during settling (split)
+PAIR,PAIR -120/-40 gap=8 nz=none,truth,2.53356462005943,-40,found,-39.99997590431508,True,Uncertain: switch inside transition of previous candidate
+PAIR,PAIR -120/-40 gap=8 nz=none,row,2.4016333333333333,nan,ok,-120.05337776221688,nan,Uncertain: contains another switch during settling (split)
+PAIR,PAIR -120/-40 gap=8 nz=none,row,2.5183333333333335,nan,ok,-39.99997590431508,nan,Uncertain: switch inside transition of previous candidate
+PAIR,PAIR -120/-40 gap=8 nz=white,truth,2.4043828600274835,-120,found,-119.81503043047087,True,Uncertain: contains another switch during settling (split)
+PAIR,PAIR -120/-40 gap=8 nz=white,truth,2.537760652625016,-40,found,-40.18950141253549,True,Uncertain: switch inside transition of previous candidate
+PAIR,PAIR -120/-40 gap=8 nz=white,row,2.400533333333333,nan,ok,-119.81503043047087,nan,Uncertain: contains another switch during settling (split)
+PAIR,PAIR -120/-40 gap=8 nz=white,row,2.5339,nan,ok,-40.18950141253549,nan,Uncertain: switch inside transition of previous candidate
+PAIR,PAIR -120/-40 gap=8 nz=flicker+white,truth,2.400354019999695,-120,found,-118.71229063375063,True,Uncertain: background ramp; ΔP from jump; contains another switch during settling (split)
+PAIR,PAIR -120/-40 gap=8 nz=flicker+white,truth,2.5337318125972272,-40,found,-41.471511027933616,True,Uncertain: switch inside transition of previous candidate
+PAIR,PAIR -120/-40 gap=8 nz=flicker+white,row,2.3971666666666667,nan,ok,-118.71229063375063,nan,Uncertain: background ramp; ΔP from jump; contains another switch during settling (split)
+PAIR,PAIR -120/-40 gap=8 nz=flicker+white,row,2.5472,nan,ok,-41.471511027933616,nan,Uncertain: switch inside transition of previous candidate
+PAIR,PAIR -120/-40 gap=10 nz=none,truth,2.415510026540007,-120,found,-120.05341985244422,True,Uncertain: contains another switch during settling (split)
+PAIR,PAIR -120/-40 gap=10 nz=none,truth,2.5822322672869227,-40,found,-39.99993601348888,True,Uncertain: switch inside transition of previous candidate
+PAIR,PAIR -120/-40 gap=10 nz=none,row,2.4083666666666668,nan,ok,-120.05341985244422,nan,Uncertain: contains another switch during settling (split)
+PAIR,PAIR -120/-40 gap=10 nz=none,row,2.5751,nan,ok,-39.99993601348888,nan,Uncertain: switch inside transition of previous candidate
+PAIR,PAIR -120/-40 gap=10 nz=white,truth,2.4027948230907676,-120,found,-120.16653103459998,True,Uncertain: contains another switch during settling (split)
+PAIR,PAIR -120/-40 gap=10 nz=white,truth,2.5695170638376834,-40,found,-39.89481365669576,True,Uncertain: switch inside transition of previous candidate
+PAIR,PAIR -120/-40 gap=10 nz=white,row,2.3965666666666667,nan,ok,-120.16653103459998,nan,Uncertain: contains another switch during settling (split)
+PAIR,PAIR -120/-40 gap=10 nz=white,row,2.5633,nan,ok,-39.89481365669576,nan,Uncertain: switch inside transition of previous candidate
+PAIR,PAIR -120/-40 gap=10 nz=flicker+white,truth,2.403124496855098,-120,found,-118.05266821374744,True,Uncertain: contains another switch during settling (split)
+PAIR,PAIR -120/-40 gap=10 nz=flicker+white,truth,2.5698467376020138,-40,found,-43.333014119210475,True,Uncertain: switch inside transition of previous candidate
+PAIR,PAIR -120/-40 gap=10 nz=flicker+white,row,2.3992,nan,ok,-118.05266821374744,nan,Uncertain: contains another switch during settling (split)
+PAIR,PAIR -120/-40 gap=10 nz=flicker+white,row,2.565933333333333,nan,ok,-43.333014119210475,nan,Uncertain: switch inside transition of previous candidate

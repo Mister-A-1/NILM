@@ -1,0 +1,25 @@
+field,value,unit
+Recording ID,2452,
+Number of samples,600000,
+Sampling rate,30000.0,Hz
+Duration,20.0,s
+Voltage RMS,119.64,V
+Voltage min / max,-172.33 / 173.79,V
+Current RMS,2.3387,A
+Current min / max,-7.331 / 6.633,A
+Mean active power P,142.1,W
+Mean reactive power Q (fundamental),-11.58,var
+Estimated mains frequency (zero crossings),59.988,Hz
+Median cycle length,500.1,samples
+Complete cycles analysed,1199,
+Irregular cycles (>5% from median),0,
+Cycle windowing check,PASS,
+P noise sigma (robust) / CUSUM k / h,0.013 / 2.00 / 10.00,W
+Initial reference start,cycle 0 (0.000 s); a switch before the first complete cycle has no pre-level; one inside cycle 0-1 has an unreliable dP,
+Cycles not monitored (settling after alarms),1,cycles (CUSUM paused; scanned for jumps)
+CUSUM candidates,5,
+Detected events,4,
+Verified / Uncertain events,4 / 0,
+Rejected candidates (not listed),1,
+ΔQ reliability,Reported (windowing PASS),
+Anonymous appliance groups,Not computed (grouping not implemented yet),

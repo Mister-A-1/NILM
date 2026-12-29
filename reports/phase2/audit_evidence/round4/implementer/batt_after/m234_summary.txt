@@ -1,0 +1,167 @@
+M2 confusion:
+   ('expo', 10, 0.2, 'not') 5
+   ('expo', 10, 0.3, 'not') 5
+   ('expo', 10, 0.4, 'not') 5
+   ('expo', 10, 0.5, 'not') 5
+   ('expo', 300, 0.2, 'listed') 5
+   ('expo', 300, 0.3, 'listed') 5
+   ('expo', 300, 0.4, 'not') 5
+   ('expo', 300, 0.5, 'not') 5
+   ('expo', 50, 0.2, 'listed') 5
+   ('expo', 50, 0.3, 'listed') 3
+   ('expo', 50, 0.3, 'not') 2
+   ('expo', 50, 0.4, 'not') 5
+   ('expo', 50, 0.5, 'not') 5
+   ('ramp2x', 10, 0.2, 'listed') 2
+   ('ramp2x', 10, 0.2, 'not') 3
+   ('ramp2x', 10, 0.3, 'not') 5
+   ('ramp2x', 10, 0.4, 'not') 5
+   ('ramp2x', 10, 0.5, 'not') 5
+   ('ramp2x', 300, 0.2, 'listed') 5
+   ('ramp2x', 300, 0.3, 'not') 5
+   ('ramp2x', 300, 0.4, 'not') 5
+   ('ramp2x', 300, 0.5, 'not') 5
+   ('ramp2x', 50, 0.2, 'listed') 5
+   ('ramp2x', 50, 0.3, 'not') 5
+   ('ramp2x', 50, 0.4, 'not') 5
+   ('ramp2x', 50, 0.5, 'not') 5
+   ('ramp_in_drift', 10, 0.2, 'not') 5
+   ('ramp_in_drift', 10, 0.3, 'not') 5
+   ('ramp_in_drift', 10, 0.4, 'not') 5
+   ('ramp_in_drift', 10, 0.5, 'not') 5
+   ('ramp_in_drift', 300, 0.2, 'listed') 1
+   ('ramp_in_drift', 300, 0.2, 'not') 4
+   ('ramp_in_drift', 300, 0.3, 'listed') 1
+   ('ramp_in_drift', 300, 0.3, 'not') 4
+   ('ramp_in_drift', 300, 0.4, 'listed') 1
+   ('ramp_in_drift', 300, 0.4, 'not') 4
+   ('ramp_in_drift', 300, 0.5, 'listed') 1
+   ('ramp_in_drift', 300, 0.5, 'not') 4
+   ('ramp_in_drift', 50, 0.2, 'listed') 1
+   ('ramp_in_drift', 50, 0.2, 'not') 4
+   ('ramp_in_drift', 50, 0.3, 'listed') 1
+   ('ramp_in_drift', 50, 0.3, 'not') 4
+   ('ramp_in_drift', 50, 0.4, 'listed') 1
+   ('ramp_in_drift', 50, 0.4, 'not') 4
+   ('ramp_in_drift', 50, 0.5, 'not') 5
+   ('soft', 10, 0.2, 'listed') 4
+   ('soft', 10, 0.2, 'missed') 1
+   ('soft', 10, 0.3, 'listed') 4
+   ('soft', 10, 0.3, 'missed') 1
+   ('soft', 10, 0.4, 'listed') 2
+   ('soft', 10, 0.4, 'missed') 3
+   ('soft', 10, 0.5, 'listed') 2
+   ('soft', 10, 0.5, 'missed') 3
+   ('soft', 300, 0.2, 'listed') 5
+   ('soft', 300, 0.3, 'listed') 5
+   ('soft', 300, 0.4, 'listed') 5
+   ('soft', 300, 0.5, 'listed') 5
+   ('soft', 50, 0.2, 'listed') 5
+   ('soft', 50, 0.3, 'listed') 5
+   ('soft', 50, 0.4, 'listed') 5
+   ('soft', 50, 0.5, 'listed') 5
+   ('wobble', 10, 0.2, 'not') 5
+   ('wobble', 10, 0.3, 'not') 5
+   ('wobble', 10, 0.4, 'not') 5
+   ('wobble', 10, 0.5, 'not') 5
+   ('wobble', 300, 0.2, 'listed') 1
+   ('wobble', 300, 0.2, 'not') 4
+   ('wobble', 300, 0.3, 'not') 5
+   ('wobble', 300, 0.4, 'not') 5
+   ('wobble', 300, 0.5, 'not') 5
+   ('wobble', 50, 0.2, 'listed') 1
+   ('wobble', 50, 0.2, 'not') 4
+   ('wobble', 50, 0.3, 'not') 5
+   ('wobble', 50, 0.4, 'not') 5
+   ('wobble', 50, 0.5, 'not') 5
+
+M3 (nz, sep, D2, main_status, second_status, main_dP, second_dP, second_why):
+   ('clean', 10, 10, 'Uncertain: transient after switch (inrush or another switch; ΔP = settled change)', False, np.float64(312.0957800615896), None, 'no candidate')
+   ('clean', 10, -10, 'Uncertain: transient after switch (inrush or another switch; ΔP = settled change)', False, np.float64(292.0957800615896), None, 'no candidate')
+   ('clean', 10, 30, 'Uncertain: transient after switch (inrush or another switch; ΔP = settled change)', False, np.float64(332.47587159883443), None, 'no candidate')
+   ('clean', 10, -30, 'Uncertain: transient after switch (inrush or another switch; ΔP = settled change)', False, np.float64(272.0957800615896), None, 'no candidate')
+   ('clean', 10, 100, 'Uncertain: transient after switch (inrush or another switch; ΔP = settled change); contains another switch during settling (split)', 'Uncertain: switch inside transition of previous candidate', np.float64(310.840631013257), np.float64(92.08426568094421), None)
+   ('clean', 10, -100, 'Uncertain: transient after switch (inrush or another switch; ΔP = settled change)', False, np.float64(202.0957800615896), None, 'no candidate')
+   ('clean', 14, 10, 'Uncertain: transient after switch (inrush or another switch; ΔP = settled change)', False, np.float64(312.0957800615896), None, 'no candidate')
+   ('clean', 14, -10, 'Uncertain: transient after switch (inrush or another switch; ΔP = settled change)', False, np.float64(292.0957800615896), None, 'no candidate')
+   ('clean', 14, 30, 'Uncertain: transient after switch (inrush or another switch; ΔP = settled change)', False, np.float64(332.47587159883443), None, 'no candidate')
+   ('clean', 14, -30, 'Uncertain: transient after switch (inrush or another switch; ΔP = settled change)', False, np.float64(272.0957800615896), None, 'no candidate')
+   ('clean', 14, 100, 'Uncertain: transient after switch (inrush or another switch; ΔP = settled change); contains another switch during settling (split)', 'Uncertain: switch inside transition of previous candidate', np.float64(297.62783339191566), np.float64(105.29706330228555), None)
+   ('clean', 14, -100, 'Uncertain: transient after switch (inrush or another switch; ΔP = settled change); contains another switch during settling (split)', 'Uncertain: switch inside transition of previous candidate', np.float64(292.70143384345647), np.float64(-90.60565378186686), None)
+   ('clean', 18, 10, 'Uncertain: transient after switch (inrush or another switch; ΔP = settled change)', False, np.float64(312.0957800615896), None, 'no candidate')
+   ('clean', 18, -10, 'Uncertain: transient after switch (inrush or another switch; ΔP = settled change)', False, np.float64(292.0957800615896), None, 'no candidate')
+   ('clean', 18, 30, 'Uncertain: transient after switch (inrush or another switch; ΔP = settled change); contains another switch during settling (split)', 'Uncertain: switch inside transition of previous candidate', np.float64(299.75626861884194), np.float64(32.71960297999249), None)
+   ('clean', 18, -30, 'Uncertain: transient after switch (inrush or another switch; ΔP = settled change); contains another switch during settling (split)', 'Uncertain: switch inside transition of previous candidate', np.float64(298.3205421589209), np.float64(-26.22476209733128), None)
+   ('clean', 18, 100, 'Uncertain: transient after switch (inrush or another switch; ΔP = settled change); contains another switch during settling (split)', 'Uncertain: switch inside transition of previous candidate', np.float64(300.20529371420884), np.float64(102.71960297999237), None)
+   ('clean', 18, -100, 'Uncertain: transient after switch (inrush or another switch; ΔP = settled change); contains another switch during settling (split)', 'Uncertain: switch inside transition of previous candidate', np.float64(299.376177081597), np.float64(-97.2803970200074), None)
+   ('clean', 25, 10, 'Uncertain: transient after switch (inrush or another switch; ΔP = settled change); contains another switch during settling (split)', 'Uncertain: switch inside transition of previous candidate', np.float64(301.24888692585216), np.float64(10.846893135737446), None)
+   ('clean', 25, -10, 'Uncertain: transient after switch (inrush or another switch; ΔP = settled change); contains another switch during settling (split)', 'Uncertain: switch inside transition of previous candidate', np.float64(300.8878526055374), np.float64(-8.792072543947768), None)
+   ('clean', 25, 30, 'Uncertain: transient after switch (inrush or another switch; ΔP = settled change); contains another switch during settling (split)', 'Uncertain: switch inside transition of previous candidate', np.float64(301.6289784630968), np.float64(30.846893135737616), None)
+   ('clean', 25, -30, 'Uncertain: transient after switch (inrush or another switch; ΔP = settled change); contains another switch during settling (split)', 'Uncertain: switch inside transition of previous candidate', np.float64(301.24888692585205), np.float64(-29.15310686426244), None)
+   ('clean', 25, 100, 'Uncertain: transient after switch (inrush or another switch; ΔP = settled change); contains another switch during settling (split)', 'Uncertain: switch inside transition of previous candidate', np.float64(302.07800355846365), np.float64(100.84689313573756), None)
+   ('clean', 25, -100, 'Uncertain: transient after switch (inrush or another switch; ΔP = settled change); contains another switch during settling (split)', 'Uncertain: switch inside transition of previous candidate', np.float64(301.24888692585205), np.float64(-99.15310686426244), None)
+   ('clean', 40, 10, 'Uncertain: transient after switch (inrush or another switch; ΔP = settled change); contains another switch during settling (split)', 'Uncertain: switch inside transition of previous candidate', np.float64(300.398114518898), np.float64(10.069517221880858), None)
+   ('clean', 40, -10, 'Uncertain: transient after switch (inrush or another switch; ΔP = settled change); contains another switch during settling (split)', 'Uncertain: switch inside transition of previous candidate', np.float64(300.3981145188979), np.float64(-9.930482778119028), None)
+   ('clean', 40, 30, 'Uncertain: transient after switch (inrush or another switch; ΔP = settled change); contains another switch during settling (split)', 'Uncertain: switch inside transition of previous candidate', np.float64(300.398114518898), np.float64(30.069517221880858), None)
+   ('clean', 40, -30, 'Uncertain: transient after switch (inrush or another switch; ΔP = settled change); contains another switch during settling (split)', 'Uncertain: switch inside transition of previous candidate', np.float64(300.39811451889796), np.float64(-29.930482778119085), None)
+   ('clean', 40, 100, 'Uncertain: transient after switch (inrush or another switch; ΔP = settled change); contains another switch during settling (split)', 'Uncertain: switch inside transition of previous candidate', np.float64(300.3981145188981), np.float64(100.06951722188086), None)
+   ('clean', 40, -100, 'Uncertain: transient after switch (inrush or another switch; ΔP = settled change); contains another switch during settling (split)', 'Uncertain: switch inside transition of previous candidate', np.float64(300.39811451889796), np.float64(-99.93048277811909), None)
+   ('noisy', 10, 10, 'Uncertain: transient after switch (inrush or another switch; ΔP = settled change)', False, np.float64(312.32363805554047), None, 'no candidate')
+   ('noisy', 10, -10, 'Uncertain: transient after switch (inrush or another switch; ΔP = settled change)', False, np.float64(292.34369495789576), None, 'no candidate')
+   ('noisy', 10, 30, 'Uncertain: transient after switch (inrush or another switch; ΔP = settled change)', False, np.float64(332.3028023925145), None, 'no candidate')
+   ('noisy', 10, -30, 'Uncertain: transient after switch (inrush or another switch; ΔP = settled change)', False, np.float64(272.3629730995805), None, 'no candidate')
+   ('noisy', 10, 100, 'Uncertain: transient after switch (inrush or another switch; ΔP = settled change); contains another switch during settling (split)', 'Uncertain: switch inside transition of previous candidate', np.float64(309.3495101521705), np.float64(93.04135534000284), None)
+   ('noisy', 10, -100, 'Uncertain: transient after switch (inrush or another switch; ΔP = settled change)', False, np.float64(202.35249176993455), None, 'no candidate')
+   ('noisy', 14, 10, 'Uncertain: transient after switch (inrush or another switch; ΔP = settled change)', False, np.float64(312.32363805554047), None, 'no candidate')
+   ('noisy', 14, -10, 'Uncertain: transient after switch (inrush or another switch; ΔP = settled change)', False, np.float64(292.34369495789576), None, 'no candidate')
+   ('noisy', 14, 30, 'Uncertain: transient after switch (inrush or another switch; ΔP = settled change)', False, np.float64(332.3028023925145), None, 'no candidate')
+   ('noisy', 14, -30, 'Uncertain: transient after switch (inrush or another switch; ΔP = settled change)', False, np.float64(272.3629730995805), None, 'no candidate')
+   ('noisy', 14, 100, 'Uncertain: transient after switch (inrush or another switch; ΔP = settled change); contains another switch during settling (split)', 'Uncertain: switch inside transition of previous candidate', np.float64(293.4564332637731), np.float64(108.93443222840028), None)
+   ('noisy', 14, -100, 'Uncertain: transient after switch (inrush or another switch; ΔP = settled change); contains another switch during settling (split)', 'Uncertain: switch inside transition of previous candidate', np.float64(297.0572596979515), np.float64(-94.70476792801696), None)
+   ('noisy', 18, 10, 'Uncertain: transient after switch (inrush or another switch; ΔP = settled change)', False, np.float64(312.32363805554047), None, 'no candidate')
+   ('noisy', 18, -10, 'Uncertain: transient after switch (inrush or another switch; ΔP = settled change)', False, np.float64(292.34369495789576), None, 'no candidate')
+   ('noisy', 18, 30, 'Uncertain: transient after switch (inrush or another switch; ΔP = settled change); contains another switch during settling (split)', 'Uncertain: switch inside transition of previous candidate', np.float64(299.2595550507435), np.float64(33.04324734177101), None)
+   ('noisy', 18, -30, 'Uncertain: transient after switch (inrush or another switch; ΔP = settled change); contains another switch during settling (split)', 'Uncertain: switch inside transition of previous candidate', np.float64(299.3171366412243), np.float64(-26.954163541643823), None)
+   ('noisy', 18, 100, 'Uncertain: transient after switch (inrush or another switch; ΔP = settled change); contains another switch during settling (split)', 'Uncertain: switch inside transition of previous candidate', np.float64(299.35157192885754), np.float64(103.03929356331582), None)
+   ('noisy', 18, -100, 'Uncertain: transient after switch (inrush or another switch; ΔP = settled change); contains another switch during settling (split)', 'Uncertain: switch inside transition of previous candidate', np.float64(299.3045678180021), np.float64(-96.95207604806757), None)
+   ('noisy', 25, 10, 'Uncertain: transient after switch (inrush or another switch; ΔP = settled change); contains another switch during settling (split)', 'Uncertain: switch inside transition of previous candidate', np.float64(300.96491083121117), np.float64(11.3587272243293), None)
+   ('noisy', 25, -10, 'Uncertain: transient after switch (inrush or another switch; ΔP = settled change); contains another switch during settling (split)', 'Uncertain: switch inside transition of previous candidate', np.float64(301.5846334996594), np.float64(-9.240938541763626), None)
+   ('noisy', 25, 30, 'Uncertain: transient after switch (inrush or another switch; ΔP = settled change); contains another switch during settling (split)', 'Uncertain: switch inside transition of previous candidate', np.float64(300.9469160629347), np.float64(31.35588632957979), None)
+   ('noisy', 25, -30, 'Uncertain: transient after switch (inrush or another switch; ΔP = settled change); contains another switch during settling (split)', 'Uncertain: switch inside transition of previous candidate', np.float64(301.60684280860767), np.float64(-29.243869709027194), None)
+   ('noisy', 25, 100, 'Uncertain: transient after switch (inrush or another switch; ΔP = settled change); contains another switch during settling (split)', 'Uncertain: switch inside transition of previous candidate', np.float64(301.6282349169801), np.float64(100.76263057519327), None)
+   ('noisy', 25, -100, 'Uncertain: transient after switch (inrush or another switch; ΔP = settled change); contains another switch during settling (split)', 'Uncertain: switch inside transition of previous candidate', np.float64(301.606620564384), np.float64(-99.25412879444946), None)
+   ('noisy', 40, 10, 'Uncertain: transient after switch (inrush or another switch; ΔP = settled change); contains another switch during settling (split)', 'Uncertain: switch inside transition of previous candidate', np.float64(300.9599175362389), np.float64(9.503149662019439), None)
+   ('noisy', 40, -10, 'Uncertain: transient after switch (inrush or another switch; ΔP = settled change); contains another switch during settling (split)', 'Uncertain: switch inside transition of previous candidate', np.float64(300.9462029048104), np.float64(-10.502657175210118), None)
+   ('noisy', 40, 30, 'Uncertain: transient after switch (inrush or another switch; ΔP = settled change); contains another switch during settling (split)', 'Uncertain: switch inside transition of previous candidate', np.float64(300.96161709017326), np.float64(29.50107024287263), None)
+   ('noisy', 40, -30, 'Uncertain: transient after switch (inrush or another switch; ΔP = settled change); contains another switch during settling (split)', 'Uncertain: switch inside transition of previous candidate', np.float64(300.9898517037517), np.float64(-30.497677360359944), None)
+   ('noisy', 40, 100, 'Uncertain: transient after switch (inrush or another switch; ΔP = settled change); contains another switch during settling (split)', 'Uncertain: switch inside transition of previous candidate', np.float64(300.9675655289436), np.float64(99.49379227585865), None)
+   ('noisy', 40, -100, 'Uncertain: transient after switch (inrush or another switch; ΔP = settled change); contains another switch during settling (split)', 'Uncertain: switch inside transition of previous candidate', np.float64(300.98372608199566), np.float64(-100.50203306824983), None)
+
+M4 (nz, tau, P, ON_status, n_extra, extra_dPs, OFF_during_status, why, extras, OFF_after_status, extras):
+   ('clean', 0.2, 100, 'Uncertain: transient after switch (inrush or another switch; ΔP = settled change)', 0, [], 'Uncertain: switch inside transition of previous candidate', None, 0, 'Verified', 0)
+   ('clean', 0.2, 400, 'Uncertain: transient after switch (inrush or another switch; ΔP = settled change); unsteady post-window', 0, [], 'Uncertain: switch inside transition of previous candidate', None, 0, 'Verified', 0)
+   ('clean', 0.2, 1000, 'Uncertain: transient after switch (inrush or another switch; ΔP = settled change); unsteady post-window', 0, [], 'Uncertain: switch inside transition of previous candidate', None, 0, 'Verified', 0)
+   ('clean', 0.3, 100, 'Uncertain: transient after switch (inrush or another switch; ΔP = settled change); unsteady post-window', 0, [], 'Uncertain: switch inside transition of previous candidate', None, 0, 'Verified', 0)
+   ('clean', 0.3, 400, 'Uncertain: transient after switch (inrush or another switch; ΔP = settled change); unsteady post-window', 0, [], 'Uncertain: switch inside transition of previous candidate', None, 0, 'Verified', 0)
+   ('clean', 0.3, 1000, 'Uncertain: transient after switch (inrush or another switch; ΔP = settled change); unsteady post-window', 0, [], 'Uncertain: switch inside transition of previous candidate', None, 0, 'Verified', 0)
+   ('clean', 0.4, 100, 'Uncertain: transient after switch (inrush or another switch; ΔP = settled change); unsteady post-window', 0, [], 'Uncertain: switch inside transition of previous candidate', None, 0, 'Verified', 0)
+   ('clean', 0.4, 400, 'Uncertain: transient after switch (inrush or another switch; ΔP = settled change); unsteady post-window', 0, [], 'Uncertain: switch inside transition of previous candidate', None, 0, 'Uncertain: background ramp; ΔP from jump', 0)
+   ('clean', 0.4, 1000, 'Uncertain: transient after switch (inrush or another switch; ΔP = settled change); unsteady post-window', 0, [], 'Uncertain: switch inside transition of previous candidate', None, 0, 'Uncertain: background ramp; ΔP from jump', 0)
+   ('n1', 0.2, 100, 'Uncertain: transient after switch (inrush or another switch; ΔP = settled change)', 0, [], 'Uncertain: switch inside transition of previous candidate', None, 0, 'Verified', 0)
+   ('n1', 0.2, 400, 'Uncertain: transient after switch (inrush or another switch; ΔP = settled change); unsteady post-window', 0, [], 'Uncertain: switch inside transition of previous candidate', None, 0, 'Verified', 0)
+   ('n1', 0.2, 1000, 'Uncertain: transient after switch (inrush or another switch; ΔP = settled change); unsteady post-window', 0, [], 'Uncertain: switch inside transition of previous candidate', None, 0, 'Verified', 0)
+   ('n1', 0.3, 100, 'Uncertain: transient after switch (inrush or another switch; ΔP = settled change); unsteady post-window', 0, [], 'Uncertain: switch inside transition of previous candidate', None, 0, 'Verified', 0)
+   ('n1', 0.3, 400, 'Uncertain: transient after switch (inrush or another switch; ΔP = settled change); unsteady post-window', 0, [], 'Uncertain: switch inside transition of previous candidate', None, 0, 'Verified', 0)
+   ('n1', 0.3, 1000, 'Uncertain: transient after switch (inrush or another switch; ΔP = settled change); unsteady post-window', 0, [], 'Uncertain: switch inside transition of previous candidate', None, 0, 'Verified', 0)
+   ('n1', 0.4, 100, 'Uncertain: transient after switch (inrush or another switch; ΔP = settled change); unsteady post-window', 0, [], 'Uncertain: switch inside transition of previous candidate', None, 0, 'Verified', 0)
+   ('n1', 0.4, 400, 'Uncertain: transient after switch (inrush or another switch; ΔP = settled change); unsteady post-window', 0, [], 'Uncertain: switch inside transition of previous candidate', None, 0, 'Uncertain: background ramp; ΔP from jump', 0)
+   ('n1', 0.4, 1000, 'Uncertain: transient after switch (inrush or another switch; ΔP = settled change); unsteady post-window', 0, [], 'Uncertain: switch inside transition of previous candidate', None, 0, 'Uncertain: background ramp; ΔP from jump', 0)
+   ('n2', 0.2, 100, 'Uncertain: transient after switch (inrush or another switch; ΔP = settled change)', 0, [], 'Uncertain: switch inside transition of previous candidate', None, 0, 'Verified', 0)
+   ('n2', 0.2, 400, 'Uncertain: transient after switch (inrush or another switch; ΔP = settled change)', 0, [], 'Uncertain: switch inside transition of previous candidate', None, 0, 'Verified', 0)
+   ('n2', 0.2, 1000, 'Uncertain: transient after switch (inrush or another switch; ΔP = settled change); unsteady post-window', 0, [], 'Uncertain: switch inside transition of previous candidate', None, 0, 'Verified', 0)
+   ('n2', 0.3, 100, 'Uncertain: transient after switch (inrush or another switch; ΔP = settled change)', 0, [], 'Uncertain: switch inside transition of previous candidate', None, 0, 'Verified', 0)
+   ('n2', 0.3, 400, 'Uncertain: transient after switch (inrush or another switch; ΔP = settled change); unsteady post-window', 0, [], 'Uncertain: switch inside transition of previous candidate', None, 0, 'Verified', 0)
+   ('n2', 0.3, 1000, 'Uncertain: transient after switch (inrush or another switch; ΔP = settled change); unsteady post-window', 0, [], 'Uncertain: switch inside transition of previous candidate', None, 0, 'Uncertain: background ramp; ΔP from jump', 0)
+   ('n2', 0.4, 100, 'Uncertain: transient after switch (inrush or another switch; ΔP = settled change); unsteady post-window', 0, [], 'Uncertain: switch inside transition of previous candidate', None, 0, 'Verified', 0)
+   ('n2', 0.4, 400, 'Uncertain: transient after switch (inrush or another switch; ΔP = settled change); unsteady post-window', 0, [], 'Uncertain: switch inside transition of previous candidate', None, 0, 'Uncertain: background ramp; ΔP from jump', 0)
+   ('n2', 0.4, 1000, 'Uncertain: transient after switch (inrush or another switch; ΔP = settled change); unsteady post-window', 0, [], 'Uncertain: switch inside transition of previous candidate', None, 0, 'Uncertain: background ramp; ΔP from jump', 0)

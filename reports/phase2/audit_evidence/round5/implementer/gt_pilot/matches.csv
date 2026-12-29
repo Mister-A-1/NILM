@@ -1,0 +1,121 @@
+recording,set,tol_cycles,marker_flags,kind,gt_time_s,gt_event,gt_appliance,gt_label,det_time_s,det_event,det_dp_w,det_status,dt_ms
+1878,verified,3,,TP,1.234767,ON,0,Fan,1.224,ON,51.15,Verified,-10.767
+1878,verified,3,,TP,5.6458,OFF,1,Vacuum,5.643,OFF,-472.37,Verified,-2.8
+1878,verified,3,,TP,6.810533,OFF,0,Fan,6.8102,OFF,-46.38,Verified,-0.333
+1878,verified,3,,FN,2.992833,ON,1,Vacuum,,,,,
+1878,verified,6,,TP,1.234767,ON,0,Fan,1.224,ON,51.15,Verified,-10.767
+1878,verified,6,,TP,5.6458,OFF,1,Vacuum,5.643,OFF,-472.37,Verified,-2.8
+1878,verified,6,,TP,6.810533,OFF,0,Fan,6.8102,OFF,-46.38,Verified,-0.333
+1878,verified,6,,FN,2.992833,ON,1,Vacuum,,,,,
+1878,verified,12,,TP,1.234767,ON,0,Fan,1.224,ON,51.15,Verified,-10.767
+1878,verified,12,,TP,5.6458,OFF,1,Vacuum,5.643,OFF,-472.37,Verified,-2.8
+1878,verified,12,,TP,6.810533,OFF,0,Fan,6.8102,OFF,-46.38,Verified,-0.333
+1878,verified,12,,FN,2.992833,ON,1,Vacuum,,,,,
+1878,listed,3,,TP,1.234767,ON,0,Fan,1.224,ON,51.15,Verified,-10.767
+1878,listed,3,,TP,2.992833,ON,1,Vacuum,2.9916,ON,479.84,Uncertain: transient after switch (inrush or another switch; ΔP = settled change); unsteady post-window,-1.233
+1878,listed,3,,TP,5.6458,OFF,1,Vacuum,5.643,OFF,-472.37,Verified,-2.8
+1878,listed,3,,TP,6.810533,OFF,0,Fan,6.8102,OFF,-46.38,Verified,-0.333
+1878,listed,6,,TP,1.234767,ON,0,Fan,1.224,ON,51.15,Verified,-10.767
+1878,listed,6,,TP,2.992833,ON,1,Vacuum,2.9916,ON,479.84,Uncertain: transient after switch (inrush or another switch; ΔP = settled change); unsteady post-window,-1.233
+1878,listed,6,,TP,5.6458,OFF,1,Vacuum,5.643,OFF,-472.37,Verified,-2.8
+1878,listed,6,,TP,6.810533,OFF,0,Fan,6.8102,OFF,-46.38,Verified,-0.333
+1878,listed,12,,TP,1.234767,ON,0,Fan,1.224,ON,51.15,Verified,-10.767
+1878,listed,12,,TP,2.992833,ON,1,Vacuum,2.9916,ON,479.84,Uncertain: transient after switch (inrush or another switch; ΔP = settled change); unsteady post-window,-1.233
+1878,listed,12,,TP,5.6458,OFF,1,Vacuum,5.643,OFF,-472.37,Verified,-2.8
+1878,listed,12,,TP,6.810533,OFF,0,Fan,6.8102,OFF,-46.38,Verified,-0.333
+1879,verified,3,,TP,1.592133,ON,1,Coffee maker,1.5867,ON,373.59,Verified,-5.433
+1879,verified,3,,TP,3.587733,ON,0,Fan,3.5547,ON,45.58,Verified,-33.033
+1879,verified,3,,TP,7.4699,OFF,1,Coffee maker,7.4571,OFF,-363.97,Verified,-12.8
+1879,verified,3,,TP,9.399433,OFF,0,Fan,9.3915,OFF,-45.49,Verified,-7.933
+1879,verified,6,,TP,1.592133,ON,1,Coffee maker,1.5867,ON,373.59,Verified,-5.433
+1879,verified,6,,TP,3.587733,ON,0,Fan,3.5547,ON,45.58,Verified,-33.033
+1879,verified,6,,TP,7.4699,OFF,1,Coffee maker,7.4571,OFF,-363.97,Verified,-12.8
+1879,verified,6,,TP,9.399433,OFF,0,Fan,9.3915,OFF,-45.49,Verified,-7.933
+1879,verified,12,,TP,1.592133,ON,1,Coffee maker,1.5867,ON,373.59,Verified,-5.433
+1879,verified,12,,TP,3.587733,ON,0,Fan,3.5547,ON,45.58,Verified,-33.033
+1879,verified,12,,TP,7.4699,OFF,1,Coffee maker,7.4571,OFF,-363.97,Verified,-12.8
+1879,verified,12,,TP,9.399433,OFF,0,Fan,9.3915,OFF,-45.49,Verified,-7.933
+1879,listed,3,,TP,1.592133,ON,1,Coffee maker,1.5867,ON,373.59,Verified,-5.433
+1879,listed,3,,TP,3.587733,ON,0,Fan,3.5547,ON,45.58,Verified,-33.033
+1879,listed,3,,TP,7.4699,OFF,1,Coffee maker,7.4571,OFF,-363.97,Verified,-12.8
+1879,listed,3,,TP,9.399433,OFF,0,Fan,9.3915,OFF,-45.49,Verified,-7.933
+1879,listed,6,,TP,1.592133,ON,1,Coffee maker,1.5867,ON,373.59,Verified,-5.433
+1879,listed,6,,TP,3.587733,ON,0,Fan,3.5547,ON,45.58,Verified,-33.033
+1879,listed,6,,TP,7.4699,OFF,1,Coffee maker,7.4571,OFF,-363.97,Verified,-12.8
+1879,listed,6,,TP,9.399433,OFF,0,Fan,9.3915,OFF,-45.49,Verified,-7.933
+1879,listed,12,,TP,1.592133,ON,1,Coffee maker,1.5867,ON,373.59,Verified,-5.433
+1879,listed,12,,TP,3.587733,ON,0,Fan,3.5547,ON,45.58,Verified,-33.033
+1879,listed,12,,TP,7.4699,OFF,1,Coffee maker,7.4571,OFF,-363.97,Verified,-12.8
+1879,listed,12,,TP,9.399433,OFF,0,Fan,9.3915,OFF,-45.49,Verified,-7.933
+1880,verified,3,,TP,1.172533,ON,1,Air Conditioner,1.1687,ON,65.0,Verified,-3.833
+1880,verified,3,,TP,5.2479,OFF,1,Air Conditioner,5.2377,OFF,-42.95,Verified,-10.2
+1880,verified,3,,TP,6.0847,OFF,0,Incandescent Light Bulb,6.0714,OFF,-38.99,Verified,-13.3
+1880,verified,3,,FN,3.4035,ON,0,Incandescent Light Bulb,,,,,
+1880,verified,6,,TP,1.172533,ON,1,Air Conditioner,1.1687,ON,65.0,Verified,-3.833
+1880,verified,6,,TP,5.2479,OFF,1,Air Conditioner,5.2377,OFF,-42.95,Verified,-10.2
+1880,verified,6,,TP,6.0847,OFF,0,Incandescent Light Bulb,6.0714,OFF,-38.99,Verified,-13.3
+1880,verified,6,,FN,3.4035,ON,0,Incandescent Light Bulb,,,,,
+1880,verified,12,,TP,1.172533,ON,1,Air Conditioner,1.1687,ON,65.0,Verified,-3.833
+1880,verified,12,,TP,5.2479,OFF,1,Air Conditioner,5.2377,OFF,-42.95,Verified,-10.2
+1880,verified,12,,TP,6.0847,OFF,0,Incandescent Light Bulb,6.0714,OFF,-38.99,Verified,-13.3
+1880,verified,12,,FN,3.4035,ON,0,Incandescent Light Bulb,,,,,
+1880,listed,3,,TP,1.172533,ON,1,Air Conditioner,1.1687,ON,65.0,Verified,-3.833
+1880,listed,3,,TP,3.4035,ON,0,Incandescent Light Bulb,3.4033,ON,154.74,Uncertain: background ramp; unsteady pre-window; ΔP from jump,-0.2
+1880,listed,3,,TP,5.2479,OFF,1,Air Conditioner,5.2377,OFF,-42.95,Verified,-10.2
+1880,listed,3,,TP,6.0847,OFF,0,Incandescent Light Bulb,6.0714,OFF,-38.99,Verified,-13.3
+1880,listed,6,,TP,1.172533,ON,1,Air Conditioner,1.1687,ON,65.0,Verified,-3.833
+1880,listed,6,,TP,3.4035,ON,0,Incandescent Light Bulb,3.4033,ON,154.74,Uncertain: background ramp; unsteady pre-window; ΔP from jump,-0.2
+1880,listed,6,,TP,5.2479,OFF,1,Air Conditioner,5.2377,OFF,-42.95,Verified,-10.2
+1880,listed,6,,TP,6.0847,OFF,0,Incandescent Light Bulb,6.0714,OFF,-38.99,Verified,-13.3
+1880,listed,12,,TP,1.172533,ON,1,Air Conditioner,1.1687,ON,65.0,Verified,-3.833
+1880,listed,12,,TP,3.4035,ON,0,Incandescent Light Bulb,3.4033,ON,154.74,Uncertain: background ramp; unsteady pre-window; ΔP from jump,-0.2
+1880,listed,12,,TP,5.2479,OFF,1,Air Conditioner,5.2377,OFF,-42.95,Verified,-10.2
+1880,listed,12,,TP,6.0847,OFF,0,Incandescent Light Bulb,6.0714,OFF,-38.99,Verified,-13.3
+1881,verified,3,,TP,1.464,ON,1,Air Conditioner,1.4534,ON,65.19,Verified,-10.6
+1881,verified,3,,TP,6.7991,OFF,0,Incandescent Light Bulb,6.7889,OFF,-39.91,Verified,-10.2
+1881,verified,3,,TP,8.855,OFF,1,Air Conditioner,8.8564,OFF,-41.81,Verified,1.4
+1881,verified,3,,FN,4.604333,ON,0,Incandescent Light Bulb,,,,,
+1881,verified,6,,TP,1.464,ON,1,Air Conditioner,1.4534,ON,65.19,Verified,-10.6
+1881,verified,6,,TP,6.7991,OFF,0,Incandescent Light Bulb,6.7889,OFF,-39.91,Verified,-10.2
+1881,verified,6,,TP,8.855,OFF,1,Air Conditioner,8.8564,OFF,-41.81,Verified,1.4
+1881,verified,6,,FN,4.604333,ON,0,Incandescent Light Bulb,,,,,
+1881,verified,12,,TP,1.464,ON,1,Air Conditioner,1.4534,ON,65.19,Verified,-10.6
+1881,verified,12,,TP,6.7991,OFF,0,Incandescent Light Bulb,6.7889,OFF,-39.91,Verified,-10.2
+1881,verified,12,,TP,8.855,OFF,1,Air Conditioner,8.8564,OFF,-41.81,Verified,1.4
+1881,verified,12,,FN,4.604333,ON,0,Incandescent Light Bulb,,,,,
+1881,listed,3,,TP,1.464,ON,1,Air Conditioner,1.4534,ON,65.19,Verified,-10.6
+1881,listed,3,,TP,4.604333,ON,0,Incandescent Light Bulb,4.6047,ON,39.79,Uncertain: transient after switch (inrush or another switch; ΔP = settled change),0.367
+1881,listed,3,,TP,6.7991,OFF,0,Incandescent Light Bulb,6.7889,OFF,-39.91,Verified,-10.2
+1881,listed,3,,TP,8.855,OFF,1,Air Conditioner,8.8564,OFF,-41.81,Verified,1.4
+1881,listed,6,,TP,1.464,ON,1,Air Conditioner,1.4534,ON,65.19,Verified,-10.6
+1881,listed,6,,TP,4.604333,ON,0,Incandescent Light Bulb,4.6047,ON,39.79,Uncertain: transient after switch (inrush or another switch; ΔP = settled change),0.367
+1881,listed,6,,TP,6.7991,OFF,0,Incandescent Light Bulb,6.7889,OFF,-39.91,Verified,-10.2
+1881,listed,6,,TP,8.855,OFF,1,Air Conditioner,8.8564,OFF,-41.81,Verified,1.4
+1881,listed,12,,TP,1.464,ON,1,Air Conditioner,1.4534,ON,65.19,Verified,-10.6
+1881,listed,12,,TP,4.604333,ON,0,Incandescent Light Bulb,4.6047,ON,39.79,Uncertain: transient after switch (inrush or another switch; ΔP = settled change),0.367
+1881,listed,12,,TP,6.7991,OFF,0,Incandescent Light Bulb,6.7889,OFF,-39.91,Verified,-10.2
+1881,listed,12,,TP,8.855,OFF,1,Air Conditioner,8.8564,OFF,-41.81,Verified,1.4
+1882,verified,3,,TP,2.888733,ON,1,Air Conditioner,2.8835,ON,65.77,Verified,-5.233
+1882,verified,3,,TP,6.424767,OFF,1,Air Conditioner,6.418,OFF,-43.27,Verified,-6.767
+1882,verified,3,,TP,7.905967,OFF,0,Incandescent Light Bulb,7.9019,OFF,-39.06,Verified,-4.067
+1882,verified,3,,FN,1.423633,ON,0,Incandescent Light Bulb,,,,,
+1882,verified,6,,TP,2.888733,ON,1,Air Conditioner,2.8835,ON,65.77,Verified,-5.233
+1882,verified,6,,TP,6.424767,OFF,1,Air Conditioner,6.418,OFF,-43.27,Verified,-6.767
+1882,verified,6,,TP,7.905967,OFF,0,Incandescent Light Bulb,7.9019,OFF,-39.06,Verified,-4.067
+1882,verified,6,,FN,1.423633,ON,0,Incandescent Light Bulb,,,,,
+1882,verified,12,,TP,2.888733,ON,1,Air Conditioner,2.8835,ON,65.77,Verified,-5.233
+1882,verified,12,,TP,6.424767,OFF,1,Air Conditioner,6.418,OFF,-43.27,Verified,-6.767
+1882,verified,12,,TP,7.905967,OFF,0,Incandescent Light Bulb,7.9019,OFF,-39.06,Verified,-4.067
+1882,verified,12,,FN,1.423633,ON,0,Incandescent Light Bulb,,,,,
+1882,listed,3,,TP,1.423633,ON,0,Incandescent Light Bulb,1.4163,ON,39.44,Uncertain: transient after switch (inrush or another switch; ΔP = settled change),-7.333
+1882,listed,3,,TP,2.888733,ON,1,Air Conditioner,2.8835,ON,65.77,Verified,-5.233
+1882,listed,3,,TP,6.424767,OFF,1,Air Conditioner,6.418,OFF,-43.27,Verified,-6.767
+1882,listed,3,,TP,7.905967,OFF,0,Incandescent Light Bulb,7.9019,OFF,-39.06,Verified,-4.067
+1882,listed,6,,TP,1.423633,ON,0,Incandescent Light Bulb,1.4163,ON,39.44,Uncertain: transient after switch (inrush or another switch; ΔP = settled change),-7.333
+1882,listed,6,,TP,2.888733,ON,1,Air Conditioner,2.8835,ON,65.77,Verified,-5.233
+1882,listed,6,,TP,6.424767,OFF,1,Air Conditioner,6.418,OFF,-43.27,Verified,-6.767
+1882,listed,6,,TP,7.905967,OFF,0,Incandescent Light Bulb,7.9019,OFF,-39.06,Verified,-4.067
+1882,listed,12,,TP,1.423633,ON,0,Incandescent Light Bulb,1.4163,ON,39.44,Uncertain: transient after switch (inrush or another switch; ΔP = settled change),-7.333
+1882,listed,12,,TP,2.888733,ON,1,Air Conditioner,2.8835,ON,65.77,Verified,-5.233
+1882,listed,12,,TP,6.424767,OFF,1,Air Conditioner,6.418,OFF,-43.27,Verified,-6.767
+1882,listed,12,,TP,7.905967,OFF,0,Incandescent Light Bulb,7.9019,OFF,-39.06,Verified,-4.067

@@ -1,0 +1,20 @@
+[project]
+name = "nilm-appliance-detection"
+version = "0.1.0"
+description = "Smart Appliance Detection Using Electrical Signatures: NILM switching-event detection on aggregate voltage/current (PLAID)."
+requires-python = ">=3.9"
+dependencies = [
+    "numpy~=2.0.2",
+    "h5py~=3.14.0",
+    "pandas~=2.3.3",
+    "openpyxl~=3.1.5",
+]
+
+[project.optional-dependencies]
+dev = ["pytest~=8.4.2"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+markers = ["full: full-dataset validation over all raw files and the master HDF5 (slow)"]
+addopts = "-m 'not full'"

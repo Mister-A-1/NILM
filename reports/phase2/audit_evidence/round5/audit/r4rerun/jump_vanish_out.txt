@@ -1,0 +1,11 @@
+significant (non-excluded, NMS) jumps: 518; without a listed row within 5 cycles: 1
+run 166 f=50.03 base=1200.0 nz=flicker+white jump cycle 12 K=-6.1 S=5.7 min_dp=5.0: no listed row; table statuses nearby: ['Rejected: gradual change']
+jump cycles excluded by the R5 wander rule: 83 (|K| >= 50 W: 0)
+true load switches: 476; without a listed row within 6 cycles: 7
+run 28 f=50.03 base=80.0 nz=none P=21 t=4.030
+run 108 f=59.98 base=80.0 nz=none P=236 t=2.068
+run 140 f=60.0 base=80.0 nz=none P=260 t=1.852
+run 172 f=50.03 base=1200.0 nz=none P=122 t=2.594
+run 193 f=50.03 base=400.0 nz=white P=490 t=4.375
+run 193 f=50.03 base=400.0 nz=white P=388 t=4.300
+run 193 f=50.03 base=400.0 nz=white P=332 t=4.331

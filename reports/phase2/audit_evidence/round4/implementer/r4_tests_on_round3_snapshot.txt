@@ -1,0 +1,24 @@
+FAILED test_p2_round4.py::test_r4_switch_on_steep_ramp_has_one_row_with_measured_dp[steep1]
+FAILED test_p2_round4.py::test_r4_switch_on_steep_ramp_has_one_row_with_measured_dp[steep5]
+FAILED test_p2_round4.py::test_r4_switch_on_steep_ramp_has_one_row_with_measured_dp[steep10]
+FAILED test_p2_round4.py::test_r4_switch_on_steep_ramp_has_one_row_with_measured_dp[steep11]
+FAILED test_p2_round4.py::test_r4_switch_on_steep_ramp_has_one_row_with_measured_dp[steep12]
+FAILED test_p2_round4.py::test_r4_switch_on_steep_ramp_has_one_row_with_measured_dp[steep13]
+FAILED test_p2_round4.py::test_r4_switch_on_steep_ramp_has_one_row_with_measured_dp[steep14]
+FAILED test_p2_round4.py::test_r4_switch_on_steep_ramp_has_one_row_with_measured_dp[steep18]
+FAILED test_p2_round4.py::test_r4_switch_on_steep_ramp_has_one_row_with_measured_dp[steep19]
+FAILED test_p2_round4.py::test_r4_switch_on_steep_ramp_has_one_row_with_measured_dp[steep20]
+FAILED test_p2_round4.py::test_r4_switch_on_steep_ramp_has_one_row_with_measured_dp[steep23]
+FAILED test_p2_round4.py::test_r4_verified_rows_on_slow_ramps_are_unbiased[slow9]
+FAILED test_p2_round4.py::test_r4_verified_rows_on_slow_ramps_are_unbiased[slow10]
+FAILED test_p2_round4.py::test_r4_verified_rows_on_slow_ramps_are_unbiased[slow13]
+FAILED test_p2_round4.py::test_r4_soft_start_detection_rate - AssertionError:...
+FAILED test_p2_round4.py::test_r4_close_pair_no_double_counting_no_phantom[pair32_gap7]
+FAILED test_p2_round4.py::test_r4_non_switch_shapes_not_listed[ramp22] - Asse...
+FAILED test_p2_round4.py::test_r4_non_switch_shapes_not_listed[ramp23] - Asse...
+FAILED test_p2_round4.py::test_r4_motor_run_up_one_on_row_never_verified[runup0]
+FAILED test_p2_round4.py::test_r4_motor_run_up_one_on_row_never_verified[runup1]
+FAILED test_p2_round4.py::test_r4_motor_run_up_one_on_row_never_verified[runup2]
+FAILED test_p2_round4.py::test_r4_motor_run_up_one_on_row_never_verified[runup6]
+FAILED test_p2_round4.py::test_r4_motor_run_up_one_on_row_never_verified[runup7]
+23 failed, 144 passed in 19.44s

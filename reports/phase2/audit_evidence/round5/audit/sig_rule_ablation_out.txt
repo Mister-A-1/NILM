@@ -1,0 +1,5 @@
+step = 9 sigma: detected shipped 36/64 (extra rows 0), rule neutralised 51/64 (extra rows 0)
+step = 10 sigma: detected shipped 44/64 (extra rows 0), rule neutralised 62/64 (extra rows 0)
+step = 11 sigma: detected shipped 51/64 (extra rows 0), rule neutralised 62/64 (extra rows 0)
+step = 12 sigma: detected shipped 55/64 (extra rows 0), rule neutralised 64/64 (extra rows 0)
+step = 14 sigma: detected shipped 62/64 (extra rows 0), rule neutralised 64/64 (extra rows 0)

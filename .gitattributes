@@ -1,0 +1,12 @@
+# Store every file exactly as it is on disk: no line-ending conversion,
+# whatever the local core.autocrlf setting.
+# Why: the project mixes CRLF and LF files, and the audit evidence holds
+# byte-exact code snapshots plus SHA-256 manifests. Converting line endings
+# would make a clone differ from the audited bytes and break those checks.
+* -text
+
+# Binary formats (diffs are not shown)
+*.xlsx binary
+*.pdf  binary
+*.h5   binary
+*.hdf5 binary

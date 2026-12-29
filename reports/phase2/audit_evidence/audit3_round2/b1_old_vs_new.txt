@@ -1,0 +1,103 @@
+* ramp +40 W over 0.5s (30 cyc, 1.33 W/cyc)
+    OLD: ['EXTRA:Uncertain: gradual or multi-step change']
+    NEW: []
+* ramp +40 W over 0.33s (20 cyc, 2.02 W/cyc)
+    OLD: ['EXTRA:Uncertain: gradual or multi-step change']
+    NEW: ['EXTRA:Uncertain: soft transition over 19 cycles']
+* ramp +40 W over 0.25s (15 cyc, 2.67 W/cyc)
+    OLD: ['EXTRA:Uncertain: gradual or multi-step change']
+    NEW: ['EXTRA:Uncertain: soft transition over 15 cycles']
+* ramp +40 W over 0.2s (12 cyc, 3.33 W/cyc)
+    OLD: ['EXTRA:Uncertain: gradual or multi-step change']
+    NEW: ['EXTRA:Uncertain: soft transition over 12 cycles']
+* ramp +40 W over 0.15s (9 cyc, 4.44 W/cyc)
+    OLD: ['EXTRA:Uncertain: gradual or multi-step change']
+    NEW: ['EXTRA:Uncertain: soft transition over 9 cycles']
+* ramp -40 W over 0.5s (30 cyc, 1.33 W/cyc)
+    OLD: ['EXTRA:Uncertain: gradual or multi-step change']
+    NEW: []
+* ramp -40 W over 0.33s (20 cyc, 2.02 W/cyc)
+    OLD: ['EXTRA:Uncertain: gradual or multi-step change']
+    NEW: ['EXTRA:Uncertain: soft transition over 19 cycles']
+* ramp -40 W over 0.25s (15 cyc, 2.67 W/cyc)
+    OLD: ['EXTRA:Uncertain: gradual or multi-step change']
+    NEW: ['EXTRA:Uncertain: soft transition over 15 cycles']
+* ramp -40 W over 0.2s (12 cyc, 3.33 W/cyc)
+    OLD: ['EXTRA:Uncertain: gradual or multi-step change']
+    NEW: ['EXTRA:Uncertain: soft transition over 12 cycles']
+* ramp -40 W over 0.15s (9 cyc, 4.44 W/cyc)
+    OLD: ['EXTRA:Uncertain: gradual or multi-step change']
+    NEW: ['EXTRA:Uncertain: soft transition over 9 cycles']
+* +30W step at 2.5 in 0->60/3s ramp
+    OLD: ['TRUE:MISSED']
+    NEW: ['TRUE:Uncertain: next candidate too close; unsteady pre-window(dPerr +4.83)']
+* -30W step at 2.5 in 0->60/3s ramp
+    OLD: ['TRUE:MISSED']
+    NEW: ['TRUE:Uncertain: next candidate too close; unsteady pre-window(dPerr +5.17)']
+* +10W step at 2.5 in 0->60/3s ramp
+    OLD: ['TRUE:MISSED']
+    NEW: ['TRUE:Uncertain: next candidate too close; unsteady pre-window(dPerr +4.83)']
+* +300W step at 2.5 in 0->60/3s ramp
+    OLD: ['TRUE:MISSED']
+    NEW: ['TRUE:Uncertain: next candidate too close; unsteady pre-window(dPerr +4.83)']
+* inrush ON 400W x3 tau=0.4
+    OLD: ['TRUE:Uncertain: unsteady post-window(dPerr +60.11)', 'EXTRA:Uncertain: unsteady pre-window; gradual or multi-step change; unsteady post-window']
+    NEW: ['TRUE:Uncertain: unsteady post-window(dPerr +60.11)']
+* inrush ON 1000W x6 tau=0.2
+    OLD: ['TRUE:Uncertain: unsteady post-window(dPerr +36.27)', 'EXTRA:Uncertain: unsteady pre-window; gradual or multi-step change; 2 overlapping candidates merged']
+    NEW: ['TRUE:Uncertain: unsteady post-window(dPerr +36.27)']
+* soft start 10W over 5 cycles
+    OLD: ['TRUE:Verified']
+    NEW: ['TRUE:Uncertain: soft transition over 4 cycles']
+* soft start 10W over 8 cycles
+    OLD: ['TRUE:MISSED']
+    NEW: ['TRUE:Uncertain: soft transition over 7 cycles']
+* soft start 10W over 10 cycles
+    OLD: ['TRUE:MISSED']
+    NEW: ['TRUE:Uncertain: soft transition over 8 cycles']
+* soft start 10W over 20 cycles
+    OLD: ['TRUE:MISSED']
+    NEW: ['TRUE:Uncertain: soft transition over 17 cycles']
+* soft start 50W over 5 cycles
+    OLD: ['TRUE:Uncertain: unsettled transition (possible multiple steps)']
+    NEW: ['TRUE:Uncertain: gradual or multi-step change']
+* soft start 50W over 8 cycles
+    OLD: ['TRUE:Uncertain: gradual or multi-step change']
+    NEW: ['TRUE:Uncertain: soft transition over 8 cycles']
+* soft start 50W over 10 cycles
+    OLD: ['TRUE:Uncertain: gradual or multi-step change']
+    NEW: ['TRUE:Uncertain: soft transition over 10 cycles']
+* soft start 50W over 20 cycles
+    OLD: ['TRUE:Uncertain: gradual or multi-step change']
+    NEW: ['TRUE:Uncertain: soft transition over 19 cycles']
+* soft start 300W over 5 cycles
+    OLD: ['TRUE:Uncertain: unsettled transition (possible multiple steps)']
+    NEW: ['TRUE:Uncertain: gradual or multi-step change']
+* soft start 300W over 8 cycles
+    OLD: ['TRUE:Uncertain: gradual or multi-step change']
+    NEW: ['TRUE:Uncertain: soft transition over 8 cycles']
+* soft start 300W over 10 cycles
+    OLD: ['TRUE:Uncertain: gradual or multi-step change']
+    NEW: ['TRUE:Uncertain: soft transition over 10 cycles']
+* soft start 300W over 20 cycles
+    OLD: ['TRUE:Uncertain: gradual or multi-step change']
+    NEW: ['TRUE:Uncertain: soft transition over 20 cycles']
+* step +10W on drift 6.0 W/s (0.100 W/cyc)
+    OLD: ['TRUE:MISSED']
+    NEW: ['TRUE:Verified(dPerr +1.60)']
+* step +20W on drift 6.0 W/s (0.100 W/cyc)
+    OLD: ['TRUE:MISSED']
+    NEW: ['TRUE:Verified(dPerr +1.60)']
+* 8W at 2.0 + 300W at 2.25 (15 cyc)
+    OLD: ['TRUE:Uncertain: 2 overlapping candidates merged(dPerr +300.00)', 'TRUE:MISSED']
+    NEW: ['TRUE:Uncertain: closely spaced switches (ΔP from jump)', 'TRUE:Uncertain: closely spaced switches (ΔP from jump)']
+* 300W ON at 2.0 (inrush) + 30W at 2.3 (18 cyc, during settling)
+    OLD: ['TRUE:Verified(dPerr +32.48)', 'TRUE:MISSED']
+    NEW: ['TRUE:Uncertain: contains another switch during settling (split)(dPerr -0.24)', 'TRUE:Uncertain: switch inside transition of previous candidate(dPerr +2.72)']
+* drift then 40W at 3.0 then 25W at 3.3
+    OLD: ['TRUE:MISSED', 'TRUE:Verified(dPerr +1.60)']
+    NEW: ['TRUE:Verified(dPerr +1.60)', 'TRUE:Verified(dPerr +1.60)']
+* ramp 1-2.9s then -200W OFF at 3.0, +200W at 3.2
+    OLD: ['TRUE:MISSED', 'TRUE:MISSED']
+    NEW: ['TRUE:Uncertain: closely spaced switches (ΔP from jump)', 'TRUE:Uncertain: closely spaced switches (ΔP from jump)']
+changed 34 of 113

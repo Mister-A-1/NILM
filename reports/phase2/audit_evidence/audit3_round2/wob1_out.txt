@@ -1,0 +1,9 @@
+   cusum_change_cycle  change_cycle    time_s event       dp_w  abrupt_dp_w  pre_start  post_start                    status
+0                  62            62  1.042567    ON   9.752928     0.832178         49          70  Rejected: gradual change
+1                  87            87  1.459233   OFF -19.505857    -0.038381         74         106  Rejected: gradual change
+2                 122           122  2.042567    ON  19.505857     0.034286        109         142  Rejected: gradual change
+3                 158           158  2.642567   OFF -19.505857    -0.034286        145         178  Rejected: gradual change
+4                 194           194  3.242567    ON  19.505857     0.034286        181         214  Rejected: gradual change
+5                 230           230  3.842567   OFF -19.505857    -0.034286        217         250  Rejected: gradual change
+6                 266           266  4.442567    ON  19.505857     0.034286        253         286  Rejected: gradual change
+7                 299           299  4.992567   OFF  -9.752928    -9.446837        286         302                  Verified

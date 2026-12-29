@@ -1,0 +1,13 @@
+# Direct dependencies of the NILM project (Python 3.9).
+# The versions are the ones the Phase 1 and Phase 2 audits ran on.
+# "~=" allows only patch updates within that release series.
+# numpy 2.0.x is the last series that supports Python 3.9.
+
+# Runtime: Phase 1 dataset tools, Phase 2 detector and evaluation, Excel reports
+numpy~=2.0.2
+h5py~=3.14.0
+pandas~=2.3.3
+openpyxl~=3.1.5    # Excel engine used by phase2.report (pandas ExcelWriter)
+
+# Testing
+pytest~=8.4.2

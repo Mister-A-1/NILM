@@ -1,0 +1,136 @@
+=== events 3 cycles apart
+ON300 + ON200 3cyc
+  [+300W@2.007] ON terr=-0.87 dP=+500.00 <Uncertain: gradual or multi-step change>
+  [+200W@2.057] MISSED <no candidate>
+ON300 + OFF100 3cyc
+  [+300W@2.007] ON terr=-0.87 dP=+200.00 <Uncertain: transient after switch (inrush or another switch; ΔP = settled change)>
+  [-100W@2.057] MISSED <no candidate>
+ON30 + ON20 3cyc
+  [+30W@2.007] ON terr=+0.13 dP=+50.00 <Uncertain: possible multiple switches within the transition>
+  [+20W@2.057] MISSED <Uncertain: possible multiple switches within the transition>
+ON300 + OFF300(other) 3cyc (net 0)
+  [+300W@2.007] ON terr=-0.87 dP=+300.00 <Uncertain: level change below minimum ΔP (spike, cancelling switches, or a jump at the noise limit); ΔP from jump>
+  [-300W@2.057] MISSED <no candidate>
+ON300 + ON100 gap 5
+  [+300W@2.007] ON terr=-0.87 dP=+300.00 <Uncertain: contains another switch during settling (split)>
+  [+100W@2.090] ON terr=-0.87 dP=+100.00 <Uncertain: switch inside transition of previous candidate>
+ON300 + ON100 gap 6
+  [+300W@2.007] ON terr=-0.87 dP=+300.00 <Uncertain: contains another switch during settling (split)>
+  [+100W@2.107] ON terr=-0.87 dP=+100.00 <Uncertain: switch inside transition of previous candidate>
+ON300 + ON100 gap 7
+  [+300W@2.007] ON terr=-0.87 dP=+300.00 <Uncertain: contains another switch during settling (split)>
+  [+100W@2.124] ON terr=-0.87 dP=+100.00 <Uncertain: switch inside transition of previous candidate>
+ON300 + ON100 gap 8
+  [+300W@2.007] ON terr=-0.87 dP=+300.00 <Uncertain: contains another switch during settling (split)>
+  [+100W@2.140] ON terr=-0.87 dP=+100.00 <Uncertain: switch inside transition of previous candidate>
+ON300 + ON100 gap 9
+  [+300W@2.007] ON terr=-0.87 dP=+300.00 <Uncertain: contains another switch during settling (split)>
+  [+100W@2.157] ON terr=-0.87 dP=+100.00 <Uncertain: switch inside transition of previous candidate>
+ON300 + ON100 gap 12
+  [+300W@2.007] ON terr=-0.87 dP=+300.00 <Uncertain: closely spaced switches (ΔP from jump)>
+  [+100W@2.207] ON terr=-0.87 dP=+100.00 <Uncertain: closely spaced switches (ΔP from jump)>
+
+=== first-cycle limit
+ON300 at 0.001
+  [+300W@0.001] MISSED <no candidate>
+   summary: cycle 0 (0.000 s); a switch before the first complete cycle has no pre-level; one inside cycle 0-1 has an unreliable dP
+ON300 at 0.01
+  [+300W@0.010] MISSED <no candidate>
+   summary: cycle 0 (0.000 s); a switch before the first complete cycle has no pre-level; one inside cycle 0-1 has an unreliable dP
+ON300 at 0.02
+  [+300W@0.020] ON terr=+0.35 dP=+170.53 <Uncertain: near boundary>
+   summary: cycle 1 (0.026 s); cycles 0-0 checked by backward CUSUM only (at most one change; none before the first complete cycle)
+ON300 at 0.03
+  [+300W@0.030] ON terr=+0.75 dP=+300.00 <Uncertain: near boundary>
+   summary: cycle 2 (0.043 s); cycles 0-1 checked by backward CUSUM only (at most one change; none before the first complete cycle)
+
+=== H1b: step position relative to CUSUM alarm on 0.1 W/cyc drift
+{(20, 'found'): 36, (-20, 'found'): 36, (100, 'found'): 36, (-100, 'found'): 36}
+
+=== H1c: step after inrush, near end of monitoring pause
+inrush400 tau.15 + +30W at +45cyc
+  [+400W@2.007] ON terr=-0.87 dP=+404.24 <Uncertain: transient after switch (inrush or another switch; ΔP = settled change); contains another switch during settling (split)>
+  [+30W@2.757] ON terr=-0.87 dP=+30.14 <Uncertain: switch inside transition of previous candidate>
+inrush400 tau.15 + -30W at +45cyc
+  [+400W@2.007] ON terr=-0.87 dP=+404.24 <Uncertain: transient after switch (inrush or another switch; ΔP = settled change); contains another switch during settling (split)>
+  [-30W@2.757] OFF terr=-0.87 dP=-29.86 <Uncertain: switch inside transition of previous candidate>
+inrush400 tau.15 + +30W at +55cyc
+  [+400W@2.007] ON terr=-0.87 dP=+401.56 <Uncertain: transient after switch (inrush or another switch; ΔP = settled change); contains another switch during settling (split)>
+  [+30W@2.924] ON terr=-0.87 dP=+30.05 <Uncertain: switch inside transition of previous candidate>
+inrush400 tau.15 + -30W at +55cyc
+  [+400W@2.007] ON terr=-0.87 dP=+401.56 <Uncertain: transient after switch (inrush or another switch; ΔP = settled change); contains another switch during settling (split)>
+  [-30W@2.924] OFF terr=-0.87 dP=-29.95 <Uncertain: switch inside transition of previous candidate>
+inrush400 tau.15 + +30W at +62cyc
+  [+400W@2.007] ON terr=-0.87 dP=+404.38 <Uncertain: transient after switch (inrush or another switch; ΔP = settled change)>
+  [+30W@3.040] ON terr=+0.13 dP=+30.02 <Uncertain: ΔP from jump>
+inrush400 tau.15 + -30W at +62cyc
+  [+400W@2.007] ON terr=-0.87 dP=+406.11 <Uncertain: transient after switch (inrush or another switch; ΔP = settled change); unsteady post-window>
+  [-30W@3.040] OFF terr=-0.87 dP=-29.98 <Uncertain: ΔP from jump>
+inrush400 tau.15 + +30W at +70cyc
+  [+400W@2.007] ON terr=-0.87 dP=+404.38 <Uncertain: transient after switch (inrush or another switch; ΔP = settled change)>
+  [+30W@3.174] ON terr=+0.13 dP=+28.66 <Verified>
+inrush400 tau.15 + -30W at +70cyc
+  [+400W@2.007] ON terr=-0.87 dP=+406.11 <Uncertain: transient after switch (inrush or another switch; ΔP = settled change); unsteady post-window>
+  [-30W@3.174] OFF terr=-0.87 dP=-29.99 <Uncertain: ΔP from jump>
+
+=== 10 W soft start vs base load
+soft10 base50 0.2s
+  [+10W@2.007] ON terr=+0.13 dP=+10.00 <Uncertain: soft transition over 12 cycles>
+soft10 base50 0.3s
+  [+10W@2.007] ON terr=+0.13 dP=+10.00 <Uncertain: soft transition over 18 cycles>
+soft10 base50 0.4s
+  [+10W@2.007] ON terr=+0.13 dP=+10.00 <Uncertain: soft transition over 24 cycles>
+soft10 base100 0.2s
+  [+10W@2.007] ON terr=+0.13 dP=+10.00 <Uncertain: soft transition over 12 cycles>
+soft10 base100 0.3s
+  [+10W@2.007] ON terr=+0.13 dP=+10.00 <Uncertain: soft transition over 18 cycles>
+soft10 base100 0.4s
+  [+10W@2.007] ON terr=+0.13 dP=+10.00 <Uncertain: soft transition over 24 cycles>
+soft10 base200 0.2s
+  [+10W@2.007] ON terr=+0.13 dP=+10.00 <Uncertain: soft transition over 12 cycles>
+soft10 base200 0.3s
+  [+10W@2.007] ON terr=+0.13 dP=+10.00 <Uncertain: soft transition over 18 cycles>
+soft10 base200 0.4s
+  [+10W@2.007] ON terr=+0.13 dP=+10.00 <Uncertain: soft transition over 24 cycles>
+soft10 base500 0.2s
+  [+10W@2.007] ON terr=+0.13 dP=+10.00 <Uncertain: soft transition over 12 cycles>
+soft10 base500 0.3s
+  [+10W@2.007] ON terr=+0.13 dP=+10.00 <Uncertain: soft transition over 18 cycles>
+soft10 base500 0.4s
+  [+10W@2.007] ON terr=+0.13 dP=+10.00 <Uncertain: soft transition over 24 cycles>
+
+=== small steps, heavier noise si=0.15
+   (10, 'Uncertain: unsettled transition (possible multiple steps)') 1
+   (10, 'Verified') 9
+   (10, 'extras') 0
+   (15, 'Uncertain: unsettled transition (possible multiple steps)') 1
+   (15, 'Verified') 9
+   (15, 'extras') 0
+   (20, 'Uncertain: unsettled transition (possible multiple steps)') 1
+   (20, 'Verified') 9
+   (20, 'extras') 0
+   (6, 'Uncertain: level change below minimum ΔP (spike, cancelling switches, or a jump at the noise limit); ΔP from jump') 4
+   (6, 'extras') 0
+   (6, False) 6
+   (8, 'Uncertain: unsettled transition (possible multiple steps)') 1
+   (8, 'Verified') 7
+   (8, 'extras') 0
+   (8, False) 2
+
+=== 50 / 59.95 Hz on hard cases
+50.0Hz +30W step mid 0.33 W/cyc ramp base 100
+  [+30W@2.507] ON terr=-0.80 dP=+30.00 <Uncertain: next candidate too close; unsteady pre-window; ΔP from jump>
+50.0Hz inrush300 + 30W at +18cyc
+  [+300W@2.007] ON terr=-0.80 dP=+299.32 <Uncertain: transient after switch (inrush or another switch; ΔP = settled change); contains another switch during settling (split)>
+  [+30W@2.367] ON terr=-0.80 dP=+32.60 <Uncertain: switch inside transition of previous candidate>
+50.0Hz small 8W noisy
+  [+8W@2.007] ON terr=+0.20 dP=+7.97 <Verified>
+  [-8W@4.012] OFF terr=-0.04 dP=-8.05 <Verified>
+59.95Hz +30W step mid 0.33 W/cyc ramp base 100
+  [+30W@2.507] ON terr=-0.75 dP=+30.28 <Uncertain: next candidate too close; unsteady pre-window; ΔP from jump>
+59.95Hz inrush300 + 30W at +18cyc
+  [+300W@2.007] ON terr=-0.77 dP=+299.07 <Uncertain: transient after switch (inrush or another switch; ΔP = settled change); contains another switch during settling (split)>
+  [+30W@2.307] ON terr=-0.77 dP=+33.64 <Uncertain: switch inside transition of previous candidate>
+59.95Hz small 8W noisy
+  [+8W@2.007] ON terr=+0.23 dP=+7.85 <Verified>
+  [-8W@4.012] OFF terr=+0.04 dP=-8.07 <Verified>

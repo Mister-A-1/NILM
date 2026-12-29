@@ -1,0 +1,62 @@
+
+##### 1877: mine==after_round2 (all columns, NaN-equal): True; baseline rows=7 new rows=7
+   same   t=1.3579 ON dP=51.5 [Verified]
+   same   t=2.9421 ON dP=67.93 [Verified]
+   same   t=3.7592 OFF dP=-1.6 [Rejected: below minimum ΔP]
+   same   t=4.4429 OFF dP=-3.49 [Rejected: below minimum ΔP]
+   same   t=4.9265 OFF dP=-7.66 [Rejected: gradual change]
+   same   t=5.6603 OFF dP=-48.61 [Verified]
+   same   t=7.1111 OFF dP=-43.67 [Verified]
+   summary differences:
+                  field      value_before                                                                                                             value_after unit_after
+Initial reference start cycle 0 (0.000 s) cycle 0 (0.000 s); a switch before the first complete cycle has no pre-level; one inside cycle 0-1 has an unreliable dP        NaN
+
+##### 1878: mine==after_round2 (all columns, NaN-equal): True; baseline rows=5 new rows=5
+   same   t=1.224 ON dP=51.12 [Verified]
+   same   t=2.9916 ON dP=482.12 [Uncertain: unsteady post-window]
+   same   t=4.0255 OFF dP=-7.16 [Rejected: gradual change]
+   same   t=5.643 OFF dP=-472.43 [Verified]
+   same   t=6.8102 OFF dP=-46.38 [Verified]
+   summary differences:
+                  field      value_before                                                                                                             value_after unit_after
+Initial reference start cycle 0 (0.000 s) cycle 0 (0.000 s); a switch before the first complete cycle has no pre-level; one inside cycle 0-1 has an unreliable dP        NaN
+
+##### 2000: mine==after_round2 (all columns, NaN-equal): True; baseline rows=7 new rows=8
+   same   t=1.6407 ON dP=373.46 [Verified]
+   BEFORE t=4.3741 ON dP=61.18 [Uncertain: unsteady post-window; 2 overlapping candidates merged]
+   same   t=5.5908 OFF dP=-5.28 [Rejected: gradual change]
+   same   t=8.274 ON dP=62.93 [Verified]
+   same   t=11.7238 OFF dP=-356.8 [Uncertain: unsettled transition (possible multiple steps)]
+   same   t=14.3569 OFF dP=-57.84 [Verified]
+   same   t=16.4401 OFF dP=-61.05 [Verified]
+   AFTER  t=4.3741 ON dP=61.18 [Uncertain: unsteady post-window]
+   AFTER  t=4.5574 OFF dP=None [Rejected: gradual change (within transition of adjacent candidate)]
+   summary differences:
+                           field      value_before                                                                                                             value_after unit_after
+         Initial reference start cycle 0 (0.000 s) cycle 0 (0.000 s); a switch before the first complete cycle has no pre-level; one inside cycle 0-1 has an unreliable dP        NaN
+Rejected candidates (not listed)                 1                                                                                                                       2        NaN
+
+##### 2200: mine==after_round2 (all columns, NaN-equal): True; baseline rows=5 new rows=5
+   same   t=1.728 ON dP=375.67 [Verified]
+   same   t=4.9299 ON dP=45.53 [Verified]
+   same   t=6.7144 OFF dP=-0.63 [Rejected: below minimum ΔP]
+   same   t=8.0819 OFF dP=-42.58 [Verified]
+   same   t=9.8831 OFF dP=-368.74 [Uncertain: near boundary]
+   summary differences:
+                  field      value_before                                                                                                             value_after unit_after
+Initial reference start cycle 0 (0.000 s) cycle 0 (0.000 s); a switch before the first complete cycle has no pre-level; one inside cycle 0-1 has an unreliable dP        NaN
+
+##### 2452: mine==after_round2 (all columns, NaN-equal): True; baseline rows=5 new rows=5
+   same   t=1.5408 ON dP=523.6 [Verified]
+   same   t=4.7079 ON dP=1.83 [Rejected: below minimum ΔP]
+   same   t=6.8416 OFF dP=-523.07 [Verified]
+   same   t=10.9423 ON dP=16.09 [Verified]
+   same   t=13.893 OFF dP=-17.26 [Verified]
+   summary differences:
+                  field      value_before                                                                                                             value_after unit_after
+Initial reference start cycle 0 (0.000 s) cycle 0 (0.000 s); a switch before the first complete cycle has no pre-level; one inside cycle 0-1 has an unreliable dP        NaN
+
+2000 per-cycle P cycles 255-300: [370.2 369.4 371.  369.4 370.  370.  370.6 638.1 907.8 908.8 909.  906.3 901.3 900.  898.1 900.9 903.2 896.4 889.2 886.  883.1 872.7 866.2 854.1 843.7 825.7 812.4 793.7 780.9 768.3 758.9 753.5 750.  748.  746.2 744.1
+ 742.  739.8 737.8 735.6 733.  729.1 724.4 719.2 713.3]
+2000 per-cycle P cycles 300-340: [706.2 697.1 685.4 670.  646.  609.6 568.  530.3 504.2 485.8 473.9 463.4 458.2 453.6 449.6 446.1 443.5 441.9 440.2 438.7 436.9 435.5 434.7 434.1 433.4 432.6 431.7 431.  430.6 430.1 429.7 429.3 428.8 428.4 428.1 427.7
+ 427.5 427.2 426.9 426.7]

@@ -1,0 +1,40 @@
+RAMPJ truth found 303 / 320
+                   n  found  wrong
+nz                                
+nz=flicker+white  80     70      0
+nz=lf             80     76      0
+nz=none           80     78      0
+nz=white          80     79      0
+  bad Verified: {}  extras: 5  extras Verified: 0
+HOLD truth found 336 / 336
+            n  found  wrong
+nz                         
+nz=none   168    168      0
+nz=white  168    168      0
+  bad Verified: {}  extras: 0  extras Verified: 0
+PAIR truth found 330 / 378
+                    n  found  wrong
+nz                                 
+nz=flicker+white  126    113      3
+nz=none           126    109      2
+nz=white          126    108      6
+  bad Verified: {}  extras: 0  extras Verified: 0
+SLOWN truth found 49 / 54
+                   n  found  wrong
+nz                                
+nz=flicker        18     15      0
+nz=flicker+white  18     16      0
+nz=lf             18     18      0
+  bad Verified: {}  extras: 0  extras Verified: 0
+SOFT truth found 199 / 270
+                    n  found  wrong
+nz                                 
+nz=flicker+white  135     64      0
+nz=white          135    135      0
+  bad Verified: {}  extras: 7  extras Verified: 0
+SOFT2 truth found 161 / 180
+                      n  found  wrong
+nz                                   
+mode=off_white       90     90      0
+mode=on_weakflicker  90     71      0
+  bad Verified: {}  extras: 2  extras Verified: 0

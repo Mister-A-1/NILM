@@ -1,0 +1,5 @@
+1877: quiet 1-s windows 31; block-median spread median 1.048 W, 95th pct 11.346 W, max 11.683 W; limit tol/2 median 1.50 W; windows failing 0.452
+1878: quiet 1-s windows 26; block-median spread median 0.016 W, 95th pct 8.500 W, max 17.869 W; limit tol/2 median 1.50 W; windows failing 0.269
+2000: quiet 1-s windows 73; block-median spread median 0.767 W, 95th pct 2.303 W, max 9.090 W; limit tol/2 median 1.50 W; windows failing 0.123
+2200: quiet 1-s windows 36; block-median spread median 0.815 W, 95th pct 2.016 W, max 2.037 W; limit tol/2 median 2.00 W; windows failing 0.083
+2452: quiet 1-s windows 84; block-median spread median 0.012 W, 95th pct 0.472 W, max 0.524 W; limit tol/2 median 1.50 W; windows failing 0.000

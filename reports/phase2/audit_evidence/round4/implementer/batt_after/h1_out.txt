@@ -1,0 +1,1440 @@
+D=+10 slope=+0.05 base=50 pos=early clean
+  [+10W@1.307] ON terr=+0.13 dP=+10.80 <Verified>
+D=+10 slope=+0.05 base=50 pos=mid clean
+  [+10W@2.507] ON terr=+0.13 dP=+10.80 <Verified>
+D=+10 slope=+0.05 base=50 pos=late clean
+  [+10W@3.707] ON terr=-0.87 dP=+10.80 <Verified>
+D=+10 slope=+0.05 base=100 pos=early clean
+  [+10W@1.307] ON terr=+0.13 dP=+10.80 <Verified>
+D=+10 slope=+0.05 base=100 pos=early noisy
+  [+10W@1.307] ON terr=+0.13 dP=+11.00 <Verified>
+D=+10 slope=+0.05 base=100 pos=mid clean
+  [+10W@2.507] ON terr=+0.13 dP=+10.80 <Verified>
+D=+10 slope=+0.05 base=100 pos=mid noisy
+  [+10W@2.507] ON terr=+0.13 dP=+10.88 <Verified>
+D=+10 slope=+0.05 base=100 pos=late clean
+  [+10W@3.707] ON terr=-0.87 dP=+10.80 <Verified>
+D=+10 slope=+0.05 base=100 pos=late noisy
+  [+10W@3.707] ON terr=-0.87 dP=+10.77 <Verified>
+D=+10 slope=+0.05 base=300 pos=early clean
+  [+10W@1.307] ON terr=+0.13 dP=+10.80 <Verified>
+D=+10 slope=+0.05 base=300 pos=mid clean
+  [+10W@2.507] ON terr=+0.13 dP=+10.80 <Verified>
+D=+10 slope=+0.05 base=300 pos=late clean
+  [+10W@3.707] ON terr=-0.87 dP=+10.80 <Verified>
+D=+10 slope=+0.20 base=50 pos=early clean
+  [+10W@1.307] ON terr=-0.87 dP=+10.00 <Uncertain: unsteady pre-window; unsteady post-window; ΔP from jump>
+D=+10 slope=+0.20 base=50 pos=mid clean
+  [+10W@2.507] ON terr=-0.87 dP=+10.00 <Uncertain: background ramp; unsteady pre-window; unsteady post-window; ΔP from jump>
+D=+10 slope=+0.20 base=50 pos=late clean
+  [+10W@3.707] ON terr=-0.87 dP=+10.00 <Uncertain: background ramp; unsteady pre-window; ΔP from jump>
+D=+10 slope=+0.20 base=100 pos=early clean
+  [+10W@1.307] ON terr=-0.87 dP=+10.00 <Uncertain: unsteady pre-window; unsteady post-window; ΔP from jump>
+D=+10 slope=+0.20 base=100 pos=early noisy
+  [+10W@1.307] ON terr=-0.87 dP=+14.27 <Uncertain: gradual or multi-step change>
+D=+10 slope=+0.20 base=100 pos=mid clean
+  [+10W@2.507] ON terr=-0.87 dP=+10.00 <Uncertain: background ramp; unsteady pre-window; unsteady post-window; ΔP from jump>
+D=+10 slope=+0.20 base=100 pos=mid noisy
+  [+10W@2.507] ON terr=-0.87 dP=+9.60 <Uncertain: background ramp; unsteady pre-window; ΔP from jump>
+D=+10 slope=+0.20 base=100 pos=late clean
+  [+10W@3.707] ON terr=-0.87 dP=+10.00 <Uncertain: background ramp; unsteady pre-window; ΔP from jump>
+D=+10 slope=+0.20 base=100 pos=late noisy
+  [+10W@3.707] ON terr=-0.87 dP=+10.92 <Uncertain: background ramp; ΔP from jump>
+D=+10 slope=+0.20 base=300 pos=early clean
+  [+10W@1.307] ON terr=-0.87 dP=+13.20 <Uncertain: gradual or multi-step change>
+D=+10 slope=+0.20 base=300 pos=mid clean
+  [+10W@2.507] ON terr=-0.87 dP=+10.00 <Uncertain: background ramp; ΔP from jump>
+D=+10 slope=+0.20 base=300 pos=late clean
+  [+10W@3.707] ON terr=-0.87 dP=+10.00 <Uncertain: background ramp; ΔP from jump>
+D=+10 slope=+0.50 base=50 pos=early clean
+  [+10W@1.307] ON terr=-0.87 dP=+10.00 <Uncertain: background ramp; unsteady pre-window; unsteady post-window; ΔP from jump>
+D=+10 slope=+0.50 base=50 pos=mid clean
+  [+10W@2.507] ON terr=-0.87 dP=+10.00 <Uncertain: background ramp; unsteady pre-window; unsteady post-window; ΔP from jump>
+D=+10 slope=+0.50 base=50 pos=late clean
+  [+10W@3.707] ON terr=-0.87 dP=+10.00 <Uncertain: background ramp; unsteady pre-window; ΔP from jump>
+D=+10 slope=+0.50 base=100 pos=early clean
+  [+10W@1.307] ON terr=-0.87 dP=+10.00 <Uncertain: background ramp; unsteady pre-window; unsteady post-window; ΔP from jump>
+D=+10 slope=+0.50 base=100 pos=early noisy
+  [+10W@1.307] ON terr=-0.87 dP=+10.57 <Uncertain: background ramp; unsteady pre-window; unsteady post-window; ΔP from jump>
+D=+10 slope=+0.50 base=100 pos=mid clean
+  [+10W@2.507] ON terr=-0.87 dP=+10.00 <Uncertain: background ramp; unsteady pre-window; unsteady post-window; ΔP from jump>
+D=+10 slope=+0.50 base=100 pos=mid noisy
+  [+10W@2.507] ON terr=-0.87 dP=+9.60 <Uncertain: background ramp; unsteady pre-window; unsteady post-window; ΔP from jump>
+D=+10 slope=+0.50 base=100 pos=late clean
+  [+10W@3.707] ON terr=-0.87 dP=+10.00 <Uncertain: background ramp; unsteady pre-window; ΔP from jump>
+D=+10 slope=+0.50 base=100 pos=late noisy
+  [+10W@3.707] ON terr=-0.87 dP=+10.91 <Uncertain: background ramp; unsteady pre-window; ΔP from jump>
+D=+10 slope=+0.50 base=300 pos=early clean
+  [+10W@1.307] ON terr=-0.87 dP=+10.00 <Uncertain: next candidate too close; background ramp; unsteady pre-window; ΔP from jump>
+D=+10 slope=+0.50 base=300 pos=mid clean
+  [+10W@2.507] ON terr=-0.87 dP=+10.00 <Uncertain: background ramp; unsteady pre-window; unsteady post-window; ΔP from jump>
+D=+10 slope=+0.50 base=300 pos=late clean
+  [+10W@3.707] ON terr=-0.87 dP=+10.00 <Uncertain: next candidate too close; background ramp; unsteady pre-window; ΔP from jump>
+D=+10 slope=-0.05 base=50 pos=early clean
+  [+10W@1.307] ON terr=+0.13 dP=+9.20 <Verified>
+D=+10 slope=-0.05 base=50 pos=mid clean
+  [+10W@2.507] ON terr=+0.13 dP=+9.20 <Verified>
+D=+10 slope=-0.05 base=50 pos=late clean
+  [+10W@3.707] ON terr=+0.13 dP=+9.20 <Verified>
+D=+10 slope=-0.05 base=100 pos=early clean
+  [+10W@1.307] ON terr=+0.13 dP=+9.20 <Verified>
+D=+10 slope=-0.05 base=100 pos=early noisy
+  [+10W@1.307] ON terr=+0.13 dP=+10.57 <Uncertain: unsteady pre-window; ΔP from jump>
+D=+10 slope=-0.05 base=100 pos=mid clean
+  [+10W@2.507] ON terr=+0.13 dP=+9.20 <Verified>
+D=+10 slope=-0.05 base=100 pos=mid noisy
+  [+10W@2.507] ON terr=+0.13 dP=+9.48 <Verified>
+D=+10 slope=-0.05 base=100 pos=late clean
+  [+10W@3.707] ON terr=+0.13 dP=+9.20 <Verified>
+D=+10 slope=-0.05 base=100 pos=late noisy
+  [+10W@3.707] ON terr=+0.13 dP=+9.07 <Verified>
+D=+10 slope=-0.05 base=300 pos=early clean
+  [+10W@1.307] ON terr=+0.13 dP=+9.20 <Verified>
+D=+10 slope=-0.05 base=300 pos=mid clean
+  [+10W@2.507] ON terr=+0.13 dP=+9.20 <Verified>
+D=+10 slope=-0.05 base=300 pos=late clean
+  [+10W@3.707] ON terr=+0.13 dP=+9.20 <Verified>
+D=+10 slope=-0.20 base=50 pos=early clean
+  [+10W@1.307] ON terr=+0.13 dP=+10.00 <Uncertain: unsteady pre-window; unsteady post-window; ΔP from jump>
+D=+10 slope=-0.20 base=50 pos=mid clean
+  [+10W@2.507] ON terr=-0.87 dP=+10.00 <Uncertain: background ramp; unsteady pre-window; unsteady post-window; ΔP from jump>
+D=+10 slope=-0.20 base=50 pos=late clean
+  [+10W@3.707] ON terr=-0.87 dP=+10.00 <Uncertain: background ramp; unsteady pre-window; ΔP from jump>
+D=+10 slope=-0.20 base=100 pos=early clean
+  [+10W@1.307] ON terr=+0.13 dP=+10.00 <Uncertain: unsteady pre-window; unsteady post-window; ΔP from jump>
+D=+10 slope=-0.20 base=100 pos=early noisy
+  [+10W@1.307] ON terr=+0.13 dP=+10.57 <Uncertain: unsteady pre-window; ΔP from jump>
+D=+10 slope=-0.20 base=100 pos=mid clean
+  [+10W@2.507] ON terr=-0.87 dP=+10.00 <Uncertain: background ramp; unsteady pre-window; unsteady post-window; ΔP from jump>
+D=+10 slope=-0.20 base=100 pos=mid noisy
+  [+10W@2.507] ON terr=-0.87 dP=+9.60 <Uncertain: background ramp; unsteady pre-window; ΔP from jump>
+D=+10 slope=-0.20 base=100 pos=late clean
+  [+10W@3.707] ON terr=-0.87 dP=+10.00 <Uncertain: background ramp; unsteady pre-window; ΔP from jump>
+D=+10 slope=-0.20 base=100 pos=late noisy
+  [+10W@3.707] ON terr=-0.87 dP=+10.92 <Uncertain: background ramp; unsteady pre-window; ΔP from jump>
+D=+10 slope=-0.20 base=300 pos=early clean
+  [+10W@1.307] ON terr=+0.13 dP=+6.80 <Uncertain: transient after switch (inrush or another switch; ΔP = settled change)>
+D=+10 slope=-0.20 base=300 pos=mid clean
+  [+10W@2.507] ON terr=-0.87 dP=+10.00 <Uncertain: background ramp; ΔP from jump>
+D=+10 slope=-0.20 base=300 pos=late clean
+  [+10W@3.707] ON terr=-0.87 dP=+10.00 <Uncertain: background ramp; ΔP from jump>
+D=+10 slope=-0.50 base=50 pos=early clean
+  [+10W@1.307] ON terr=-0.87 dP=+10.00 <Uncertain: next candidate too close; background ramp; unsteady pre-window; ΔP from jump>
+D=+10 slope=-0.50 base=50 pos=mid clean
+  [+10W@2.507] ON terr=+0.13 dP=+10.00 <Uncertain: background ramp; unsteady pre-window; unsteady post-window; ΔP from jump>
+D=+10 slope=-0.50 base=50 pos=late clean
+  [+10W@3.707] ON terr=+0.13 dP=+10.00 <Uncertain: background ramp; unsteady pre-window; ΔP from jump>
+D=+10 slope=-0.50 base=100 pos=early clean
+  [+10W@1.307] ON terr=-0.87 dP=+10.00 <Uncertain: next candidate too close; background ramp; unsteady pre-window; ΔP from jump>
+D=+10 slope=-0.50 base=100 pos=early noisy
+  [+10W@1.307] ON terr=-0.87 dP=+10.57 <Uncertain: background ramp; unsteady pre-window; unsteady post-window; ΔP from jump>
+D=+10 slope=-0.50 base=100 pos=mid clean
+  [+10W@2.507] ON terr=+0.13 dP=+10.00 <Uncertain: background ramp; unsteady pre-window; unsteady post-window; ΔP from jump>
+D=+10 slope=-0.50 base=100 pos=mid noisy
+  [+10W@2.507] ON terr=-0.87 dP=+9.60 <Uncertain: background ramp; unsteady pre-window; unsteady post-window; ΔP from jump>
+D=+10 slope=-0.50 base=100 pos=late clean
+  [+10W@3.707] ON terr=+0.13 dP=+10.00 <Uncertain: background ramp; unsteady pre-window; ΔP from jump>
+D=+10 slope=-0.50 base=100 pos=late noisy
+  [+10W@3.707] ON terr=-0.87 dP=+10.92 <Uncertain: background ramp; unsteady pre-window; ΔP from jump>
+D=+10 slope=-0.50 base=300 pos=early clean
+  [+10W@1.307] ON terr=-0.87 dP=+10.00 <Uncertain: next candidate too close; background ramp; unsteady pre-window; ΔP from jump>
+D=+10 slope=-0.50 base=300 pos=mid clean
+  [+10W@2.507] ON terr=+0.13 dP=+10.00 <Uncertain: background ramp; unsteady pre-window; unsteady post-window; ΔP from jump>
+D=+10 slope=-0.50 base=300 pos=late clean
+  [+10W@3.707] ON terr=+0.13 dP=+10.00 <Uncertain: background ramp; unsteady pre-window; ΔP from jump>
+D=-10 slope=+0.05 base=50 pos=early clean
+  [-10W@1.307] OFF terr=+0.13 dP=-9.20 <Verified>
+D=-10 slope=+0.05 base=50 pos=mid clean
+  [-10W@2.507] OFF terr=+0.13 dP=-9.20 <Verified>
+D=-10 slope=+0.05 base=50 pos=late clean
+  [-10W@3.707] OFF terr=+0.13 dP=-9.20 <Verified>
+D=-10 slope=+0.05 base=100 pos=early clean
+  [-10W@1.307] OFF terr=+0.13 dP=-9.20 <Verified>
+D=-10 slope=+0.05 base=100 pos=early noisy
+  [-10W@1.307] OFF terr=+0.13 dP=-9.00 <Verified>
+D=-10 slope=+0.05 base=100 pos=mid clean
+  [-10W@2.507] OFF terr=+0.13 dP=-9.20 <Verified>
+D=-10 slope=+0.05 base=100 pos=mid noisy
+  [-10W@2.507] OFF terr=+0.13 dP=-9.11 <Verified>
+D=-10 slope=+0.05 base=100 pos=late clean
+  [-10W@3.707] OFF terr=+0.13 dP=-9.20 <Verified>
+D=-10 slope=+0.05 base=100 pos=late noisy
+  [-10W@3.707] OFF terr=+0.13 dP=-9.20 <Verified>
+D=-10 slope=+0.05 base=300 pos=early clean
+  [-10W@1.307] OFF terr=+0.13 dP=-9.20 <Verified>
+D=-10 slope=+0.05 base=300 pos=mid clean
+  [-10W@2.507] OFF terr=+0.13 dP=-9.20 <Verified>
+D=-10 slope=+0.05 base=300 pos=late clean
+  [-10W@3.707] OFF terr=+0.13 dP=-9.20 <Verified>
+D=-10 slope=+0.20 base=50 pos=early clean
+  [-10W@1.307] OFF terr=+0.13 dP=-10.00 <Uncertain: unsteady pre-window; unsteady post-window; ΔP from jump>
+D=-10 slope=+0.20 base=50 pos=mid clean
+  [-10W@2.507] OFF terr=-0.87 dP=-10.00 <Uncertain: background ramp; unsteady pre-window; unsteady post-window; ΔP from jump>
+D=-10 slope=+0.20 base=50 pos=late clean
+  [-10W@3.707] OFF terr=-0.87 dP=-10.00 <Uncertain: background ramp; unsteady pre-window; ΔP from jump>
+D=-10 slope=+0.20 base=100 pos=early clean
+  [-10W@1.307] OFF terr=+0.13 dP=-10.00 <Uncertain: unsteady pre-window; unsteady post-window; ΔP from jump>
+D=-10 slope=+0.20 base=100 pos=early noisy
+  [-10W@1.307] OFF terr=+0.13 dP=-5.85 <Uncertain: transient after switch (inrush or another switch; ΔP = settled change)>
+D=-10 slope=+0.20 base=100 pos=mid clean
+  [-10W@2.507] OFF terr=-0.87 dP=-10.00 <Uncertain: background ramp; unsteady pre-window; unsteady post-window; ΔP from jump>
+D=-10 slope=+0.20 base=100 pos=mid noisy
+  [-10W@2.507] OFF terr=+0.13 dP=-11.22 <Uncertain: background ramp; unsteady pre-window; ΔP from jump>
+D=-10 slope=+0.20 base=100 pos=late clean
+  [-10W@3.707] OFF terr=-0.87 dP=-10.00 <Uncertain: background ramp; unsteady pre-window; ΔP from jump>
+D=-10 slope=+0.20 base=100 pos=late noisy
+  [-10W@3.707] OFF terr=-0.87 dP=-9.81 <Uncertain: background ramp; ΔP from jump>
+D=-10 slope=+0.20 base=300 pos=early clean
+  [-10W@1.307] OFF terr=+0.13 dP=-6.80 <Uncertain: transient after switch (inrush or another switch; ΔP = settled change)>
+D=-10 slope=+0.20 base=300 pos=mid clean
+  [-10W@2.507] OFF terr=-0.87 dP=-10.00 <Uncertain: background ramp; ΔP from jump>
+D=-10 slope=+0.20 base=300 pos=late clean
+  [-10W@3.707] OFF terr=-0.87 dP=-10.00 <Uncertain: background ramp; ΔP from jump>
+D=-10 slope=+0.50 base=50 pos=early clean
+  [-10W@1.307] OFF terr=-0.87 dP=-10.00 <Uncertain: background ramp; unsteady pre-window; unsteady post-window; ΔP from jump>
+D=-10 slope=+0.50 base=50 pos=mid clean
+  [-10W@2.507] OFF terr=+0.13 dP=-10.00 <Uncertain: background ramp; unsteady pre-window; unsteady post-window; ΔP from jump>
+D=-10 slope=+0.50 base=50 pos=late clean
+  [-10W@3.707] OFF terr=+0.13 dP=-10.00 <Uncertain: background ramp; unsteady pre-window; ΔP from jump>
+D=-10 slope=+0.50 base=100 pos=early clean
+  [-10W@1.307] OFF terr=-0.87 dP=-10.00 <Uncertain: background ramp; unsteady pre-window; unsteady post-window; ΔP from jump>
+D=-10 slope=+0.50 base=100 pos=early noisy
+  [-10W@1.307] OFF terr=+0.13 dP=-9.94 <Uncertain: background ramp; unsteady pre-window; unsteady post-window; ΔP from jump>
+D=-10 slope=+0.50 base=100 pos=mid clean
+  [-10W@2.507] OFF terr=+0.13 dP=-10.00 <Uncertain: background ramp; unsteady pre-window; unsteady post-window; ΔP from jump>
+D=-10 slope=+0.50 base=100 pos=mid noisy
+  [-10W@2.507] OFF terr=-0.87 dP=-11.22 <Uncertain: background ramp; unsteady pre-window; unsteady post-window; ΔP from jump>
+D=-10 slope=+0.50 base=100 pos=late clean
+  [-10W@3.707] OFF terr=+0.13 dP=-10.00 <Uncertain: background ramp; unsteady pre-window; ΔP from jump>
+D=-10 slope=+0.50 base=100 pos=late noisy
+  [-10W@3.707] OFF terr=-0.87 dP=-9.80 <Uncertain: background ramp; unsteady pre-window; ΔP from jump>
+D=-10 slope=+0.50 base=300 pos=early clean
+  [-10W@1.307] OFF terr=-0.87 dP=-10.00 <Uncertain: next candidate too close; background ramp; unsteady pre-window; ΔP from jump>
+D=-10 slope=+0.50 base=300 pos=mid clean
+  [-10W@2.507] OFF terr=+0.13 dP=-10.00 <Uncertain: background ramp; unsteady pre-window; unsteady post-window; ΔP from jump>
+D=-10 slope=+0.50 base=300 pos=late clean
+  [-10W@3.707] OFF terr=+0.13 dP=-10.00 <Uncertain: background ramp; unsteady pre-window; ΔP from jump>
+D=-10 slope=-0.05 base=50 pos=early clean
+  [-10W@1.307] OFF terr=+0.13 dP=-10.80 <Verified>
+D=-10 slope=-0.05 base=50 pos=mid clean
+  [-10W@2.507] OFF terr=+0.13 dP=-10.80 <Verified>
+D=-10 slope=-0.05 base=50 pos=late clean
+  [-10W@3.707] OFF terr=-0.87 dP=-10.80 <Verified>
+D=-10 slope=-0.05 base=100 pos=early clean
+  [-10W@1.307] OFF terr=+0.13 dP=-10.80 <Verified>
+D=-10 slope=-0.05 base=100 pos=early noisy
+  [-10W@1.307] OFF terr=+0.13 dP=-9.94 <Uncertain: unsteady pre-window; ΔP from jump>
+D=-10 slope=-0.05 base=100 pos=mid clean
+  [-10W@2.507] OFF terr=+0.13 dP=-10.80 <Verified>
+D=-10 slope=-0.05 base=100 pos=mid noisy
+  [-10W@2.507] OFF terr=+0.13 dP=-10.52 <Verified>
+D=-10 slope=-0.05 base=100 pos=late clean
+  [-10W@3.707] OFF terr=-0.87 dP=-10.80 <Verified>
+D=-10 slope=-0.05 base=100 pos=late noisy
+  [-10W@3.707] OFF terr=-0.87 dP=-10.99 <Verified>
+D=-10 slope=-0.05 base=300 pos=early clean
+  [-10W@1.307] OFF terr=+0.13 dP=-10.80 <Verified>
+D=-10 slope=-0.05 base=300 pos=mid clean
+  [-10W@2.507] OFF terr=+0.13 dP=-10.80 <Verified>
+D=-10 slope=-0.05 base=300 pos=late clean
+  [-10W@3.707] OFF terr=-0.87 dP=-10.80 <Verified>
+D=-10 slope=-0.20 base=50 pos=early clean
+  [-10W@1.307] OFF terr=-0.87 dP=-10.00 <Uncertain: unsteady pre-window; unsteady post-window; ΔP from jump>
+D=-10 slope=-0.20 base=50 pos=mid clean
+  [-10W@2.507] OFF terr=-0.87 dP=-10.00 <Uncertain: background ramp; unsteady pre-window; unsteady post-window; ΔP from jump>
+D=-10 slope=-0.20 base=50 pos=late clean
+  [-10W@3.707] OFF terr=-0.87 dP=-10.00 <Uncertain: background ramp; unsteady pre-window; ΔP from jump>
+D=-10 slope=-0.20 base=100 pos=early clean
+  [-10W@1.307] OFF terr=-0.87 dP=-10.00 <Uncertain: unsteady pre-window; unsteady post-window; ΔP from jump>
+D=-10 slope=-0.20 base=100 pos=early noisy
+  [-10W@1.307] OFF terr=+0.13 dP=-9.93 <Uncertain: unsteady pre-window; ΔP from jump>
+D=-10 slope=-0.20 base=100 pos=mid clean
+  [-10W@2.507] OFF terr=-0.87 dP=-10.00 <Uncertain: background ramp; unsteady pre-window; unsteady post-window; ΔP from jump>
+D=-10 slope=-0.20 base=100 pos=mid noisy
+  [-10W@2.507] OFF terr=-0.87 dP=-11.22 <Uncertain: background ramp; unsteady pre-window; ΔP from jump>
+D=-10 slope=-0.20 base=100 pos=late clean
+  [-10W@3.707] OFF terr=-0.87 dP=-10.00 <Uncertain: background ramp; unsteady pre-window; ΔP from jump>
+D=-10 slope=-0.20 base=100 pos=late noisy
+  [-10W@3.707] OFF terr=-0.87 dP=-9.81 <Uncertain: background ramp; unsteady pre-window; ΔP from jump>
+D=-10 slope=-0.20 base=300 pos=early clean
+  [-10W@1.307] OFF terr=-0.87 dP=-13.20 <Uncertain: gradual or multi-step change>
+D=-10 slope=-0.20 base=300 pos=mid clean
+  [-10W@2.507] OFF terr=-0.87 dP=-10.00 <Uncertain: background ramp; ΔP from jump>
+D=-10 slope=-0.20 base=300 pos=late clean
+  [-10W@3.707] OFF terr=-0.87 dP=-10.00 <Uncertain: background ramp; ΔP from jump>
+D=-10 slope=-0.50 base=50 pos=early clean
+  [-10W@1.307] OFF terr=-0.87 dP=-10.00 <Uncertain: next candidate too close; background ramp; unsteady pre-window; ΔP from jump>
+D=-10 slope=-0.50 base=50 pos=mid clean
+  [-10W@2.507] OFF terr=-0.87 dP=-10.00 <Uncertain: next candidate too close; background ramp; unsteady pre-window; ΔP from jump>
+D=-10 slope=-0.50 base=50 pos=late clean
+  [-10W@3.707] OFF terr=-0.87 dP=-10.00 <Uncertain: background ramp; unsteady pre-window; ΔP from jump>
+D=-10 slope=-0.50 base=100 pos=early clean
+  [-10W@1.307] OFF terr=-0.87 dP=-10.00 <Uncertain: next candidate too close; background ramp; unsteady pre-window; ΔP from jump>
+D=-10 slope=-0.50 base=100 pos=early noisy
+  [-10W@1.307] OFF terr=+0.13 dP=-9.93 <Uncertain: background ramp; unsteady pre-window; unsteady post-window; ΔP from jump>
+D=-10 slope=-0.50 base=100 pos=mid clean
+  [-10W@2.507] OFF terr=-0.87 dP=-10.00 <Uncertain: next candidate too close; background ramp; unsteady pre-window; ΔP from jump>
+D=-10 slope=-0.50 base=100 pos=mid noisy
+  [-10W@2.507] OFF terr=-0.87 dP=-11.22 <Uncertain: background ramp; unsteady pre-window; unsteady post-window; ΔP from jump>
+D=-10 slope=-0.50 base=100 pos=late clean
+  [-10W@3.707] OFF terr=-0.87 dP=-10.00 <Uncertain: background ramp; unsteady pre-window; ΔP from jump>
+D=-10 slope=-0.50 base=100 pos=late noisy
+  [-10W@3.707] OFF terr=-0.87 dP=-9.81 <Uncertain: background ramp; unsteady pre-window; ΔP from jump>
+D=-10 slope=-0.50 base=300 pos=early clean
+  [-10W@1.307] OFF terr=-0.87 dP=-10.00 <Uncertain: next candidate too close; background ramp; unsteady pre-window; ΔP from jump>
+D=-10 slope=-0.50 base=300 pos=mid clean
+  [-10W@2.507] OFF terr=-0.87 dP=-10.00 <Uncertain: background ramp; unsteady pre-window; unsteady post-window; ΔP from jump>
+D=-10 slope=-0.50 base=300 pos=late clean
+  [-10W@3.707] OFF terr=-0.87 dP=-10.00 <Uncertain: next candidate too close; background ramp; unsteady pre-window; ΔP from jump>
+D=+20 slope=+0.05 base=50 pos=early clean
+  [+20W@1.307] ON terr=+0.13 dP=+20.80 <Verified>
+D=+20 slope=+0.05 base=50 pos=mid clean
+  [+20W@2.507] ON terr=+0.13 dP=+20.80 <Verified>
+D=+20 slope=+0.05 base=50 pos=late clean
+  [+20W@3.707] ON terr=-0.87 dP=+20.80 <Verified>
+D=+20 slope=+0.05 base=100 pos=early clean
+  [+20W@1.307] ON terr=+0.13 dP=+20.80 <Verified>
+D=+20 slope=+0.05 base=100 pos=early noisy
+  [+20W@1.307] ON terr=+0.13 dP=+21.00 <Verified>
+D=+20 slope=+0.05 base=100 pos=mid clean
+  [+20W@2.507] ON terr=+0.13 dP=+20.80 <Verified>
+D=+20 slope=+0.05 base=100 pos=mid noisy
+  [+20W@2.507] ON terr=+0.13 dP=+20.88 <Verified>
+D=+20 slope=+0.05 base=100 pos=late clean
+  [+20W@3.707] ON terr=-0.87 dP=+20.80 <Verified>
+D=+20 slope=+0.05 base=100 pos=late noisy
+  [+20W@3.707] ON terr=-0.87 dP=+20.77 <Verified>
+D=+20 slope=+0.05 base=300 pos=early clean
+  [+20W@1.307] ON terr=+0.13 dP=+20.80 <Verified>
+D=+20 slope=+0.05 base=300 pos=mid clean
+  [+20W@2.507] ON terr=+0.13 dP=+20.80 <Verified>
+D=+20 slope=+0.05 base=300 pos=late clean
+  [+20W@3.707] ON terr=-0.87 dP=+20.80 <Verified>
+D=+20 slope=+0.20 base=50 pos=early clean
+  [+20W@1.307] ON terr=-0.87 dP=+20.00 <Uncertain: unsteady pre-window; unsteady post-window; ΔP from jump>
+D=+20 slope=+0.20 base=50 pos=mid clean
+  [+20W@2.507] ON terr=-0.87 dP=+20.00 <Uncertain: background ramp; unsteady pre-window; unsteady post-window; ΔP from jump>
+D=+20 slope=+0.20 base=50 pos=late clean
+  [+20W@3.707] ON terr=-0.87 dP=+20.00 <Uncertain: background ramp; unsteady pre-window; ΔP from jump>
+D=+20 slope=+0.20 base=100 pos=early clean
+  [+20W@1.307] ON terr=-0.87 dP=+20.00 <Uncertain: unsteady pre-window; unsteady post-window; ΔP from jump>
+D=+20 slope=+0.20 base=100 pos=early noisy
+  [+20W@1.307] ON terr=-0.87 dP=+24.27 <Uncertain: gradual or multi-step change>
+D=+20 slope=+0.20 base=100 pos=mid clean
+  [+20W@2.507] ON terr=-0.87 dP=+20.00 <Uncertain: background ramp; unsteady pre-window; unsteady post-window; ΔP from jump>
+D=+20 slope=+0.20 base=100 pos=mid noisy
+  [+20W@2.507] ON terr=-0.87 dP=+19.60 <Uncertain: background ramp; unsteady pre-window; ΔP from jump>
+D=+20 slope=+0.20 base=100 pos=late clean
+  [+20W@3.707] ON terr=-0.87 dP=+20.00 <Uncertain: background ramp; unsteady pre-window; ΔP from jump>
+D=+20 slope=+0.20 base=100 pos=late noisy
+  [+20W@3.707] ON terr=-0.87 dP=+20.92 <Uncertain: background ramp; ΔP from jump>
+D=+20 slope=+0.20 base=300 pos=early clean
+  [+20W@1.307] ON terr=-0.87 dP=+23.20 <Uncertain: gradual or multi-step change>
+D=+20 slope=+0.20 base=300 pos=mid clean
+  [+20W@2.507] ON terr=-0.87 dP=+20.00 <Uncertain: background ramp; ΔP from jump>
+D=+20 slope=+0.20 base=300 pos=late clean
+  [+20W@3.707] ON terr=-0.87 dP=+20.00 <Uncertain: background ramp; ΔP from jump>
+D=+20 slope=+0.50 base=50 pos=early clean
+  [+20W@1.307] ON terr=-0.87 dP=+20.00 <Uncertain: background ramp; unsteady pre-window; unsteady post-window; ΔP from jump>
+D=+20 slope=+0.50 base=50 pos=mid clean
+  [+20W@2.507] ON terr=-0.87 dP=+20.00 <Uncertain: background ramp; unsteady pre-window; unsteady post-window; ΔP from jump>
+D=+20 slope=+0.50 base=50 pos=late clean
+  [+20W@3.707] ON terr=-0.87 dP=+20.00 <Uncertain: background ramp; unsteady pre-window; ΔP from jump>
+D=+20 slope=+0.50 base=100 pos=early clean
+  [+20W@1.307] ON terr=-0.87 dP=+20.00 <Uncertain: background ramp; unsteady pre-window; unsteady post-window; ΔP from jump>
+D=+20 slope=+0.50 base=100 pos=early noisy
+  [+20W@1.307] ON terr=-0.87 dP=+20.57 <Uncertain: background ramp; unsteady pre-window; unsteady post-window; ΔP from jump>
+D=+20 slope=+0.50 base=100 pos=mid clean
+  [+20W@2.507] ON terr=-0.87 dP=+20.00 <Uncertain: background ramp; unsteady pre-window; unsteady post-window; ΔP from jump>
+D=+20 slope=+0.50 base=100 pos=mid noisy
+  [+20W@2.507] ON terr=-0.87 dP=+19.60 <Uncertain: background ramp; unsteady pre-window; unsteady post-window; ΔP from jump>
+D=+20 slope=+0.50 base=100 pos=late clean
+  [+20W@3.707] ON terr=-0.87 dP=+20.00 <Uncertain: background ramp; unsteady pre-window; ΔP from jump>
+D=+20 slope=+0.50 base=100 pos=late noisy
+  [+20W@3.707] ON terr=-0.87 dP=+20.91 <Uncertain: next candidate too close; background ramp; unsteady pre-window; ΔP from jump>
+D=+20 slope=+0.50 base=300 pos=early clean
+  [+20W@1.307] ON terr=-0.87 dP=+20.00 <Uncertain: next candidate too close; background ramp; unsteady pre-window; ΔP from jump>
+D=+20 slope=+0.50 base=300 pos=mid clean
+  [+20W@2.507] ON terr=-0.87 dP=+20.00 <Uncertain: background ramp; unsteady pre-window; unsteady post-window; ΔP from jump>
+D=+20 slope=+0.50 base=300 pos=late clean
+  [+20W@3.707] ON terr=-0.87 dP=+20.00 <Uncertain: next candidate too close; background ramp; unsteady pre-window; ΔP from jump>
+D=+20 slope=-0.05 base=50 pos=early clean
+  [+20W@1.307] ON terr=+0.13 dP=+19.20 <Verified>
+D=+20 slope=-0.05 base=50 pos=mid clean
+  [+20W@2.507] ON terr=+0.13 dP=+19.20 <Verified>
+D=+20 slope=-0.05 base=50 pos=late clean
+  [+20W@3.707] ON terr=+0.13 dP=+19.20 <Verified>
+D=+20 slope=-0.05 base=100 pos=early clean
+  [+20W@1.307] ON terr=+0.13 dP=+19.20 <Verified>
+D=+20 slope=-0.05 base=100 pos=early noisy
+  [+20W@1.307] ON terr=+0.13 dP=+20.57 <Uncertain: unsteady pre-window; ΔP from jump>
+D=+20 slope=-0.05 base=100 pos=mid clean
+  [+20W@2.507] ON terr=+0.13 dP=+19.20 <Verified>
+D=+20 slope=-0.05 base=100 pos=mid noisy
+  [+20W@2.507] ON terr=+0.13 dP=+19.48 <Verified>
+D=+20 slope=-0.05 base=100 pos=late clean
+  [+20W@3.707] ON terr=+0.13 dP=+19.20 <Verified>
+D=+20 slope=-0.05 base=100 pos=late noisy
+  [+20W@3.707] ON terr=+0.13 dP=+19.07 <Verified>
+D=+20 slope=-0.05 base=300 pos=early clean
+  [+20W@1.307] ON terr=+0.13 dP=+19.20 <Verified>
+D=+20 slope=-0.05 base=300 pos=mid clean
+  [+20W@2.507] ON terr=+0.13 dP=+19.20 <Verified>
+D=+20 slope=-0.05 base=300 pos=late clean
+  [+20W@3.707] ON terr=+0.13 dP=+19.20 <Verified>
+D=+20 slope=-0.20 base=50 pos=early clean
+  [+20W@1.307] ON terr=+0.13 dP=+20.00 <Uncertain: unsteady pre-window; unsteady post-window; ΔP from jump>
+D=+20 slope=-0.20 base=50 pos=mid clean
+  [+20W@2.507] ON terr=+0.13 dP=+20.00 <Uncertain: background ramp; unsteady pre-window; unsteady post-window; ΔP from jump>
+D=+20 slope=-0.20 base=50 pos=late clean
+  [+20W@3.707] ON terr=-0.87 dP=+20.00 <Uncertain: background ramp; unsteady pre-window; ΔP from jump>
+D=+20 slope=-0.20 base=100 pos=early clean
+  [+20W@1.307] ON terr=+0.13 dP=+20.00 <Uncertain: unsteady pre-window; unsteady post-window; ΔP from jump>
+D=+20 slope=-0.20 base=100 pos=early noisy
+  [+20W@1.307] ON terr=+0.13 dP=+20.57 <Uncertain: unsteady pre-window; ΔP from jump>
+D=+20 slope=-0.20 base=100 pos=mid clean
+  [+20W@2.507] ON terr=+0.13 dP=+20.00 <Uncertain: background ramp; unsteady pre-window; unsteady post-window; ΔP from jump>
+D=+20 slope=-0.20 base=100 pos=mid noisy
+  [+20W@2.507] ON terr=-0.87 dP=+19.60 <Uncertain: background ramp; unsteady pre-window; ΔP from jump>
+D=+20 slope=-0.20 base=100 pos=late clean
+  [+20W@3.707] ON terr=-0.87 dP=+20.00 <Uncertain: background ramp; unsteady pre-window; ΔP from jump>
+D=+20 slope=-0.20 base=100 pos=late noisy
+  [+20W@3.707] ON terr=-0.87 dP=+20.92 <Uncertain: background ramp; unsteady pre-window; ΔP from jump>
+D=+20 slope=-0.20 base=300 pos=early clean
+  [+20W@1.307] ON terr=+0.13 dP=+16.80 <Uncertain: transient after switch (inrush or another switch; ΔP = settled change)>
+D=+20 slope=-0.20 base=300 pos=mid clean
+  [+20W@2.507] ON terr=+0.13 dP=+20.00 <Uncertain: background ramp; ΔP from jump>
+D=+20 slope=-0.20 base=300 pos=late clean
+  [+20W@3.707] ON terr=-0.87 dP=+20.00 <Uncertain: background ramp; ΔP from jump>
+D=+20 slope=-0.50 base=50 pos=early clean
+  [+20W@1.307] ON terr=-0.87 dP=+20.00 <Uncertain: next candidate too close; background ramp; unsteady pre-window; ΔP from jump>
+D=+20 slope=-0.50 base=50 pos=mid clean
+  [+20W@2.507] ON terr=+0.13 dP=+20.00 <Uncertain: background ramp; unsteady pre-window; unsteady post-window; ΔP from jump>
+D=+20 slope=-0.50 base=50 pos=late clean
+  [+20W@3.707] ON terr=+0.13 dP=+20.00 <Uncertain: background ramp; unsteady pre-window; ΔP from jump>
+D=+20 slope=-0.50 base=100 pos=early clean
+  [+20W@1.307] ON terr=-0.87 dP=+20.00 <Uncertain: next candidate too close; background ramp; unsteady pre-window; ΔP from jump>
+D=+20 slope=-0.50 base=100 pos=early noisy
+  [+20W@1.307] ON terr=-0.87 dP=+20.57 <Uncertain: background ramp; unsteady pre-window; unsteady post-window; ΔP from jump>
+D=+20 slope=-0.50 base=100 pos=mid clean
+  [+20W@2.507] ON terr=+0.13 dP=+20.00 <Uncertain: background ramp; unsteady pre-window; unsteady post-window; ΔP from jump>
+D=+20 slope=-0.50 base=100 pos=mid noisy
+  [+20W@2.507] ON terr=-0.87 dP=+19.59 <Uncertain: background ramp; unsteady pre-window; unsteady post-window; ΔP from jump>
+D=+20 slope=-0.50 base=100 pos=late clean
+  [+20W@3.707] ON terr=+0.13 dP=+20.00 <Uncertain: background ramp; unsteady pre-window; ΔP from jump>
+D=+20 slope=-0.50 base=100 pos=late noisy
+  [+20W@3.707] ON terr=-0.87 dP=+20.92 <Uncertain: background ramp; unsteady pre-window; ΔP from jump>
+D=+20 slope=-0.50 base=300 pos=early clean
+  [+20W@1.307] ON terr=-0.87 dP=+20.00 <Uncertain: next candidate too close; background ramp; unsteady pre-window; ΔP from jump>
+D=+20 slope=-0.50 base=300 pos=mid clean
+  [+20W@2.507] ON terr=+0.13 dP=+20.00 <Uncertain: background ramp; unsteady pre-window; unsteady post-window; ΔP from jump>
+D=+20 slope=-0.50 base=300 pos=late clean
+  [+20W@3.707] ON terr=+0.13 dP=+20.00 <Uncertain: background ramp; unsteady pre-window; ΔP from jump>
+D=-20 slope=+0.05 base=50 pos=early clean
+  [-20W@1.307] OFF terr=+0.13 dP=-19.20 <Verified>
+D=-20 slope=+0.05 base=50 pos=mid clean
+  [-20W@2.507] OFF terr=+0.13 dP=-19.20 <Verified>
+D=-20 slope=+0.05 base=50 pos=late clean
+  [-20W@3.707] OFF terr=+0.13 dP=-19.20 <Verified>
+D=-20 slope=+0.05 base=100 pos=early clean
+  [-20W@1.307] OFF terr=+0.13 dP=-19.20 <Verified>
+D=-20 slope=+0.05 base=100 pos=early noisy
+  [-20W@1.307] OFF terr=+0.13 dP=-19.00 <Verified>
+D=-20 slope=+0.05 base=100 pos=mid clean
+  [-20W@2.507] OFF terr=+0.13 dP=-19.20 <Verified>
+D=-20 slope=+0.05 base=100 pos=mid noisy
+  [-20W@2.507] OFF terr=+0.13 dP=-19.10 <Verified>
+D=-20 slope=+0.05 base=100 pos=late clean
+  [-20W@3.707] OFF terr=+0.13 dP=-19.20 <Verified>
+D=-20 slope=+0.05 base=100 pos=late noisy
+  [-20W@3.707] OFF terr=+0.13 dP=-19.19 <Verified>
+D=-20 slope=+0.05 base=300 pos=early clean
+  [-20W@1.307] OFF terr=+0.13 dP=-19.20 <Verified>
+D=-20 slope=+0.05 base=300 pos=mid clean
+  [-20W@2.507] OFF terr=+0.13 dP=-19.20 <Verified>
+D=-20 slope=+0.05 base=300 pos=late clean
+  [-20W@3.707] OFF terr=+0.13 dP=-19.20 <Verified>
+D=-20 slope=+0.20 base=50 pos=early clean
+  [-20W@1.307] OFF terr=+0.13 dP=-20.00 <Uncertain: unsteady pre-window; unsteady post-window; ΔP from jump>
+D=-20 slope=+0.20 base=50 pos=mid clean
+  [-20W@2.507] OFF terr=+0.13 dP=-20.00 <Uncertain: background ramp; unsteady pre-window; unsteady post-window; ΔP from jump>
+D=-20 slope=+0.20 base=50 pos=late clean
+  [-20W@3.707] OFF terr=-0.87 dP=-20.00 <Uncertain: background ramp; unsteady pre-window; ΔP from jump>
+D=-20 slope=+0.20 base=100 pos=early clean
+  [-20W@1.307] OFF terr=+0.13 dP=-20.00 <Uncertain: unsteady pre-window; unsteady post-window; ΔP from jump>
+D=-20 slope=+0.20 base=100 pos=early noisy
+  [-20W@1.307] OFF terr=+0.13 dP=-15.85 <Uncertain: transient after switch (inrush or another switch; ΔP = settled change)>
+D=-20 slope=+0.20 base=100 pos=mid clean
+  [-20W@2.507] OFF terr=+0.13 dP=-20.00 <Uncertain: background ramp; unsteady pre-window; unsteady post-window; ΔP from jump>
+D=-20 slope=+0.20 base=100 pos=mid noisy
+  [-20W@2.507] OFF terr=+0.13 dP=-21.22 <Uncertain: background ramp; unsteady pre-window; ΔP from jump>
+D=-20 slope=+0.20 base=100 pos=late clean
+  [-20W@3.707] OFF terr=-0.87 dP=-20.00 <Uncertain: background ramp; unsteady pre-window; ΔP from jump>
+D=-20 slope=+0.20 base=100 pos=late noisy
+  [-20W@3.707] OFF terr=-0.87 dP=-19.80 <Uncertain: background ramp; ΔP from jump>
+D=-20 slope=+0.20 base=300 pos=early clean
+  [-20W@1.307] OFF terr=+0.13 dP=-16.80 <Uncertain: transient after switch (inrush or another switch; ΔP = settled change)>
+D=-20 slope=+0.20 base=300 pos=mid clean
+  [-20W@2.507] OFF terr=+0.13 dP=-20.00 <Uncertain: background ramp; ΔP from jump>
+D=-20 slope=+0.20 base=300 pos=late clean
+  [-20W@3.707] OFF terr=-0.87 dP=-20.00 <Uncertain: background ramp; ΔP from jump>
+D=-20 slope=+0.50 base=50 pos=early clean
+  [-20W@1.307] OFF terr=-0.87 dP=-20.00 <Uncertain: background ramp; unsteady pre-window; unsteady post-window; ΔP from jump>
+D=-20 slope=+0.50 base=50 pos=mid clean
+  [-20W@2.507] OFF terr=+0.13 dP=-20.00 <Uncertain: background ramp; unsteady pre-window; unsteady post-window; ΔP from jump>
+D=-20 slope=+0.50 base=50 pos=late clean
+  [-20W@3.707] OFF terr=+0.13 dP=-20.00 <Uncertain: background ramp; unsteady pre-window; ΔP from jump>
+D=-20 slope=+0.50 base=100 pos=early clean
+  [-20W@1.307] OFF terr=-0.87 dP=-20.00 <Uncertain: background ramp; unsteady pre-window; unsteady post-window; ΔP from jump>
+D=-20 slope=+0.50 base=100 pos=early noisy
+  [-20W@1.307] OFF terr=-0.87 dP=-19.66 <Uncertain: background ramp; unsteady pre-window; unsteady post-window; ΔP from jump>
+D=-20 slope=+0.50 base=100 pos=mid clean
+  [-20W@2.507] OFF terr=+0.13 dP=-20.00 <Uncertain: background ramp; unsteady pre-window; unsteady post-window; ΔP from jump>
+D=-20 slope=+0.50 base=100 pos=mid noisy
+  [-20W@2.507] OFF terr=-0.87 dP=-21.22 <Uncertain: background ramp; unsteady pre-window; unsteady post-window; ΔP from jump>
+D=-20 slope=+0.50 base=100 pos=late clean
+  [-20W@3.707] OFF terr=+0.13 dP=-20.00 <Uncertain: background ramp; unsteady pre-window; ΔP from jump>
+D=-20 slope=+0.50 base=100 pos=late noisy
+  [-20W@3.707] OFF terr=+0.13 dP=-19.80 <Uncertain: background ramp; unsteady pre-window; ΔP from jump>
+D=-20 slope=+0.50 base=300 pos=early clean
+  [-20W@1.307] OFF terr=-0.87 dP=-20.00 <Uncertain: next candidate too close; background ramp; unsteady pre-window; ΔP from jump>
+D=-20 slope=+0.50 base=300 pos=mid clean
+  [-20W@2.507] OFF terr=+0.13 dP=-20.00 <Uncertain: background ramp; unsteady pre-window; unsteady post-window; ΔP from jump>
+D=-20 slope=+0.50 base=300 pos=late clean
+  [-20W@3.707] OFF terr=+0.13 dP=-20.00 <Uncertain: background ramp; unsteady pre-window; ΔP from jump>
+D=-20 slope=-0.05 base=50 pos=early clean
+  [-20W@1.307] OFF terr=+0.13 dP=-20.80 <Verified>
+D=-20 slope=-0.05 base=50 pos=mid clean
+  [-20W@2.507] OFF terr=+0.13 dP=-20.80 <Verified>
+D=-20 slope=-0.05 base=50 pos=late clean
+  [-20W@3.707] OFF terr=-0.87 dP=-20.80 <Verified>
+D=-20 slope=-0.05 base=100 pos=early clean
+  [-20W@1.307] OFF terr=+0.13 dP=-20.80 <Verified>
+D=-20 slope=-0.05 base=100 pos=early noisy
+  [-20W@1.307] OFF terr=+0.13 dP=-19.66 <Uncertain: unsteady pre-window; ΔP from jump>
+D=-20 slope=-0.05 base=100 pos=mid clean
+  [-20W@2.507] OFF terr=+0.13 dP=-20.80 <Verified>
+D=-20 slope=-0.05 base=100 pos=mid noisy
+  [-20W@2.507] OFF terr=+0.13 dP=-20.52 <Verified>
+D=-20 slope=-0.05 base=100 pos=late clean
+  [-20W@3.707] OFF terr=-0.87 dP=-20.80 <Verified>
+D=-20 slope=-0.05 base=100 pos=late noisy
+  [-20W@3.707] OFF terr=-0.87 dP=-20.99 <Verified>
+D=-20 slope=-0.05 base=300 pos=early clean
+  [-20W@1.307] OFF terr=+0.13 dP=-20.80 <Verified>
+D=-20 slope=-0.05 base=300 pos=mid clean
+  [-20W@2.507] OFF terr=+0.13 dP=-20.80 <Verified>
+D=-20 slope=-0.05 base=300 pos=late clean
+  [-20W@3.707] OFF terr=-0.87 dP=-20.80 <Verified>
+D=-20 slope=-0.20 base=50 pos=early clean
+  [-20W@1.307] OFF terr=-0.87 dP=-20.00 <Uncertain: unsteady pre-window; unsteady post-window; ΔP from jump>
+D=-20 slope=-0.20 base=50 pos=mid clean
+  [-20W@2.507] OFF terr=-0.87 dP=-20.00 <Uncertain: background ramp; unsteady pre-window; unsteady post-window; ΔP from jump>
+D=-20 slope=-0.20 base=50 pos=late clean
+  [-20W@3.707] OFF terr=-0.87 dP=-20.00 <Uncertain: background ramp; unsteady pre-window; ΔP from jump>
+D=-20 slope=-0.20 base=100 pos=early clean
+  [-20W@1.307] OFF terr=-0.87 dP=-20.00 <Uncertain: unsteady pre-window; unsteady post-window; ΔP from jump>
+D=-20 slope=-0.20 base=100 pos=early noisy
+  [-20W@1.307] OFF terr=-0.87 dP=-19.66 <Uncertain: unsteady pre-window; ΔP from jump>
+D=-20 slope=-0.20 base=100 pos=mid clean
+  [-20W@2.507] OFF terr=-0.87 dP=-20.00 <Uncertain: background ramp; unsteady pre-window; unsteady post-window; ΔP from jump>
+D=-20 slope=-0.20 base=100 pos=mid noisy
+  [-20W@2.507] OFF terr=-0.87 dP=-21.22 <Uncertain: background ramp; unsteady pre-window; ΔP from jump>
+D=-20 slope=-0.20 base=100 pos=late clean
+  [-20W@3.707] OFF terr=-0.87 dP=-20.00 <Uncertain: background ramp; unsteady pre-window; ΔP from jump>
+D=-20 slope=-0.20 base=100 pos=late noisy
+  [-20W@3.707] OFF terr=-0.87 dP=-19.81 <Uncertain: background ramp; unsteady pre-window; ΔP from jump>
+D=-20 slope=-0.20 base=300 pos=early clean
+  [-20W@1.307] OFF terr=-0.87 dP=-23.20 <Uncertain: gradual or multi-step change>
+D=-20 slope=-0.20 base=300 pos=mid clean
+  [-20W@2.507] OFF terr=-0.87 dP=-20.00 <Uncertain: background ramp; ΔP from jump>
+D=-20 slope=-0.20 base=300 pos=late clean
+  [-20W@3.707] OFF terr=-0.87 dP=-20.00 <Uncertain: background ramp; ΔP from jump>
+D=-20 slope=-0.50 base=50 pos=early clean
+  [-20W@1.307] OFF terr=-0.87 dP=-20.00 <Uncertain: next candidate too close; background ramp; unsteady pre-window; ΔP from jump>
+D=-20 slope=-0.50 base=50 pos=mid clean
+  [-20W@2.507] OFF terr=-0.87 dP=-20.00 <Uncertain: next candidate too close; background ramp; unsteady pre-window; ΔP from jump>
+D=-20 slope=-0.50 base=50 pos=late clean
+  [-20W@3.707] OFF terr=-0.87 dP=-20.00 <Uncertain: background ramp; unsteady pre-window; ΔP from jump>
+D=-20 slope=-0.50 base=100 pos=early clean
+  [-20W@1.307] OFF terr=-0.87 dP=-20.00 <Uncertain: next candidate too close; background ramp; unsteady pre-window; ΔP from jump>
+D=-20 slope=-0.50 base=100 pos=early noisy
+  [-20W@1.307] OFF terr=-0.87 dP=-19.65 <Uncertain: background ramp; unsteady pre-window; unsteady post-window; ΔP from jump>
+D=-20 slope=-0.50 base=100 pos=mid clean
+  [-20W@2.507] OFF terr=-0.87 dP=-20.00 <Uncertain: next candidate too close; background ramp; unsteady pre-window; ΔP from jump>
+D=-20 slope=-0.50 base=100 pos=mid noisy
+  [-20W@2.507] OFF terr=-0.87 dP=-21.22 <Uncertain: background ramp; unsteady pre-window; unsteady post-window; ΔP from jump>
+D=-20 slope=-0.50 base=100 pos=late clean
+  [-20W@3.707] OFF terr=-0.87 dP=-20.00 <Uncertain: background ramp; unsteady pre-window; ΔP from jump>
+D=-20 slope=-0.50 base=100 pos=late noisy
+  [-20W@3.707] OFF terr=-0.87 dP=-19.81 <Uncertain: background ramp; unsteady pre-window; ΔP from jump>
+D=-20 slope=-0.50 base=300 pos=early clean
+  [-20W@1.307] OFF terr=-0.87 dP=-20.00 <Uncertain: next candidate too close; background ramp; unsteady pre-window; ΔP from jump>
+D=-20 slope=-0.50 base=300 pos=mid clean
+  [-20W@2.507] OFF terr=-0.87 dP=-20.00 <Uncertain: background ramp; unsteady pre-window; unsteady post-window; ΔP from jump>
+D=-20 slope=-0.50 base=300 pos=late clean
+  [-20W@3.707] OFF terr=-0.87 dP=-20.00 <Uncertain: next candidate too close; background ramp; unsteady pre-window; ΔP from jump>
+D=+30 slope=+0.05 base=50 pos=early clean
+  [+30W@1.307] ON terr=-0.87 dP=+30.80 <Verified>
+D=+30 slope=+0.05 base=50 pos=mid clean
+  [+30W@2.507] ON terr=+0.13 dP=+30.80 <Verified>
+D=+30 slope=+0.05 base=50 pos=late clean
+  [+30W@3.707] ON terr=-0.87 dP=+30.80 <Verified>
+D=+30 slope=+0.05 base=100 pos=early clean
+  [+30W@1.307] ON terr=-0.87 dP=+30.80 <Verified>
+D=+30 slope=+0.05 base=100 pos=early noisy
+  [+30W@1.307] ON terr=-0.87 dP=+30.82 <Verified>
+D=+30 slope=+0.05 base=100 pos=mid clean
+  [+30W@2.507] ON terr=+0.13 dP=+30.80 <Verified>
+D=+30 slope=+0.05 base=100 pos=mid noisy
+  [+30W@2.507] ON terr=+0.13 dP=+30.88 <Verified>
+D=+30 slope=+0.05 base=100 pos=late clean
+  [+30W@3.707] ON terr=-0.87 dP=+30.80 <Verified>
+D=+30 slope=+0.05 base=100 pos=late noisy
+  [+30W@3.707] ON terr=-0.87 dP=+30.77 <Verified>
+D=+30 slope=+0.05 base=300 pos=early clean
+  [+30W@1.307] ON terr=-0.87 dP=+30.80 <Verified>
+D=+30 slope=+0.05 base=300 pos=mid clean
+  [+30W@2.507] ON terr=+0.13 dP=+30.80 <Verified>
+D=+30 slope=+0.05 base=300 pos=late clean
+  [+30W@3.707] ON terr=-0.87 dP=+30.80 <Verified>
+D=+30 slope=+0.20 base=50 pos=early clean
+  [+30W@1.307] ON terr=-0.87 dP=+30.00 <Uncertain: unsteady pre-window; unsteady post-window; ΔP from jump>
+D=+30 slope=+0.20 base=50 pos=mid clean
+  [+30W@2.507] ON terr=-0.87 dP=+30.00 <Uncertain: background ramp; unsteady pre-window; unsteady post-window; ΔP from jump>
+D=+30 slope=+0.20 base=50 pos=late clean
+  [+30W@3.707] ON terr=-0.87 dP=+30.00 <Uncertain: background ramp; unsteady pre-window; ΔP from jump>
+D=+30 slope=+0.20 base=100 pos=early clean
+  [+30W@1.307] ON terr=-0.87 dP=+30.00 <Uncertain: unsteady pre-window; unsteady post-window; ΔP from jump>
+D=+30 slope=+0.20 base=100 pos=early noisy
+  [+30W@1.307] ON terr=-0.87 dP=+34.27 <Uncertain: gradual or multi-step change>
+D=+30 slope=+0.20 base=100 pos=mid clean
+  [+30W@2.507] ON terr=-0.87 dP=+30.00 <Uncertain: background ramp; unsteady pre-window; unsteady post-window; ΔP from jump>
+D=+30 slope=+0.20 base=100 pos=mid noisy
+  [+30W@2.507] ON terr=-0.87 dP=+29.60 <Uncertain: background ramp; unsteady pre-window; ΔP from jump>
+D=+30 slope=+0.20 base=100 pos=late clean
+  [+30W@3.707] ON terr=-0.87 dP=+30.00 <Uncertain: background ramp; unsteady pre-window; ΔP from jump>
+D=+30 slope=+0.20 base=100 pos=late noisy
+  [+30W@3.707] ON terr=-0.87 dP=+30.92 <Uncertain: background ramp; ΔP from jump>
+D=+30 slope=+0.20 base=300 pos=early clean
+  [+30W@1.307] ON terr=-0.87 dP=+33.20 <Verified>
+D=+30 slope=+0.20 base=300 pos=mid clean
+  [+30W@2.507] ON terr=-0.87 dP=+30.00 <Uncertain: background ramp; ΔP from jump>
+D=+30 slope=+0.20 base=300 pos=late clean
+  [+30W@3.707] ON terr=-0.87 dP=+30.00 <Uncertain: background ramp; ΔP from jump>
+D=+30 slope=+0.50 base=50 pos=early clean
+  [+30W@1.307] ON terr=-0.87 dP=+30.00 <Uncertain: background ramp; unsteady pre-window; unsteady post-window; ΔP from jump>
+D=+30 slope=+0.50 base=50 pos=mid clean
+  [+30W@2.507] ON terr=-0.87 dP=+30.00 <Uncertain: background ramp; unsteady pre-window; unsteady post-window; ΔP from jump>
+D=+30 slope=+0.50 base=50 pos=late clean
+  [+30W@3.707] ON terr=-0.87 dP=+30.00 <Uncertain: background ramp; unsteady pre-window; ΔP from jump>
+D=+30 slope=+0.50 base=100 pos=early clean
+  [+30W@1.307] ON terr=-0.87 dP=+30.00 <Uncertain: background ramp; unsteady pre-window; unsteady post-window; ΔP from jump>
+D=+30 slope=+0.50 base=100 pos=early noisy
+  [+30W@1.307] ON terr=-0.87 dP=+30.57 <Uncertain: background ramp; unsteady pre-window; unsteady post-window; ΔP from jump>
+D=+30 slope=+0.50 base=100 pos=mid clean
+  [+30W@2.507] ON terr=-0.87 dP=+30.00 <Uncertain: background ramp; unsteady pre-window; unsteady post-window; ΔP from jump>
+D=+30 slope=+0.50 base=100 pos=mid noisy
+  [+30W@2.507] ON terr=-0.87 dP=+29.60 <Uncertain: background ramp; unsteady pre-window; unsteady post-window; ΔP from jump>
+D=+30 slope=+0.50 base=100 pos=late clean
+  [+30W@3.707] ON terr=-0.87 dP=+30.00 <Uncertain: background ramp; unsteady pre-window; ΔP from jump>
+D=+30 slope=+0.50 base=100 pos=late noisy
+  [+30W@3.707] ON terr=-0.87 dP=+30.91 <Uncertain: next candidate too close; background ramp; unsteady pre-window; ΔP from jump>
+D=+30 slope=+0.50 base=300 pos=early clean
+  [+30W@1.307] ON terr=-0.87 dP=+30.00 <Uncertain: next candidate too close; background ramp; unsteady pre-window; ΔP from jump>
+D=+30 slope=+0.50 base=300 pos=mid clean
+  [+30W@2.507] ON terr=-0.87 dP=+30.00 <Uncertain: background ramp; unsteady pre-window; unsteady post-window; ΔP from jump>
+D=+30 slope=+0.50 base=300 pos=late clean
+  [+30W@3.707] ON terr=-0.87 dP=+30.00 <Uncertain: next candidate too close; background ramp; unsteady pre-window; ΔP from jump>
+D=+30 slope=-0.05 base=50 pos=early clean
+  [+30W@1.307] ON terr=+0.13 dP=+29.20 <Verified>
+D=+30 slope=-0.05 base=50 pos=mid clean
+  [+30W@2.507] ON terr=+0.13 dP=+29.20 <Verified>
+D=+30 slope=-0.05 base=50 pos=late clean
+  [+30W@3.707] ON terr=+0.13 dP=+29.20 <Verified>
+D=+30 slope=-0.05 base=100 pos=early clean
+  [+30W@1.307] ON terr=+0.13 dP=+29.20 <Verified>
+D=+30 slope=-0.05 base=100 pos=early noisy
+  [+30W@1.307] ON terr=+0.13 dP=+30.57 <Uncertain: unsteady pre-window; ΔP from jump>
+D=+30 slope=-0.05 base=100 pos=mid clean
+  [+30W@2.507] ON terr=+0.13 dP=+29.20 <Verified>
+D=+30 slope=-0.05 base=100 pos=mid noisy
+  [+30W@2.507] ON terr=+0.13 dP=+29.48 <Verified>
+D=+30 slope=-0.05 base=100 pos=late clean
+  [+30W@3.707] ON terr=+0.13 dP=+29.20 <Verified>
+D=+30 slope=-0.05 base=100 pos=late noisy
+  [+30W@3.707] ON terr=+0.13 dP=+29.07 <Verified>
+D=+30 slope=-0.05 base=300 pos=early clean
+  [+30W@1.307] ON terr=+0.13 dP=+29.20 <Verified>
+D=+30 slope=-0.05 base=300 pos=mid clean
+  [+30W@2.507] ON terr=+0.13 dP=+29.20 <Verified>
+D=+30 slope=-0.05 base=300 pos=late clean
+  [+30W@3.707] ON terr=+0.13 dP=+29.20 <Verified>
+D=+30 slope=-0.20 base=50 pos=early clean
+  [+30W@1.307] ON terr=+0.13 dP=+30.00 <Uncertain: unsteady pre-window; unsteady post-window; ΔP from jump>
+D=+30 slope=-0.20 base=50 pos=mid clean
+  [+30W@2.507] ON terr=+0.13 dP=+30.00 <Uncertain: background ramp; unsteady pre-window; unsteady post-window; ΔP from jump>
+D=+30 slope=-0.20 base=50 pos=late clean
+  [+30W@3.707] ON terr=-0.87 dP=+30.00 <Uncertain: background ramp; unsteady pre-window; ΔP from jump>
+D=+30 slope=-0.20 base=100 pos=early clean
+  [+30W@1.307] ON terr=+0.13 dP=+30.00 <Uncertain: unsteady pre-window; unsteady post-window; ΔP from jump>
+D=+30 slope=-0.20 base=100 pos=early noisy
+  [+30W@1.307] ON terr=+0.13 dP=+30.57 <Uncertain: unsteady pre-window; ΔP from jump>
+D=+30 slope=-0.20 base=100 pos=mid clean
+  [+30W@2.507] ON terr=+0.13 dP=+30.00 <Uncertain: background ramp; unsteady pre-window; unsteady post-window; ΔP from jump>
+D=+30 slope=-0.20 base=100 pos=mid noisy
+  [+30W@2.507] ON terr=-0.87 dP=+29.60 <Uncertain: background ramp; unsteady pre-window; ΔP from jump>
+D=+30 slope=-0.20 base=100 pos=late clean
+  [+30W@3.707] ON terr=-0.87 dP=+30.00 <Uncertain: background ramp; unsteady pre-window; ΔP from jump>
+D=+30 slope=-0.20 base=100 pos=late noisy
+  [+30W@3.707] ON terr=-0.87 dP=+30.92 <Uncertain: background ramp; unsteady pre-window; ΔP from jump>
+D=+30 slope=-0.20 base=300 pos=early clean
+  [+30W@1.307] ON terr=+0.13 dP=+26.80 <Uncertain: transient after switch (inrush or another switch; ΔP = settled change)>
+D=+30 slope=-0.20 base=300 pos=mid clean
+  [+30W@2.507] ON terr=+0.13 dP=+30.00 <Uncertain: background ramp; ΔP from jump>
+D=+30 slope=-0.20 base=300 pos=late clean
+  [+30W@3.707] ON terr=-0.87 dP=+30.00 <Uncertain: background ramp; ΔP from jump>
+D=+30 slope=-0.50 base=50 pos=early clean
+  [+30W@1.307] ON terr=-0.87 dP=+30.00 <Uncertain: next candidate too close; background ramp; unsteady pre-window; ΔP from jump>
+D=+30 slope=-0.50 base=50 pos=mid clean
+  [+30W@2.507] ON terr=+0.13 dP=+30.00 <Uncertain: background ramp; unsteady pre-window; unsteady post-window; ΔP from jump>
+D=+30 slope=-0.50 base=50 pos=late clean
+  [+30W@3.707] ON terr=+0.13 dP=+30.00 <Uncertain: background ramp; unsteady pre-window; ΔP from jump>
+D=+30 slope=-0.50 base=100 pos=early clean
+  [+30W@1.307] ON terr=-0.87 dP=+30.00 <Uncertain: next candidate too close; background ramp; unsteady pre-window; ΔP from jump>
+D=+30 slope=-0.50 base=100 pos=early noisy
+  [+30W@1.307] ON terr=-0.87 dP=+30.57 <Uncertain: next candidate too close; unsteady pre-window; ΔP from jump>
+D=+30 slope=-0.50 base=100 pos=mid clean
+  [+30W@2.507] ON terr=+0.13 dP=+30.00 <Uncertain: background ramp; unsteady pre-window; unsteady post-window; ΔP from jump>
+D=+30 slope=-0.50 base=100 pos=mid noisy
+  [+30W@2.507] ON terr=-0.87 dP=+29.59 <Uncertain: background ramp; unsteady pre-window; unsteady post-window; ΔP from jump>
+D=+30 slope=-0.50 base=100 pos=late clean
+  [+30W@3.707] ON terr=+0.13 dP=+30.00 <Uncertain: background ramp; unsteady pre-window; ΔP from jump>
+D=+30 slope=-0.50 base=100 pos=late noisy
+  [+30W@3.707] ON terr=-0.87 dP=+30.92 <Uncertain: background ramp; unsteady pre-window; ΔP from jump>
+D=+30 slope=-0.50 base=300 pos=early clean
+  [+30W@1.307] ON terr=-0.87 dP=+30.00 <Uncertain: next candidate too close; background ramp; unsteady pre-window; ΔP from jump>
+D=+30 slope=-0.50 base=300 pos=mid clean
+  [+30W@2.507] ON terr=+0.13 dP=+30.00 <Uncertain: background ramp; unsteady pre-window; unsteady post-window; ΔP from jump>
+D=+30 slope=-0.50 base=300 pos=late clean
+  [+30W@3.707] ON terr=+0.13 dP=+30.00 <Uncertain: background ramp; unsteady pre-window; ΔP from jump>
+D=-30 slope=+0.05 base=50 pos=early clean
+  [-30W@1.307] OFF terr=+0.13 dP=-29.20 <Verified>
+D=-30 slope=+0.05 base=50 pos=mid clean
+  [-30W@2.507] OFF terr=+0.13 dP=-29.20 <Verified>
+D=-30 slope=+0.05 base=50 pos=late clean
+  [-30W@3.707] OFF terr=+0.13 dP=-29.20 <Verified>
+D=-30 slope=+0.05 base=100 pos=early clean
+  [-30W@1.307] OFF terr=+0.13 dP=-29.20 <Verified>
+D=-30 slope=+0.05 base=100 pos=early noisy
+  [-30W@1.307] OFF terr=+0.13 dP=-28.99 <Verified>
+D=-30 slope=+0.05 base=100 pos=mid clean
+  [-30W@2.507] OFF terr=+0.13 dP=-29.20 <Verified>
+D=-30 slope=+0.05 base=100 pos=mid noisy
+  [-30W@2.507] OFF terr=+0.13 dP=-29.08 <Verified>
+D=-30 slope=+0.05 base=100 pos=late clean
+  [-30W@3.707] OFF terr=+0.13 dP=-29.20 <Verified>
+D=-30 slope=+0.05 base=100 pos=late noisy
+  [-30W@3.707] OFF terr=+0.13 dP=-29.19 <Verified>
+D=-30 slope=+0.05 base=300 pos=early clean
+  [-30W@1.307] OFF terr=+0.13 dP=-29.20 <Verified>
+D=-30 slope=+0.05 base=300 pos=mid clean
+  [-30W@2.507] OFF terr=+0.13 dP=-29.20 <Verified>
+D=-30 slope=+0.05 base=300 pos=late clean
+  [-30W@3.707] OFF terr=+0.13 dP=-29.20 <Verified>
+D=-30 slope=+0.20 base=50 pos=early clean
+  [-30W@1.307] OFF terr=+0.13 dP=-30.00 <Uncertain: unsteady pre-window; unsteady post-window; ΔP from jump>
+D=-30 slope=+0.20 base=50 pos=mid clean
+  [-30W@2.507] OFF terr=+0.13 dP=-30.00 <Uncertain: background ramp; unsteady pre-window; unsteady post-window; ΔP from jump>
+D=-30 slope=+0.20 base=50 pos=late clean
+  [-30W@3.707] OFF terr=-0.87 dP=-30.00 <Uncertain: background ramp; unsteady pre-window; ΔP from jump>
+D=-30 slope=+0.20 base=100 pos=early clean
+  [-30W@1.307] OFF terr=+0.13 dP=-30.00 <Uncertain: unsteady pre-window; unsteady post-window; ΔP from jump>
+D=-30 slope=+0.20 base=100 pos=early noisy
+  [-30W@1.307] OFF terr=+0.13 dP=-25.85 <Uncertain: transient after switch (inrush or another switch; ΔP = settled change)>
+D=-30 slope=+0.20 base=100 pos=mid clean
+  [-30W@2.507] OFF terr=+0.13 dP=-30.00 <Uncertain: background ramp; unsteady pre-window; unsteady post-window; ΔP from jump>
+D=-30 slope=+0.20 base=100 pos=mid noisy
+  [-30W@2.507] OFF terr=+0.13 dP=-30.40 <Uncertain: background ramp; unsteady pre-window; ΔP from jump>
+D=-30 slope=+0.20 base=100 pos=late clean
+  [-30W@3.707] OFF terr=-0.87 dP=-30.00 <Uncertain: background ramp; unsteady pre-window; ΔP from jump>
+D=-30 slope=+0.20 base=100 pos=late noisy
+  [-30W@3.707] OFF terr=-0.87 dP=-29.80 <Uncertain: background ramp; ΔP from jump>
+D=-30 slope=+0.20 base=300 pos=early clean
+  [-30W@1.307] OFF terr=+0.13 dP=-26.80 <Uncertain: transient after switch (inrush or another switch; ΔP = settled change)>
+D=-30 slope=+0.20 base=300 pos=mid clean
+  [-30W@2.507] OFF terr=+0.13 dP=-30.00 <Uncertain: background ramp; ΔP from jump>
+D=-30 slope=+0.20 base=300 pos=late clean
+  [-30W@3.707] OFF terr=-0.87 dP=-30.00 <Uncertain: background ramp; ΔP from jump>
+D=-30 slope=+0.50 base=50 pos=early clean
+  [-30W@1.307] OFF terr=-0.87 dP=-30.00 <Uncertain: background ramp; unsteady pre-window; unsteady post-window; ΔP from jump>
+D=-30 slope=+0.50 base=50 pos=mid clean
+  [-30W@2.507] OFF terr=+0.13 dP=-30.00 <Uncertain: background ramp; unsteady pre-window; unsteady post-window; ΔP from jump>
+D=-30 slope=+0.50 base=50 pos=late clean
+  [-30W@3.707] OFF terr=+0.13 dP=-30.00 <Uncertain: background ramp; unsteady pre-window; ΔP from jump>
+D=-30 slope=+0.50 base=100 pos=early clean
+  [-30W@1.307] OFF terr=-0.87 dP=-30.00 <Uncertain: background ramp; unsteady pre-window; unsteady post-window; ΔP from jump>
+D=-30 slope=+0.50 base=100 pos=early noisy
+  [-30W@1.307] OFF terr=-0.87 dP=-29.43 <Uncertain: background ramp; unsteady pre-window; unsteady post-window; ΔP from jump>
+D=-30 slope=+0.50 base=100 pos=mid clean
+  [-30W@2.507] OFF terr=+0.13 dP=-30.00 <Uncertain: background ramp; unsteady pre-window; unsteady post-window; ΔP from jump>
+D=-30 slope=+0.50 base=100 pos=mid noisy
+  [-30W@2.507] OFF terr=-0.87 dP=-30.41 <Uncertain: background ramp; unsteady pre-window; unsteady post-window; ΔP from jump>
+D=-30 slope=+0.50 base=100 pos=late clean
+  [-30W@3.707] OFF terr=+0.13 dP=-30.00 <Uncertain: background ramp; unsteady pre-window; ΔP from jump>
+D=-30 slope=+0.50 base=100 pos=late noisy
+  [-30W@3.707] OFF terr=-0.87 dP=-29.80 <Uncertain: background ramp; unsteady pre-window; ΔP from jump>
+D=-30 slope=+0.50 base=300 pos=early clean
+  [-30W@1.307] OFF terr=-0.87 dP=-30.00 <Uncertain: next candidate too close; background ramp; unsteady pre-window; ΔP from jump>
+D=-30 slope=+0.50 base=300 pos=mid clean
+  [-30W@2.507] OFF terr=+0.13 dP=-30.00 <Uncertain: background ramp; unsteady pre-window; unsteady post-window; ΔP from jump>
+D=-30 slope=+0.50 base=300 pos=late clean
+  [-30W@3.707] OFF terr=+0.13 dP=-30.00 <Uncertain: background ramp; unsteady pre-window; ΔP from jump>
+D=-30 slope=-0.05 base=50 pos=early clean
+  [-30W@1.307] OFF terr=-0.87 dP=-30.80 <Verified>
+D=-30 slope=-0.05 base=50 pos=mid clean
+  [-30W@2.507] OFF terr=+0.13 dP=-30.80 <Verified>
+D=-30 slope=-0.05 base=50 pos=late clean
+  [-30W@3.707] OFF terr=-0.87 dP=-30.80 <Verified>
+D=-30 slope=-0.05 base=100 pos=early clean
+  [-30W@1.307] OFF terr=-0.87 dP=-30.80 <Verified>
+D=-30 slope=-0.05 base=100 pos=early noisy
+  [-30W@1.307] OFF terr=-0.87 dP=-29.43 <Uncertain: unsteady pre-window; ΔP from jump>
+D=-30 slope=-0.05 base=100 pos=mid clean
+  [-30W@2.507] OFF terr=+0.13 dP=-30.80 <Verified>
+D=-30 slope=-0.05 base=100 pos=mid noisy
+  [-30W@2.507] OFF terr=+0.13 dP=-30.52 <Verified>
+D=-30 slope=-0.05 base=100 pos=late clean
+  [-30W@3.707] OFF terr=-0.87 dP=-30.80 <Verified>
+D=-30 slope=-0.05 base=100 pos=late noisy
+  [-30W@3.707] OFF terr=-0.87 dP=-30.99 <Verified>
+D=-30 slope=-0.05 base=300 pos=early clean
+  [-30W@1.307] OFF terr=-0.87 dP=-30.80 <Verified>
+D=-30 slope=-0.05 base=300 pos=mid clean
+  [-30W@2.507] OFF terr=+0.13 dP=-30.80 <Verified>
+D=-30 slope=-0.05 base=300 pos=late clean
+  [-30W@3.707] OFF terr=-0.87 dP=-30.80 <Verified>
+D=-30 slope=-0.20 base=50 pos=early clean
+  [-30W@1.307] OFF terr=-0.87 dP=-30.00 <Uncertain: unsteady pre-window; unsteady post-window; ΔP from jump>
+D=-30 slope=-0.20 base=50 pos=mid clean
+  [-30W@2.507] OFF terr=-0.87 dP=-30.00 <Uncertain: background ramp; unsteady pre-window; unsteady post-window; ΔP from jump>
+D=-30 slope=-0.20 base=50 pos=late clean
+  [-30W@3.707] OFF terr=-0.87 dP=-30.00 <Uncertain: background ramp; unsteady pre-window; ΔP from jump>
+D=-30 slope=-0.20 base=100 pos=early clean
+  [-30W@1.307] OFF terr=-0.87 dP=-30.00 <Uncertain: unsteady pre-window; unsteady post-window; ΔP from jump>
+D=-30 slope=-0.20 base=100 pos=early noisy
+  [-30W@1.307] OFF terr=-0.87 dP=-29.43 <Uncertain: unsteady pre-window; ΔP from jump>
+D=-30 slope=-0.20 base=100 pos=mid clean
+  [-30W@2.507] OFF terr=-0.87 dP=-30.00 <Uncertain: background ramp; unsteady pre-window; unsteady post-window; ΔP from jump>
+D=-30 slope=-0.20 base=100 pos=mid noisy
+  [-30W@2.507] OFF terr=-0.87 dP=-30.40 <Uncertain: background ramp; unsteady pre-window; ΔP from jump>
+D=-30 slope=-0.20 base=100 pos=late clean
+  [-30W@3.707] OFF terr=-0.87 dP=-30.00 <Uncertain: background ramp; unsteady pre-window; ΔP from jump>
+D=-30 slope=-0.20 base=100 pos=late noisy
+  [-30W@3.707] OFF terr=-0.87 dP=-29.81 <Uncertain: background ramp; unsteady pre-window; ΔP from jump>
+D=-30 slope=-0.20 base=300 pos=early clean
+  [-30W@1.307] OFF terr=-0.87 dP=-33.20 <Verified>
+D=-30 slope=-0.20 base=300 pos=mid clean
+  [-30W@2.507] OFF terr=-0.87 dP=-30.00 <Uncertain: background ramp; ΔP from jump>
+D=-30 slope=-0.20 base=300 pos=late clean
+  [-30W@3.707] OFF terr=-0.87 dP=-30.00 <Uncertain: background ramp; ΔP from jump>
+D=-30 slope=-0.50 base=50 pos=early clean
+  [-30W@1.307] OFF terr=-0.87 dP=-30.00 <Uncertain: next candidate too close; background ramp; unsteady pre-window; ΔP from jump>
+D=-30 slope=-0.50 base=50 pos=mid clean
+  [-30W@2.507] OFF terr=-0.87 dP=-30.00 <Uncertain: next candidate too close; background ramp; unsteady pre-window; ΔP from jump>
+D=-30 slope=-0.50 base=50 pos=late clean
+  [-30W@3.707] OFF terr=-0.87 dP=-30.00 <Uncertain: background ramp; unsteady pre-window; ΔP from jump>
+D=-30 slope=-0.50 base=100 pos=early clean
+  [-30W@1.307] OFF terr=-0.87 dP=-30.00 <Uncertain: next candidate too close; background ramp; unsteady pre-window; ΔP from jump>
+D=-30 slope=-0.50 base=100 pos=early noisy
+  [-30W@1.307] OFF terr=-0.87 dP=-29.43 <Uncertain: background ramp; unsteady pre-window; unsteady post-window; ΔP from jump>
+D=-30 slope=-0.50 base=100 pos=mid clean
+  [-30W@2.507] OFF terr=-0.87 dP=-30.00 <Uncertain: next candidate too close; background ramp; unsteady pre-window; ΔP from jump>
+D=-30 slope=-0.50 base=100 pos=mid noisy
+  [-30W@2.507] OFF terr=-0.87 dP=-30.41 <Uncertain: background ramp; unsteady pre-window; unsteady post-window; ΔP from jump>
+D=-30 slope=-0.50 base=100 pos=late clean
+  [-30W@3.707] OFF terr=-0.87 dP=-30.00 <Uncertain: background ramp; unsteady pre-window; ΔP from jump>
+D=-30 slope=-0.50 base=100 pos=late noisy
+  [-30W@3.707] OFF terr=-0.87 dP=-29.80 <Uncertain: background ramp; unsteady pre-window; ΔP from jump>
+D=-30 slope=-0.50 base=300 pos=early clean
+  [-30W@1.307] OFF terr=-0.87 dP=-30.00 <Uncertain: next candidate too close; background ramp; unsteady pre-window; ΔP from jump>
+D=-30 slope=-0.50 base=300 pos=mid clean
+  [-30W@2.507] OFF terr=-0.87 dP=-30.00 <Uncertain: background ramp; unsteady pre-window; unsteady post-window; ΔP from jump>
+D=-30 slope=-0.50 base=300 pos=late clean
+  [-30W@3.707] OFF terr=-0.87 dP=-30.00 <Uncertain: next candidate too close; background ramp; unsteady pre-window; ΔP from jump>
+D=+100 slope=+0.05 base=50 pos=early clean
+  [+100W@1.307] ON terr=-0.87 dP=+100.80 <Verified>
+D=+100 slope=+0.05 base=50 pos=mid clean
+  [+100W@2.507] ON terr=-0.87 dP=+100.80 <Verified>
+D=+100 slope=+0.05 base=50 pos=late clean
+  [+100W@3.707] ON terr=-0.87 dP=+100.80 <Verified>
+D=+100 slope=+0.05 base=100 pos=early clean
+  [+100W@1.307] ON terr=-0.87 dP=+100.80 <Verified>
+D=+100 slope=+0.05 base=100 pos=early noisy
+  [+100W@1.307] ON terr=-0.87 dP=+100.82 <Verified>
+D=+100 slope=+0.05 base=100 pos=mid clean
+  [+100W@2.507] ON terr=-0.87 dP=+100.80 <Verified>
+D=+100 slope=+0.05 base=100 pos=mid noisy
+  [+100W@2.507] ON terr=-0.87 dP=+100.91 <Verified>
+D=+100 slope=+0.05 base=100 pos=late clean
+  [+100W@3.707] ON terr=-0.87 dP=+100.80 <Verified>
+D=+100 slope=+0.05 base=100 pos=late noisy
+  [+100W@3.707] ON terr=-0.87 dP=+100.77 <Verified>
+D=+100 slope=+0.05 base=300 pos=early clean
+  [+100W@1.307] ON terr=-0.87 dP=+100.80 <Verified>
+D=+100 slope=+0.05 base=300 pos=mid clean
+  [+100W@2.507] ON terr=-0.87 dP=+100.80 <Verified>
+D=+100 slope=+0.05 base=300 pos=late clean
+  [+100W@3.707] ON terr=-0.87 dP=+100.80 <Verified>
+D=+100 slope=+0.20 base=50 pos=early clean
+  [+100W@1.307] ON terr=-0.87 dP=+100.00 <Uncertain: unsteady pre-window; unsteady post-window; ΔP from jump>
+D=+100 slope=+0.20 base=50 pos=mid clean
+  [+100W@2.507] ON terr=-0.87 dP=+100.00 <Uncertain: background ramp; unsteady pre-window; unsteady post-window; ΔP from jump>
+D=+100 slope=+0.20 base=50 pos=late clean
+  [+100W@3.707] ON terr=-0.87 dP=+100.00 <Uncertain: background ramp; unsteady pre-window; ΔP from jump>
+D=+100 slope=+0.20 base=100 pos=early clean
+  [+100W@1.307] ON terr=-0.87 dP=+100.00 <Uncertain: unsteady pre-window; ΔP from jump>
+D=+100 slope=+0.20 base=100 pos=early noisy
+  [+100W@1.307] ON terr=-0.87 dP=+104.02 <Uncertain: unsettled transition (possible multiple steps)>
+D=+100 slope=+0.20 base=100 pos=mid clean
+  [+100W@2.507] ON terr=-0.87 dP=+100.00 <Uncertain: background ramp; unsteady pre-window; ΔP from jump>
+D=+100 slope=+0.20 base=100 pos=mid noisy
+  [+100W@2.507] ON terr=-0.87 dP=+99.60 <Uncertain: background ramp; unsteady pre-window; ΔP from jump>
+D=+100 slope=+0.20 base=100 pos=late clean
+  [+100W@3.707] ON terr=-0.87 dP=+100.00 <Uncertain: background ramp; unsteady pre-window; ΔP from jump>
+D=+100 slope=+0.20 base=100 pos=late noisy
+  [+100W@3.707] ON terr=-0.87 dP=+100.91 <Uncertain: background ramp; ΔP from jump>
+D=+100 slope=+0.20 base=300 pos=early clean
+  [+100W@1.307] ON terr=-0.87 dP=+103.20 <Verified>
+D=+100 slope=+0.20 base=300 pos=mid clean
+  [+100W@2.507] ON terr=-0.87 dP=+100.00 <Uncertain: background ramp; ΔP from jump>
+D=+100 slope=+0.20 base=300 pos=late clean
+  [+100W@3.707] ON terr=-0.87 dP=+100.00 <Uncertain: background ramp; ΔP from jump>
+D=+100 slope=+0.50 base=50 pos=early clean
+  [+100W@1.307] ON terr=-0.87 dP=+100.00 <Uncertain: background ramp; unsteady pre-window; unsteady post-window; ΔP from jump>
+D=+100 slope=+0.50 base=50 pos=mid clean
+  [+100W@2.507] ON terr=-0.87 dP=+100.00 <Uncertain: background ramp; unsteady pre-window; unsteady post-window; ΔP from jump>
+D=+100 slope=+0.50 base=50 pos=late clean
+  [+100W@3.707] ON terr=-0.87 dP=+100.00 <Uncertain: background ramp; unsteady pre-window; ΔP from jump>
+D=+100 slope=+0.50 base=100 pos=early clean
+  [+100W@1.307] ON terr=-0.87 dP=+100.00 <Uncertain: background ramp; unsteady pre-window; unsteady post-window; ΔP from jump>
+D=+100 slope=+0.50 base=100 pos=early noisy
+  [+100W@1.307] ON terr=-0.87 dP=+100.56 <Uncertain: next candidate too close; background ramp; unsteady pre-window; ΔP from jump>
+D=+100 slope=+0.50 base=100 pos=mid clean
+  [+100W@2.507] ON terr=-0.87 dP=+100.00 <Uncertain: next candidate too close; background ramp; unsteady pre-window; ΔP from jump>
+D=+100 slope=+0.50 base=100 pos=mid noisy
+  [+100W@2.507] ON terr=-0.87 dP=+99.59 <Uncertain: next candidate too close; background ramp; unsteady pre-window; ΔP from jump>
+D=+100 slope=+0.50 base=100 pos=late clean
+  [+100W@3.707] ON terr=-0.87 dP=+100.00 <Uncertain: next candidate too close; background ramp; unsteady pre-window; ΔP from jump>
+D=+100 slope=+0.50 base=100 pos=late noisy
+  [+100W@3.707] ON terr=-0.87 dP=+100.90 <Uncertain: background ramp; unsteady pre-window; ΔP from jump>
+D=+100 slope=+0.50 base=300 pos=early clean
+  [+100W@1.307] ON terr=-0.87 dP=+100.00 <Uncertain: next candidate too close; background ramp; unsteady pre-window; ΔP from jump>
+D=+100 slope=+0.50 base=300 pos=mid clean
+  [+100W@2.507] ON terr=-0.87 dP=+100.00 <Uncertain: background ramp; unsteady pre-window; unsteady post-window; ΔP from jump>
+D=+100 slope=+0.50 base=300 pos=late clean
+  [+100W@3.707] ON terr=-0.87 dP=+100.00 <Uncertain: background ramp; unsteady pre-window; ΔP from jump>
+D=+100 slope=-0.05 base=50 pos=early clean
+  [+100W@1.307] ON terr=-0.87 dP=+99.20 <Verified>
+D=+100 slope=-0.05 base=50 pos=mid clean
+  [+100W@2.507] ON terr=-0.87 dP=+99.20 <Verified>
+D=+100 slope=-0.05 base=50 pos=late clean
+  [+100W@3.707] ON terr=-0.87 dP=+99.20 <Verified>
+D=+100 slope=-0.05 base=100 pos=early clean
+  [+100W@1.307] ON terr=-0.87 dP=+99.20 <Verified>
+D=+100 slope=-0.05 base=100 pos=early noisy
+  [+100W@1.307] ON terr=-0.87 dP=+100.56 <Uncertain: unsteady pre-window; ΔP from jump>
+D=+100 slope=-0.05 base=100 pos=mid clean
+  [+100W@2.507] ON terr=-0.87 dP=+99.20 <Verified>
+D=+100 slope=-0.05 base=100 pos=mid noisy
+  [+100W@2.507] ON terr=-0.87 dP=+99.48 <Verified>
+D=+100 slope=-0.05 base=100 pos=late clean
+  [+100W@3.707] ON terr=-0.87 dP=+99.20 <Verified>
+D=+100 slope=-0.05 base=100 pos=late noisy
+  [+100W@3.707] ON terr=-0.87 dP=+99.01 <Verified>
+D=+100 slope=-0.05 base=300 pos=early clean
+  [+100W@1.307] ON terr=-0.87 dP=+99.20 <Verified>
+D=+100 slope=-0.05 base=300 pos=mid clean
+  [+100W@2.507] ON terr=-0.87 dP=+99.20 <Verified>
+D=+100 slope=-0.05 base=300 pos=late clean
+  [+100W@3.707] ON terr=-0.87 dP=+99.20 <Verified>
+D=+100 slope=-0.20 base=50 pos=early clean
+  [+100W@1.307] ON terr=+0.13 dP=+100.00 <Uncertain: unsteady pre-window; unsteady post-window; ΔP from jump>
+D=+100 slope=-0.20 base=50 pos=mid clean
+  [+100W@2.507] ON terr=+0.13 dP=+100.00 <Uncertain: background ramp; unsteady pre-window; unsteady post-window; ΔP from jump>
+D=+100 slope=-0.20 base=50 pos=late clean
+  [+100W@3.707] ON terr=-0.87 dP=+100.00 <Uncertain: background ramp; unsteady pre-window; ΔP from jump>
+D=+100 slope=-0.20 base=100 pos=early clean
+  [+100W@1.307] ON terr=+0.13 dP=+100.00 <Uncertain: unsteady pre-window; ΔP from jump>
+D=+100 slope=-0.20 base=100 pos=early noisy
+  [+100W@1.307] ON terr=+0.13 dP=+100.56 <Uncertain: unsteady pre-window; ΔP from jump>
+D=+100 slope=-0.20 base=100 pos=mid clean
+  [+100W@2.507] ON terr=+0.13 dP=+100.00 <Uncertain: background ramp; unsteady pre-window; ΔP from jump>
+D=+100 slope=-0.20 base=100 pos=mid noisy
+  [+100W@2.507] ON terr=-0.87 dP=+99.60 <Uncertain: background ramp; unsteady pre-window; ΔP from jump>
+D=+100 slope=-0.20 base=100 pos=late clean
+  [+100W@3.707] ON terr=-0.87 dP=+100.00 <Uncertain: background ramp; unsteady pre-window; ΔP from jump>
+D=+100 slope=-0.20 base=100 pos=late noisy
+  [+100W@3.707] ON terr=-0.87 dP=+100.92 <Uncertain: unsteady pre-window; ΔP from jump>
+D=+100 slope=-0.20 base=300 pos=early clean
+  [+100W@1.307] ON terr=+0.13 dP=+96.80 <Verified>
+D=+100 slope=-0.20 base=300 pos=mid clean
+  [+100W@2.507] ON terr=+0.13 dP=+100.00 <Uncertain: background ramp; ΔP from jump>
+D=+100 slope=-0.20 base=300 pos=late clean
+  [+100W@3.707] ON terr=-0.87 dP=+100.00 <Uncertain: background ramp; ΔP from jump>
+D=+100 slope=-0.50 base=50 pos=early clean
+  [+100W@1.307] ON terr=-0.87 dP=+100.00 <Uncertain: next candidate too close; background ramp; unsteady pre-window; ΔP from jump>
+D=+100 slope=-0.50 base=50 pos=mid clean
+  [+100W@2.507] ON terr=+0.13 dP=+100.00 <Uncertain: background ramp; unsteady pre-window; unsteady post-window; ΔP from jump>
+D=+100 slope=-0.50 base=50 pos=late clean
+  [+100W@3.707] ON terr=+0.13 dP=+100.00 <Uncertain: background ramp; unsteady pre-window; ΔP from jump>
+D=+100 slope=-0.50 base=100 pos=early clean
+  [+100W@1.307] ON terr=-0.87 dP=+100.00 <Uncertain: next candidate too close; background ramp; unsteady pre-window; ΔP from jump>
+D=+100 slope=-0.50 base=100 pos=early noisy
+  [+100W@1.307] ON terr=-0.87 dP=+100.56 <Uncertain: next candidate too close; unsteady pre-window; ΔP from jump>
+D=+100 slope=-0.50 base=100 pos=mid clean
+  [+100W@2.507] ON terr=-0.87 dP=+100.00 <Uncertain: next candidate too close; background ramp; unsteady pre-window; ΔP from jump>
+D=+100 slope=-0.50 base=100 pos=mid noisy
+  [+100W@2.507] ON terr=-0.87 dP=+99.59 <Uncertain: next candidate too close; background ramp; unsteady pre-window; ΔP from jump>
+D=+100 slope=-0.50 base=100 pos=late clean
+  [+100W@3.707] ON terr=+0.13 dP=+100.00 <Uncertain: background ramp; unsteady pre-window; ΔP from jump>
+D=+100 slope=-0.50 base=100 pos=late noisy
+  [+100W@3.707] ON terr=-0.87 dP=+100.91 <Uncertain: background ramp; unsteady pre-window; ΔP from jump>
+D=+100 slope=-0.50 base=300 pos=early clean
+  [+100W@1.307] ON terr=-0.87 dP=+100.00 <Uncertain: next candidate too close; background ramp; unsteady pre-window; ΔP from jump>
+D=+100 slope=-0.50 base=300 pos=mid clean
+  [+100W@2.507] ON terr=-0.87 dP=+100.00 <Uncertain: background ramp; unsteady pre-window; unsteady post-window; ΔP from jump>
+D=+100 slope=-0.50 base=300 pos=late clean
+  [+100W@3.707] ON terr=+0.13 dP=+100.00 <Uncertain: background ramp; unsteady pre-window; ΔP from jump>
+D=-100 slope=+0.05 base=50 pos=early clean
+  [-100W@1.307] OFF terr=-0.87 dP=-99.20 <Verified>
+D=-100 slope=+0.05 base=50 pos=mid clean
+  [-100W@2.507] OFF terr=-0.87 dP=-99.20 <Verified>
+D=-100 slope=+0.05 base=50 pos=late clean
+  [-100W@3.707] OFF terr=-0.87 dP=-99.20 <Verified>
+D=-100 slope=+0.05 base=100 pos=early clean
+  [-100W@1.307] OFF terr=-0.87 dP=-99.20 <Verified>
+D=-100 slope=+0.05 base=100 pos=early noisy
+  [-100W@1.307] OFF terr=-0.87 dP=-99.23 <Verified>
+D=-100 slope=+0.05 base=100 pos=mid clean
+  [-100W@2.507] OFF terr=-0.87 dP=-99.20 <Verified>
+D=-100 slope=+0.05 base=100 pos=mid noisy
+  [-100W@2.507] OFF terr=-0.87 dP=-99.07 <Verified>
+D=-100 slope=+0.05 base=100 pos=late clean
+  [-100W@3.707] OFF terr=-0.87 dP=-99.20 <Verified>
+D=-100 slope=+0.05 base=100 pos=late noisy
+  [-100W@3.707] OFF terr=-0.87 dP=-99.24 <Verified>
+D=-100 slope=+0.05 base=300 pos=early clean
+  [-100W@1.307] OFF terr=-0.87 dP=-99.20 <Verified>
+D=-100 slope=+0.05 base=300 pos=mid clean
+  [-100W@2.507] OFF terr=-0.87 dP=-99.20 <Verified>
+D=-100 slope=+0.05 base=300 pos=late clean
+  [-100W@3.707] OFF terr=-0.87 dP=-99.20 <Verified>
+D=-100 slope=+0.20 base=50 pos=early clean
+  [-100W@1.307] OFF terr=+0.13 dP=-100.00 <Uncertain: unsteady pre-window; unsteady post-window; ΔP from jump>
+D=-100 slope=+0.20 base=50 pos=mid clean
+  [-100W@2.507] OFF terr=+0.13 dP=-100.00 <Uncertain: background ramp; unsteady pre-window; unsteady post-window; ΔP from jump>
+D=-100 slope=+0.20 base=50 pos=late clean
+  [-100W@3.707] OFF terr=-0.87 dP=-100.00 <Uncertain: background ramp; unsteady pre-window; ΔP from jump>
+D=-100 slope=+0.20 base=100 pos=early clean
+  [-100W@1.307] OFF terr=+0.13 dP=-96.60 <Uncertain: unsettled transition (possible multiple steps); unsteady post-window>
+D=-100 slope=+0.20 base=100 pos=early noisy
+  [-100W@1.307] OFF terr=+0.13 dP=-95.85 <Uncertain: unsettled transition (possible multiple steps)>
+D=-100 slope=+0.20 base=100 pos=mid clean
+  [-100W@2.507] OFF terr=+0.13 dP=-100.00 <Uncertain: background ramp; unsteady post-window; ΔP from jump>
+D=-100 slope=+0.20 base=100 pos=mid noisy
+  [-100W@2.507] OFF terr=+0.13 dP=-100.41 <Uncertain: background ramp; ΔP from jump>
+D=-100 slope=+0.20 base=100 pos=late clean
+  [-100W@3.707] OFF terr=-0.87 dP=-100.00 <Uncertain: background ramp; ΔP from jump>
+D=-100 slope=+0.20 base=100 pos=late noisy
+  [-100W@3.707] OFF terr=-0.87 dP=-99.09 <Uncertain: background ramp; ΔP from jump>
+D=-100 slope=+0.20 base=300 pos=early clean
+  [-100W@1.307] OFF terr=+0.13 dP=-96.80 <Verified>
+D=-100 slope=+0.20 base=300 pos=mid clean
+  [-100W@2.507] OFF terr=+0.13 dP=-100.00 <Uncertain: background ramp; ΔP from jump>
+D=-100 slope=+0.20 base=300 pos=late clean
+  [-100W@3.707] OFF terr=-0.87 dP=-100.00 <Uncertain: background ramp; ΔP from jump>
+D=-100 slope=+0.50 base=50 pos=early clean
+  [-100W@1.307] OFF terr=-0.87 dP=-100.00 <Uncertain: background ramp; unsteady pre-window; unsteady post-window; ΔP from jump>
+D=-100 slope=+0.50 base=50 pos=mid clean
+  [-100W@2.507] OFF terr=+0.13 dP=-100.00 <Uncertain: background ramp; unsteady pre-window; unsteady post-window; ΔP from jump>
+D=-100 slope=+0.50 base=50 pos=late clean
+  [-100W@3.707] OFF terr=+0.13 dP=-100.00 <Uncertain: background ramp; unsteady pre-window; ΔP from jump>
+D=-100 slope=+0.50 base=100 pos=early clean
+  [-100W@1.307] OFF terr=-0.87 dP=-100.00 <Uncertain: background ramp; unsteady pre-window; unsteady post-window; ΔP from jump>
+D=-100 slope=+0.50 base=100 pos=early noisy
+  [-100W@1.307] OFF terr=-0.87 dP=-99.43 <Uncertain: background ramp; unsteady pre-window; unsteady post-window; ΔP from jump>
+D=-100 slope=+0.50 base=100 pos=mid clean
+  [-100W@2.507] OFF terr=-0.87 dP=-100.00 <Uncertain: background ramp; unsteady pre-window; unsteady post-window; ΔP from jump>
+D=-100 slope=+0.50 base=100 pos=mid noisy
+  [-100W@2.507] OFF terr=-0.87 dP=-100.42 <Uncertain: background ramp; unsteady pre-window; unsteady post-window; ΔP from jump>
+D=-100 slope=+0.50 base=100 pos=late clean
+  [-100W@3.707] OFF terr=+0.13 dP=-100.00 <Uncertain: background ramp; unsteady pre-window; ΔP from jump>
+D=-100 slope=+0.50 base=100 pos=late noisy
+  [-100W@3.707] OFF terr=+0.13 dP=-99.10 <Uncertain: background ramp; unsteady pre-window; ΔP from jump>
+D=-100 slope=+0.50 base=300 pos=early clean
+  [-100W@1.307] OFF terr=-0.87 dP=-100.00 <Uncertain: next candidate too close; background ramp; unsteady pre-window; ΔP from jump>
+D=-100 slope=+0.50 base=300 pos=mid clean
+  [-100W@2.507] OFF terr=-0.87 dP=-100.00 <Uncertain: background ramp; unsteady pre-window; unsteady post-window; ΔP from jump>
+D=-100 slope=+0.50 base=300 pos=late clean
+  [-100W@3.707] OFF terr=+0.13 dP=-100.00 <Uncertain: background ramp; unsteady pre-window; ΔP from jump>
+D=-100 slope=-0.05 base=50 pos=early clean
+  [-100W@1.307] OFF terr=-0.87 dP=-100.80 <Verified>
+D=-100 slope=-0.05 base=50 pos=mid clean
+  [-100W@2.507] OFF terr=-0.87 dP=-100.80 <Verified>
+D=-100 slope=-0.05 base=50 pos=late clean
+  [-100W@3.707] OFF terr=-0.87 dP=-100.80 <Verified>
+D=-100 slope=-0.05 base=100 pos=early clean
+  [-100W@1.307] OFF terr=-0.87 dP=-100.80 <Verified>
+D=-100 slope=-0.05 base=100 pos=early noisy
+  [-100W@1.307] OFF terr=-0.87 dP=-100.67 <Verified>
+D=-100 slope=-0.05 base=100 pos=mid clean
+  [-100W@2.507] OFF terr=-0.87 dP=-100.80 <Verified>
+D=-100 slope=-0.05 base=100 pos=mid noisy
+  [-100W@2.507] OFF terr=-0.87 dP=-100.53 <Verified>
+D=-100 slope=-0.05 base=100 pos=late clean
+  [-100W@3.707] OFF terr=-0.87 dP=-100.80 <Verified>
+D=-100 slope=-0.05 base=100 pos=late noisy
+  [-100W@3.707] OFF terr=-0.87 dP=-100.93 <Verified>
+D=-100 slope=-0.05 base=300 pos=early clean
+  [-100W@1.307] OFF terr=-0.87 dP=-100.80 <Verified>
+D=-100 slope=-0.05 base=300 pos=mid clean
+  [-100W@2.507] OFF terr=-0.87 dP=-100.80 <Verified>
+D=-100 slope=-0.05 base=300 pos=late clean
+  [-100W@3.707] OFF terr=-0.87 dP=-100.80 <Verified>
+D=-100 slope=-0.20 base=50 pos=early clean
+  [-100W@1.307] OFF terr=-0.87 dP=-100.00 <Uncertain: unsteady pre-window; unsteady post-window; ΔP from jump>
+D=-100 slope=-0.20 base=50 pos=mid clean
+  [-100W@2.507] OFF terr=-0.87 dP=-100.00 <Uncertain: background ramp; unsteady pre-window; unsteady post-window; ΔP from jump>
+D=-100 slope=-0.20 base=50 pos=late clean
+  [-100W@3.707] OFF terr=-0.87 dP=-100.00 <Uncertain: background ramp; unsteady pre-window; ΔP from jump>
+D=-100 slope=-0.20 base=100 pos=early clean
+  [-100W@1.307] OFF terr=-0.87 dP=-100.00 <Uncertain: unsteady post-window; ΔP from jump>
+D=-100 slope=-0.20 base=100 pos=early noisy
+  [-100W@1.307] OFF terr=-0.87 dP=-99.43 <Uncertain: unsteady pre-window; ΔP from jump>
+D=-100 slope=-0.20 base=100 pos=mid clean
+  [-100W@2.507] OFF terr=-0.87 dP=-100.00 <Uncertain: background ramp; unsteady post-window; ΔP from jump>
+D=-100 slope=-0.20 base=100 pos=mid noisy
+  [-100W@2.507] OFF terr=-0.87 dP=-100.41 <Uncertain: background ramp; unsteady pre-window; ΔP from jump>
+D=-100 slope=-0.20 base=100 pos=late clean
+  [-100W@3.707] OFF terr=-0.87 dP=-100.00 <Uncertain: background ramp; ΔP from jump>
+D=-100 slope=-0.20 base=100 pos=late noisy
+  [-100W@3.707] OFF terr=-0.87 dP=-99.09 <Uncertain: background ramp; unsteady pre-window; ΔP from jump>
+D=-100 slope=-0.20 base=300 pos=early clean
+  [-100W@1.307] OFF terr=-0.87 dP=-103.20 <Verified>
+D=-100 slope=-0.20 base=300 pos=mid clean
+  [-100W@2.507] OFF terr=-0.87 dP=-100.00 <Uncertain: background ramp; ΔP from jump>
+D=-100 slope=-0.20 base=300 pos=late clean
+  [-100W@3.707] OFF terr=-0.87 dP=-100.00 <Uncertain: background ramp; ΔP from jump>
+D=-100 slope=-0.50 base=50 pos=early clean
+  [-100W@1.307] OFF terr=-0.87 dP=-100.00 <Uncertain: next candidate too close; background ramp; unsteady pre-window; ΔP from jump>
+D=-100 slope=-0.50 base=50 pos=mid clean
+  [-100W@2.507] OFF terr=-0.87 dP=-100.00 <Uncertain: next candidate too close; background ramp; unsteady pre-window; ΔP from jump>
+D=-100 slope=-0.50 base=50 pos=late clean
+  [-100W@3.707] OFF terr=-0.87 dP=-100.00 <Uncertain: background ramp; unsteady pre-window; ΔP from jump>
+D=-100 slope=-0.50 base=100 pos=early clean
+  [-100W@1.307] OFF terr=-0.87 dP=-100.00 <Uncertain: next candidate too close; background ramp; unsteady pre-window; ΔP from jump>
+D=-100 slope=-0.50 base=100 pos=early noisy
+  [-100W@1.307] OFF terr=-0.87 dP=-99.43 <Uncertain: background ramp; unsteady pre-window; unsteady post-window; ΔP from jump>
+D=-100 slope=-0.50 base=100 pos=mid clean
+  [-100W@2.507] OFF terr=-0.87 dP=-100.00 <Uncertain: background ramp; unsteady pre-window; unsteady post-window; ΔP from jump>
+D=-100 slope=-0.50 base=100 pos=mid noisy
+  [-100W@2.507] OFF terr=-0.87 dP=-100.42 <Uncertain: background ramp; unsteady pre-window; unsteady post-window; ΔP from jump>
+D=-100 slope=-0.50 base=100 pos=late clean
+  [-100W@3.707] OFF terr=-0.87 dP=-100.00 <Uncertain: background ramp; unsteady pre-window; ΔP from jump>
+D=-100 slope=-0.50 base=100 pos=late noisy
+  [-100W@3.707] OFF terr=-0.87 dP=-99.09 <Uncertain: background ramp; unsteady pre-window; ΔP from jump>
+D=-100 slope=-0.50 base=300 pos=early clean
+  [-100W@1.307] OFF terr=-0.87 dP=-100.00 <Uncertain: next candidate too close; background ramp; unsteady pre-window; ΔP from jump>
+D=-100 slope=-0.50 base=300 pos=mid clean
+  [-100W@2.507] OFF terr=-0.87 dP=-100.00 <Uncertain: background ramp; unsteady pre-window; unsteady post-window; ΔP from jump>
+D=-100 slope=-0.50 base=300 pos=late clean
+  [-100W@3.707] OFF terr=-0.87 dP=-100.00 <Uncertain: background ramp; unsteady pre-window; ΔP from jump>
+D=+300 slope=+0.05 base=50 pos=early clean
+  [+300W@1.307] ON terr=-0.87 dP=+300.80 <Verified>
+D=+300 slope=+0.05 base=50 pos=mid clean
+  [+300W@2.507] ON terr=-0.87 dP=+300.80 <Verified>
+D=+300 slope=+0.05 base=50 pos=late clean
+  [+300W@3.707] ON terr=-0.87 dP=+300.80 <Verified>
+D=+300 slope=+0.05 base=100 pos=early clean
+  [+300W@1.307] ON terr=-0.87 dP=+300.80 <Verified>
+D=+300 slope=+0.05 base=100 pos=early noisy
+  [+300W@1.307] ON terr=-0.87 dP=+300.81 <Verified>
+D=+300 slope=+0.05 base=100 pos=mid clean
+  [+300W@2.507] ON terr=-0.87 dP=+300.80 <Verified>
+D=+300 slope=+0.05 base=100 pos=mid noisy
+  [+300W@2.507] ON terr=-0.87 dP=+300.89 <Verified>
+D=+300 slope=+0.05 base=100 pos=late clean
+  [+300W@3.707] ON terr=-0.87 dP=+300.80 <Verified>
+D=+300 slope=+0.05 base=100 pos=late noisy
+  [+300W@3.707] ON terr=-0.87 dP=+300.78 <Verified>
+D=+300 slope=+0.05 base=300 pos=early clean
+  [+300W@1.307] ON terr=-0.87 dP=+300.80 <Verified>
+D=+300 slope=+0.05 base=300 pos=mid clean
+  [+300W@2.507] ON terr=-0.87 dP=+300.80 <Verified>
+D=+300 slope=+0.05 base=300 pos=late clean
+  [+300W@3.707] ON terr=-0.87 dP=+300.80 <Verified>
+D=+300 slope=+0.20 base=50 pos=early clean
+  [+300W@1.307] ON terr=-0.87 dP=+300.00 <Uncertain: unsteady pre-window; ΔP from jump>
+D=+300 slope=+0.20 base=50 pos=mid clean
+  [+300W@2.507] ON terr=-0.87 dP=+300.00 <Uncertain: background ramp; unsteady pre-window; ΔP from jump>
+D=+300 slope=+0.20 base=50 pos=late clean
+  [+300W@3.707] ON terr=-0.87 dP=+300.00 <Uncertain: background ramp; unsteady pre-window; ΔP from jump>
+D=+300 slope=+0.20 base=100 pos=early clean
+  [+300W@1.307] ON terr=-0.87 dP=+300.00 <Uncertain: unsteady pre-window; ΔP from jump>
+D=+300 slope=+0.20 base=100 pos=early noisy
+  [+300W@1.307] ON terr=-0.87 dP=+303.10 <Verified>
+D=+300 slope=+0.20 base=100 pos=mid clean
+  [+300W@2.507] ON terr=-0.87 dP=+300.00 <Uncertain: background ramp; unsteady pre-window; ΔP from jump>
+D=+300 slope=+0.20 base=100 pos=mid noisy
+  [+300W@2.507] ON terr=-0.87 dP=+299.59 <Uncertain: unsteady pre-window; ΔP from jump>
+D=+300 slope=+0.20 base=100 pos=late clean
+  [+300W@3.707] ON terr=-0.87 dP=+300.00 <Uncertain: background ramp; unsteady pre-window; ΔP from jump>
+D=+300 slope=+0.20 base=100 pos=late noisy
+  [+300W@3.707] ON terr=-0.87 dP=+300.90 <Uncertain: background ramp; ΔP from jump>
+D=+300 slope=+0.20 base=300 pos=early clean
+  [+300W@1.307] ON terr=-0.87 dP=+303.20 <Verified>
+D=+300 slope=+0.20 base=300 pos=mid clean
+  [+300W@2.507] ON terr=-0.87 dP=+300.00 <Uncertain: background ramp; ΔP from jump>
+D=+300 slope=+0.20 base=300 pos=late clean
+  [+300W@3.707] ON terr=-0.87 dP=+300.00 <Uncertain: background ramp; ΔP from jump>
+D=+300 slope=+0.50 base=50 pos=early clean
+  [+300W@1.307] ON terr=-0.87 dP=+300.00 <Uncertain: next candidate too close; background ramp; unsteady pre-window; ΔP from jump>
+D=+300 slope=+0.50 base=50 pos=mid clean
+  [+300W@2.507] ON terr=-0.87 dP=+300.00 <Uncertain: next candidate too close; background ramp; unsteady pre-window; ΔP from jump>
+D=+300 slope=+0.50 base=50 pos=late clean
+  [+300W@3.707] ON terr=-0.87 dP=+300.00 <Uncertain: background ramp; unsteady pre-window; ΔP from jump>
+D=+300 slope=+0.50 base=100 pos=early clean
+  [+300W@1.307] ON terr=-0.87 dP=+300.00 <Uncertain: next candidate too close; background ramp; unsteady pre-window; ΔP from jump>
+D=+300 slope=+0.50 base=100 pos=early noisy
+  [+300W@1.307] ON terr=-0.87 dP=+300.55 <Uncertain: background ramp; unsteady pre-window; unsteady post-window; ΔP from jump>
+D=+300 slope=+0.50 base=100 pos=mid clean
+  [+300W@2.507] ON terr=-0.87 dP=+300.00 <Uncertain: next candidate too close; background ramp; unsteady pre-window; ΔP from jump>
+D=+300 slope=+0.50 base=100 pos=mid noisy
+  [+300W@2.507] ON terr=-0.87 dP=+299.59 <Uncertain: next candidate too close; background ramp; unsteady pre-window; ΔP from jump>
+D=+300 slope=+0.50 base=100 pos=late clean
+  [+300W@3.707] ON terr=-0.87 dP=+300.00 <Uncertain: next candidate too close; background ramp; unsteady pre-window; ΔP from jump>
+D=+300 slope=+0.50 base=100 pos=late noisy
+  [+300W@3.707] ON terr=-0.87 dP=+300.89 <Uncertain: next candidate too close; background ramp; unsteady pre-window; ΔP from jump>
+D=+300 slope=+0.50 base=300 pos=early clean
+  [+300W@1.307] ON terr=-0.87 dP=+300.00 <Uncertain: next candidate too close; background ramp; unsteady pre-window; ΔP from jump>
+D=+300 slope=+0.50 base=300 pos=mid clean
+  [+300W@2.507] ON terr=-0.87 dP=+300.00 <Uncertain: background ramp; unsteady pre-window; ΔP from jump>
+D=+300 slope=+0.50 base=300 pos=late clean
+  [+300W@3.707] ON terr=-0.87 dP=+300.00 <Uncertain: background ramp; unsteady pre-window; ΔP from jump>
+D=+300 slope=-0.05 base=50 pos=early clean
+  [+300W@1.307] ON terr=-0.87 dP=+299.20 <Verified>
+D=+300 slope=-0.05 base=50 pos=mid clean
+  [+300W@2.507] ON terr=-0.87 dP=+299.20 <Verified>
+D=+300 slope=-0.05 base=50 pos=late clean
+  [+300W@3.707] ON terr=-0.87 dP=+299.20 <Verified>
+D=+300 slope=-0.05 base=100 pos=early clean
+  [+300W@1.307] ON terr=-0.87 dP=+299.20 <Verified>
+D=+300 slope=-0.05 base=100 pos=early noisy
+  [+300W@1.307] ON terr=-0.87 dP=+300.55 <Uncertain: unsteady pre-window; ΔP from jump>
+D=+300 slope=-0.05 base=100 pos=mid clean
+  [+300W@2.507] ON terr=-0.87 dP=+299.20 <Verified>
+D=+300 slope=-0.05 base=100 pos=mid noisy
+  [+300W@2.507] ON terr=-0.87 dP=+299.49 <Verified>
+D=+300 slope=-0.05 base=100 pos=late clean
+  [+300W@3.707] ON terr=-0.87 dP=+299.20 <Verified>
+D=+300 slope=-0.05 base=100 pos=late noisy
+  [+300W@3.707] ON terr=-0.87 dP=+299.01 <Verified>
+D=+300 slope=-0.05 base=300 pos=early clean
+  [+300W@1.307] ON terr=-0.87 dP=+299.20 <Verified>
+D=+300 slope=-0.05 base=300 pos=mid clean
+  [+300W@2.507] ON terr=-0.87 dP=+299.20 <Verified>
+D=+300 slope=-0.05 base=300 pos=late clean
+  [+300W@3.707] ON terr=-0.87 dP=+299.20 <Verified>
+D=+300 slope=-0.20 base=50 pos=early clean
+  [+300W@1.307] ON terr=-0.87 dP=+300.00 <Uncertain: unsteady pre-window; ΔP from jump>
+D=+300 slope=-0.20 base=50 pos=mid clean
+  [+300W@2.507] ON terr=-0.87 dP=+300.00 <Uncertain: background ramp; unsteady pre-window; ΔP from jump>
+D=+300 slope=-0.20 base=50 pos=late clean
+  [+300W@3.707] ON terr=-0.87 dP=+300.00 <Uncertain: background ramp; unsteady pre-window; ΔP from jump>
+D=+300 slope=-0.20 base=100 pos=early clean
+  [+300W@1.307] ON terr=-0.87 dP=+300.00 <Uncertain: unsteady pre-window; ΔP from jump>
+D=+300 slope=-0.20 base=100 pos=early noisy
+  [+300W@1.307] ON terr=-0.87 dP=+300.55 <Uncertain: unsteady pre-window; ΔP from jump>
+D=+300 slope=-0.20 base=100 pos=mid clean
+  [+300W@2.507] ON terr=-0.87 dP=+300.00 <Uncertain: background ramp; unsteady pre-window; ΔP from jump>
+D=+300 slope=-0.20 base=100 pos=mid noisy
+  [+300W@2.507] ON terr=-0.87 dP=+299.59 <Uncertain: background ramp; unsteady pre-window; ΔP from jump>
+D=+300 slope=-0.20 base=100 pos=late clean
+  [+300W@3.707] ON terr=-0.87 dP=+300.00 <Uncertain: background ramp; unsteady pre-window; ΔP from jump>
+D=+300 slope=-0.20 base=100 pos=late noisy
+  [+300W@3.707] ON terr=-0.87 dP=+300.90 <Uncertain: unsteady pre-window; ΔP from jump>
+D=+300 slope=-0.20 base=300 pos=early clean
+  [+300W@1.307] ON terr=-0.87 dP=+296.80 <Verified>
+D=+300 slope=-0.20 base=300 pos=mid clean
+  [+300W@2.507] ON terr=-0.87 dP=+300.00 <Uncertain: background ramp; ΔP from jump>
+D=+300 slope=-0.20 base=300 pos=late clean
+  [+300W@3.707] ON terr=-0.87 dP=+300.00 <Uncertain: background ramp; ΔP from jump>
+D=+300 slope=-0.50 base=50 pos=early clean
+  [+300W@1.307] ON terr=-0.87 dP=+300.00 <Uncertain: next candidate too close; background ramp; unsteady pre-window; ΔP from jump>
+D=+300 slope=-0.50 base=50 pos=mid clean
+  [+300W@2.507] ON terr=-0.87 dP=+300.00 <Uncertain: next candidate too close; background ramp; unsteady pre-window; ΔP from jump>
+D=+300 slope=-0.50 base=50 pos=late clean
+  [+300W@3.707] ON terr=-0.87 dP=+300.00 <Uncertain: next candidate too close; background ramp; unsteady pre-window; ΔP from jump>
+D=+300 slope=-0.50 base=100 pos=early clean
+  [+300W@1.307] ON terr=-0.87 dP=+300.00 <Uncertain: next candidate too close; background ramp; unsteady pre-window; ΔP from jump>
+D=+300 slope=-0.50 base=100 pos=early noisy
+  [+300W@1.307] ON terr=-0.87 dP=+300.55 <Uncertain: next candidate too close; unsteady pre-window; ΔP from jump>
+D=+300 slope=-0.50 base=100 pos=mid clean
+  [+300W@2.507] ON terr=-0.87 dP=+300.00 <Uncertain: next candidate too close; background ramp; unsteady pre-window; ΔP from jump>
+D=+300 slope=-0.50 base=100 pos=mid noisy
+  [+300W@2.507] ON terr=-0.87 dP=+299.59 <Uncertain: next candidate too close; background ramp; unsteady pre-window; ΔP from jump>
+D=+300 slope=-0.50 base=100 pos=late clean
+  [+300W@3.707] ON terr=-0.87 dP=+300.00 <Uncertain: next candidate too close; background ramp; unsteady pre-window; ΔP from jump>
+D=+300 slope=-0.50 base=100 pos=late noisy
+  [+300W@3.707] ON terr=-0.87 dP=+300.90 <Uncertain: background ramp; unsteady pre-window; ΔP from jump>
+D=+300 slope=-0.50 base=300 pos=early clean
+  [+300W@1.307] ON terr=-0.87 dP=+300.00 <Uncertain: next candidate too close; background ramp; unsteady pre-window; ΔP from jump>
+D=+300 slope=-0.50 base=300 pos=mid clean
+  [+300W@2.507] ON terr=-0.87 dP=+300.00 <Uncertain: background ramp; unsteady pre-window; ΔP from jump>
+D=+300 slope=-0.50 base=300 pos=late clean
+  [+300W@3.707] ON terr=-0.87 dP=+300.00 <Uncertain: background ramp; unsteady pre-window; ΔP from jump>
+D=-300 slope=+0.05 base=50 pos=early clean
+  [-300W@1.307] OFF terr=-0.87 dP=-299.20 <Verified>
+D=-300 slope=+0.05 base=50 pos=mid clean
+  [-300W@2.507] OFF terr=-0.87 dP=-299.20 <Verified>
+D=-300 slope=+0.05 base=50 pos=late clean
+  [-300W@3.707] OFF terr=-0.87 dP=-299.20 <Verified>
+D=-300 slope=+0.05 base=100 pos=early clean
+  [-300W@1.307] OFF terr=-0.87 dP=-299.20 <Verified>
+D=-300 slope=+0.05 base=100 pos=early noisy
+  [-300W@1.307] OFF terr=-0.87 dP=-299.20 <Verified>
+D=-300 slope=+0.05 base=100 pos=mid clean
+  [-300W@2.507] OFF terr=-0.87 dP=-299.20 <Verified>
+D=-300 slope=+0.05 base=100 pos=mid noisy
+  [-300W@2.507] OFF terr=-0.87 dP=-299.07 <Verified>
+D=-300 slope=+0.05 base=100 pos=late clean
+  [-300W@3.707] OFF terr=-0.87 dP=-299.20 <Verified>
+D=-300 slope=+0.05 base=100 pos=late noisy
+  [-300W@3.707] OFF terr=-0.87 dP=-299.27 <Verified>
+D=-300 slope=+0.05 base=300 pos=early clean
+  [-300W@1.307] OFF terr=-0.87 dP=-299.20 <Verified>
+D=-300 slope=+0.05 base=300 pos=mid clean
+  [-300W@2.507] OFF terr=-0.87 dP=-299.20 <Verified>
+D=-300 slope=+0.05 base=300 pos=late clean
+  [-300W@3.707] OFF terr=-0.87 dP=-299.20 <Verified>
+D=-300 slope=+0.20 base=50 pos=early clean
+  [-300W@1.307] OFF terr=-0.87 dP=-296.40 <Uncertain: unsettled transition (possible multiple steps); unsteady post-window>
+D=-300 slope=+0.20 base=50 pos=mid clean
+  [-300W@2.507] OFF terr=-0.87 dP=-300.00 <Uncertain: background ramp; unsteady post-window; ΔP from jump>
+D=-300 slope=+0.20 base=50 pos=late clean
+  [-300W@3.707] OFF terr=-0.87 dP=-300.00 <Uncertain: background ramp; ΔP from jump>
+D=-300 slope=+0.20 base=100 pos=early clean
+  [-300W@1.307] OFF terr=-0.87 dP=-296.40 <Uncertain: unsettled transition (possible multiple steps); unsteady post-window>
+D=-300 slope=+0.20 base=100 pos=early noisy
+  [-300W@1.307] OFF terr=-0.87 dP=-295.68 <Uncertain: unsettled transition (possible multiple steps)>
+D=-300 slope=+0.20 base=100 pos=mid clean
+  [-300W@2.507] OFF terr=-0.87 dP=-300.00 <Uncertain: background ramp; unsteady post-window; ΔP from jump>
+D=-300 slope=+0.20 base=100 pos=mid noisy
+  [-300W@2.507] OFF terr=-0.87 dP=-300.44 <Uncertain: background ramp; ΔP from jump>
+D=-300 slope=+0.20 base=100 pos=late clean
+  [-300W@3.707] OFF terr=-0.87 dP=-300.00 <Uncertain: background ramp; ΔP from jump>
+D=-300 slope=+0.20 base=100 pos=late noisy
+  [-300W@3.707] OFF terr=-0.87 dP=-299.10 <Uncertain: background ramp; ΔP from jump>
+D=-300 slope=+0.20 base=300 pos=early clean
+  [-300W@1.307] OFF terr=-0.87 dP=-296.80 <Verified>
+D=-300 slope=+0.20 base=300 pos=mid clean
+  [-300W@2.507] OFF terr=-0.87 dP=-300.00 <Uncertain: background ramp; ΔP from jump>
+D=-300 slope=+0.20 base=300 pos=late clean
+  [-300W@3.707] OFF terr=-0.87 dP=-300.00 <Uncertain: background ramp; ΔP from jump>
+D=-300 slope=+0.50 base=50 pos=early clean
+  [-300W@1.307] OFF terr=-0.87 dP=-300.00 <Uncertain: background ramp; unsteady pre-window; unsteady post-window; ΔP from jump>
+D=-300 slope=+0.50 base=50 pos=mid clean
+  [-300W@2.507] OFF terr=-0.87 dP=-300.00 <Uncertain: background ramp; unsteady pre-window; unsteady post-window; ΔP from jump>
+D=-300 slope=+0.50 base=50 pos=late clean
+  [-300W@3.707] OFF terr=-0.87 dP=-300.00 <Uncertain: background ramp; unsteady pre-window; ΔP from jump>
+D=-300 slope=+0.50 base=100 pos=early clean
+  [-300W@1.307] OFF terr=-0.87 dP=-300.00 <Uncertain: background ramp; unsteady pre-window; unsteady post-window; ΔP from jump>
+D=-300 slope=+0.50 base=100 pos=early noisy
+  [-300W@1.307] OFF terr=-0.87 dP=-299.42 <Uncertain: background ramp; unsteady pre-window; unsteady post-window; ΔP from jump>
+D=-300 slope=+0.50 base=100 pos=mid clean
+  [-300W@2.507] OFF terr=-0.87 dP=-300.00 <Uncertain: background ramp; unsteady pre-window; unsteady post-window; ΔP from jump>
+D=-300 slope=+0.50 base=100 pos=mid noisy
+  [-300W@2.507] OFF terr=-0.87 dP=-300.45 <Uncertain: background ramp; unsteady pre-window; unsteady post-window; ΔP from jump>
+D=-300 slope=+0.50 base=100 pos=late clean
+  [-300W@3.707] OFF terr=-0.87 dP=-300.00 <Uncertain: background ramp; unsteady pre-window; ΔP from jump>
+D=-300 slope=+0.50 base=100 pos=late noisy
+  [-300W@3.707] OFF terr=-0.87 dP=-299.11 <Uncertain: background ramp; ΔP from jump>
+D=-300 slope=+0.50 base=300 pos=early clean
+  [-300W@1.307] OFF terr=-0.87 dP=-300.00 <Uncertain: next candidate too close; background ramp; ΔP from jump>
+D=-300 slope=+0.50 base=300 pos=mid clean
+  [-300W@2.507] OFF terr=-0.87 dP=-300.00 <Uncertain: background ramp; unsteady post-window; ΔP from jump>
+D=-300 slope=+0.50 base=300 pos=late clean
+  [-300W@3.707] OFF terr=-0.87 dP=-300.00 <Uncertain: background ramp; ΔP from jump>
+D=-300 slope=-0.05 base=50 pos=early clean
+  [-300W@1.307] OFF terr=-0.87 dP=-300.80 <Verified>
+D=-300 slope=-0.05 base=50 pos=mid clean
+  [-300W@2.507] OFF terr=-0.87 dP=-300.80 <Verified>
+D=-300 slope=-0.05 base=50 pos=late clean
+  [-300W@3.707] OFF terr=-0.87 dP=-300.80 <Verified>
+D=-300 slope=-0.05 base=100 pos=early clean
+  [-300W@1.307] OFF terr=-0.87 dP=-300.80 <Verified>
+D=-300 slope=-0.05 base=100 pos=early noisy
+  [-300W@1.307] OFF terr=-0.87 dP=-300.65 <Verified>
+D=-300 slope=-0.05 base=100 pos=mid clean
+  [-300W@2.507] OFF terr=-0.87 dP=-300.80 <Verified>
+D=-300 slope=-0.05 base=100 pos=mid noisy
+  [-300W@2.507] OFF terr=-0.87 dP=-300.54 <Verified>
+D=-300 slope=-0.05 base=100 pos=late clean
+  [-300W@3.707] OFF terr=-0.87 dP=-300.80 <Verified>
+D=-300 slope=-0.05 base=100 pos=late noisy
+  [-300W@3.707] OFF terr=-0.87 dP=-301.02 <Verified>
+D=-300 slope=-0.05 base=300 pos=early clean
+  [-300W@1.307] OFF terr=-0.87 dP=-300.80 <Verified>
+D=-300 slope=-0.05 base=300 pos=mid clean
+  [-300W@2.507] OFF terr=-0.87 dP=-300.80 <Verified>
+D=-300 slope=-0.05 base=300 pos=late clean
+  [-300W@3.707] OFF terr=-0.87 dP=-300.80 <Verified>
+D=-300 slope=-0.20 base=50 pos=early clean
+  [-300W@1.307] OFF terr=-0.87 dP=-300.00 <Uncertain: unsteady post-window; ΔP from jump>
+D=-300 slope=-0.20 base=50 pos=mid clean
+  [-300W@2.507] OFF terr=-0.87 dP=-300.00 <Uncertain: background ramp; unsteady post-window; ΔP from jump>
+D=-300 slope=-0.20 base=50 pos=late clean
+  [-300W@3.707] OFF terr=-0.87 dP=-300.00 <Uncertain: background ramp; ΔP from jump>
+D=-300 slope=-0.20 base=100 pos=early clean
+  [-300W@1.307] OFF terr=-0.87 dP=-300.00 <Uncertain: unsteady post-window; ΔP from jump>
+D=-300 slope=-0.20 base=100 pos=early noisy
+  [-300W@1.307] OFF terr=-0.87 dP=-303.29 <Verified>
+D=-300 slope=-0.20 base=100 pos=mid clean
+  [-300W@2.507] OFF terr=-0.87 dP=-300.00 <Uncertain: background ramp; unsteady post-window; ΔP from jump>
+D=-300 slope=-0.20 base=100 pos=mid noisy
+  [-300W@2.507] OFF terr=-0.87 dP=-300.44 <Uncertain: background ramp; ΔP from jump>
+D=-300 slope=-0.20 base=100 pos=late clean
+  [-300W@3.707] OFF terr=-0.87 dP=-300.00 <Uncertain: background ramp; ΔP from jump>
+D=-300 slope=-0.20 base=100 pos=late noisy
+  [-300W@3.707] OFF terr=-0.87 dP=-299.10 <Uncertain: background ramp; ΔP from jump>
+D=-300 slope=-0.20 base=300 pos=early clean
+  [-300W@1.307] OFF terr=-0.87 dP=-303.20 <Verified>
+D=-300 slope=-0.20 base=300 pos=mid clean
+  [-300W@2.507] OFF terr=-0.87 dP=-300.00 <Uncertain: background ramp; ΔP from jump>
+D=-300 slope=-0.20 base=300 pos=late clean
+  [-300W@3.707] OFF terr=-0.87 dP=-300.00 <Uncertain: background ramp; ΔP from jump>
+D=-300 slope=-0.50 base=50 pos=early clean
+  [-300W@1.307] OFF terr=-0.87 dP=-300.00 <Uncertain: next candidate too close; background ramp; unsteady pre-window; ΔP from jump>
+D=-300 slope=-0.50 base=50 pos=mid clean
+  [-300W@2.507] OFF terr=-0.87 dP=-300.00 <Uncertain: background ramp; unsteady pre-window; unsteady post-window; ΔP from jump>
+D=-300 slope=-0.50 base=50 pos=late clean
+  [-300W@3.707] OFF terr=-0.87 dP=-300.00 <Uncertain: background ramp; unsteady pre-window; ΔP from jump>
+D=-300 slope=-0.50 base=100 pos=early clean
+  [-300W@1.307] OFF terr=-0.87 dP=-300.00 <Uncertain: next candidate too close; background ramp; unsteady pre-window; ΔP from jump>
+D=-300 slope=-0.50 base=100 pos=early noisy
+  [-300W@1.307] OFF terr=-0.87 dP=-299.42 <Uncertain: background ramp; unsteady pre-window; unsteady post-window; ΔP from jump>
+D=-300 slope=-0.50 base=100 pos=mid clean
+  [-300W@2.507] OFF terr=-0.87 dP=-300.00 <Uncertain: background ramp; unsteady pre-window; unsteady post-window; ΔP from jump>
+D=-300 slope=-0.50 base=100 pos=mid noisy
+  [-300W@2.507] OFF terr=-0.87 dP=-300.45 <Uncertain: background ramp; unsteady pre-window; unsteady post-window; ΔP from jump>
+D=-300 slope=-0.50 base=100 pos=late clean
+  [-300W@3.707] OFF terr=-0.87 dP=-300.00 <Uncertain: background ramp; unsteady pre-window; ΔP from jump>
+D=-300 slope=-0.50 base=100 pos=late noisy
+  [-300W@3.707] OFF terr=-0.87 dP=-299.10 <Uncertain: background ramp; unsteady pre-window; ΔP from jump>
+D=-300 slope=-0.50 base=300 pos=early clean
+  [-300W@1.307] OFF terr=-0.87 dP=-300.00 <Uncertain: next candidate too close; background ramp; ΔP from jump>
+D=-300 slope=-0.50 base=300 pos=mid clean
+  [-300W@2.507] OFF terr=-0.87 dP=-300.00 <Uncertain: background ramp; unsteady post-window; ΔP from jump>
+D=-300 slope=-0.50 base=300 pos=late clean
+  [-300W@3.707] OFF terr=-0.87 dP=-300.00 <Uncertain: background ramp; ΔP from jump>

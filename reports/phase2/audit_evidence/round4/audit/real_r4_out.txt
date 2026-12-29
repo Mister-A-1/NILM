@@ -1,0 +1,19 @@
+phase2 package: C:\Users\Lenovo\Documents\uni\fyp\NILM\src\phase2\__init__.py
+1877 loader bit-exact True fs 30000.0
+1878 loader bit-exact True fs 30000.0
+2000 loader bit-exact True fs 30000.0
+2200 loader bit-exact True fs 30000.0
+2452 loader bit-exact True fs 30000.0
+rejected 1876
+rejected 2453
+read-mode opens during disaggregate() (excluding openpyxl temp/xlsx output): []
+1877: equals reports/phase2 xlsx: True; sheets ['Input Summary', 'Appliance Events']; header ['Appliance ID', 'Timestamp (s)', 'Event', 'ΔP (W)', 'ΔQ (var)', 'ΔIrms (A)', 'Status']; ids {'Unassigned'}; ON/OFF==sign True; no Rejected True; Detected==rows True; rows+rejected==table True; V/U 4 / 0
+   N per cycle: {500: 431, 501: 168}; |v| at boundary/peak median 0.0108 max 0.0185; corr(dP_cycle, dN)=-0.04; robust sd of dP: raw 0.061 W, normalised 0.044 W; mean |P| 43.9 W
+1878: equals reports/phase2 xlsx: True; sheets ['Input Summary', 'Appliance Events']; header ['Appliance ID', 'Timestamp (s)', 'Event', 'ΔP (W)', 'ΔQ (var)', 'ΔIrms (A)', 'Status']; ids {'Unassigned'}; ON/OFF==sign True; no Rejected True; Detected==rows True; rows+rejected==table True; V/U 3 / 1
+   N per cycle: {498: 1, 500: 438, 501: 160}; |v| at boundary/peak median 0.0105 max 0.0182; corr(dP_cycle, dN)=-0.11; robust sd of dP: raw 0.042 W, normalised 0.032 W; mean |P| 170.4 W
+2000: equals reports/phase2 xlsx: True; sheets ['Input Summary', 'Appliance Events']; header ['Appliance ID', 'Timestamp (s)', 'Event', 'ΔP (W)', 'ΔQ (var)', 'ΔIrms (A)', 'Status']; ids {'Unassigned'}; ON/OFF==sign True; no Rejected True; Detected==rows True; rows+rejected==table True; V/U 4 / 3
+   N per cycle: {499: 44, 500: 1133, 501: 22}; |v| at boundary/peak median 0.0129 max 0.0212; corr(dP_cycle, dN)=-0.01; robust sd of dP: raw 0.057 W, normalised 0.050 W; mean |P| 253.9 W
+2200: equals reports/phase2 xlsx: True; sheets ['Input Summary', 'Appliance Events']; header ['Appliance ID', 'Timestamp (s)', 'Event', 'ΔP (W)', 'ΔQ (var)', 'ΔIrms (A)', 'Status']; ids {'Unassigned'}; ON/OFF==sign True; no Rejected True; Detected==rows True; rows+rejected==table True; V/U 3 / 1
+   N per cycle: {500: 413, 501: 186}; |v| at boundary/peak median 0.0101 max 0.0176; corr(dP_cycle, dN)=+0.01; robust sd of dP: raw 0.944 W, normalised 0.055 W; mean |P| 317.1 W
+2452: equals reports/phase2 xlsx: True; sheets ['Input Summary', 'Appliance Events']; header ['Appliance ID', 'Timestamp (s)', 'Event', 'ΔP (W)', 'ΔQ (var)', 'ΔIrms (A)', 'Status']; ids {'Unassigned'}; ON/OFF==sign True; no Rejected True; Detected==rows True; rows+rejected==table True; V/U 4 / 0
+   N per cycle: {499: 7, 500: 1071, 501: 121}; |v| at boundary/peak median 0.0109 max 0.0186; corr(dP_cycle, dN)=-0.00; robust sd of dP: raw 0.019 W, normalised 0.017 W; mean |P| 142.1 W

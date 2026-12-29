@@ -1,0 +1,14 @@
+         subset      set  tol_cycles  n_recordings  n_gt_valid  n_gt_invalid  n_det  tp  fp  fn  precision  recall     f1  dt_abs_median_ms  dt_abs_p90_ms  dt_abs_max_ms  dt_signed_median_ms
+            all   listed           3             5          20             0     20  20   0   0        1.0     1.0 1.0000              6.10          12.85          33.03                -6.10
+            all   listed           6             5          20             0     20  20   0   0        1.0     1.0 1.0000              6.10          12.85          33.03                -6.10
+            all   listed          12             5          20             0     20  20   0   0        1.0     1.0 1.0000              6.10          12.85          33.03                -6.10
+            all verified           3             5          20             0     16  16   0   4        1.0     0.8 0.8889              7.35          13.05          33.03                -7.35
+            all verified           6             5          20             0     16  16   0   4        1.0     0.8 0.8889              7.35          13.05          33.03                -7.35
+            all verified          12             5          20             0     16  16   0   4        1.0     0.8 0.8889              7.35          13.05          33.03                -7.35
+no_marker_flags   listed           3             5          20             0     20  20   0   0        1.0     1.0 1.0000              6.10          12.85          33.03                -6.10
+no_marker_flags   listed           6             5          20             0     20  20   0   0        1.0     1.0 1.0000              6.10          12.85          33.03                -6.10
+no_marker_flags   listed          12             5          20             0     20  20   0   0        1.0     1.0 1.0000              6.10          12.85          33.03                -6.10
+no_marker_flags verified           3             5          20             0     16  16   0   4        1.0     0.8 0.8889              7.35          13.05          33.03                -7.35
+no_marker_flags verified           6             5          20             0     16  16   0   4        1.0     0.8 0.8889              7.35          13.05          33.03                -7.35
+no_marker_flags verified          12             5          20             0     16  16   0   4        1.0     0.8 0.8889              7.35          13.05          33.03                -7.35
+Outputs: C:\Users\Lenovo\AppData\Local\Temp\claude\7e41250e0cd34b5a\f0fd9a93-af73-4fa3-ab03-372e95ef93cc\scratchpad\engineer_r5\gt_pilot

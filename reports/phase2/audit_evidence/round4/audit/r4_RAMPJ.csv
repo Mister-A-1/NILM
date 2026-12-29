@@ -1,0 +1,614 @@
+fam,case,kind,t,true_dp,outcome,dp,sign_ok,status
+RAMPJ,RAMPJ slope=0.3x- D=15 base=50 f=59.98 nz=none ts=2.479,truth,2.4791875238173544,15,found,14.999986913392732,True,Uncertain: next candidate too close; background ramp; unsteady pre-window; ΔP from jump
+RAMPJ,RAMPJ slope=0.3x- D=15 base=50 f=59.98 nz=none ts=2.479,row,2.4735666666666667,nan,ok,14.999986913392732,nan,Uncertain: next candidate too close; background ramp; unsteady pre-window; ΔP from jump
+RAMPJ,RAMPJ slope=0.3x+ D=15 base=50 f=50.03 nz=white ts=2.208,truth,2.2084928815941165,15,found,15.711983574674619,True,Uncertain: next candidate too close; background ramp; unsteady pre-window; ΔP from jump
+RAMPJ,RAMPJ slope=0.3x+ D=15 base=50 f=50.03 nz=white ts=2.208,row,2.2084333333333332,nan,ok,15.711983574674619,nan,Uncertain: next candidate too close; background ramp; unsteady pre-window; ΔP from jump
+RAMPJ,RAMPJ slope=0.3x- D=-15 base=50 f=59.98 nz=flicker+white ts=2.219,truth,2.2191728808661395,-15,found,-15.669775021000703,True,Uncertain: background ramp; unsteady pre-window; unsteady post-window; ΔP from jump
+RAMPJ,RAMPJ slope=0.3x- D=-15 base=50 f=59.98 nz=flicker+white ts=2.219,row,2.2130666666666667,nan,ok,-15.669775021000703,nan,Uncertain: background ramp; unsteady pre-window; unsteady post-window; ΔP from jump
+RAMPJ,RAMPJ slope=0.3x+ D=-15 base=50 f=50.03 nz=lf ts=2.353,truth,2.353383410368945,-15,found,-15.023916622212411,True,Uncertain: background ramp; unsteady pre-window; unsteady post-window; ΔP from jump
+RAMPJ,RAMPJ slope=0.3x+ D=-15 base=50 f=50.03 nz=lf ts=2.353,row,2.3569,nan,ok,-15.023916622212411,nan,Uncertain: background ramp; unsteady pre-window; unsteady post-window; ΔP from jump
+RAMPJ,RAMPJ slope=0.3x- D=15 base=600 f=59.98 nz=none ts=3.711,truth,3.710601765764762,15,found,14.999977641477471,True,Uncertain: background ramp; ΔP from jump
+RAMPJ,RAMPJ slope=0.3x- D=15 base=600 f=59.98 nz=none ts=3.711,row,3.7188666666666665,nan,ok,14.999977641477471,nan,Uncertain: background ramp; ΔP from jump
+RAMPJ,RAMPJ slope=0.3x+ D=15 base=600 f=50.03 nz=white ts=2.762,truth,2.7622708758320265,15,found,15.776661854568601,True,Uncertain: background ramp; ΔP from jump
+RAMPJ,RAMPJ slope=0.3x+ D=15 base=600 f=50.03 nz=white ts=2.762,row,2.7622666666666666,nan,ok,15.776661854568601,nan,Uncertain: background ramp; ΔP from jump
+RAMPJ,RAMPJ slope=0.3x- D=-15 base=600 f=59.98 nz=flicker+white ts=1.615,truth,1.6148330158461124,-15,found,-15.822358634417014,True,Uncertain: background ramp; ΔP from jump
+RAMPJ,RAMPJ slope=0.3x- D=-15 base=600 f=59.98 nz=flicker+white ts=1.615,row,1.5749,nan,ok,-15.822358634417014,nan,Uncertain: background ramp; ΔP from jump
+RAMPJ,RAMPJ slope=0.3x+ D=-15 base=600 f=50.03 nz=lf ts=1.603,truth,1.6026202889893968,-15,found,-15.170632445828346,True,Uncertain: background ramp; ΔP from jump
+RAMPJ,RAMPJ slope=0.3x+ D=-15 base=600 f=50.03 nz=lf ts=1.603,row,1.6065333333333334,nan,ok,-15.170632445828346,nan,Uncertain: background ramp; ΔP from jump
+RAMPJ,RAMPJ slope=0.3x- D=15 base=1500 f=59.98 nz=none ts=2.203,truth,2.2033812135229285,15,found,14.999971443402046,True,Uncertain: background ramp; ΔP from jump
+RAMPJ,RAMPJ slope=0.3x- D=15 base=1500 f=59.98 nz=none ts=2.203,row,2.1953,nan,ok,14.999971443402046,nan,Uncertain: background ramp; ΔP from jump
+RAMPJ,RAMPJ slope=0.3x+ D=15 base=1500 f=50.03 nz=white ts=2.410,truth,2.4096709006285795,15,lost,nan,nan,
+RAMPJ,RAMPJ slope=0.3x- D=-15 base=1500 f=59.98 nz=flicker+white ts=2.111,truth,2.110707694577548,-15,found,-33.37519558940812,True,Uncertain: gradual or multi-step change; post-switch level not sustained (inrush plateau or continuing change)
+RAMPJ,RAMPJ slope=0.3x- D=-15 base=1500 f=59.98 nz=flicker+white ts=2.111,row,2.1014666666666666,nan,ok,-33.37519558940812,nan,Uncertain: gradual or multi-step change; post-switch level not sustained (inrush plateau or continuing change)
+RAMPJ,RAMPJ slope=0.3x+ D=-15 base=1500 f=50.03 nz=lf ts=2.594,truth,2.5935592881087373,-15,lost,nan,nan,
+RAMPJ,RAMPJ slope=0.3x- D=15 base=3000 f=59.98 nz=none ts=3.181,truth,3.1811931716829838,15,found,15.01591707451189,True,Uncertain: next candidate too close; ΔP from jump
+RAMPJ,RAMPJ slope=0.3x- D=15 base=3000 f=59.98 nz=none ts=3.181,row,3.1635666666666666,nan,ok,15.01591707451189,nan,Uncertain: next candidate too close; ΔP from jump
+RAMPJ,RAMPJ slope=0.3x+ D=15 base=3000 f=50.03 nz=white ts=2.853,truth,2.852838608047972,15,lost,nan,nan,
+RAMPJ,RAMPJ slope=0.3x- D=-15 base=3000 f=59.98 nz=flicker+white ts=3.562,truth,3.5624955639897875,-15,lost,nan,nan,
+RAMPJ,RAMPJ slope=0.3x+ D=-15 base=3000 f=50.03 nz=lf ts=2.184,truth,2.1836180928424076,-15,lost,nan,nan,
+RAMPJ,RAMPJ slope=0.3x- D=40 base=50 f=59.98 nz=none ts=2.181,truth,2.181241384336748,40,found,39.999970482938764,True,Uncertain: background ramp; unsteady pre-window; unsteady post-window; ΔP from jump
+RAMPJ,RAMPJ slope=0.3x- D=40 base=50 f=59.98 nz=none ts=2.181,row,2.1746333333333334,nan,ok,39.999970482938764,nan,Uncertain: background ramp; unsteady pre-window; unsteady post-window; ΔP from jump
+RAMPJ,RAMPJ slope=0.3x+ D=40 base=50 f=50.03 nz=white ts=1.843,truth,1.843402990250012,40,found,40.07846983895159,True,Uncertain: next candidate too close; background ramp; unsteady pre-window; ΔP from jump
+RAMPJ,RAMPJ slope=0.3x+ D=40 base=50 f=50.03 nz=white ts=1.843,row,1.842,nan,ok,40.07846983895159,nan,Uncertain: next candidate too close; background ramp; unsteady pre-window; ΔP from jump
+RAMPJ,RAMPJ slope=0.3x- D=-40 base=50 f=59.98 nz=flicker+white ts=3.489,truth,3.489034836627737,-40,found,-39.70638621537063,True,Uncertain: background ramp; unsteady pre-window; ΔP from jump
+RAMPJ,RAMPJ slope=0.3x- D=-40 base=50 f=59.98 nz=flicker+white ts=3.489,row,3.477866666666667,nan,ok,-39.70638621537063,nan,Uncertain: background ramp; unsteady pre-window; ΔP from jump
+RAMPJ,RAMPJ slope=0.3x+ D=-40 base=50 f=50.03 nz=lf ts=1.950,truth,1.9499469940370706,-40,found,-40.029867596177326,True,Uncertain: background ramp; unsteady pre-window; unsteady post-window; ΔP from jump
+RAMPJ,RAMPJ slope=0.3x+ D=-40 base=50 f=50.03 nz=lf ts=1.950,row,1.9504333333333332,nan,ok,-40.029867596177326,nan,Uncertain: background ramp; unsteady pre-window; unsteady post-window; ΔP from jump
+RAMPJ,RAMPJ slope=0.3x- D=40 base=600 f=59.98 nz=none ts=1.639,truth,1.6389917998398715,40,found,40.00021066078193,True,Uncertain: next candidate too close; background ramp; ΔP from jump
+RAMPJ,RAMPJ slope=0.3x- D=40 base=600 f=59.98 nz=none ts=1.639,row,1.6292333333333333,nan,ok,40.00021066078193,nan,Uncertain: next candidate too close; background ramp; ΔP from jump
+RAMPJ,RAMPJ slope=0.3x+ D=40 base=600 f=50.03 nz=white ts=2.405,truth,2.405416546478564,40,found,40.504416733828066,True,Uncertain: background ramp; ΔP from jump
+RAMPJ,RAMPJ slope=0.3x+ D=40 base=600 f=50.03 nz=white ts=2.405,row,2.4029666666666665,nan,ok,40.504416733828066,nan,Uncertain: background ramp; ΔP from jump
+RAMPJ,RAMPJ slope=0.3x- D=-40 base=600 f=59.98 nz=flicker+white ts=2.215,truth,2.215266386841145,-40,found,-40.372275060672564,True,Uncertain: background ramp; ΔP from jump
+RAMPJ,RAMPJ slope=0.3x- D=-40 base=600 f=59.98 nz=flicker+white ts=2.215,row,2.2113,nan,ok,-40.372275060672564,nan,Uncertain: background ramp; ΔP from jump
+RAMPJ,RAMPJ slope=0.3x+ D=-40 base=600 f=50.03 nz=lf ts=3.458,truth,3.45826627241759,-40,found,-39.667275233669216,True,Uncertain: background ramp; ΔP from jump
+RAMPJ,RAMPJ slope=0.3x+ D=-40 base=600 f=50.03 nz=lf ts=3.458,row,3.4440666666666666,nan,ok,-39.667275233669216,nan,Uncertain: background ramp; ΔP from jump
+RAMPJ,RAMPJ slope=0.3x- D=40 base=1500 f=59.98 nz=none ts=3.088,truth,3.087544622578254,40,found,39.99988544116604,True,Uncertain: background ramp; ΔP from jump
+RAMPJ,RAMPJ slope=0.3x- D=40 base=1500 f=59.98 nz=none ts=3.088,row,3.078866666666667,nan,ok,39.99988544116604,nan,Uncertain: background ramp; ΔP from jump
+RAMPJ,RAMPJ slope=0.3x+ D=40 base=1500 f=50.03 nz=white ts=2.620,truth,2.6198661479147884,40,found,39.776330658026836,True,Uncertain: background ramp; ΔP from jump
+RAMPJ,RAMPJ slope=0.3x+ D=40 base=1500 f=50.03 nz=white ts=2.620,row,2.6152333333333333,nan,ok,39.776330658026836,nan,Uncertain: background ramp; ΔP from jump
+RAMPJ,RAMPJ slope=0.3x- D=-40 base=1500 f=59.98 nz=flicker+white ts=3.053,truth,3.0534964188148557,-40,found,-44.98809664864484,True,Uncertain: ΔP magnitude uncertain (jump and settled change differ beyond 3 W / 10 %); post-switch level not sustained (inrush plateau or continuing change)
+RAMPJ,RAMPJ slope=0.3x- D=-40 base=1500 f=59.98 nz=flicker+white ts=3.053,row,3.0428333333333333,nan,ok,-44.98809664864484,nan,Uncertain: ΔP magnitude uncertain (jump and settled change differ beyond 3 W / 10 %); post-switch level not sustained (inrush plateau or continuing change)
+RAMPJ,RAMPJ slope=0.3x+ D=-40 base=1500 f=50.03 nz=lf ts=3.075,truth,3.074748672828739,-40,found,-39.1924458734145,True,Uncertain: background ramp; ΔP from jump
+RAMPJ,RAMPJ slope=0.3x+ D=-40 base=1500 f=50.03 nz=lf ts=3.075,row,3.064233333333333,nan,ok,-39.1924458734145,nan,Uncertain: background ramp; ΔP from jump
+RAMPJ,RAMPJ slope=0.3x- D=40 base=3000 f=59.98 nz=none ts=2.376,truth,2.3764373527065956,40,found,40.00010834847399,True,Uncertain: background ramp; ΔP from jump
+RAMPJ,RAMPJ slope=0.3x- D=40 base=3000 f=59.98 nz=none ts=2.376,row,2.3699333333333334,nan,ok,40.00010834847399,nan,Uncertain: background ramp; ΔP from jump
+RAMPJ,RAMPJ slope=0.3x+ D=40 base=3000 f=50.03 nz=white ts=2.676,truth,2.675841859120072,40,found,44.87586995019956,True,Uncertain: ΔP magnitude uncertain (jump and settled change differ beyond 3 W / 10 %)
+RAMPJ,RAMPJ slope=0.3x+ D=40 base=3000 f=50.03 nz=white ts=2.676,row,2.6574333333333335,nan,ok,44.87586995019956,nan,Uncertain: ΔP magnitude uncertain (jump and settled change differ beyond 3 W / 10 %)
+RAMPJ,RAMPJ slope=0.3x- D=-40 base=3000 f=59.98 nz=flicker+white ts=2.734,truth,2.733643657654073,-40,found,-39.56388652138821,True,Uncertain: background ramp; ΔP from jump
+RAMPJ,RAMPJ slope=0.3x- D=-40 base=3000 f=59.98 nz=flicker+white ts=2.734,row,2.7303333333333333,nan,ok,-39.56388652138821,nan,Uncertain: background ramp; ΔP from jump
+RAMPJ,RAMPJ slope=0.3x+ D=-40 base=3000 f=50.03 nz=lf ts=3.456,truth,3.4562478984440337,-40,found,-32.04482163047578,True,Uncertain: transient after switch (inrush or another switch; ΔP = settled change); post-switch level not sustained (inrush plateau or continuing change)
+RAMPJ,RAMPJ slope=0.3x+ D=-40 base=3000 f=50.03 nz=lf ts=3.456,row,3.4598666666666666,nan,ok,-32.04482163047578,nan,Uncertain: transient after switch (inrush or another switch; ΔP = settled change); post-switch level not sustained (inrush plateau or continuing change)
+RAMPJ,RAMPJ slope=0.3x- D=120 base=50 f=59.98 nz=none ts=2.266,truth,2.2659420801926045,120,found,120.00056724707966,True,Uncertain: background ramp; unsteady pre-window; unsteady post-window; ΔP from jump
+RAMPJ,RAMPJ slope=0.3x- D=120 base=50 f=59.98 nz=none ts=2.266,row,2.2647666666666666,nan,ok,120.00056724707966,nan,Uncertain: background ramp; unsteady pre-window; unsteady post-window; ΔP from jump
+RAMPJ,RAMPJ slope=0.3x+ D=120 base=50 f=50.03 nz=white ts=3.269,truth,3.268528768641252,120,found,119.74204161058319,True,Uncertain: next candidate too close; background ramp; unsteady pre-window; ΔP from jump
+RAMPJ,RAMPJ slope=0.3x+ D=120 base=50 f=50.03 nz=white ts=3.269,row,3.2692,nan,ok,119.74204161058319,nan,Uncertain: next candidate too close; background ramp; unsteady pre-window; ΔP from jump
+RAMPJ,RAMPJ slope=0.3x- D=-120 base=50 f=59.98 nz=flicker+white ts=3.198,truth,3.19765502322785,-120,found,-119.72681111285871,True,Uncertain: background ramp; unsteady pre-window; unsteady post-window; ΔP from jump
+RAMPJ,RAMPJ slope=0.3x- D=-120 base=50 f=59.98 nz=flicker+white ts=3.198,row,3.1843333333333335,nan,ok,-119.72681111285871,nan,Uncertain: background ramp; unsteady pre-window; unsteady post-window; ΔP from jump
+RAMPJ,RAMPJ slope=0.3x+ D=-120 base=50 f=50.03 nz=lf ts=2.494,truth,2.4940394661456855,-120,found,-119.99906677341033,True,Uncertain: background ramp; unsteady pre-window; unsteady post-window; ΔP from jump
+RAMPJ,RAMPJ slope=0.3x+ D=-120 base=50 f=50.03 nz=lf ts=2.494,row,2.4917666666666665,nan,ok,-119.99906677341033,nan,Uncertain: background ramp; unsteady pre-window; unsteady post-window; ΔP from jump
+RAMPJ,RAMPJ slope=0.3x- D=120 base=600 f=59.98 nz=none ts=2.840,truth,2.839635719647074,120,found,120.00003991807432,True,Uncertain: next candidate too close; background ramp; ΔP from jump
+RAMPJ,RAMPJ slope=0.3x- D=120 base=600 f=59.98 nz=none ts=2.840,row,2.8312666666666666,nan,ok,120.00003991807432,nan,Uncertain: next candidate too close; background ramp; ΔP from jump
+RAMPJ,RAMPJ slope=0.3x+ D=120 base=600 f=50.03 nz=white ts=2.748,truth,2.748466658396209,120,found,120.29544502070439,True,Uncertain: background ramp; ΔP from jump
+RAMPJ,RAMPJ slope=0.3x+ D=120 base=600 f=50.03 nz=white ts=2.748,row,2.7443,nan,ok,120.29544502070439,nan,Uncertain: background ramp; ΔP from jump
+RAMPJ,RAMPJ slope=0.3x- D=-120 base=600 f=59.98 nz=flicker+white ts=3.440,truth,3.440228507529666,-120,found,-121.75452936383522,True,Uncertain: next candidate too close; background ramp; ΔP from jump
+RAMPJ,RAMPJ slope=0.3x- D=-120 base=600 f=59.98 nz=flicker+white ts=3.440,row,3.4264,nan,ok,-121.75452936383522,nan,Uncertain: next candidate too close; background ramp; ΔP from jump
+RAMPJ,RAMPJ slope=0.3x+ D=-120 base=600 f=50.03 nz=lf ts=2.397,truth,2.3971430411211037,-120,found,-118.61122002197976,True,Uncertain: next candidate too close
+RAMPJ,RAMPJ slope=0.3x+ D=-120 base=600 f=50.03 nz=lf ts=2.397,row,2.388533333333333,nan,ok,-118.61122002197976,nan,Uncertain: next candidate too close
+RAMPJ,RAMPJ slope=0.3x- D=120 base=1500 f=59.98 nz=none ts=2.314,truth,2.3136594052149975,120,found,120.00062208834197,True,Uncertain: next candidate too close; background ramp; ΔP from jump
+RAMPJ,RAMPJ slope=0.3x- D=120 base=1500 f=59.98 nz=none ts=2.314,row,2.3053,nan,ok,120.00062208834197,nan,Uncertain: next candidate too close; background ramp; ΔP from jump
+RAMPJ,RAMPJ slope=0.3x+ D=120 base=1500 f=50.03 nz=white ts=3.402,truth,3.4015829488350633,120,found,119.70164827988697,True,Uncertain: background ramp; ΔP from jump
+RAMPJ,RAMPJ slope=0.3x+ D=120 base=1500 f=50.03 nz=white ts=3.402,row,3.3989,nan,ok,119.70164827988697,nan,Uncertain: background ramp; ΔP from jump
+RAMPJ,RAMPJ slope=0.3x- D=-120 base=1500 f=59.98 nz=flicker+white ts=2.986,truth,2.9862986617582847,-120,found,-118.13117877648665,True,Verified
+RAMPJ,RAMPJ slope=0.3x- D=-120 base=1500 f=59.98 nz=flicker+white ts=2.986,row,2.971433333333333,nan,ok,-118.13117877648665,nan,Verified
+RAMPJ,RAMPJ slope=0.3x+ D=-120 base=1500 f=50.03 nz=lf ts=2.882,truth,2.8817342497856506,-120,found,-120.67585841489222,True,Uncertain: background ramp; ΔP from jump
+RAMPJ,RAMPJ slope=0.3x+ D=-120 base=1500 f=50.03 nz=lf ts=2.882,row,2.8852333333333333,nan,ok,-120.67585841489222,nan,Uncertain: background ramp; ΔP from jump
+RAMPJ,RAMPJ slope=0.3x- D=120 base=3000 f=59.98 nz=none ts=2.337,truth,2.33726955319066,120,found,119.999977855417,True,Uncertain: background ramp; ΔP from jump
+RAMPJ,RAMPJ slope=0.3x- D=120 base=3000 f=59.98 nz=none ts=2.337,row,2.3321,nan,ok,119.999977855417,nan,Uncertain: background ramp; ΔP from jump
+RAMPJ,RAMPJ slope=0.3x+ D=120 base=3000 f=50.03 nz=white ts=1.678,truth,1.6781078852889078,120,found,124.53891205419222,True,Verified
+RAMPJ,RAMPJ slope=0.3x+ D=120 base=3000 f=50.03 nz=white ts=1.678,row,1.6675333333333333,nan,ok,124.53891205419222,nan,Verified
+RAMPJ,RAMPJ slope=0.3x- D=-120 base=3000 f=59.98 nz=flicker+white ts=3.730,truth,3.729581090200525,-120,found,-127.70496319678614,True,Verified
+RAMPJ,RAMPJ slope=0.3x- D=-120 base=3000 f=59.98 nz=flicker+white ts=3.730,row,3.7028,nan,ok,-127.70496319678614,nan,Verified
+RAMPJ,RAMPJ slope=0.3x+ D=-120 base=3000 f=50.03 nz=lf ts=3.185,truth,3.1848859112759698,-120,found,-123.18941044203439,True,Verified
+RAMPJ,RAMPJ slope=0.3x+ D=-120 base=3000 f=50.03 nz=lf ts=3.185,row,3.1832666666666665,nan,ok,-123.18941044203439,nan,Verified
+RAMPJ,RAMPJ slope=0.3x- D=500 base=50 f=59.98 nz=none ts=3.140,truth,3.1403307836611525,500,found,499.998949449045,True,Uncertain: background ramp; unsteady pre-window; ΔP from jump
+RAMPJ,RAMPJ slope=0.3x- D=500 base=50 f=59.98 nz=none ts=3.140,row,3.1279333333333335,nan,ok,499.998949449045,nan,Uncertain: background ramp; unsteady pre-window; ΔP from jump
+RAMPJ,RAMPJ slope=0.3x+ D=500 base=50 f=50.03 nz=white ts=2.701,truth,2.7013369554946616,500,found,500.2768665458393,True,Uncertain: next candidate too close; background ramp; unsteady pre-window; ΔP from jump
+RAMPJ,RAMPJ slope=0.3x+ D=500 base=50 f=50.03 nz=white ts=2.701,row,2.691133333333333,nan,ok,500.2768665458393,nan,Uncertain: next candidate too close; background ramp; unsteady pre-window; ΔP from jump
+RAMPJ,RAMPJ slope=0.3x- D=-500 base=50 f=59.98 nz=flicker+white ts=3.554,truth,3.553906191541355,-500,found,-499.48706768548465,True,Uncertain: background ramp; unsteady post-window; ΔP from jump
+RAMPJ,RAMPJ slope=0.3x- D=-500 base=50 f=59.98 nz=flicker+white ts=3.554,row,3.5380666666666665,nan,ok,-499.48706768548465,nan,Uncertain: background ramp; unsteady post-window; ΔP from jump
+RAMPJ,RAMPJ slope=0.3x+ D=-500 base=50 f=50.03 nz=lf ts=3.289,truth,3.2888082182156344,-500,found,-500.02829136393746,True,Uncertain: next candidate too close; background ramp; ΔP from jump
+RAMPJ,RAMPJ slope=0.3x+ D=-500 base=50 f=50.03 nz=lf ts=3.289,row,3.2792,nan,ok,-500.02829136393746,nan,Uncertain: next candidate too close; background ramp; ΔP from jump
+RAMPJ,RAMPJ slope=0.3x- D=500 base=600 f=59.98 nz=none ts=2.828,truth,2.8275436900544832,500,found,499.9996048660263,True,Uncertain: next candidate too close; background ramp; ΔP from jump
+RAMPJ,RAMPJ slope=0.3x- D=500 base=600 f=59.98 nz=none ts=2.828,row,2.8240333333333334,nan,ok,499.9996048660263,nan,Uncertain: next candidate too close; background ramp; ΔP from jump
+RAMPJ,RAMPJ slope=0.3x+ D=500 base=600 f=50.03 nz=white ts=3.024,truth,3.0238062578121463,500,found,500.5566454312286,True,Uncertain: background ramp; ΔP from jump
+RAMPJ,RAMPJ slope=0.3x+ D=500 base=600 f=50.03 nz=white ts=3.024,row,3.018,nan,ok,500.5566454312286,nan,Uncertain: background ramp; ΔP from jump
+RAMPJ,RAMPJ slope=0.3x- D=-500 base=600 f=59.98 nz=flicker+white ts=1.858,truth,1.8584210903756841,-500,found,-500.71124443956455,True,Uncertain: background ramp; ΔP from jump
+RAMPJ,RAMPJ slope=0.3x- D=-500 base=600 f=59.98 nz=flicker+white ts=1.858,row,1.8469333333333333,nan,ok,-500.71124443956455,nan,Uncertain: background ramp; ΔP from jump
+RAMPJ,RAMPJ slope=0.3x+ D=-500 base=600 f=50.03 nz=lf ts=3.097,truth,3.0965285983149995,-500,found,-499.72599783209057,True,Uncertain: background ramp; ΔP from jump
+RAMPJ,RAMPJ slope=0.3x+ D=-500 base=600 f=50.03 nz=lf ts=3.097,row,3.0815333333333332,nan,ok,-499.72599783209057,nan,Uncertain: background ramp; ΔP from jump
+RAMPJ,RAMPJ slope=0.3x- D=500 base=1500 f=59.98 nz=none ts=2.101,truth,2.101126918143038,500,found,500.0023385578543,True,Uncertain: background ramp; ΔP from jump
+RAMPJ,RAMPJ slope=0.3x- D=500 base=1500 f=59.98 nz=none ts=2.101,row,2.0886,nan,ok,500.0023385578543,nan,Uncertain: background ramp; ΔP from jump
+RAMPJ,RAMPJ slope=0.3x+ D=500 base=1500 f=50.03 nz=white ts=2.843,truth,2.843382497048334,500,found,499.380747488266,True,Uncertain: background ramp; ΔP from jump
+RAMPJ,RAMPJ slope=0.3x+ D=500 base=1500 f=50.03 nz=white ts=2.843,row,2.8246333333333333,nan,ok,499.380747488266,nan,Uncertain: background ramp; ΔP from jump
+RAMPJ,RAMPJ slope=0.3x- D=-500 base=1500 f=59.98 nz=flicker+white ts=3.298,truth,3.297754184483738,-500,found,-498.66666412000404,True,Verified
+RAMPJ,RAMPJ slope=0.3x- D=-500 base=1500 f=59.98 nz=flicker+white ts=3.298,extra,3.1792666666666665,nan,ok,17.680144442040728,nan,Uncertain: next candidate too close; background ramp; ΔP from jump
+RAMPJ,RAMPJ slope=0.3x- D=-500 base=1500 f=59.98 nz=flicker+white ts=3.298,row,3.2959666666666667,nan,ok,-498.66666412000404,nan,Verified
+RAMPJ,RAMPJ slope=0.3x+ D=-500 base=1500 f=50.03 nz=lf ts=3.402,truth,3.4023667874316166,-500,found,-499.678689880152,True,Uncertain: background ramp; ΔP from jump
+RAMPJ,RAMPJ slope=0.3x+ D=-500 base=1500 f=50.03 nz=lf ts=3.402,row,3.386233333333333,nan,ok,-499.678689880152,nan,Uncertain: background ramp; ΔP from jump
+RAMPJ,RAMPJ slope=0.3x- D=500 base=3000 f=59.98 nz=none ts=1.673,truth,1.673012368758896,500,found,499.9988495709881,True,Uncertain: background ramp; ΔP from jump
+RAMPJ,RAMPJ slope=0.3x- D=500 base=3000 f=59.98 nz=none ts=1.673,row,1.6618333333333333,nan,ok,499.9988495709881,nan,Uncertain: background ramp; ΔP from jump
+RAMPJ,RAMPJ slope=0.3x+ D=500 base=3000 f=50.03 nz=white ts=2.381,truth,2.3807105611616697,500,found,504.7727335152649,True,Verified
+RAMPJ,RAMPJ slope=0.3x+ D=500 base=3000 f=50.03 nz=white ts=2.381,row,2.3511333333333333,nan,ok,504.7727335152649,nan,Verified
+RAMPJ,RAMPJ slope=0.3x- D=-500 base=3000 f=59.98 nz=flicker+white ts=3.527,truth,3.5271212085256036,-500,found,-501.9347231018942,True,Uncertain: background ramp; ΔP from jump
+RAMPJ,RAMPJ slope=0.3x- D=-500 base=3000 f=59.98 nz=flicker+white ts=3.527,row,3.524366666666667,nan,ok,-501.9347231018942,nan,Uncertain: background ramp; ΔP from jump
+RAMPJ,RAMPJ slope=0.3x- D=-500 base=3000 f=59.98 nz=flicker+white ts=3.527,extra,4.4747,nan,ok,28.697501076045683,nan,Uncertain: next candidate too close; background ramp; ΔP from jump
+RAMPJ,RAMPJ slope=0.3x+ D=-500 base=3000 f=50.03 nz=lf ts=2.047,truth,2.0465624338109625,-500,found,-506.2275781348412,True,Verified
+RAMPJ,RAMPJ slope=0.3x+ D=-500 base=3000 f=50.03 nz=lf ts=2.047,row,2.0276,nan,ok,-506.2275781348412,nan,Verified
+RAMPJ,RAMPJ slope=0.6x- D=15 base=50 f=59.98 nz=none ts=2.524,truth,2.524485044353282,15,found,14.999987179256976,True,Uncertain: next candidate too close; background ramp; unsteady pre-window; ΔP from jump
+RAMPJ,RAMPJ slope=0.6x- D=15 base=50 f=59.98 nz=none ts=2.524,row,2.518466666666667,nan,ok,14.999987179256976,nan,Uncertain: next candidate too close; background ramp; unsteady pre-window; ΔP from jump
+RAMPJ,RAMPJ slope=0.6x+ D=15 base=50 f=50.03 nz=white ts=2.683,truth,2.6830957037331373,15,found,15.264560038139422,True,Uncertain: background ramp; unsteady pre-window; unsteady post-window; ΔP from jump
+RAMPJ,RAMPJ slope=0.6x+ D=15 base=50 f=50.03 nz=white ts=2.683,row,2.6774666666666667,nan,ok,15.264560038139422,nan,Uncertain: background ramp; unsteady pre-window; unsteady post-window; ΔP from jump
+RAMPJ,RAMPJ slope=0.6x- D=-15 base=50 f=59.98 nz=flicker+white ts=3.439,truth,3.438545409408544,-15,found,-15.227831611076738,True,Uncertain: background ramp; unsteady pre-window; unsteady post-window; ΔP from jump
+RAMPJ,RAMPJ slope=0.6x- D=-15 base=50 f=59.98 nz=flicker+white ts=3.439,row,3.4524333333333335,nan,ok,-15.227831611076738,nan,Uncertain: background ramp; unsteady pre-window; unsteady post-window; ΔP from jump
+RAMPJ,RAMPJ slope=0.6x+ D=-15 base=50 f=50.03 nz=lf ts=1.768,truth,1.7683717376614212,-15,found,-14.971863388372412,True,Uncertain: background ramp; unsteady pre-window; unsteady post-window; ΔP from jump
+RAMPJ,RAMPJ slope=0.6x+ D=-15 base=50 f=50.03 nz=lf ts=1.768,row,1.7706666666666666,nan,ok,-14.971863388372412,nan,Uncertain: background ramp; unsteady pre-window; unsteady post-window; ΔP from jump
+RAMPJ,RAMPJ slope=0.6x- D=15 base=600 f=59.98 nz=none ts=3.142,truth,3.142348682236907,15,found,15.000007924061947,True,Uncertain: next candidate too close; background ramp; unsteady pre-window; ΔP from jump
+RAMPJ,RAMPJ slope=0.6x- D=15 base=600 f=59.98 nz=none ts=3.142,row,3.126333333333333,nan,ok,15.000007924061947,nan,Uncertain: next candidate too close; background ramp; unsteady pre-window; ΔP from jump
+RAMPJ,RAMPJ slope=0.6x+ D=15 base=600 f=50.03 nz=white ts=2.472,truth,2.472381391319058,15,found,14.892735996039164,True,Uncertain: next candidate too close; background ramp; ΔP from jump
+RAMPJ,RAMPJ slope=0.6x+ D=15 base=600 f=50.03 nz=white ts=2.472,row,2.4669333333333334,nan,ok,14.892735996039164,nan,Uncertain: next candidate too close; background ramp; ΔP from jump
+RAMPJ,RAMPJ slope=0.6x- D=-15 base=600 f=59.98 nz=flicker+white ts=2.088,truth,2.0884566463768586,-15,found,-14.573995132300979,True,Uncertain: next candidate too close; background ramp; ΔP from jump
+RAMPJ,RAMPJ slope=0.6x- D=-15 base=600 f=59.98 nz=flicker+white ts=2.088,row,2.0777,nan,ok,-14.573995132300979,nan,Uncertain: next candidate too close; background ramp; ΔP from jump
+RAMPJ,RAMPJ slope=0.6x+ D=-15 base=600 f=50.03 nz=lf ts=2.643,truth,2.643124833254649,-15,found,-14.67719979401295,True,"Uncertain: next candidate too close; background ramp; level change below minimum ΔP (spike, cancelling switches, or a jump at the noise limit); ΔP from jump"
+RAMPJ,RAMPJ slope=0.6x+ D=-15 base=600 f=50.03 nz=lf ts=2.643,row,2.633366666666667,nan,ok,-14.67719979401295,nan,"Uncertain: next candidate too close; background ramp; level change below minimum ΔP (spike, cancelling switches, or a jump at the noise limit); ΔP from jump"
+RAMPJ,RAMPJ slope=0.6x- D=15 base=1500 f=59.98 nz=none ts=2.418,truth,2.418050362426675,15,found,15.0001359324217,True,Uncertain: background ramp; ΔP from jump
+RAMPJ,RAMPJ slope=0.6x- D=15 base=1500 f=59.98 nz=none ts=2.418,row,2.4368666666666665,nan,ok,15.0001359324217,nan,Uncertain: background ramp; ΔP from jump
+RAMPJ,RAMPJ slope=0.6x+ D=15 base=1500 f=50.03 nz=white ts=2.816,truth,2.8156835545735728,15,lost,nan,nan,
+RAMPJ,RAMPJ slope=0.6x- D=-15 base=1500 f=59.98 nz=flicker+white ts=2.427,truth,2.426532160206874,-15,found,-20.968051665213352,True,Uncertain: background ramp; post-switch level not sustained (inrush plateau or continuing change); ΔP from jump
+RAMPJ,RAMPJ slope=0.6x- D=-15 base=1500 f=59.98 nz=flicker+white ts=2.427,row,2.4025666666666665,nan,ok,-20.968051665213352,nan,Uncertain: background ramp; post-switch level not sustained (inrush plateau or continuing change); ΔP from jump
+RAMPJ,RAMPJ slope=0.6x- D=-15 base=1500 f=59.98 nz=flicker+white ts=2.427,extra,3.0528,nan,ok,14.088029637868203,nan,"Uncertain: background ramp; level change below minimum ΔP (spike, cancelling switches, or a jump at the noise limit); ΔP from jump"
+RAMPJ,RAMPJ slope=0.6x+ D=-15 base=1500 f=50.03 nz=lf ts=3.319,truth,3.319067456567148,-15,lost,nan,nan,
+RAMPJ,RAMPJ slope=0.6x- D=15 base=3000 f=59.98 nz=none ts=1.853,truth,1.853230131974847,15,found,15.000093929843388,True,Uncertain: next candidate too close; ΔP from jump
+RAMPJ,RAMPJ slope=0.6x- D=15 base=3000 f=59.98 nz=none ts=1.853,row,1.8372,nan,ok,15.000093929843388,nan,Uncertain: next candidate too close; ΔP from jump
+RAMPJ,RAMPJ slope=0.6x+ D=15 base=3000 f=50.03 nz=white ts=1.995,truth,1.9950233644892428,15,lost,nan,nan,
+RAMPJ,RAMPJ slope=0.6x- D=-15 base=3000 f=59.98 nz=flicker+white ts=2.769,truth,2.7693008268675627,-15,lost,nan,nan,
+RAMPJ,RAMPJ slope=0.6x+ D=-15 base=3000 f=50.03 nz=lf ts=2.344,truth,2.3442067821241257,-15,lost,nan,nan,
+RAMPJ,RAMPJ slope=0.6x- D=40 base=50 f=59.98 nz=none ts=1.841,truth,1.8405993062639052,40,found,39.99997332144713,True,Uncertain: next candidate too close; background ramp; unsteady pre-window; ΔP from jump
+RAMPJ,RAMPJ slope=0.6x- D=40 base=50 f=59.98 nz=none ts=1.841,row,1.8383666666666667,nan,ok,39.99997332144713,nan,Uncertain: next candidate too close; background ramp; unsteady pre-window; ΔP from jump
+RAMPJ,RAMPJ slope=0.6x+ D=40 base=50 f=50.03 nz=white ts=1.759,truth,1.7586803888888316,40,found,40.41573402299677,True,Uncertain: background ramp; unsteady pre-window; unsteady post-window; ΔP from jump
+RAMPJ,RAMPJ slope=0.6x+ D=40 base=50 f=50.03 nz=white ts=1.759,row,1.7503,nan,ok,40.41573402299677,nan,Uncertain: background ramp; unsteady pre-window; unsteady post-window; ΔP from jump
+RAMPJ,RAMPJ slope=0.6x- D=-40 base=50 f=59.98 nz=flicker+white ts=3.124,truth,3.123885066805329,-40,found,-39.7424422588287,True,Uncertain: background ramp; unsteady pre-window; unsteady post-window; ΔP from jump
+RAMPJ,RAMPJ slope=0.6x- D=-40 base=50 f=59.98 nz=flicker+white ts=3.124,row,3.117766666666667,nan,ok,-39.7424422588287,nan,Uncertain: background ramp; unsteady pre-window; unsteady post-window; ΔP from jump
+RAMPJ,RAMPJ slope=0.6x+ D=-40 base=50 f=50.03 nz=lf ts=2.407,truth,2.4066562794858326,-40,found,-40.02924146891134,True,Uncertain: background ramp; unsteady pre-window; unsteady post-window; ΔP from jump
+RAMPJ,RAMPJ slope=0.6x+ D=-40 base=50 f=50.03 nz=lf ts=2.407,row,2.3922666666666665,nan,ok,-40.02924146891134,nan,Uncertain: background ramp; unsteady pre-window; unsteady post-window; ΔP from jump
+RAMPJ,RAMPJ slope=0.6x- D=40 base=600 f=59.98 nz=none ts=2.088,truth,2.088495428594499,40,found,40.000236131415704,True,Uncertain: next candidate too close; background ramp; ΔP from jump
+RAMPJ,RAMPJ slope=0.6x- D=40 base=600 f=59.98 nz=none ts=2.088,row,2.0885,nan,ok,40.000236131415704,nan,Uncertain: next candidate too close; background ramp; ΔP from jump
+RAMPJ,RAMPJ slope=0.6x+ D=40 base=600 f=50.03 nz=white ts=2.423,truth,2.423039693893784,40,found,40.063819434054494,True,Uncertain: next candidate too close; background ramp; ΔP from jump
+RAMPJ,RAMPJ slope=0.6x+ D=40 base=600 f=50.03 nz=white ts=2.423,row,2.4177,nan,ok,40.063819434054494,nan,Uncertain: next candidate too close; background ramp; ΔP from jump
+RAMPJ,RAMPJ slope=0.6x- D=-40 base=600 f=59.98 nz=flicker+white ts=3.104,truth,3.1038159164388883,-40,found,-39.713486588754904,True,Uncertain: background ramp; ΔP from jump
+RAMPJ,RAMPJ slope=0.6x- D=-40 base=600 f=59.98 nz=flicker+white ts=3.104,row,3.0907666666666667,nan,ok,-39.713486588754904,nan,Uncertain: background ramp; ΔP from jump
+RAMPJ,RAMPJ slope=0.6x+ D=-40 base=600 f=50.03 nz=lf ts=2.654,truth,2.6541123075577366,-40,found,-39.71740469608312,True,Uncertain: background ramp; unsteady pre-window; ΔP from jump
+RAMPJ,RAMPJ slope=0.6x+ D=-40 base=600 f=50.03 nz=lf ts=2.654,row,2.647,nan,ok,-39.71740469608312,nan,Uncertain: background ramp; unsteady pre-window; ΔP from jump
+RAMPJ,RAMPJ slope=0.6x- D=40 base=1500 f=59.98 nz=none ts=2.676,truth,2.67603202450878,40,found,39.99993324624097,True,Uncertain: next candidate too close; background ramp; ΔP from jump
+RAMPJ,RAMPJ slope=0.6x- D=40 base=1500 f=59.98 nz=none ts=2.676,row,2.6641333333333335,nan,ok,39.99993324624097,nan,Uncertain: next candidate too close; background ramp; ΔP from jump
+RAMPJ,RAMPJ slope=0.6x+ D=40 base=1500 f=50.03 nz=white ts=2.089,truth,2.089048433345065,40,found,41.029541698684625,True,Uncertain: background ramp; ΔP from jump
+RAMPJ,RAMPJ slope=0.6x+ D=40 base=1500 f=50.03 nz=white ts=2.089,row,2.1272333333333333,nan,ok,41.029541698684625,nan,Uncertain: background ramp; ΔP from jump
+RAMPJ,RAMPJ slope=0.6x- D=-40 base=1500 f=59.98 nz=flicker+white ts=2.929,truth,2.9289573794244044,-40,found,-45.93109250058524,True,Verified
+RAMPJ,RAMPJ slope=0.6x- D=-40 base=1500 f=59.98 nz=flicker+white ts=2.929,row,2.9448,nan,V_dp_err,-45.93109250058524,nan,Verified
+RAMPJ,RAMPJ slope=0.6x+ D=-40 base=1500 f=50.03 nz=lf ts=2.454,truth,2.4538118020725084,-40,found,-40.4484786703531,True,Uncertain: next candidate too close; background ramp; ΔP from jump
+RAMPJ,RAMPJ slope=0.6x+ D=-40 base=1500 f=50.03 nz=lf ts=2.454,row,2.4529,nan,ok,-40.4484786703531,nan,Uncertain: next candidate too close; background ramp; ΔP from jump
+RAMPJ,RAMPJ slope=0.6x- D=40 base=3000 f=59.98 nz=none ts=3.436,truth,3.43642563503258,40,found,39.99990073283516,True,Uncertain: background ramp; ΔP from jump
+RAMPJ,RAMPJ slope=0.6x- D=40 base=3000 f=59.98 nz=none ts=3.436,row,3.4244666666666665,nan,ok,39.99990073283516,nan,Uncertain: background ramp; ΔP from jump
+RAMPJ,RAMPJ slope=0.6x+ D=40 base=3000 f=50.03 nz=white ts=1.866,truth,1.8661077851844885,40,lost,nan,nan,
+RAMPJ,RAMPJ slope=0.6x- D=-40 base=3000 f=59.98 nz=flicker+white ts=3.697,truth,3.69724053727435,-40,found,-39.66126719385284,True,Uncertain: background ramp; ΔP from jump
+RAMPJ,RAMPJ slope=0.6x- D=-40 base=3000 f=59.98 nz=flicker+white ts=3.697,row,3.6972666666666667,nan,ok,-39.66126719385284,nan,Uncertain: background ramp; ΔP from jump
+RAMPJ,RAMPJ slope=0.6x+ D=-40 base=3000 f=50.03 nz=lf ts=3.361,truth,3.360738602040242,-40,found,-40.3540649470192,True,Uncertain: background ramp; ΔP from jump
+RAMPJ,RAMPJ slope=0.6x+ D=-40 base=3000 f=50.03 nz=lf ts=3.361,row,3.347166666666667,nan,ok,-40.3540649470192,nan,Uncertain: background ramp; ΔP from jump
+RAMPJ,RAMPJ slope=0.6x- D=120 base=50 f=59.98 nz=none ts=3.668,truth,3.6677011619900406,120,found,120.00003715491329,True,Uncertain: background ramp; unsteady pre-window; unsteady post-window; ΔP from jump
+RAMPJ,RAMPJ slope=0.6x- D=120 base=50 f=59.98 nz=none ts=3.668,row,3.6557333333333335,nan,ok,120.00003715491329,nan,Uncertain: background ramp; unsteady pre-window; unsteady post-window; ΔP from jump
+RAMPJ,RAMPJ slope=0.6x+ D=120 base=50 f=50.03 nz=white ts=3.188,truth,3.1877676746846983,120,found,119.56267947411064,True,Uncertain: background ramp; unsteady pre-window; unsteady post-window; ΔP from jump
+RAMPJ,RAMPJ slope=0.6x+ D=120 base=50 f=50.03 nz=white ts=3.188,row,3.184633333333333,nan,ok,119.56267947411064,nan,Uncertain: background ramp; unsteady pre-window; unsteady post-window; ΔP from jump
+RAMPJ,RAMPJ slope=0.6x- D=-120 base=50 f=59.98 nz=flicker+white ts=2.136,truth,2.1357586586792237,-120,found,-119.64891441657244,True,Uncertain: background ramp; unsteady pre-window; unsteady post-window; ΔP from jump
+RAMPJ,RAMPJ slope=0.6x- D=-120 base=50 f=59.98 nz=flicker+white ts=2.136,row,2.135,nan,ok,-119.64891441657244,nan,Uncertain: background ramp; unsteady pre-window; unsteady post-window; ΔP from jump
+RAMPJ,RAMPJ slope=0.6x+ D=-120 base=50 f=50.03 nz=lf ts=2.005,truth,2.0052547124882962,-120,found,-120.02541997893161,True,Uncertain: background ramp; unsteady pre-window; unsteady post-window; ΔP from jump
+RAMPJ,RAMPJ slope=0.6x+ D=-120 base=50 f=50.03 nz=lf ts=2.005,row,1.9887,nan,ok,-120.02541997893161,nan,Uncertain: background ramp; unsteady pre-window; unsteady post-window; ΔP from jump
+RAMPJ,RAMPJ slope=0.6x- D=120 base=600 f=59.98 nz=none ts=2.069,truth,2.0688059534568395,120,found,119.999920808267,True,Uncertain: next candidate too close; background ramp; ΔP from jump
+RAMPJ,RAMPJ slope=0.6x- D=120 base=600 f=59.98 nz=none ts=2.069,row,2.0534666666666666,nan,ok,119.999920808267,nan,Uncertain: next candidate too close; background ramp; ΔP from jump
+RAMPJ,RAMPJ slope=0.6x+ D=120 base=600 f=50.03 nz=white ts=3.576,truth,3.5758856261675547,120,found,120.18612118654744,True,Uncertain: background ramp; ΔP from jump
+RAMPJ,RAMPJ slope=0.6x+ D=120 base=600 f=50.03 nz=white ts=3.576,row,3.5190333333333332,nan,ok,120.18612118654744,nan,Uncertain: background ramp; ΔP from jump
+RAMPJ,RAMPJ slope=0.6x- D=-120 base=600 f=59.98 nz=flicker+white ts=2.755,truth,2.7547535983157028,-120,found,-119.4009029939375,True,Uncertain: background ramp; ΔP from jump
+RAMPJ,RAMPJ slope=0.6x- D=-120 base=600 f=59.98 nz=flicker+white ts=2.755,row,2.748266666666667,nan,ok,-119.4009029939375,nan,Uncertain: background ramp; ΔP from jump
+RAMPJ,RAMPJ slope=0.6x+ D=-120 base=600 f=50.03 nz=lf ts=2.544,truth,2.5440649778509066,-120,found,-119.78766867344143,True,Uncertain: background ramp; ΔP from jump
+RAMPJ,RAMPJ slope=0.6x+ D=-120 base=600 f=50.03 nz=lf ts=2.544,row,2.532233333333333,nan,ok,-119.78766867344143,nan,Uncertain: background ramp; ΔP from jump
+RAMPJ,RAMPJ slope=0.6x- D=120 base=1500 f=59.98 nz=none ts=2.115,truth,2.115310958839015,120,found,119.99985092302404,True,Uncertain: next candidate too close; background ramp; ΔP from jump
+RAMPJ,RAMPJ slope=0.6x- D=120 base=1500 f=59.98 nz=none ts=2.115,row,2.1034,nan,ok,119.99985092302404,nan,Uncertain: next candidate too close; background ramp; ΔP from jump
+RAMPJ,RAMPJ slope=0.6x+ D=120 base=1500 f=50.03 nz=white ts=2.675,truth,2.674650995597649,120,found,119.60724154337095,True,Uncertain: background ramp; ΔP from jump
+RAMPJ,RAMPJ slope=0.6x+ D=120 base=1500 f=50.03 nz=white ts=2.675,row,2.6656666666666666,nan,ok,119.60724154337095,nan,Uncertain: background ramp; ΔP from jump
+RAMPJ,RAMPJ slope=0.6x- D=-120 base=1500 f=59.98 nz=flicker+white ts=2.288,truth,2.28807936115912,-120,found,-120.4910316504338,True,Uncertain: next candidate too close; background ramp; ΔP from jump
+RAMPJ,RAMPJ slope=0.6x- D=-120 base=1500 f=59.98 nz=flicker+white ts=2.288,row,2.2844,nan,ok,-120.4910316504338,nan,Uncertain: next candidate too close; background ramp; ΔP from jump
+RAMPJ,RAMPJ slope=0.6x+ D=-120 base=1500 f=50.03 nz=lf ts=1.905,truth,1.9049740258375356,-120,found,-116.12303911657659,True,Verified
+RAMPJ,RAMPJ slope=0.6x+ D=-120 base=1500 f=50.03 nz=lf ts=1.905,row,1.8859,nan,ok,-116.12303911657659,nan,Verified
+RAMPJ,RAMPJ slope=0.6x- D=120 base=3000 f=59.98 nz=none ts=2.064,truth,2.0643711565238596,120,found,120.00033978723195,True,Uncertain: next candidate too close; background ramp; ΔP from jump
+RAMPJ,RAMPJ slope=0.6x- D=120 base=3000 f=59.98 nz=none ts=2.064,row,2.0531,nan,ok,120.00033978723195,nan,Uncertain: next candidate too close; background ramp; ΔP from jump
+RAMPJ,RAMPJ slope=0.6x+ D=120 base=3000 f=50.03 nz=white ts=2.940,truth,2.9400696422178036,120,found,119.88685869339588,True,Uncertain: background ramp; ΔP from jump
+RAMPJ,RAMPJ slope=0.6x+ D=120 base=3000 f=50.03 nz=white ts=2.940,row,2.9273666666666665,nan,ok,119.88685869339588,nan,Uncertain: background ramp; ΔP from jump
+RAMPJ,RAMPJ slope=0.6x- D=-120 base=3000 f=59.98 nz=flicker+white ts=3.482,truth,3.4823960418551856,-120,found,-135.7929736795677,True,Verified
+RAMPJ,RAMPJ slope=0.6x- D=-120 base=3000 f=59.98 nz=flicker+white ts=3.482,row,3.4856666666666665,nan,V_dp_err,-135.7929736795677,nan,Verified
+RAMPJ,RAMPJ slope=0.6x+ D=-120 base=3000 f=50.03 nz=lf ts=2.365,truth,2.364637548516981,-120,found,-117.96279539032139,True,Uncertain: post-switch level not sustained (inrush plateau or continuing change)
+RAMPJ,RAMPJ slope=0.6x+ D=-120 base=3000 f=50.03 nz=lf ts=2.365,row,2.3555333333333333,nan,ok,-117.96279539032139,nan,Uncertain: post-switch level not sustained (inrush plateau or continuing change)
+RAMPJ,RAMPJ slope=0.6x- D=500 base=50 f=59.98 nz=none ts=2.149,truth,2.148552599357242,500,found,499.9991353887559,True,Uncertain: next candidate too close; background ramp; unsteady pre-window; ΔP from jump
+RAMPJ,RAMPJ slope=0.6x- D=500 base=50 f=59.98 nz=none ts=2.149,row,2.1321333333333334,nan,ok,499.9991353887559,nan,Uncertain: next candidate too close; background ramp; unsteady pre-window; ΔP from jump
+RAMPJ,RAMPJ slope=0.6x+ D=500 base=50 f=50.03 nz=white ts=1.711,truth,1.7107588631328563,500,found,499.8755225331031,True,Uncertain: next candidate too close; background ramp; unsteady pre-window; ΔP from jump
+RAMPJ,RAMPJ slope=0.6x+ D=500 base=50 f=50.03 nz=white ts=1.711,row,1.6975666666666667,nan,ok,499.8755225331031,nan,Uncertain: next candidate too close; background ramp; unsteady pre-window; ΔP from jump
+RAMPJ,RAMPJ slope=0.6x- D=-500 base=50 f=59.98 nz=flicker+white ts=2.632,truth,2.6319284216937744,-500,found,-500.68526817775813,True,Uncertain: background ramp; unsteady post-window; ΔP from jump
+RAMPJ,RAMPJ slope=0.6x- D=-500 base=50 f=59.98 nz=flicker+white ts=2.632,row,2.6221,nan,ok,-500.68526817775813,nan,Uncertain: background ramp; unsteady post-window; ΔP from jump
+RAMPJ,RAMPJ slope=0.6x+ D=-500 base=50 f=50.03 nz=lf ts=3.523,truth,3.5233705563596636,-500,found,-499.9754312768384,True,Uncertain: background ramp; ΔP from jump
+RAMPJ,RAMPJ slope=0.6x+ D=-500 base=50 f=50.03 nz=lf ts=3.523,row,3.5038666666666667,nan,ok,-499.9754312768384,nan,Uncertain: background ramp; ΔP from jump
+RAMPJ,RAMPJ slope=0.6x- D=500 base=600 f=59.98 nz=none ts=2.878,truth,2.877970878327059,500,found,499.999585220854,True,Uncertain: next candidate too close; background ramp; ΔP from jump
+RAMPJ,RAMPJ slope=0.6x- D=500 base=600 f=59.98 nz=none ts=2.878,row,2.8647666666666667,nan,ok,499.999585220854,nan,Uncertain: next candidate too close; background ramp; ΔP from jump
+RAMPJ,RAMPJ slope=0.6x+ D=500 base=600 f=50.03 nz=white ts=1.641,truth,1.641204144755179,500,found,499.8580642463278,True,Uncertain: next candidate too close; background ramp; ΔP from jump
+RAMPJ,RAMPJ slope=0.6x+ D=500 base=600 f=50.03 nz=white ts=1.641,row,1.6215333333333333,nan,ok,499.8580642463278,nan,Uncertain: next candidate too close; background ramp; ΔP from jump
+RAMPJ,RAMPJ slope=0.6x- D=-500 base=600 f=59.98 nz=flicker+white ts=3.595,truth,3.595426350984453,-500,found,-499.72865218567654,True,Uncertain: next candidate too close; background ramp; ΔP from jump
+RAMPJ,RAMPJ slope=0.6x- D=-500 base=600 f=59.98 nz=flicker+white ts=3.595,row,3.5857,nan,ok,-499.72865218567654,nan,Uncertain: next candidate too close; background ramp; ΔP from jump
+RAMPJ,RAMPJ slope=0.6x+ D=-500 base=600 f=50.03 nz=lf ts=2.558,truth,2.5584070774694454,-500,found,-499.7582188003556,True,Uncertain: background ramp; ΔP from jump
+RAMPJ,RAMPJ slope=0.6x+ D=-500 base=600 f=50.03 nz=lf ts=2.558,row,2.5593666666666666,nan,ok,-499.7582188003556,nan,Uncertain: background ramp; ΔP from jump
+RAMPJ,RAMPJ slope=0.6x- D=500 base=1500 f=59.98 nz=none ts=2.870,truth,2.870453251341051,500,found,500.34208933365835,True,Uncertain: next candidate too close; background ramp; ΔP from jump
+RAMPJ,RAMPJ slope=0.6x- D=500 base=1500 f=59.98 nz=none ts=2.870,row,2.8534,nan,ok,500.34208933365835,nan,Uncertain: next candidate too close; background ramp; ΔP from jump
+RAMPJ,RAMPJ slope=0.6x+ D=500 base=1500 f=50.03 nz=white ts=2.163,truth,2.1631848222016172,500,found,499.4653929465078,True,Uncertain: background ramp; ΔP from jump
+RAMPJ,RAMPJ slope=0.6x+ D=500 base=1500 f=50.03 nz=white ts=2.163,row,2.1460666666666666,nan,ok,499.4653929465078,nan,Uncertain: background ramp; ΔP from jump
+RAMPJ,RAMPJ slope=0.6x- D=-500 base=1500 f=59.98 nz=flicker+white ts=1.646,truth,1.6456650885106892,-500,found,-514.6600663069962,True,Uncertain: next candidate too close
+RAMPJ,RAMPJ slope=0.6x- D=-500 base=1500 f=59.98 nz=flicker+white ts=1.646,row,1.6368,nan,ok,-514.6600663069962,nan,Uncertain: next candidate too close
+RAMPJ,RAMPJ slope=0.6x+ D=-500 base=1500 f=50.03 nz=lf ts=2.289,truth,2.289451065236813,-500,found,-490.6210941415045,True,Uncertain: next candidate too close
+RAMPJ,RAMPJ slope=0.6x+ D=-500 base=1500 f=50.03 nz=lf ts=2.289,row,2.285,nan,ok,-490.6210941415045,nan,Uncertain: next candidate too close
+RAMPJ,RAMPJ slope=0.6x- D=500 base=3000 f=59.98 nz=none ts=2.179,truth,2.1787991758453362,500,found,499.9996921062125,True,Uncertain: background ramp; ΔP from jump
+RAMPJ,RAMPJ slope=0.6x- D=500 base=3000 f=59.98 nz=none ts=2.179,row,2.171,nan,ok,499.9996921062125,nan,Uncertain: background ramp; ΔP from jump
+RAMPJ,RAMPJ slope=0.6x+ D=500 base=3000 f=50.03 nz=white ts=2.804,truth,2.804441413217088,500,found,500.5746347824952,True,Uncertain: background ramp; ΔP from jump
+RAMPJ,RAMPJ slope=0.6x+ D=500 base=3000 f=50.03 nz=white ts=2.804,row,2.8013,nan,ok,500.5746347824952,nan,Uncertain: background ramp; ΔP from jump
+RAMPJ,RAMPJ slope=0.6x- D=-500 base=3000 f=59.98 nz=flicker+white ts=2.070,truth,2.070064160304606,-500,found,-498.1635354545151,True,Uncertain: background ramp; ΔP from jump
+RAMPJ,RAMPJ slope=0.6x- D=-500 base=3000 f=59.98 nz=flicker+white ts=2.070,row,2.067266666666667,nan,ok,-498.1635354545151,nan,Uncertain: background ramp; ΔP from jump
+RAMPJ,RAMPJ slope=0.6x+ D=-500 base=3000 f=50.03 nz=lf ts=3.220,truth,3.220387211324733,-500,found,-503.05673939921326,True,Verified
+RAMPJ,RAMPJ slope=0.6x+ D=-500 base=3000 f=50.03 nz=lf ts=3.220,row,3.216833333333333,nan,ok,-503.05673939921326,nan,Verified
+RAMPJ,RAMPJ slope=1.0x- D=15 base=50 f=59.98 nz=none ts=2.514,truth,2.5136299346556497,15,found,14.999985366133672,True,Uncertain: background ramp; unsteady pre-window; unsteady post-window; ΔP from jump
+RAMPJ,RAMPJ slope=1.0x- D=15 base=50 f=59.98 nz=none ts=2.514,row,2.5232,nan,ok,14.999985366133672,nan,Uncertain: background ramp; unsteady pre-window; unsteady post-window; ΔP from jump
+RAMPJ,RAMPJ slope=1.0x+ D=15 base=50 f=50.03 nz=white ts=2.391,truth,2.3913307508018495,15,found,15.082083150264765,True,Uncertain: background ramp; unsteady pre-window; unsteady post-window; ΔP from jump
+RAMPJ,RAMPJ slope=1.0x+ D=15 base=50 f=50.03 nz=white ts=2.391,row,2.3709,nan,ok,15.082083150264765,nan,Uncertain: background ramp; unsteady pre-window; unsteady post-window; ΔP from jump
+RAMPJ,RAMPJ slope=1.0x- D=-15 base=50 f=59.98 nz=flicker+white ts=2.551,truth,2.550810684468437,-15,found,-15.432637168738466,True,Uncertain: background ramp; unsteady pre-window; unsteady post-window; ΔP from jump
+RAMPJ,RAMPJ slope=1.0x- D=-15 base=50 f=59.98 nz=flicker+white ts=2.551,row,2.5433,nan,ok,-15.432637168738466,nan,Uncertain: background ramp; unsteady pre-window; unsteady post-window; ΔP from jump
+RAMPJ,RAMPJ slope=1.0x+ D=-15 base=50 f=50.03 nz=lf ts=3.265,truth,3.2650448073507614,-15,found,-15.030391819037447,True,Uncertain: background ramp; unsteady pre-window; unsteady post-window; ΔP from jump
+RAMPJ,RAMPJ slope=1.0x+ D=-15 base=50 f=50.03 nz=lf ts=3.265,row,3.2451333333333334,nan,ok,-15.030391819037447,nan,Uncertain: background ramp; unsteady pre-window; unsteady post-window; ΔP from jump
+RAMPJ,RAMPJ slope=1.0x- D=15 base=600 f=59.98 nz=none ts=3.617,truth,3.6169016028350027,15,found,15.00000003373134,True,Uncertain: next candidate too close; background ramp; unsteady pre-window; ΔP from jump
+RAMPJ,RAMPJ slope=1.0x- D=15 base=600 f=59.98 nz=none ts=3.617,row,3.6155,nan,ok,15.00000003373134,nan,Uncertain: next candidate too close; background ramp; unsteady pre-window; ΔP from jump
+RAMPJ,RAMPJ slope=1.0x+ D=15 base=600 f=50.03 nz=white ts=2.918,truth,2.9177585734396705,15,found,14.648606226152424,True,Uncertain: background ramp; unsteady pre-window; unsteady post-window; ΔP from jump
+RAMPJ,RAMPJ slope=1.0x+ D=15 base=600 f=50.03 nz=white ts=2.918,row,2.9187666666666665,nan,ok,14.648606226152424,nan,Uncertain: background ramp; unsteady pre-window; unsteady post-window; ΔP from jump
+RAMPJ,RAMPJ slope=1.0x- D=-15 base=600 f=59.98 nz=flicker+white ts=3.699,truth,3.698572549484811,-15,found,-16.5757227391108,True,Uncertain: background ramp; unsteady pre-window; ΔP from jump
+RAMPJ,RAMPJ slope=1.0x- D=-15 base=600 f=59.98 nz=flicker+white ts=3.699,row,3.6517666666666666,nan,ok,-16.5757227391108,nan,Uncertain: background ramp; unsteady pre-window; ΔP from jump
+RAMPJ,RAMPJ slope=1.0x+ D=-15 base=600 f=50.03 nz=lf ts=3.617,truth,3.617019250105003,-15,found,-15.153318759876356,True,Uncertain: background ramp; unsteady pre-window; post-switch level not sustained (inrush plateau or continuing change); ΔP from jump
+RAMPJ,RAMPJ slope=1.0x+ D=-15 base=600 f=50.03 nz=lf ts=3.617,row,3.6268666666666665,nan,ok,-15.153318759876356,nan,Uncertain: background ramp; unsteady pre-window; post-switch level not sustained (inrush plateau or continuing change); ΔP from jump
+RAMPJ,RAMPJ slope=1.0x- D=15 base=1500 f=59.98 nz=none ts=1.705,truth,1.7053427067871794,15,lost,nan,nan,
+RAMPJ,RAMPJ slope=1.0x+ D=15 base=1500 f=50.03 nz=white ts=2.875,truth,2.8753792120472763,15,lost,nan,nan,
+RAMPJ,RAMPJ slope=1.0x- D=-15 base=1500 f=59.98 nz=flicker+white ts=2.393,truth,2.3926546928448604,-15,found,-17.92846390895602,True,Uncertain: background ramp; ΔP from jump
+RAMPJ,RAMPJ slope=1.0x- D=-15 base=1500 f=59.98 nz=flicker+white ts=2.393,row,2.4246,nan,ok,-17.92846390895602,nan,Uncertain: background ramp; ΔP from jump
+RAMPJ,RAMPJ slope=1.0x+ D=-15 base=1500 f=50.03 nz=lf ts=3.293,truth,3.2925208106522525,-15,lost,nan,nan,
+RAMPJ,RAMPJ slope=1.0x- D=15 base=3000 f=59.98 nz=none ts=3.634,truth,3.6338609675924234,15,lost,nan,nan,
+RAMPJ,RAMPJ slope=1.0x+ D=15 base=3000 f=50.03 nz=white ts=2.613,truth,2.6129960687632146,15,lost,nan,nan,
+RAMPJ,RAMPJ slope=1.0x- D=-15 base=3000 f=59.98 nz=flicker+white ts=3.058,truth,3.057789679486983,-15,found,-31.726704798049923,True,"Uncertain: post-switch level not sustained (inrush plateau or continuing change); level change below minimum ΔP (spike, cancelling switches, or a jump at the noise limit); ΔP from jump"
+RAMPJ,RAMPJ slope=1.0x- D=-15 base=3000 f=59.98 nz=flicker+white ts=3.058,row,3.0173,nan,ok,-31.726704798049923,nan,"Uncertain: post-switch level not sustained (inrush plateau or continuing change); level change below minimum ΔP (spike, cancelling switches, or a jump at the noise limit); ΔP from jump"
+RAMPJ,RAMPJ slope=1.0x+ D=-15 base=3000 f=50.03 nz=lf ts=2.103,truth,2.103254443917062,-15,lost,nan,nan,
+RAMPJ,RAMPJ slope=1.0x- D=40 base=50 f=59.98 nz=none ts=3.606,truth,3.6055988016370253,40,found,40.04704683247485,True,Uncertain: next candidate too close; background ramp; unsteady pre-window; ΔP from jump
+RAMPJ,RAMPJ slope=1.0x- D=40 base=50 f=59.98 nz=none ts=3.606,row,3.588,nan,ok,40.04704683247485,nan,Uncertain: next candidate too close; background ramp; unsteady pre-window; ΔP from jump
+RAMPJ,RAMPJ slope=1.0x+ D=40 base=50 f=50.03 nz=white ts=2.356,truth,2.3558534714801596,40,found,39.96119111760245,True,Uncertain: background ramp; unsteady pre-window; unsteady post-window; ΔP from jump
+RAMPJ,RAMPJ slope=1.0x+ D=40 base=50 f=50.03 nz=white ts=2.356,row,2.3466,nan,ok,39.96119111760245,nan,Uncertain: background ramp; unsteady pre-window; unsteady post-window; ΔP from jump
+RAMPJ,RAMPJ slope=1.0x- D=-40 base=50 f=59.98 nz=flicker+white ts=2.581,truth,2.5808904892937687,-40,found,-40.26341185972501,True,Uncertain: background ramp; unsteady pre-window; unsteady post-window; ΔP from jump
+RAMPJ,RAMPJ slope=1.0x- D=-40 base=50 f=59.98 nz=flicker+white ts=2.581,row,2.570866666666667,nan,ok,-40.26341185972501,nan,Uncertain: background ramp; unsteady pre-window; unsteady post-window; ΔP from jump
+RAMPJ,RAMPJ slope=1.0x+ D=-40 base=50 f=50.03 nz=lf ts=3.477,truth,3.477246637602982,-40,found,-39.97074624812552,True,Uncertain: background ramp; unsteady pre-window; unsteady post-window; ΔP from jump
+RAMPJ,RAMPJ slope=1.0x+ D=-40 base=50 f=50.03 nz=lf ts=3.477,row,3.4581666666666666,nan,ok,-39.97074624812552,nan,Uncertain: background ramp; unsteady pre-window; unsteady post-window; ΔP from jump
+RAMPJ,RAMPJ slope=1.0x- D=40 base=600 f=59.98 nz=none ts=2.000,truth,2.0002704075426165,40,found,39.99999489573895,True,Uncertain: next candidate too close; background ramp; unsteady pre-window; ΔP from jump
+RAMPJ,RAMPJ slope=1.0x- D=40 base=600 f=59.98 nz=none ts=2.000,row,1.9900666666666667,nan,ok,39.99999489573895,nan,Uncertain: next candidate too close; background ramp; unsteady pre-window; ΔP from jump
+RAMPJ,RAMPJ slope=1.0x+ D=40 base=600 f=50.03 nz=white ts=2.739,truth,2.7390478118237858,40,found,39.86737440019829,True,Uncertain: background ramp; unsteady pre-window; unsteady post-window; ΔP from jump
+RAMPJ,RAMPJ slope=1.0x+ D=40 base=600 f=50.03 nz=white ts=2.739,row,2.7367333333333335,nan,ok,39.86737440019829,nan,Uncertain: background ramp; unsteady pre-window; unsteady post-window; ΔP from jump
+RAMPJ,RAMPJ slope=1.0x- D=-40 base=600 f=59.98 nz=flicker+white ts=1.877,truth,1.8766317695415102,-40,found,-41.148680337518385,True,Uncertain: background ramp; unsteady pre-window; unsteady post-window; ΔP from jump
+RAMPJ,RAMPJ slope=1.0x- D=-40 base=600 f=59.98 nz=flicker+white ts=1.877,row,1.8672333333333333,nan,ok,-41.148680337518385,nan,Uncertain: background ramp; unsteady pre-window; unsteady post-window; ΔP from jump
+RAMPJ,RAMPJ slope=1.0x+ D=-40 base=600 f=50.03 nz=lf ts=2.129,truth,2.128837579481836,-40,found,-39.75157985690862,True,Uncertain: background ramp; ΔP from jump
+RAMPJ,RAMPJ slope=1.0x+ D=-40 base=600 f=50.03 nz=lf ts=2.129,row,2.1289,nan,ok,-39.75157985690862,nan,Uncertain: background ramp; ΔP from jump
+RAMPJ,RAMPJ slope=1.0x- D=40 base=1500 f=59.98 nz=none ts=2.920,truth,2.9201286524876484,40,found,39.9999524469431,True,Uncertain: next candidate too close; background ramp; ΔP from jump
+RAMPJ,RAMPJ slope=1.0x- D=40 base=1500 f=59.98 nz=none ts=2.920,row,2.914,nan,ok,39.9999524469431,nan,Uncertain: next candidate too close; background ramp; ΔP from jump
+RAMPJ,RAMPJ slope=1.0x+ D=40 base=1500 f=50.03 nz=white ts=1.819,truth,1.8186576856749213,40,found,40.235338567612644,True,Uncertain: background ramp; ΔP from jump
+RAMPJ,RAMPJ slope=1.0x+ D=40 base=1500 f=50.03 nz=white ts=1.819,row,1.8002333333333334,nan,ok,40.235338567612644,nan,Uncertain: background ramp; ΔP from jump
+RAMPJ,RAMPJ slope=1.0x- D=-40 base=1500 f=59.98 nz=flicker+white ts=1.728,truth,1.7283926493199524,-40,found,-37.98060714439771,True,Uncertain: next candidate too close; background ramp; ΔP from jump
+RAMPJ,RAMPJ slope=1.0x- D=-40 base=1500 f=59.98 nz=flicker+white ts=1.728,row,1.7242,nan,ok,-37.98060714439771,nan,Uncertain: next candidate too close; background ramp; ΔP from jump
+RAMPJ,RAMPJ slope=1.0x+ D=-40 base=1500 f=50.03 nz=lf ts=1.781,truth,1.7806047927166775,-40,found,-39.285200894059926,True,Uncertain: background ramp; ΔP from jump
+RAMPJ,RAMPJ slope=1.0x+ D=-40 base=1500 f=50.03 nz=lf ts=1.781,row,1.7727333333333333,nan,ok,-39.285200894059926,nan,Uncertain: background ramp; ΔP from jump
+RAMPJ,RAMPJ slope=1.0x- D=40 base=3000 f=59.98 nz=none ts=3.049,truth,3.0488595942001577,40,found,40.00506344237783,True,Uncertain: background ramp; ΔP from jump
+RAMPJ,RAMPJ slope=1.0x- D=40 base=3000 f=59.98 nz=none ts=3.049,row,3.032033333333333,nan,ok,40.00506344237783,nan,Uncertain: background ramp; ΔP from jump
+RAMPJ,RAMPJ slope=1.0x+ D=40 base=3000 f=50.03 nz=white ts=1.786,truth,1.7860342879190294,40,lost,nan,nan,
+RAMPJ,RAMPJ slope=1.0x- D=-40 base=3000 f=59.98 nz=flicker+white ts=3.583,truth,3.582718082780141,-40,found,-53.675511100551375,True,Uncertain: next candidate too close; background ramp; ΔP from jump
+RAMPJ,RAMPJ slope=1.0x- D=-40 base=3000 f=59.98 nz=flicker+white ts=3.583,row,3.6184,nan,ok,-53.675511100551375,nan,Uncertain: next candidate too close; background ramp; ΔP from jump
+RAMPJ,RAMPJ slope=1.0x+ D=-40 base=3000 f=50.03 nz=lf ts=3.159,truth,3.159415668020272,-40,found,-40.01474708764317,True,Uncertain: background ramp; unsteady pre-window; post-switch level not sustained (inrush plateau or continuing change); ΔP from jump
+RAMPJ,RAMPJ slope=1.0x+ D=-40 base=3000 f=50.03 nz=lf ts=3.159,row,3.1619333333333333,nan,ok,-40.01474708764317,nan,Uncertain: background ramp; unsteady pre-window; post-switch level not sustained (inrush plateau or continuing change); ΔP from jump
+RAMPJ,RAMPJ slope=1.0x- D=120 base=50 f=59.98 nz=none ts=2.581,truth,2.58119864127163,120,found,119.99990087828132,True,Uncertain: next candidate too close; background ramp; unsteady pre-window; ΔP from jump
+RAMPJ,RAMPJ slope=1.0x- D=120 base=50 f=59.98 nz=none ts=2.581,row,2.5749666666666666,nan,ok,119.99990087828132,nan,Uncertain: next candidate too close; background ramp; unsteady pre-window; ΔP from jump
+RAMPJ,RAMPJ slope=1.0x+ D=120 base=50 f=50.03 nz=white ts=2.922,truth,2.921881361572777,120,found,119.5688390322021,True,Uncertain: background ramp; unsteady pre-window; unsteady post-window; ΔP from jump
+RAMPJ,RAMPJ slope=1.0x+ D=120 base=50 f=50.03 nz=white ts=2.922,row,2.9089,nan,ok,119.5688390322021,nan,Uncertain: background ramp; unsteady pre-window; unsteady post-window; ΔP from jump
+RAMPJ,RAMPJ slope=1.0x- D=-120 base=50 f=59.98 nz=flicker+white ts=2.211,truth,2.2114971508670145,-120,found,-120.2175187003366,True,Uncertain: next candidate too close; background ramp; unsteady pre-window; ΔP from jump
+RAMPJ,RAMPJ slope=1.0x- D=-120 base=50 f=59.98 nz=flicker+white ts=2.211,row,2.1995666666666667,nan,ok,-120.2175187003366,nan,Uncertain: next candidate too close; background ramp; unsteady pre-window; ΔP from jump
+RAMPJ,RAMPJ slope=1.0x+ D=-120 base=50 f=50.03 nz=lf ts=1.916,truth,1.9155458687882254,-120,found,-120.02438038681424,True,Uncertain: background ramp; unsteady pre-window; unsteady post-window; ΔP from jump
+RAMPJ,RAMPJ slope=1.0x+ D=-120 base=50 f=50.03 nz=lf ts=1.916,row,1.9027333333333334,nan,ok,-120.02438038681424,nan,Uncertain: background ramp; unsteady pre-window; unsteady post-window; ΔP from jump
+RAMPJ,RAMPJ slope=1.0x- D=120 base=600 f=59.98 nz=none ts=2.951,truth,2.950639483033899,120,found,119.9997994346561,True,Uncertain: next candidate too close; background ramp; unsteady pre-window; ΔP from jump
+RAMPJ,RAMPJ slope=1.0x- D=120 base=600 f=59.98 nz=none ts=2.951,row,2.9497666666666666,nan,ok,119.9997994346561,nan,Uncertain: next candidate too close; background ramp; unsteady pre-window; ΔP from jump
+RAMPJ,RAMPJ slope=1.0x+ D=120 base=600 f=50.03 nz=white ts=3.105,truth,3.10537258085433,120,found,120.84465930241777,True,Uncertain: next candidate too close; background ramp; unsteady pre-window; ΔP from jump
+RAMPJ,RAMPJ slope=1.0x+ D=120 base=600 f=50.03 nz=white ts=3.105,row,3.0889333333333333,nan,ok,120.84465930241777,nan,Uncertain: next candidate too close; background ramp; unsteady pre-window; ΔP from jump
+RAMPJ,RAMPJ slope=1.0x- D=-120 base=600 f=59.98 nz=flicker+white ts=2.478,truth,2.4782253217619066,-120,found,-121.49237253871797,True,Uncertain: background ramp; unsteady post-window; ΔP from jump
+RAMPJ,RAMPJ slope=1.0x- D=-120 base=600 f=59.98 nz=flicker+white ts=2.478,row,2.4722333333333335,nan,ok,-121.49237253871797,nan,Uncertain: background ramp; unsteady post-window; ΔP from jump
+RAMPJ,RAMPJ slope=1.0x+ D=-120 base=600 f=50.03 nz=lf ts=3.481,truth,3.4806611071971356,-120,found,-119.64716961649026,True,Uncertain: next candidate too close; background ramp; ΔP from jump
+RAMPJ,RAMPJ slope=1.0x+ D=-120 base=600 f=50.03 nz=lf ts=3.481,row,3.475633333333333,nan,ok,-119.64716961649026,nan,Uncertain: next candidate too close; background ramp; ΔP from jump
+RAMPJ,RAMPJ slope=1.0x- D=120 base=1500 f=59.98 nz=none ts=3.239,truth,3.239300051644599,120,found,120.00002885768686,True,Uncertain: next candidate too close; background ramp; ΔP from jump
+RAMPJ,RAMPJ slope=1.0x- D=120 base=1500 f=59.98 nz=none ts=3.239,row,3.2299333333333333,nan,ok,120.00002885768686,nan,Uncertain: next candidate too close; background ramp; ΔP from jump
+RAMPJ,RAMPJ slope=1.0x+ D=120 base=1500 f=50.03 nz=white ts=1.739,truth,1.7393321051198873,120,found,119.30027505401267,True,Uncertain: background ramp; ΔP from jump
+RAMPJ,RAMPJ slope=1.0x+ D=120 base=1500 f=50.03 nz=white ts=1.739,row,1.7294333333333334,nan,ok,119.30027505401267,nan,Uncertain: background ramp; ΔP from jump
+RAMPJ,RAMPJ slope=1.0x- D=-120 base=1500 f=59.98 nz=flicker+white ts=3.054,truth,3.0544256274976833,-120,found,-120.8719595716027,True,Uncertain: background ramp; post-switch level not sustained (inrush plateau or continuing change); ΔP from jump
+RAMPJ,RAMPJ slope=1.0x- D=-120 base=1500 f=59.98 nz=flicker+white ts=3.054,row,3.004566666666667,nan,ok,-120.8719595716027,nan,Uncertain: background ramp; post-switch level not sustained (inrush plateau or continuing change); ΔP from jump
+RAMPJ,RAMPJ slope=1.0x+ D=-120 base=1500 f=50.03 nz=lf ts=2.366,truth,2.3658136648754544,-120,found,-120.83768206302852,True,Uncertain: next candidate too close; background ramp; unsteady pre-window; ΔP from jump
+RAMPJ,RAMPJ slope=1.0x+ D=-120 base=1500 f=50.03 nz=lf ts=2.366,row,2.3565666666666667,nan,ok,-120.83768206302852,nan,Uncertain: next candidate too close; background ramp; unsteady pre-window; ΔP from jump
+RAMPJ,RAMPJ slope=1.0x- D=120 base=3000 f=59.98 nz=none ts=2.162,truth,2.1623826738451712,120,found,120.00060642668086,True,Uncertain: background ramp; ΔP from jump
+RAMPJ,RAMPJ slope=1.0x- D=120 base=3000 f=59.98 nz=none ts=2.162,row,2.1479,nan,ok,120.00060642668086,nan,Uncertain: background ramp; ΔP from jump
+RAMPJ,RAMPJ slope=1.0x+ D=120 base=3000 f=50.03 nz=white ts=3.612,truth,3.6121418519055286,120,found,120.94264479448248,True,Uncertain: background ramp; ΔP from jump
+RAMPJ,RAMPJ slope=1.0x+ D=120 base=3000 f=50.03 nz=white ts=3.612,row,3.5965,nan,ok,120.94264479448248,nan,Uncertain: background ramp; ΔP from jump
+RAMPJ,RAMPJ slope=1.0x- D=-120 base=3000 f=59.98 nz=flicker+white ts=2.627,truth,2.626688222589096,-120,found,-133.66867045290746,True,Uncertain: background ramp; ΔP from jump
+RAMPJ,RAMPJ slope=1.0x- D=-120 base=3000 f=59.98 nz=flicker+white ts=2.627,row,2.652233333333333,nan,ok,-133.66867045290746,nan,Uncertain: background ramp; ΔP from jump
+RAMPJ,RAMPJ slope=1.0x+ D=-120 base=3000 f=50.03 nz=lf ts=3.630,truth,3.6302403947536623,-120,found,-110.9540338558927,True,Uncertain: next candidate too close
+RAMPJ,RAMPJ slope=1.0x+ D=-120 base=3000 f=50.03 nz=lf ts=3.630,row,3.6265666666666667,nan,ok,-110.9540338558927,nan,Uncertain: next candidate too close
+RAMPJ,RAMPJ slope=1.0x- D=500 base=50 f=59.98 nz=none ts=2.243,truth,2.2425163894780367,500,found,499.9995937548634,True,Uncertain: next candidate too close; background ramp; unsteady pre-window; ΔP from jump
+RAMPJ,RAMPJ slope=1.0x- D=500 base=50 f=59.98 nz=none ts=2.243,row,2.2356,nan,ok,499.9995937548634,nan,Uncertain: next candidate too close; background ramp; unsteady pre-window; ΔP from jump
+RAMPJ,RAMPJ slope=1.0x+ D=500 base=50 f=50.03 nz=white ts=3.503,truth,3.503344701374594,500,found,499.4959074838834,True,Uncertain: background ramp; unsteady pre-window; unsteady post-window; ΔP from jump
+RAMPJ,RAMPJ slope=1.0x+ D=500 base=50 f=50.03 nz=white ts=3.503,row,3.4882,nan,ok,499.4959074838834,nan,Uncertain: background ramp; unsteady pre-window; unsteady post-window; ΔP from jump
+RAMPJ,RAMPJ slope=1.0x- D=-500 base=50 f=59.98 nz=flicker+white ts=3.214,truth,3.213525021153761,-500,found,-499.7068124686059,True,Uncertain: background ramp; unsteady pre-window; unsteady post-window; ΔP from jump
+RAMPJ,RAMPJ slope=1.0x- D=-500 base=50 f=59.98 nz=flicker+white ts=3.214,row,3.2050666666666667,nan,ok,-499.7068124686059,nan,Uncertain: background ramp; unsteady pre-window; unsteady post-window; ΔP from jump
+RAMPJ,RAMPJ slope=1.0x+ D=-500 base=50 f=50.03 nz=lf ts=2.208,truth,2.2081457472306223,-500,found,-499.97435025258767,True,Uncertain: background ramp; unsteady pre-window; unsteady post-window; ΔP from jump
+RAMPJ,RAMPJ slope=1.0x+ D=-500 base=50 f=50.03 nz=lf ts=2.208,row,2.2003333333333335,nan,ok,-499.97435025258767,nan,Uncertain: background ramp; unsteady pre-window; unsteady post-window; ΔP from jump
+RAMPJ,RAMPJ slope=1.0x- D=500 base=600 f=59.98 nz=none ts=3.282,truth,3.2820284945550826,500,found,500.0023651856345,True,Uncertain: background ramp; unsteady pre-window; ΔP from jump
+RAMPJ,RAMPJ slope=1.0x- D=500 base=600 f=59.98 nz=none ts=3.282,row,3.2748333333333335,nan,ok,500.0023651856345,nan,Uncertain: background ramp; unsteady pre-window; ΔP from jump
+RAMPJ,RAMPJ slope=1.0x+ D=500 base=600 f=50.03 nz=white ts=3.073,truth,3.0733464839464677,500,found,499.4268792557925,True,Uncertain: next candidate too close; background ramp; unsteady pre-window; ΔP from jump
+RAMPJ,RAMPJ slope=1.0x+ D=500 base=600 f=50.03 nz=white ts=3.073,row,3.0624666666666664,nan,ok,499.4268792557925,nan,Uncertain: next candidate too close; background ramp; unsteady pre-window; ΔP from jump
+RAMPJ,RAMPJ slope=1.0x- D=-500 base=600 f=59.98 nz=flicker+white ts=2.596,truth,2.5958125804480288,-500,found,-499.81947039345846,True,Uncertain: next candidate too close; background ramp; ΔP from jump
+RAMPJ,RAMPJ slope=1.0x- D=-500 base=600 f=59.98 nz=flicker+white ts=2.596,row,2.5814333333333335,nan,ok,-499.81947039345846,nan,Uncertain: next candidate too close; background ramp; ΔP from jump
+RAMPJ,RAMPJ slope=1.0x+ D=-500 base=600 f=50.03 nz=lf ts=3.261,truth,3.2609882233352128,-500,found,-500.3644020547283,True,Uncertain: next candidate too close; background ramp; unsteady pre-window; ΔP from jump
+RAMPJ,RAMPJ slope=1.0x+ D=-500 base=600 f=50.03 nz=lf ts=3.261,row,3.2590333333333334,nan,ok,-500.3644020547283,nan,Uncertain: next candidate too close; background ramp; unsteady pre-window; ΔP from jump
+RAMPJ,RAMPJ slope=1.0x- D=500 base=1500 f=59.98 nz=none ts=3.354,truth,3.354089342786925,500,found,500.00185619988747,True,Uncertain: background ramp; ΔP from jump
+RAMPJ,RAMPJ slope=1.0x- D=500 base=1500 f=59.98 nz=none ts=3.354,row,3.3508333333333336,nan,ok,500.00185619988747,nan,Uncertain: background ramp; ΔP from jump
+RAMPJ,RAMPJ slope=1.0x+ D=500 base=1500 f=50.03 nz=white ts=2.431,truth,2.4306453807771553,500,found,499.0324076403567,True,Uncertain: background ramp; ΔP from jump
+RAMPJ,RAMPJ slope=1.0x+ D=500 base=1500 f=50.03 nz=white ts=2.431,row,2.4141666666666666,nan,ok,499.0324076403567,nan,Uncertain: background ramp; ΔP from jump
+RAMPJ,RAMPJ slope=1.0x- D=-500 base=1500 f=59.98 nz=flicker+white ts=2.366,truth,2.366398876620644,-500,found,-497.93247366262995,True,Uncertain: background ramp; ΔP from jump
+RAMPJ,RAMPJ slope=1.0x- D=-500 base=1500 f=59.98 nz=flicker+white ts=2.366,row,2.341666666666667,nan,ok,-497.93247366262995,nan,Uncertain: background ramp; ΔP from jump
+RAMPJ,RAMPJ slope=1.0x+ D=-500 base=1500 f=50.03 nz=lf ts=3.304,truth,3.3035950400341596,-500,found,-500.7570244890403,True,Uncertain: next candidate too close; background ramp; ΔP from jump
+RAMPJ,RAMPJ slope=1.0x+ D=-500 base=1500 f=50.03 nz=lf ts=3.304,row,3.2929666666666666,nan,ok,-500.7570244890403,nan,Uncertain: next candidate too close; background ramp; ΔP from jump
+RAMPJ,RAMPJ slope=1.0x- D=500 base=3000 f=59.98 nz=none ts=2.842,truth,2.8422252024977945,500,found,500.0020136254984,True,Uncertain: background ramp; ΔP from jump
+RAMPJ,RAMPJ slope=1.0x- D=500 base=3000 f=59.98 nz=none ts=2.842,row,2.8327,nan,ok,500.0020136254984,nan,Uncertain: background ramp; ΔP from jump
+RAMPJ,RAMPJ slope=1.0x+ D=500 base=3000 f=50.03 nz=white ts=2.845,truth,2.8451441797500934,500,found,500.64627703729593,True,Uncertain: background ramp; ΔP from jump
+RAMPJ,RAMPJ slope=1.0x+ D=500 base=3000 f=50.03 nz=white ts=2.845,row,2.8285666666666667,nan,ok,500.64627703729593,nan,Uncertain: background ramp; ΔP from jump
+RAMPJ,RAMPJ slope=1.0x- D=-500 base=3000 f=59.98 nz=flicker+white ts=2.114,truth,2.1143829835340293,-500,found,-510.28895664384163,True,Verified
+RAMPJ,RAMPJ slope=1.0x- D=-500 base=3000 f=59.98 nz=flicker+white ts=2.114,row,2.1085333333333334,nan,ok,-510.28895664384163,nan,Verified
+RAMPJ,RAMPJ slope=1.0x+ D=-500 base=3000 f=50.03 nz=lf ts=3.511,truth,3.511010020623846,-500,found,-498.39117993949276,True,Uncertain: background ramp; ΔP from jump
+RAMPJ,RAMPJ slope=1.0x+ D=-500 base=3000 f=50.03 nz=lf ts=3.511,row,3.498466666666667,nan,ok,-498.39117993949276,nan,Uncertain: background ramp; ΔP from jump
+RAMPJ,RAMPJ slope=1.5x- D=15 base=50 f=59.98 nz=none ts=2.663,truth,2.662581433405333,15,found,15.000008163391158,True,Uncertain: next candidate too close; background ramp; unsteady pre-window; ΔP from jump
+RAMPJ,RAMPJ slope=1.5x- D=15 base=50 f=59.98 nz=none ts=2.663,row,2.6566,nan,ok,15.000008163391158,nan,Uncertain: next candidate too close; background ramp; unsteady pre-window; ΔP from jump
+RAMPJ,RAMPJ slope=1.5x+ D=15 base=50 f=50.03 nz=white ts=1.803,truth,1.803024651010034,15,found,14.510256611452377,True,Uncertain: background ramp; unsteady pre-window; unsteady post-window; ΔP from jump
+RAMPJ,RAMPJ slope=1.5x+ D=15 base=50 f=50.03 nz=white ts=1.803,row,1.7888,nan,ok,14.510256611452377,nan,Uncertain: background ramp; unsteady pre-window; unsteady post-window; ΔP from jump
+RAMPJ,RAMPJ slope=1.5x- D=-15 base=50 f=59.98 nz=flicker+white ts=1.852,truth,1.851930749402936,-15,found,-15.31690308964204,True,Uncertain: background ramp; unsteady pre-window; unsteady post-window; ΔP from jump
+RAMPJ,RAMPJ slope=1.5x- D=-15 base=50 f=59.98 nz=flicker+white ts=1.852,row,1.8529,nan,ok,-15.31690308964204,nan,Uncertain: background ramp; unsteady pre-window; unsteady post-window; ΔP from jump
+RAMPJ,RAMPJ slope=1.5x+ D=-15 base=50 f=50.03 nz=lf ts=2.835,truth,2.835461842759228,-15,found,-15.029717885067583,True,Uncertain: next candidate too close; background ramp; unsteady pre-window; ΔP from jump
+RAMPJ,RAMPJ slope=1.5x+ D=-15 base=50 f=50.03 nz=lf ts=2.835,row,2.817633333333333,nan,ok,-15.029717885067583,nan,Uncertain: next candidate too close; background ramp; unsteady pre-window; ΔP from jump
+RAMPJ,RAMPJ slope=1.5x- D=15 base=600 f=59.98 nz=none ts=1.771,truth,1.7707970072534607,15,found,15.000040427046542,True,Uncertain: next candidate too close; background ramp; unsteady pre-window; ΔP from jump
+RAMPJ,RAMPJ slope=1.5x- D=15 base=600 f=59.98 nz=none ts=1.771,row,1.7692333333333334,nan,ok,15.000040427046542,nan,Uncertain: next candidate too close; background ramp; unsteady pre-window; ΔP from jump
+RAMPJ,RAMPJ slope=1.5x+ D=15 base=600 f=50.03 nz=white ts=1.641,truth,1.6407536628258956,15,found,15.172585399825948,True,Uncertain: next candidate too close; background ramp; unsteady pre-window; ΔP from jump
+RAMPJ,RAMPJ slope=1.5x+ D=15 base=600 f=50.03 nz=white ts=1.641,row,1.6203666666666667,nan,ok,15.172585399825948,nan,Uncertain: next candidate too close; background ramp; unsteady pre-window; ΔP from jump
+RAMPJ,RAMPJ slope=1.5x- D=-15 base=600 f=59.98 nz=flicker+white ts=3.579,truth,3.5789054836223015,-15,found,-18.401081564635547,True,Uncertain: background ramp; unsteady pre-window; unsteady post-window; ΔP from jump
+RAMPJ,RAMPJ slope=1.5x- D=-15 base=600 f=59.98 nz=flicker+white ts=3.579,row,3.5712333333333333,nan,ok,-18.401081564635547,nan,Uncertain: background ramp; unsteady pre-window; unsteady post-window; ΔP from jump
+RAMPJ,RAMPJ slope=1.5x+ D=-15 base=600 f=50.03 nz=lf ts=1.717,truth,1.7171368575399466,-15,found,-14.664580986828696,True,Uncertain: next candidate too close; background ramp; unsteady pre-window; ΔP from jump
+RAMPJ,RAMPJ slope=1.5x+ D=-15 base=600 f=50.03 nz=lf ts=1.717,row,1.7055,nan,ok,-14.664580986828696,nan,Uncertain: next candidate too close; background ramp; unsteady pre-window; ΔP from jump
+RAMPJ,RAMPJ slope=1.5x- D=15 base=1500 f=59.98 nz=none ts=2.830,truth,2.8296476631778655,15,found,14.99995298700037,True,Uncertain: next candidate too close; background ramp; ΔP from jump
+RAMPJ,RAMPJ slope=1.5x- D=15 base=1500 f=59.98 nz=none ts=2.830,row,2.8235,nan,ok,14.99995298700037,nan,Uncertain: next candidate too close; background ramp; ΔP from jump
+RAMPJ,RAMPJ slope=1.5x+ D=15 base=1500 f=50.03 nz=white ts=2.301,truth,2.301270280078244,15,lost,nan,nan,
+RAMPJ,RAMPJ slope=1.5x- D=-15 base=1500 f=59.98 nz=flicker+white ts=3.251,truth,3.250610384847887,-15,found,-17.92122034251065,True,Uncertain: background ramp; unsteady pre-window; ΔP from jump
+RAMPJ,RAMPJ slope=1.5x- D=-15 base=1500 f=59.98 nz=flicker+white ts=3.251,row,3.2786666666666666,nan,ok,-17.92122034251065,nan,Uncertain: background ramp; unsteady pre-window; ΔP from jump
+RAMPJ,RAMPJ slope=1.5x+ D=-15 base=1500 f=50.03 nz=lf ts=1.779,truth,1.7794419811070723,-15,lost,nan,nan,
+RAMPJ,RAMPJ slope=1.5x- D=15 base=3000 f=59.98 nz=none ts=1.705,truth,1.705428030936051,15,lost,nan,nan,
+RAMPJ,RAMPJ slope=1.5x+ D=15 base=3000 f=50.03 nz=white ts=3.535,truth,3.5348728766312583,15,lost,nan,nan,
+RAMPJ,RAMPJ slope=1.5x- D=-15 base=3000 f=59.98 nz=flicker+white ts=2.824,truth,2.824008746153492,-15,lost,nan,nan,
+RAMPJ,RAMPJ slope=1.5x+ D=-15 base=3000 f=50.03 nz=lf ts=1.819,truth,1.819263499618235,-15,lost,nan,nan,
+RAMPJ,RAMPJ slope=1.5x- D=40 base=50 f=59.98 nz=none ts=2.152,truth,2.152151620955236,40,found,39.99996830356923,True,Uncertain: next candidate too close; background ramp; unsteady pre-window; ΔP from jump
+RAMPJ,RAMPJ slope=1.5x- D=40 base=50 f=59.98 nz=none ts=2.152,row,2.1515,nan,ok,39.99996830356923,nan,Uncertain: next candidate too close; background ramp; unsteady pre-window; ΔP from jump
+RAMPJ,RAMPJ slope=1.5x+ D=40 base=50 f=50.03 nz=white ts=1.878,truth,1.8782704572811222,40,found,39.98291801894567,True,Uncertain: background ramp; unsteady pre-window; unsteady post-window; ΔP from jump
+RAMPJ,RAMPJ slope=1.5x+ D=40 base=50 f=50.03 nz=white ts=1.878,row,1.8732,nan,ok,39.98291801894567,nan,Uncertain: background ramp; unsteady pre-window; unsteady post-window; ΔP from jump
+RAMPJ,RAMPJ slope=1.5x- D=-40 base=50 f=59.98 nz=flicker+white ts=2.323,truth,2.3230842360289454,-40,found,-40.306369223507886,True,Uncertain: background ramp; unsteady pre-window; unsteady post-window; ΔP from jump
+RAMPJ,RAMPJ slope=1.5x- D=-40 base=50 f=59.98 nz=flicker+white ts=2.323,row,2.3221,nan,ok,-40.306369223507886,nan,Uncertain: background ramp; unsteady pre-window; unsteady post-window; ΔP from jump
+RAMPJ,RAMPJ slope=1.5x+ D=-40 base=50 f=50.03 nz=lf ts=2.770,truth,2.7699637936270047,-40,found,-40.022895792532154,True,Uncertain: background ramp; unsteady pre-window; unsteady post-window; ΔP from jump
+RAMPJ,RAMPJ slope=1.5x+ D=-40 base=50 f=50.03 nz=lf ts=2.770,row,2.769433333333333,nan,ok,-40.022895792532154,nan,Uncertain: background ramp; unsteady pre-window; unsteady post-window; ΔP from jump
+RAMPJ,RAMPJ slope=1.5x- D=40 base=600 f=59.98 nz=none ts=3.448,truth,3.447932916456549,40,found,39.999992869111,True,Uncertain: next candidate too close; background ramp; unsteady pre-window; ΔP from jump
+RAMPJ,RAMPJ slope=1.5x- D=40 base=600 f=59.98 nz=none ts=3.448,row,3.4416333333333333,nan,ok,39.999992869111,nan,Uncertain: next candidate too close; background ramp; unsteady pre-window; ΔP from jump
+RAMPJ,RAMPJ slope=1.5x+ D=40 base=600 f=50.03 nz=white ts=1.690,truth,1.6902446324877693,40,found,40.69587188260846,True,Uncertain: background ramp; unsteady pre-window; unsteady post-window; ΔP from jump
+RAMPJ,RAMPJ slope=1.5x+ D=40 base=600 f=50.03 nz=white ts=1.690,row,1.686,nan,ok,40.69587188260846,nan,Uncertain: background ramp; unsteady pre-window; unsteady post-window; ΔP from jump
+RAMPJ,RAMPJ slope=1.5x- D=-40 base=600 f=59.98 nz=flicker+white ts=1.760,truth,1.759691861596963,-40,found,-38.92195905610038,True,Uncertain: background ramp; unsteady pre-window; unsteady post-window; ΔP from jump
+RAMPJ,RAMPJ slope=1.5x- D=-40 base=600 f=59.98 nz=flicker+white ts=1.760,row,1.7490333333333334,nan,ok,-38.92195905610038,nan,Uncertain: background ramp; unsteady pre-window; unsteady post-window; ΔP from jump
+RAMPJ,RAMPJ slope=1.5x+ D=-40 base=600 f=50.03 nz=lf ts=2.114,truth,2.1141449499962492,-40,found,-39.784835763438764,True,Uncertain: background ramp; unsteady pre-window; unsteady post-window; ΔP from jump
+RAMPJ,RAMPJ slope=1.5x+ D=-40 base=600 f=50.03 nz=lf ts=2.114,row,2.1205333333333334,nan,ok,-39.784835763438764,nan,Uncertain: background ramp; unsteady pre-window; unsteady post-window; ΔP from jump
+RAMPJ,RAMPJ slope=1.5x- D=40 base=1500 f=59.98 nz=none ts=2.299,truth,2.2986306712176687,40,found,40.00003569632963,True,Uncertain: background ramp; ΔP from jump
+RAMPJ,RAMPJ slope=1.5x- D=40 base=1500 f=59.98 nz=none ts=2.299,row,2.3021333333333334,nan,ok,40.00003569632963,nan,Uncertain: background ramp; ΔP from jump
+RAMPJ,RAMPJ slope=1.5x+ D=40 base=1500 f=50.03 nz=white ts=3.718,truth,3.7184719383034857,40,found,39.86733491892778,True,Uncertain: next candidate too close; background ramp; ΔP from jump
+RAMPJ,RAMPJ slope=1.5x+ D=40 base=1500 f=50.03 nz=white ts=3.718,row,3.700633333333333,nan,ok,39.86733491892778,nan,Uncertain: next candidate too close; background ramp; ΔP from jump
+RAMPJ,RAMPJ slope=1.5x- D=-40 base=1500 f=59.98 nz=flicker+white ts=2.303,truth,2.3026650335579992,-40,found,-51.44020770122006,True,Uncertain: next candidate too close; background ramp; ΔP from jump
+RAMPJ,RAMPJ slope=1.5x- D=-40 base=1500 f=59.98 nz=flicker+white ts=2.303,row,2.2844333333333333,nan,ok,-51.44020770122006,nan,Uncertain: next candidate too close; background ramp; ΔP from jump
+RAMPJ,RAMPJ slope=1.5x+ D=-40 base=1500 f=50.03 nz=lf ts=2.143,truth,2.1425076181417744,-40,found,-39.247115306207434,True,"Uncertain: background ramp; level change below minimum ΔP (spike, cancelling switches, or a jump at the noise limit); ΔP from jump"
+RAMPJ,RAMPJ slope=1.5x+ D=-40 base=1500 f=50.03 nz=lf ts=2.143,row,2.1449666666666665,nan,ok,-39.247115306207434,nan,"Uncertain: background ramp; level change below minimum ΔP (spike, cancelling switches, or a jump at the noise limit); ΔP from jump"
+RAMPJ,RAMPJ slope=1.5x- D=40 base=3000 f=59.98 nz=none ts=2.892,truth,2.8924504186110287,40,found,39.99988776067494,True,Uncertain: next candidate too close; background ramp; ΔP from jump
+RAMPJ,RAMPJ slope=1.5x- D=40 base=3000 f=59.98 nz=none ts=2.892,row,2.8861333333333334,nan,ok,39.99988776067494,nan,Uncertain: next candidate too close; background ramp; ΔP from jump
+RAMPJ,RAMPJ slope=1.5x+ D=40 base=3000 f=50.03 nz=white ts=2.370,truth,2.370142053239189,40,lost,nan,nan,
+RAMPJ,RAMPJ slope=1.5x- D=-40 base=3000 f=59.98 nz=flicker+white ts=2.061,truth,2.0606567343230457,-40,found,-42.881935078159586,True,Uncertain: next candidate too close; background ramp; ΔP from jump
+RAMPJ,RAMPJ slope=1.5x- D=-40 base=3000 f=59.98 nz=flicker+white ts=2.061,row,2.0444,nan,ok,-42.881935078159586,nan,Uncertain: next candidate too close; background ramp; ΔP from jump
+RAMPJ,RAMPJ slope=1.5x+ D=-40 base=3000 f=50.03 nz=lf ts=3.426,truth,3.4257191947669146,-40,found,-38.645542711119106,True,"Uncertain: background ramp; level change below minimum ΔP (spike, cancelling switches, or a jump at the noise limit); ΔP from jump"
+RAMPJ,RAMPJ slope=1.5x+ D=-40 base=3000 f=50.03 nz=lf ts=3.426,row,3.4202333333333335,nan,ok,-38.645542711119106,nan,"Uncertain: background ramp; level change below minimum ΔP (spike, cancelling switches, or a jump at the noise limit); ΔP from jump"
+RAMPJ,RAMPJ slope=1.5x- D=120 base=50 f=59.98 nz=none ts=2.977,truth,2.9771664463284955,120,found,119.99990776234006,True,Uncertain: next candidate too close; background ramp; unsteady pre-window; ΔP from jump
+RAMPJ,RAMPJ slope=1.5x- D=120 base=50 f=59.98 nz=none ts=2.977,row,2.9753333333333334,nan,ok,119.99990776234006,nan,Uncertain: next candidate too close; background ramp; unsteady pre-window; ΔP from jump
+RAMPJ,RAMPJ slope=1.5x+ D=120 base=50 f=50.03 nz=white ts=2.275,truth,2.2747968616568492,120,found,119.7246571336924,True,Uncertain: background ramp; unsteady pre-window; unsteady post-window; ΔP from jump
+RAMPJ,RAMPJ slope=1.5x+ D=120 base=50 f=50.03 nz=white ts=2.275,row,2.2666,nan,ok,119.7246571336924,nan,Uncertain: background ramp; unsteady pre-window; unsteady post-window; ΔP from jump
+RAMPJ,RAMPJ slope=1.5x- D=-120 base=50 f=59.98 nz=flicker+white ts=2.238,truth,2.2382873597599158,-120,found,-119.7129095055401,True,Uncertain: background ramp; unsteady pre-window; unsteady post-window; ΔP from jump
+RAMPJ,RAMPJ slope=1.5x- D=-120 base=50 f=59.98 nz=flicker+white ts=2.238,row,2.2229,nan,ok,-119.7129095055401,nan,Uncertain: background ramp; unsteady pre-window; unsteady post-window; ΔP from jump
+RAMPJ,RAMPJ slope=1.5x+ D=-120 base=50 f=50.03 nz=lf ts=1.994,truth,1.9937828664379083,-120,found,-120.02471278680545,True,Uncertain: background ramp; unsteady pre-window; unsteady post-window; ΔP from jump
+RAMPJ,RAMPJ slope=1.5x+ D=-120 base=50 f=50.03 nz=lf ts=1.994,row,1.9889,nan,ok,-120.02471278680545,nan,Uncertain: background ramp; unsteady pre-window; unsteady post-window; ΔP from jump
+RAMPJ,RAMPJ slope=1.5x- D=120 base=600 f=59.98 nz=none ts=3.628,truth,3.628168732925935,120,found,119.99972716975651,True,Uncertain: next candidate too close; background ramp; unsteady pre-window; ΔP from jump
+RAMPJ,RAMPJ slope=1.5x- D=120 base=600 f=59.98 nz=none ts=3.628,row,3.6235333333333335,nan,ok,119.99972716975651,nan,Uncertain: next candidate too close; background ramp; unsteady pre-window; ΔP from jump
+RAMPJ,RAMPJ slope=1.5x+ D=120 base=600 f=50.03 nz=white ts=2.770,truth,2.770177801706399,120,found,119.53033605439919,True,Uncertain: next candidate too close; background ramp; unsteady pre-window; ΔP from jump
+RAMPJ,RAMPJ slope=1.5x+ D=120 base=600 f=50.03 nz=white ts=2.770,row,2.7607333333333335,nan,ok,119.53033605439919,nan,Uncertain: next candidate too close; background ramp; unsteady pre-window; ΔP from jump
+RAMPJ,RAMPJ slope=1.5x- D=-120 base=600 f=59.98 nz=flicker+white ts=2.095,truth,2.094790650148361,-120,found,-119.49617344954959,True,Uncertain: background ramp; unsteady pre-window; unsteady post-window; ΔP from jump
+RAMPJ,RAMPJ slope=1.5x- D=-120 base=600 f=59.98 nz=flicker+white ts=2.095,row,2.0839,nan,ok,-119.49617344954959,nan,Uncertain: background ramp; unsteady pre-window; unsteady post-window; ΔP from jump
+RAMPJ,RAMPJ slope=1.5x+ D=-120 base=600 f=50.03 nz=lf ts=3.293,truth,3.2933535120674495,-120,found,-120.31895771253812,True,Uncertain: next candidate too close; background ramp; unsteady pre-window; ΔP from jump
+RAMPJ,RAMPJ slope=1.5x+ D=-120 base=600 f=50.03 nz=lf ts=3.293,row,3.2871,nan,ok,-120.31895771253812,nan,Uncertain: next candidate too close; background ramp; unsteady pre-window; ΔP from jump
+RAMPJ,RAMPJ slope=1.5x- D=120 base=1500 f=59.98 nz=none ts=2.892,truth,2.89154029701872,120,found,119.9999613226696,True,Uncertain: next candidate too close; background ramp; unsteady pre-window; ΔP from jump
+RAMPJ,RAMPJ slope=1.5x- D=120 base=1500 f=59.98 nz=none ts=2.892,row,2.8913333333333333,nan,ok,119.9999613226696,nan,Uncertain: next candidate too close; background ramp; unsteady pre-window; ΔP from jump
+RAMPJ,RAMPJ slope=1.5x+ D=120 base=1500 f=50.03 nz=white ts=2.303,truth,2.3032884036830663,120,found,119.39276338518721,True,Uncertain: next candidate too close; background ramp; ΔP from jump
+RAMPJ,RAMPJ slope=1.5x+ D=120 base=1500 f=50.03 nz=white ts=2.303,row,2.2967666666666666,nan,ok,119.39276338518721,nan,Uncertain: next candidate too close; background ramp; ΔP from jump
+RAMPJ,RAMPJ slope=1.5x- D=-120 base=1500 f=59.98 nz=flicker+white ts=2.203,truth,2.203099351325395,-120,found,-125.7279699889068,True,Uncertain: next candidate too close; background ramp; ΔP from jump
+RAMPJ,RAMPJ slope=1.5x- D=-120 base=1500 f=59.98 nz=flicker+white ts=2.203,row,2.1874,nan,ok,-125.7279699889068,nan,Uncertain: next candidate too close; background ramp; ΔP from jump
+RAMPJ,RAMPJ slope=1.5x+ D=-120 base=1500 f=50.03 nz=lf ts=2.107,truth,2.1065252246527613,-120,found,-119.59168821829894,True,Uncertain: background ramp; ΔP from jump
+RAMPJ,RAMPJ slope=1.5x+ D=-120 base=1500 f=50.03 nz=lf ts=2.107,row,2.1087666666666665,nan,ok,-119.59168821829894,nan,Uncertain: background ramp; ΔP from jump
+RAMPJ,RAMPJ slope=1.5x- D=120 base=3000 f=59.98 nz=none ts=3.198,truth,3.197904366946756,120,found,119.99998924984084,True,Uncertain: next candidate too close; background ramp; ΔP from jump
+RAMPJ,RAMPJ slope=1.5x- D=120 base=3000 f=59.98 nz=none ts=3.198,row,3.1873,nan,ok,119.99998924984084,nan,Uncertain: next candidate too close; background ramp; ΔP from jump
+RAMPJ,RAMPJ slope=1.5x+ D=120 base=3000 f=50.03 nz=white ts=1.945,truth,1.9453501052917093,120,found,120.09507944989309,True,Uncertain: background ramp; ΔP from jump
+RAMPJ,RAMPJ slope=1.5x+ D=120 base=3000 f=50.03 nz=white ts=1.945,row,1.9293,nan,ok,120.09507944989309,nan,Uncertain: background ramp; ΔP from jump
+RAMPJ,RAMPJ slope=1.5x- D=-120 base=3000 f=59.98 nz=flicker+white ts=1.675,truth,1.674771190812048,-120,found,-131.95192618592,True,Uncertain: background ramp; ΔP from jump
+RAMPJ,RAMPJ slope=1.5x- D=-120 base=3000 f=59.98 nz=flicker+white ts=1.675,row,1.6603666666666668,nan,ok,-131.95192618592,nan,Uncertain: background ramp; ΔP from jump
+RAMPJ,RAMPJ slope=1.5x+ D=-120 base=3000 f=50.03 nz=lf ts=1.788,truth,1.7883453255539778,-120,found,-118.6668029018133,True,Uncertain: background ramp; ΔP from jump
+RAMPJ,RAMPJ slope=1.5x+ D=-120 base=3000 f=50.03 nz=lf ts=1.788,row,1.7786333333333333,nan,ok,-118.6668029018133,nan,Uncertain: background ramp; ΔP from jump
+RAMPJ,RAMPJ slope=1.5x- D=500 base=50 f=59.98 nz=none ts=2.343,truth,2.3429479070073516,500,found,500.00030467147985,True,Uncertain: next candidate too close; background ramp; unsteady pre-window; ΔP from jump
+RAMPJ,RAMPJ slope=1.5x- D=500 base=50 f=59.98 nz=none ts=2.343,row,2.3398,nan,ok,500.00030467147985,nan,Uncertain: next candidate too close; background ramp; unsteady pre-window; ΔP from jump
+RAMPJ,RAMPJ slope=1.5x+ D=500 base=50 f=50.03 nz=white ts=3.410,truth,3.4097694093102433,500,found,500.25442590523267,True,Uncertain: next candidate too close; background ramp; unsteady pre-window; ΔP from jump
+RAMPJ,RAMPJ slope=1.5x+ D=500 base=50 f=50.03 nz=white ts=3.410,row,3.3935666666666666,nan,ok,500.25442590523267,nan,Uncertain: next candidate too close; background ramp; unsteady pre-window; ΔP from jump
+RAMPJ,RAMPJ slope=1.5x- D=-500 base=50 f=59.98 nz=flicker+white ts=3.036,truth,3.0363555751231717,-500,found,-499.8207083386318,True,Uncertain: background ramp; unsteady pre-window; unsteady post-window; ΔP from jump
+RAMPJ,RAMPJ slope=1.5x- D=-500 base=50 f=59.98 nz=flicker+white ts=3.036,row,3.0329333333333333,nan,ok,-499.8207083386318,nan,Uncertain: background ramp; unsteady pre-window; unsteady post-window; ΔP from jump
+RAMPJ,RAMPJ slope=1.5x+ D=-500 base=50 f=50.03 nz=lf ts=1.895,truth,1.894896535989977,-500,found,-500.0222069197489,True,Uncertain: background ramp; unsteady pre-window; unsteady post-window; ΔP from jump
+RAMPJ,RAMPJ slope=1.5x+ D=-500 base=50 f=50.03 nz=lf ts=1.895,row,1.8894666666666666,nan,ok,-500.0222069197489,nan,Uncertain: background ramp; unsteady pre-window; unsteady post-window; ΔP from jump
+RAMPJ,RAMPJ slope=1.5x- D=500 base=600 f=59.98 nz=none ts=3.444,truth,3.4437619324827082,500,found,500.00194813995313,True,Uncertain: next candidate too close; background ramp; unsteady pre-window; ΔP from jump
+RAMPJ,RAMPJ slope=1.5x- D=500 base=600 f=59.98 nz=none ts=3.444,row,3.4329666666666667,nan,ok,500.00194813995313,nan,Uncertain: next candidate too close; background ramp; unsteady pre-window; ΔP from jump
+RAMPJ,RAMPJ slope=1.5x+ D=500 base=600 f=50.03 nz=white ts=2.278,truth,2.2779542973631037,500,found,499.82274164053194,True,Uncertain: background ramp; unsteady pre-window; unsteady post-window; ΔP from jump
+RAMPJ,RAMPJ slope=1.5x+ D=500 base=600 f=50.03 nz=white ts=2.278,row,2.2705,nan,ok,499.82274164053194,nan,Uncertain: background ramp; unsteady pre-window; unsteady post-window; ΔP from jump
+RAMPJ,RAMPJ slope=1.5x- D=-500 base=600 f=59.98 nz=flicker+white ts=1.846,truth,1.8463082135595759,-500,found,-498.6771289423376,True,Uncertain: next candidate too close; background ramp; unsteady pre-window; ΔP from jump
+RAMPJ,RAMPJ slope=1.5x- D=-500 base=600 f=59.98 nz=flicker+white ts=1.846,row,1.8464333333333334,nan,ok,-498.6771289423376,nan,Uncertain: next candidate too close; background ramp; unsteady pre-window; ΔP from jump
+RAMPJ,RAMPJ slope=1.5x+ D=-500 base=600 f=50.03 nz=lf ts=2.394,truth,2.393998515488642,-500,found,-500.35537503539194,True,Uncertain: next candidate too close; background ramp; unsteady pre-window; ΔP from jump
+RAMPJ,RAMPJ slope=1.5x+ D=-500 base=600 f=50.03 nz=lf ts=2.394,row,2.3834,nan,ok,-500.35537503539194,nan,Uncertain: next candidate too close; background ramp; unsteady pre-window; ΔP from jump
+RAMPJ,RAMPJ slope=1.5x- D=500 base=1500 f=59.98 nz=none ts=2.960,truth,2.9596760721448634,500,found,499.9995245833061,True,Uncertain: next candidate too close; background ramp; ΔP from jump
+RAMPJ,RAMPJ slope=1.5x- D=500 base=1500 f=59.98 nz=none ts=2.960,row,2.9567666666666668,nan,ok,499.9995245833061,nan,Uncertain: next candidate too close; background ramp; ΔP from jump
+RAMPJ,RAMPJ slope=1.5x+ D=500 base=1500 f=50.03 nz=white ts=2.085,truth,2.0852218812528536,500,found,499.33183241512825,True,Uncertain: next candidate too close; background ramp; ΔP from jump
+RAMPJ,RAMPJ slope=1.5x+ D=500 base=1500 f=50.03 nz=white ts=2.085,row,2.0798,nan,ok,499.33183241512825,nan,Uncertain: next candidate too close; background ramp; ΔP from jump
+RAMPJ,RAMPJ slope=1.5x- D=-500 base=1500 f=59.98 nz=flicker+white ts=2.538,truth,2.5376309779679587,-500,found,-498.2450000347467,True,Uncertain: next candidate too close; background ramp; ΔP from jump
+RAMPJ,RAMPJ slope=1.5x- D=-500 base=1500 f=59.98 nz=flicker+white ts=2.538,row,2.5308,nan,ok,-498.2450000347467,nan,Uncertain: next candidate too close; background ramp; ΔP from jump
+RAMPJ,RAMPJ slope=1.5x+ D=-500 base=1500 f=50.03 nz=lf ts=1.707,truth,1.706592689551977,-500,found,-499.26431596662565,True,Uncertain: background ramp; ΔP from jump
+RAMPJ,RAMPJ slope=1.5x+ D=-500 base=1500 f=50.03 nz=lf ts=1.707,row,1.7079666666666666,nan,ok,-499.26431596662565,nan,Uncertain: background ramp; ΔP from jump
+RAMPJ,RAMPJ slope=1.5x- D=500 base=3000 f=59.98 nz=none ts=3.589,truth,3.5887699010669305,500,found,499.9989446045911,True,Uncertain: background ramp; ΔP from jump
+RAMPJ,RAMPJ slope=1.5x- D=500 base=3000 f=59.98 nz=none ts=3.589,row,3.5751666666666666,nan,ok,499.9989446045911,nan,Uncertain: background ramp; ΔP from jump
+RAMPJ,RAMPJ slope=1.5x+ D=500 base=3000 f=50.03 nz=white ts=2.443,truth,2.443498623855177,500,found,500.3293280850903,True,Uncertain: background ramp; ΔP from jump
+RAMPJ,RAMPJ slope=1.5x+ D=500 base=3000 f=50.03 nz=white ts=2.443,row,2.4334666666666664,nan,ok,500.3293280850903,nan,Uncertain: background ramp; ΔP from jump
+RAMPJ,RAMPJ slope=1.5x- D=-500 base=3000 f=59.98 nz=flicker+white ts=3.374,truth,3.3742752161875114,-500,found,-498.54350891527383,True,Uncertain: background ramp; ΔP from jump
+RAMPJ,RAMPJ slope=1.5x- D=-500 base=3000 f=59.98 nz=flicker+white ts=3.374,row,3.3604,nan,ok,-498.54350891527383,nan,Uncertain: background ramp; ΔP from jump
+RAMPJ,RAMPJ slope=1.5x+ D=-500 base=3000 f=50.03 nz=lf ts=2.350,truth,2.3502124945879626,-500,found,-501.5123458471594,True,Uncertain: next candidate too close; unsteady pre-window; ΔP from jump
+RAMPJ,RAMPJ slope=1.5x+ D=-500 base=3000 f=50.03 nz=lf ts=2.350,row,2.342433333333333,nan,ok,-501.5123458471594,nan,Uncertain: next candidate too close; unsteady pre-window; ΔP from jump
+RAMPJ,RAMPJ slope=2.0x- D=15 base=50 f=59.98 nz=none ts=1.903,truth,1.9032253685684684,15,found,15.000069546813734,True,Uncertain: next candidate too close; background ramp; unsteady pre-window; ΔP from jump
+RAMPJ,RAMPJ slope=2.0x- D=15 base=50 f=59.98 nz=none ts=1.903,row,1.8887,nan,ok,15.000069546813734,nan,Uncertain: next candidate too close; background ramp; unsteady pre-window; ΔP from jump
+RAMPJ,RAMPJ slope=2.0x+ D=15 base=50 f=50.03 nz=white ts=2.659,truth,2.6593067528909695,15,found,15.726920839410667,True,Uncertain: next candidate too close; background ramp; unsteady pre-window; possible multiple switches within the transition; ΔP from jump
+RAMPJ,RAMPJ slope=2.0x+ D=15 base=50 f=50.03 nz=white ts=2.659,row,2.6435,nan,ok,15.726920839410667,nan,Uncertain: next candidate too close; background ramp; unsteady pre-window; possible multiple switches within the transition; ΔP from jump
+RAMPJ,RAMPJ slope=2.0x- D=-15 base=50 f=59.98 nz=flicker+white ts=2.982,truth,2.9817205469546546,-15,found,-14.528244174907798,True,Uncertain: background ramp; unsteady pre-window; unsteady post-window; ΔP from jump
+RAMPJ,RAMPJ slope=2.0x- D=-15 base=50 f=59.98 nz=flicker+white ts=2.982,row,2.9785,nan,ok,-14.528244174907798,nan,Uncertain: background ramp; unsteady pre-window; unsteady post-window; ΔP from jump
+RAMPJ,RAMPJ slope=2.0x+ D=-15 base=50 f=50.03 nz=lf ts=2.440,truth,2.440215626303306,-15,found,-15.023435370359067,True,Uncertain: next candidate too close; background ramp; unsteady pre-window; ΔP from jump
+RAMPJ,RAMPJ slope=2.0x+ D=-15 base=50 f=50.03 nz=lf ts=2.440,row,2.4265666666666665,nan,ok,-15.023435370359067,nan,Uncertain: next candidate too close; background ramp; unsteady pre-window; ΔP from jump
+RAMPJ,RAMPJ slope=2.0x- D=15 base=600 f=59.98 nz=none ts=3.202,truth,3.202065978141771,15,found,15.000012319476127,True,Uncertain: next candidate too close; background ramp; unsteady pre-window; ΔP from jump
+RAMPJ,RAMPJ slope=2.0x- D=15 base=600 f=59.98 nz=none ts=3.202,row,3.185566666666667,nan,ok,15.000012319476127,nan,Uncertain: next candidate too close; background ramp; unsteady pre-window; ΔP from jump
+RAMPJ,RAMPJ slope=2.0x+ D=15 base=600 f=50.03 nz=white ts=3.342,truth,3.341694187023432,15,found,14.987438479960929,True,Uncertain: background ramp; unsteady pre-window; unsteady post-window; ΔP from jump
+RAMPJ,RAMPJ slope=2.0x+ D=15 base=600 f=50.03 nz=white ts=3.342,row,3.3311333333333333,nan,ok,14.987438479960929,nan,Uncertain: background ramp; unsteady pre-window; unsteady post-window; ΔP from jump
+RAMPJ,RAMPJ slope=2.0x- D=-15 base=600 f=59.98 nz=flicker+white ts=1.716,truth,1.715572210029654,-15,found,-16.28825471254015,True,Uncertain: background ramp; unsteady pre-window; unsteady post-window; ΔP from jump
+RAMPJ,RAMPJ slope=2.0x- D=-15 base=600 f=59.98 nz=flicker+white ts=1.716,row,1.6865666666666668,nan,ok,-16.28825471254015,nan,Uncertain: background ramp; unsteady pre-window; unsteady post-window; ΔP from jump
+RAMPJ,RAMPJ slope=2.0x+ D=-15 base=600 f=50.03 nz=lf ts=2.942,truth,2.9415673500546244,-15,found,-14.963853167715001,True,Uncertain: next candidate too close; background ramp; unsteady pre-window; ΔP from jump
+RAMPJ,RAMPJ slope=2.0x+ D=-15 base=600 f=50.03 nz=lf ts=2.942,row,2.9315,nan,ok,-14.963853167715001,nan,Uncertain: next candidate too close; background ramp; unsteady pre-window; ΔP from jump
+RAMPJ,RAMPJ slope=2.0x- D=15 base=1500 f=59.98 nz=none ts=2.865,truth,2.8652706675977226,15,lost,nan,nan,
+RAMPJ,RAMPJ slope=2.0x+ D=15 base=1500 f=50.03 nz=white ts=3.732,truth,3.7318248277526282,15,lost,nan,nan,
+RAMPJ,RAMPJ slope=2.0x- D=-15 base=1500 f=59.98 nz=flicker+white ts=3.022,truth,3.0218087722321867,-15,found,-18.99023681758922,True,Uncertain: background ramp; unsteady pre-window; post-switch level not sustained (inrush plateau or continuing change); ΔP from jump
+RAMPJ,RAMPJ slope=2.0x- D=-15 base=1500 f=59.98 nz=flicker+white ts=3.022,row,3.014266666666667,nan,ok,-18.99023681758922,nan,Uncertain: background ramp; unsteady pre-window; post-switch level not sustained (inrush plateau or continuing change); ΔP from jump
+RAMPJ,RAMPJ slope=2.0x+ D=-15 base=1500 f=50.03 nz=lf ts=2.802,truth,2.8015276049248063,-15,lost,nan,nan,
+RAMPJ,RAMPJ slope=2.0x- D=15 base=3000 f=59.98 nz=none ts=3.028,truth,3.0275907640716735,15,lost,nan,nan,
+RAMPJ,RAMPJ slope=2.0x+ D=15 base=3000 f=50.03 nz=white ts=3.553,truth,3.55317995738032,15,lost,nan,nan,
+RAMPJ,RAMPJ slope=2.0x- D=-15 base=3000 f=59.98 nz=flicker+white ts=1.641,truth,1.6410517710817938,-15,found,35.61814275962888,False,Uncertain: background ramp; unsteady pre-window; ΔP from jump
+RAMPJ,RAMPJ slope=2.0x- D=-15 base=3000 f=59.98 nz=flicker+white ts=1.641,row,1.6107333333333334,nan,ok,35.61814275962888,nan,Uncertain: background ramp; unsteady pre-window; ΔP from jump
+RAMPJ,RAMPJ slope=2.0x+ D=-15 base=3000 f=50.03 nz=lf ts=2.694,truth,2.6935606140845856,-15,lost,nan,nan,
+RAMPJ,RAMPJ slope=2.0x- D=40 base=50 f=59.98 nz=none ts=1.760,truth,1.7600185617657917,40,found,40.00019502081085,True,Uncertain: next candidate too close; background ramp; unsteady pre-window; ΔP from jump
+RAMPJ,RAMPJ slope=2.0x- D=40 base=50 f=59.98 nz=none ts=1.760,row,1.7433666666666667,nan,ok,40.00019502081085,nan,Uncertain: next candidate too close; background ramp; unsteady pre-window; ΔP from jump
+RAMPJ,RAMPJ slope=2.0x+ D=40 base=50 f=50.03 nz=white ts=1.931,truth,1.9311946602060717,40,found,39.83886366940405,True,Uncertain: background ramp; unsteady pre-window; unsteady post-window; ΔP from jump
+RAMPJ,RAMPJ slope=2.0x+ D=40 base=50 f=50.03 nz=white ts=1.931,row,1.9150333333333334,nan,ok,39.83886366940405,nan,Uncertain: background ramp; unsteady pre-window; unsteady post-window; ΔP from jump
+RAMPJ,RAMPJ slope=2.0x- D=-40 base=50 f=59.98 nz=flicker+white ts=3.149,truth,3.1493296259209167,-40,found,-39.98842112194461,True,Uncertain: background ramp; unsteady pre-window; unsteady post-window; ΔP from jump
+RAMPJ,RAMPJ slope=2.0x- D=-40 base=50 f=59.98 nz=flicker+white ts=3.149,row,3.1348,nan,ok,-39.98842112194461,nan,Uncertain: background ramp; unsteady pre-window; unsteady post-window; ΔP from jump
+RAMPJ,RAMPJ slope=2.0x+ D=-40 base=50 f=50.03 nz=lf ts=1.936,truth,1.9362623802327437,-40,found,-40.02847369727985,True,Uncertain: background ramp; unsteady pre-window; unsteady post-window; ΔP from jump
+RAMPJ,RAMPJ slope=2.0x+ D=-40 base=50 f=50.03 nz=lf ts=1.936,row,1.9403666666666666,nan,ok,-40.02847369727985,nan,Uncertain: background ramp; unsteady pre-window; unsteady post-window; ΔP from jump
+RAMPJ,RAMPJ slope=2.0x- D=40 base=600 f=59.98 nz=none ts=3.130,truth,3.1297978809622946,40,found,40.0002435176749,True,Uncertain: next candidate too close; background ramp; unsteady pre-window; ΔP from jump
+RAMPJ,RAMPJ slope=2.0x- D=40 base=600 f=59.98 nz=none ts=3.130,row,3.1207,nan,ok,40.0002435176749,nan,Uncertain: next candidate too close; background ramp; unsteady pre-window; ΔP from jump
+RAMPJ,RAMPJ slope=2.0x+ D=40 base=600 f=50.03 nz=white ts=3.562,truth,3.561914245815483,40,found,40.01509023845654,True,Uncertain: next candidate too close; background ramp; unsteady pre-window; ΔP from jump
+RAMPJ,RAMPJ slope=2.0x+ D=40 base=600 f=50.03 nz=white ts=3.562,row,3.547633333333333,nan,ok,40.01509023845654,nan,Uncertain: next candidate too close; background ramp; unsteady pre-window; ΔP from jump
+RAMPJ,RAMPJ slope=2.0x- D=-40 base=600 f=59.98 nz=flicker+white ts=1.989,truth,1.9886250130714531,-40,found,-42.60820766204267,True,Uncertain: next candidate too close; background ramp; unsteady pre-window; ΔP from jump
+RAMPJ,RAMPJ slope=2.0x- D=-40 base=600 f=59.98 nz=flicker+white ts=1.989,row,1.9890333333333334,nan,ok,-42.60820766204267,nan,Uncertain: next candidate too close; background ramp; unsteady pre-window; ΔP from jump
+RAMPJ,RAMPJ slope=2.0x+ D=-40 base=600 f=50.03 nz=lf ts=3.487,truth,3.487444661506885,-40,found,-39.647728642138304,True,Uncertain: background ramp; unsteady pre-window; ΔP from jump
+RAMPJ,RAMPJ slope=2.0x+ D=-40 base=600 f=50.03 nz=lf ts=3.487,row,3.4969,nan,ok,-39.647728642138304,nan,Uncertain: background ramp; unsteady pre-window; ΔP from jump
+RAMPJ,RAMPJ slope=2.0x- D=40 base=1500 f=59.98 nz=none ts=3.466,truth,3.4664651627496768,40,found,39.999912929698894,True,Uncertain: next candidate too close; background ramp; ΔP from jump
+RAMPJ,RAMPJ slope=2.0x- D=40 base=1500 f=59.98 nz=none ts=3.466,row,3.4512,nan,ok,39.999912929698894,nan,Uncertain: next candidate too close; background ramp; ΔP from jump
+RAMPJ,RAMPJ slope=2.0x+ D=40 base=1500 f=50.03 nz=white ts=2.793,truth,2.793271025049673,40,found,39.97992996917719,True,Uncertain: background ramp; unsteady pre-window; unsteady post-window; ΔP from jump
+RAMPJ,RAMPJ slope=2.0x+ D=40 base=1500 f=50.03 nz=white ts=2.793,row,2.7894666666666668,nan,ok,39.97992996917719,nan,Uncertain: background ramp; unsteady pre-window; unsteady post-window; ΔP from jump
+RAMPJ,RAMPJ slope=2.0x- D=-40 base=1500 f=59.98 nz=flicker+white ts=2.437,truth,2.4370306291539126,-40,found,-39.49561158708548,True,Uncertain: next candidate too close; background ramp; unsteady pre-window; ΔP from jump
+RAMPJ,RAMPJ slope=2.0x- D=-40 base=1500 f=59.98 nz=flicker+white ts=2.437,row,2.423766666666667,nan,ok,-39.49561158708548,nan,Uncertain: next candidate too close; background ramp; unsteady pre-window; ΔP from jump
+RAMPJ,RAMPJ slope=2.0x+ D=-40 base=1500 f=50.03 nz=lf ts=2.273,truth,2.272694210101929,-40,found,-39.88461841866888,True,Uncertain: next candidate too close; background ramp; unsteady pre-window; ΔP from jump
+RAMPJ,RAMPJ slope=2.0x+ D=-40 base=1500 f=50.03 nz=lf ts=2.273,row,2.263733333333333,nan,ok,-39.88461841866888,nan,Uncertain: next candidate too close; background ramp; unsteady pre-window; ΔP from jump
+RAMPJ,RAMPJ slope=2.0x- D=40 base=3000 f=59.98 nz=none ts=1.864,truth,1.863618624361845,40,found,39.99991322950564,True,"Uncertain: background ramp; post-switch level not sustained (inrush plateau or continuing change); level change below minimum ΔP (spike, cancelling switches, or a jump at the noise limit); ΔP from jump"
+RAMPJ,RAMPJ slope=2.0x- D=40 base=3000 f=59.98 nz=none ts=1.864,row,1.8568,nan,ok,39.99991322950564,nan,"Uncertain: background ramp; post-switch level not sustained (inrush plateau or continuing change); level change below minimum ΔP (spike, cancelling switches, or a jump at the noise limit); ΔP from jump"
+RAMPJ,RAMPJ slope=2.0x+ D=40 base=3000 f=50.03 nz=white ts=2.941,truth,2.941262581729314,40,lost,nan,nan,
+RAMPJ,RAMPJ slope=2.0x- D=-40 base=3000 f=59.98 nz=flicker+white ts=3.565,truth,3.5649539137757698,-40,found,-35.89601368014337,True,Uncertain: background ramp; post-switch level not sustained (inrush plateau or continuing change); ΔP from jump
+RAMPJ,RAMPJ slope=2.0x- D=-40 base=3000 f=59.98 nz=flicker+white ts=3.565,extra,3.127266666666667,nan,ok,32.24825021512379,nan,Uncertain: next candidate too close; background ramp; ΔP from jump
+RAMPJ,RAMPJ slope=2.0x- D=-40 base=3000 f=59.98 nz=flicker+white ts=3.565,row,3.5440666666666667,nan,ok,-35.89601368014337,nan,Uncertain: background ramp; post-switch level not sustained (inrush plateau or continuing change); ΔP from jump
+RAMPJ,RAMPJ slope=2.0x+ D=-40 base=3000 f=50.03 nz=lf ts=2.061,truth,2.0610082965077803,-40,found,-40.37581223967982,True,"Uncertain: background ramp; level change below minimum ΔP (spike, cancelling switches, or a jump at the noise limit); ΔP from jump"
+RAMPJ,RAMPJ slope=2.0x+ D=-40 base=3000 f=50.03 nz=lf ts=2.061,row,2.0617666666666667,nan,ok,-40.37581223967982,nan,"Uncertain: background ramp; level change below minimum ΔP (spike, cancelling switches, or a jump at the noise limit); ΔP from jump"
+RAMPJ,RAMPJ slope=2.0x- D=120 base=50 f=59.98 nz=none ts=2.616,truth,2.6159513261909897,120,found,119.99977538528213,True,Uncertain: next candidate too close; background ramp; unsteady pre-window; ΔP from jump
+RAMPJ,RAMPJ slope=2.0x- D=120 base=50 f=59.98 nz=none ts=2.616,row,2.6053333333333333,nan,ok,119.99977538528213,nan,Uncertain: next candidate too close; background ramp; unsteady pre-window; ΔP from jump
+RAMPJ,RAMPJ slope=2.0x+ D=120 base=50 f=50.03 nz=white ts=2.755,truth,2.7548339959304244,120,found,119.97699558258569,True,Uncertain: next candidate too close; background ramp; unsteady pre-window; ΔP from jump
+RAMPJ,RAMPJ slope=2.0x+ D=120 base=50 f=50.03 nz=white ts=2.755,row,2.7415,nan,ok,119.97699558258569,nan,Uncertain: next candidate too close; background ramp; unsteady pre-window; ΔP from jump
+RAMPJ,RAMPJ slope=2.0x- D=-120 base=50 f=59.98 nz=flicker+white ts=2.321,truth,2.3213855987524563,-120,found,-119.98812973167367,True,Uncertain: background ramp; unsteady pre-window; unsteady post-window; ΔP from jump
+RAMPJ,RAMPJ slope=2.0x- D=-120 base=50 f=59.98 nz=flicker+white ts=2.321,row,2.294233333333333,nan,ok,-119.98812973167367,nan,Uncertain: background ramp; unsteady pre-window; unsteady post-window; ΔP from jump
+RAMPJ,RAMPJ slope=2.0x+ D=-120 base=50 f=50.03 nz=lf ts=3.568,truth,3.567792844902311,-120,found,-119.99013737922047,True,Uncertain: background ramp; unsteady pre-window; unsteady post-window; ΔP from jump
+RAMPJ,RAMPJ slope=2.0x+ D=-120 base=50 f=50.03 nz=lf ts=3.568,row,3.5540333333333334,nan,ok,-119.99013737922047,nan,Uncertain: background ramp; unsteady pre-window; unsteady post-window; ΔP from jump
+RAMPJ,RAMPJ slope=2.0x- D=120 base=600 f=59.98 nz=none ts=3.171,truth,3.1711433629732095,120,found,120.00054330071703,True,Uncertain: next candidate too close; background ramp; unsteady pre-window; ΔP from jump
+RAMPJ,RAMPJ slope=2.0x- D=120 base=600 f=59.98 nz=none ts=3.171,row,3.1555333333333335,nan,ok,120.00054330071703,nan,Uncertain: next candidate too close; background ramp; unsteady pre-window; ΔP from jump
+RAMPJ,RAMPJ slope=2.0x+ D=120 base=600 f=50.03 nz=white ts=2.539,truth,2.538774741393174,120,found,119.88398759060897,True,Uncertain: next candidate too close; background ramp; unsteady pre-window; ΔP from jump
+RAMPJ,RAMPJ slope=2.0x+ D=120 base=600 f=50.03 nz=white ts=2.539,row,2.5246666666666666,nan,ok,119.88398759060897,nan,Uncertain: next candidate too close; background ramp; unsteady pre-window; ΔP from jump
+RAMPJ,RAMPJ slope=2.0x- D=-120 base=600 f=59.98 nz=flicker+white ts=2.404,truth,2.4041056932745137,-120,found,-120.77534871217063,True,Uncertain: background ramp; unsteady pre-window; unsteady post-window; ΔP from jump
+RAMPJ,RAMPJ slope=2.0x- D=-120 base=600 f=59.98 nz=flicker+white ts=2.404,row,2.3567,nan,ok,-120.77534871217063,nan,Uncertain: background ramp; unsteady pre-window; unsteady post-window; ΔP from jump
+RAMPJ,RAMPJ slope=2.0x+ D=-120 base=600 f=50.03 nz=lf ts=1.939,truth,1.938981671255949,-120,found,-120.36241784055619,True,Uncertain: background ramp; unsteady pre-window; unsteady post-window; ΔP from jump
+RAMPJ,RAMPJ slope=2.0x+ D=-120 base=600 f=50.03 nz=lf ts=1.939,row,1.9360333333333333,nan,ok,-120.36241784055619,nan,Uncertain: background ramp; unsteady pre-window; unsteady post-window; ΔP from jump
+RAMPJ,RAMPJ slope=2.0x- D=120 base=1500 f=59.98 nz=none ts=1.934,truth,1.93422808654436,120,found,119.99993829454957,True,Uncertain: next candidate too close; background ramp; unsteady pre-window; ΔP from jump
+RAMPJ,RAMPJ slope=2.0x- D=120 base=1500 f=59.98 nz=none ts=1.934,row,1.9229333333333334,nan,ok,119.99993829454957,nan,Uncertain: next candidate too close; background ramp; unsteady pre-window; ΔP from jump
+RAMPJ,RAMPJ slope=2.0x+ D=120 base=1500 f=50.03 nz=white ts=2.719,truth,2.7191250382544707,120,found,120.23334499218913,True,Uncertain: next candidate too close; background ramp; unsteady pre-window; ΔP from jump
+RAMPJ,RAMPJ slope=2.0x+ D=120 base=1500 f=50.03 nz=white ts=2.719,row,2.7169,nan,ok,120.23334499218913,nan,Uncertain: next candidate too close; background ramp; unsteady pre-window; ΔP from jump
+RAMPJ,RAMPJ slope=2.0x- D=-120 base=1500 f=59.98 nz=flicker+white ts=1.888,truth,1.8882922324417486,-120,found,-123.19307137163901,True,Uncertain: next candidate too close; background ramp; ΔP from jump
+RAMPJ,RAMPJ slope=2.0x- D=-120 base=1500 f=59.98 nz=flicker+white ts=1.888,row,1.8753333333333333,nan,ok,-123.19307137163901,nan,Uncertain: next candidate too close; background ramp; ΔP from jump
+RAMPJ,RAMPJ slope=2.0x- D=-120 base=1500 f=59.98 nz=flicker+white ts=1.888,extra,4.459533333333333,nan,ok,16.189312467094624,nan,Uncertain: background ramp; unsteady pre-window; ΔP from jump
+RAMPJ,RAMPJ slope=2.0x+ D=-120 base=1500 f=50.03 nz=lf ts=3.069,truth,3.068909998317949,-120,found,-119.19036073401867,True,Uncertain: background ramp; ΔP from jump
+RAMPJ,RAMPJ slope=2.0x+ D=-120 base=1500 f=50.03 nz=lf ts=3.069,row,3.0639333333333334,nan,ok,-119.19036073401867,nan,Uncertain: background ramp; ΔP from jump
+RAMPJ,RAMPJ slope=2.0x- D=120 base=3000 f=59.98 nz=none ts=2.652,truth,2.652224638002399,120,found,120.00003455778824,True,Uncertain: background ramp; ΔP from jump
+RAMPJ,RAMPJ slope=2.0x- D=120 base=3000 f=59.98 nz=none ts=2.652,row,2.6397333333333335,nan,ok,120.00003455778824,nan,Uncertain: background ramp; ΔP from jump
+RAMPJ,RAMPJ slope=2.0x+ D=120 base=3000 f=50.03 nz=white ts=3.688,truth,3.688297612116202,120,found,119.4250775445189,True,Uncertain: background ramp; ΔP from jump
+RAMPJ,RAMPJ slope=2.0x+ D=120 base=3000 f=50.03 nz=white ts=3.688,row,3.6698,nan,ok,119.4250775445189,nan,Uncertain: background ramp; ΔP from jump
+RAMPJ,RAMPJ slope=2.0x- D=-120 base=3000 f=59.98 nz=flicker+white ts=2.230,truth,2.230085926469674,-120,found,-140.96504948544634,True,Uncertain: next candidate too close; background ramp; ΔP from jump
+RAMPJ,RAMPJ slope=2.0x- D=-120 base=3000 f=59.98 nz=flicker+white ts=2.230,row,2.254766666666667,nan,ok,-140.96504948544634,nan,Uncertain: next candidate too close; background ramp; ΔP from jump
+RAMPJ,RAMPJ slope=2.0x+ D=-120 base=3000 f=50.03 nz=lf ts=1.822,truth,1.8218396719804486,-120,found,-119.43726227063053,True,Uncertain: background ramp; ΔP from jump
+RAMPJ,RAMPJ slope=2.0x+ D=-120 base=3000 f=50.03 nz=lf ts=1.822,row,1.8146333333333333,nan,ok,-119.43726227063053,nan,Uncertain: background ramp; ΔP from jump
+RAMPJ,RAMPJ slope=2.0x- D=500 base=50 f=59.98 nz=none ts=3.096,truth,3.0955424331216492,500,found,500.00237512516645,True,Uncertain: background ramp; unsteady pre-window; unsteady post-window; ΔP from jump
+RAMPJ,RAMPJ slope=2.0x- D=500 base=50 f=59.98 nz=none ts=3.096,row,3.091666666666667,nan,ok,500.00237512516645,nan,Uncertain: background ramp; unsteady pre-window; unsteady post-window; ΔP from jump
+RAMPJ,RAMPJ slope=2.0x+ D=500 base=50 f=50.03 nz=white ts=2.703,truth,2.702595033487908,500,found,500.23539608004535,True,Uncertain: background ramp; unsteady pre-window; unsteady post-window; ΔP from jump
+RAMPJ,RAMPJ slope=2.0x+ D=500 base=50 f=50.03 nz=white ts=2.703,row,2.6841,nan,ok,500.23539608004535,nan,Uncertain: background ramp; unsteady pre-window; unsteady post-window; ΔP from jump
+RAMPJ,RAMPJ slope=2.0x- D=-500 base=50 f=59.98 nz=flicker+white ts=3.001,truth,3.0009271568356795,-500,found,-500.564078479665,True,Uncertain: background ramp; unsteady pre-window; unsteady post-window; ΔP from jump
+RAMPJ,RAMPJ slope=2.0x- D=-500 base=50 f=59.98 nz=flicker+white ts=3.001,row,2.9667,nan,ok,-500.564078479665,nan,Uncertain: background ramp; unsteady pre-window; unsteady post-window; ΔP from jump
+RAMPJ,RAMPJ slope=2.0x+ D=-500 base=50 f=50.03 nz=lf ts=2.530,truth,2.529731804060892,-500,found,-499.9858214188713,True,Uncertain: background ramp; unsteady pre-window; unsteady post-window; ΔP from jump
+RAMPJ,RAMPJ slope=2.0x+ D=-500 base=50 f=50.03 nz=lf ts=2.530,row,2.4858666666666664,nan,ok,-499.9858214188713,nan,Uncertain: background ramp; unsteady pre-window; unsteady post-window; ΔP from jump
+RAMPJ,RAMPJ slope=2.0x- D=500 base=600 f=59.98 nz=none ts=2.251,truth,2.251039267088689,500,found,499.99963039609986,True,Uncertain: next candidate too close; background ramp; unsteady pre-window; ΔP from jump
+RAMPJ,RAMPJ slope=2.0x- D=500 base=600 f=59.98 nz=none ts=2.251,row,2.239333333333333,nan,ok,499.99963039609986,nan,Uncertain: next candidate too close; background ramp; unsteady pre-window; ΔP from jump
+RAMPJ,RAMPJ slope=2.0x+ D=500 base=600 f=50.03 nz=white ts=2.536,truth,2.536146341047248,500,found,500.4213719403799,True,Uncertain: next candidate too close; background ramp; unsteady pre-window; ΔP from jump
+RAMPJ,RAMPJ slope=2.0x+ D=500 base=600 f=50.03 nz=white ts=2.536,row,2.5338333333333334,nan,ok,500.4213719403799,nan,Uncertain: next candidate too close; background ramp; unsteady pre-window; ΔP from jump
+RAMPJ,RAMPJ slope=2.0x- D=-500 base=600 f=59.98 nz=flicker+white ts=2.463,truth,2.4632186733612915,-500,found,-498.4748251219853,True,Uncertain: next candidate too close; background ramp; unsteady pre-window; ΔP from jump
+RAMPJ,RAMPJ slope=2.0x- D=-500 base=600 f=59.98 nz=flicker+white ts=2.463,row,2.4588666666666668,nan,ok,-498.4748251219853,nan,Uncertain: next candidate too close; background ramp; unsteady pre-window; ΔP from jump
+RAMPJ,RAMPJ slope=2.0x+ D=-500 base=600 f=50.03 nz=lf ts=2.056,truth,2.055977112548576,-500,found,-500.00359726403394,True,Uncertain: background ramp; unsteady pre-window; unsteady post-window; ΔP from jump
+RAMPJ,RAMPJ slope=2.0x+ D=-500 base=600 f=50.03 nz=lf ts=2.056,row,2.0557666666666665,nan,ok,-500.00359726403394,nan,Uncertain: background ramp; unsteady pre-window; unsteady post-window; ΔP from jump
+RAMPJ,RAMPJ slope=2.0x- D=500 base=1500 f=59.98 nz=none ts=3.161,truth,3.161211360560883,500,found,500.000226898293,True,Uncertain: next candidate too close; background ramp; unsteady pre-window; ΔP from jump
+RAMPJ,RAMPJ slope=2.0x- D=500 base=1500 f=59.98 nz=none ts=3.161,row,3.1585666666666667,nan,ok,500.000226898293,nan,Uncertain: next candidate too close; background ramp; unsteady pre-window; ΔP from jump
+RAMPJ,RAMPJ slope=2.0x+ D=500 base=1500 f=50.03 nz=white ts=1.948,truth,1.9478607875521994,500,found,499.84354947024167,True,Uncertain: background ramp; unsteady pre-window; ΔP from jump
+RAMPJ,RAMPJ slope=2.0x+ D=500 base=1500 f=50.03 nz=white ts=1.948,row,1.9062333333333332,nan,ok,499.84354947024167,nan,Uncertain: background ramp; unsteady pre-window; ΔP from jump
+RAMPJ,RAMPJ slope=2.0x- D=-500 base=1500 f=59.98 nz=flicker+white ts=1.933,truth,1.9325385010998515,-500,found,-500.71347083008095,True,Uncertain: next candidate too close; background ramp; ΔP from jump
+RAMPJ,RAMPJ slope=2.0x- D=-500 base=1500 f=59.98 nz=flicker+white ts=1.933,row,1.9186,nan,ok,-500.71347083008095,nan,Uncertain: next candidate too close; background ramp; ΔP from jump
+RAMPJ,RAMPJ slope=2.0x+ D=-500 base=1500 f=50.03 nz=lf ts=2.379,truth,2.3793716271653547,-500,found,-500.860745097601,True,Uncertain: background ramp; unsteady pre-window; ΔP from jump
+RAMPJ,RAMPJ slope=2.0x+ D=-500 base=1500 f=50.03 nz=lf ts=2.379,row,2.3629,nan,ok,-500.860745097601,nan,Uncertain: background ramp; unsteady pre-window; ΔP from jump
+RAMPJ,RAMPJ slope=2.0x- D=500 base=3000 f=59.98 nz=none ts=2.082,truth,2.081562144453769,500,found,499.9995985003143,True,Uncertain: background ramp; ΔP from jump
+RAMPJ,RAMPJ slope=2.0x- D=500 base=3000 f=59.98 nz=none ts=2.082,row,2.0841,nan,ok,499.9995985003143,nan,Uncertain: background ramp; ΔP from jump
+RAMPJ,RAMPJ slope=2.0x+ D=500 base=3000 f=50.03 nz=white ts=3.674,truth,3.6742748845632858,500,found,499.20919141214654,True,Uncertain: background ramp; ΔP from jump
+RAMPJ,RAMPJ slope=2.0x+ D=500 base=3000 f=50.03 nz=white ts=3.674,row,3.6391666666666667,nan,ok,499.20919141214654,nan,Uncertain: background ramp; ΔP from jump
+RAMPJ,RAMPJ slope=2.0x- D=-500 base=3000 f=59.98 nz=flicker+white ts=2.080,truth,2.080482963268502,-500,found,-501.3217153800683,True,Uncertain: next candidate too close; background ramp; ΔP from jump
+RAMPJ,RAMPJ slope=2.0x- D=-500 base=3000 f=59.98 nz=flicker+white ts=2.080,row,2.0680666666666667,nan,ok,-501.3217153800683,nan,Uncertain: next candidate too close; background ramp; ΔP from jump
+RAMPJ,RAMPJ slope=2.0x+ D=-500 base=3000 f=50.03 nz=lf ts=3.598,truth,3.5978856842804197,-500,found,-500.4414257418566,True,Uncertain: background ramp; ΔP from jump
+RAMPJ,RAMPJ slope=2.0x+ D=-500 base=3000 f=50.03 nz=lf ts=3.598,row,3.5936333333333335,nan,ok,-500.4414257418566,nan,Uncertain: background ramp; ΔP from jump

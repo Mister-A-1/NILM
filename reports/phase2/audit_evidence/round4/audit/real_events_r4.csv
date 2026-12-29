@@ -1,0 +1,29 @@
+recording,Appliance ID,Timestamp (s),Event,dP (W),dQ (var),dIrms (A),Status
+1877,Unassigned,1.3579,ON,51.5,12.06,0.4336,Verified
+1877,Unassigned,2.9421,ON,67.93,16.7,0.5823,Verified
+1877,Unassigned,5.677,OFF,-48.6,-11.59,-0.4101,Verified
+1877,Unassigned,7.1111,OFF,-43.67,1,-0.3582,Verified
+1877,SUMMARY,4,4 / 0,7,,,
+1878,Unassigned,1.224,ON,51.12,11.62,0.4297,Verified
+1878,Unassigned,2.9916,ON,482.12,17.31,4.1961,Uncertain: transient after switch (inrush or another switch; ΔP = settled change); unsteady post-window
+1878,Unassigned,5.643,OFF,-472.43,-15.24,-4.1043,Verified
+1878,Unassigned,6.8102,OFF,-46.38,-9.42,-0.3878,Verified
+1878,SUMMARY,4,3 / 1,5,,,
+2000,Unassigned,1.6407,ON,373.46,-33.85,3.1945,Verified
+2000,Unassigned,4.3741,ON,46.39,11.55,0.3824,Uncertain: transient after switch (inrush or another switch; ΔP = settled change); unsteady post-window; contains another switch during settling (split)
+2000,Unassigned,4.5074,ON,14.79,-0.07,0.1518,Uncertain: switch inside transition of previous candidate
+2000,Unassigned,8.274,ON,62.93,-6.73,0.5712,Verified
+2000,Unassigned,11.7238,OFF,-356.8,30.82,-3.0913,Uncertain: unsettled transition (possible multiple steps)
+2000,Unassigned,14.3569,OFF,-57.84,-8.06,-0.4605,Verified
+2000,Unassigned,16.4401,OFF,-61.05,7.67,-0.5506,Verified
+2000,SUMMARY,7,4 / 3,8,,,
+2200,Unassigned,1.728,ON,375.67,-34.13,3.1991,Verified
+2200,Unassigned,4.9299,ON,45.53,13.47,0.3917,Verified
+2200,Unassigned,8.0819,OFF,-42.58,-11.06,-0.3658,Verified
+2200,Unassigned,9.8831,OFF,-368.74,34.27,-3.1333,Uncertain: near boundary
+2200,SUMMARY,4,3 / 1,5,,,
+2452,Unassigned,1.5408,ON,523.6,-45.75,4.5311,Verified
+2452,Unassigned,6.8416,OFF,-523.07,45.76,-4.5165,Verified
+2452,Unassigned,10.9423,ON,16.09,-2.7,0.1251,Verified
+2452,Unassigned,13.893,OFF,-17.26,0.78,-0.1395,Verified
+2452,SUMMARY,4,4 / 0,5,,,

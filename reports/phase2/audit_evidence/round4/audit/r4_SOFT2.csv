@@ -1,0 +1,271 @@
+fam,case,kind,t,true_dp,outcome,dp,sign_ok,status
+SOFT2,SOFT2 base=1200 dur=0.12 P=-30 lin mode=off_white,truth,2.367148764754104,-30,found,-29.9443692736902,True,Uncertain: soft transition over 8 cycles
+SOFT2,SOFT2 base=1200 dur=0.12 P=-30 lin mode=off_white,row,2.356866666666667,nan,ok,-29.9443692736902,nan,Uncertain: soft transition over 8 cycles
+SOFT2,SOFT2 base=1200 dur=0.12 P=30 lin mode=on_weakflicker,truth,2.3038194789219735,30,found,29.81855743746246,True,Uncertain: soft transition over 7 cycles
+SOFT2,SOFT2 base=1200 dur=0.12 P=30 lin mode=on_weakflicker,row,2.3089333333333335,nan,ok,29.81855743746246,nan,Uncertain: soft transition over 7 cycles
+SOFT2,SOFT2 base=1200 dur=0.12 P=-30 smooth mode=off_white,truth,2.4622834577018002,-30,found,-30.10608636650386,True,Uncertain: possible multiple switches within the transition
+SOFT2,SOFT2 base=1200 dur=0.12 P=-30 smooth mode=off_white,row,2.4798,nan,ok,-30.10608636650386,nan,Uncertain: possible multiple switches within the transition
+SOFT2,SOFT2 base=1200 dur=0.12 P=30 smooth mode=on_weakflicker,truth,2.485254020505686,30,lost,nan,nan,
+SOFT2,SOFT2 base=1200 dur=0.12 P=-150 lin mode=off_white,truth,2.3611457395660604,-150,found,-150.05733347384967,True,Uncertain: soft transition over 8 cycles
+SOFT2,SOFT2 base=1200 dur=0.12 P=-150 lin mode=off_white,row,2.3517333333333332,nan,ok,-150.05733347384967,nan,Uncertain: soft transition over 8 cycles
+SOFT2,SOFT2 base=1200 dur=0.12 P=150 lin mode=on_weakflicker,truth,2.240861730052056,150,lost,nan,nan,
+SOFT2,SOFT2 base=1200 dur=0.12 P=-150 smooth mode=off_white,truth,2.37835019006795,-150,found,-149.79894237626422,True,Uncertain: soft transition over 6 cycles
+SOFT2,SOFT2 base=1200 dur=0.12 P=-150 smooth mode=off_white,row,2.3918333333333335,nan,ok,-149.79894237626422,nan,Uncertain: soft transition over 6 cycles
+SOFT2,SOFT2 base=1200 dur=0.12 P=150 smooth mode=on_weakflicker,truth,2.2734169264647255,150,lost,nan,nan,
+SOFT2,SOFT2 base=1200 dur=0.12 P=-600 lin mode=off_white,truth,2.3545386605723757,-600,found,-599.9817829328554,True,Uncertain: soft transition over 8 cycles
+SOFT2,SOFT2 base=1200 dur=0.12 P=-600 lin mode=off_white,row,2.3453333333333335,nan,ok,-599.9817829328554,nan,Uncertain: soft transition over 8 cycles
+SOFT2,SOFT2 base=1200 dur=0.12 P=600 lin mode=on_weakflicker,truth,2.3126813566893865,600,lost,nan,nan,
+SOFT2,SOFT2 base=1200 dur=0.12 P=-600 smooth mode=off_white,truth,2.4868687524366857,-600,found,-600.4609202788442,True,Uncertain: soft transition over 7 cycles
+SOFT2,SOFT2 base=1200 dur=0.12 P=-600 smooth mode=off_white,row,2.4849,nan,ok,-600.4609202788442,nan,Uncertain: soft transition over 7 cycles
+SOFT2,SOFT2 base=1200 dur=0.12 P=600 smooth mode=on_weakflicker,truth,2.4333101008907025,600,lost,nan,nan,
+SOFT2,SOFT2 base=1200 dur=0.2 P=-30 lin mode=off_white,truth,2.3227579230366664,-30,found,-29.83789136905557,True,Uncertain: soft transition over 12 cycles
+SOFT2,SOFT2 base=1200 dur=0.2 P=-30 lin mode=off_white,row,2.313266666666667,nan,ok,-29.83789136905557,nan,Uncertain: soft transition over 12 cycles
+SOFT2,SOFT2 base=1200 dur=0.2 P=30 lin mode=on_weakflicker,truth,2.3138629187920072,30,lost,nan,nan,
+SOFT2,SOFT2 base=1200 dur=0.2 P=-30 smooth mode=off_white,truth,2.485104953380026,-30,found,-29.50133346047278,True,Uncertain: soft transition over 9 cycles
+SOFT2,SOFT2 base=1200 dur=0.2 P=-30 smooth mode=off_white,row,2.5036666666666667,nan,ok,-29.50133346047278,nan,Uncertain: soft transition over 9 cycles
+SOFT2,SOFT2 base=1200 dur=0.2 P=30 smooth mode=on_weakflicker,truth,2.347089314707104,30,lost,nan,nan,
+SOFT2,SOFT2 base=1200 dur=0.2 P=-150 lin mode=off_white,truth,2.4446360284636506,-150,found,-150.13722551862475,True,Uncertain: soft transition over 12 cycles
+SOFT2,SOFT2 base=1200 dur=0.2 P=-150 lin mode=off_white,row,2.4413666666666667,nan,ok,-150.13722551862475,nan,Uncertain: soft transition over 12 cycles
+SOFT2,SOFT2 base=1200 dur=0.2 P=150 lin mode=on_weakflicker,truth,2.222726614369515,150,lost,nan,nan,
+SOFT2,SOFT2 base=1200 dur=0.2 P=-150 smooth mode=off_white,truth,2.316491677094638,-150,found,-149.9970494387967,True,Uncertain: soft transition over 11 cycles
+SOFT2,SOFT2 base=1200 dur=0.2 P=-150 smooth mode=off_white,row,2.3274666666666666,nan,ok,-149.9970494387967,nan,Uncertain: soft transition over 11 cycles
+SOFT2,SOFT2 base=1200 dur=0.2 P=150 smooth mode=on_weakflicker,truth,2.3104803921432864,150,lost,nan,nan,
+SOFT2,SOFT2 base=1200 dur=0.2 P=-600 lin mode=off_white,truth,2.4704601148104772,-600,found,-600.1084157436189,True,Uncertain: soft transition over 13 cycles
+SOFT2,SOFT2 base=1200 dur=0.2 P=-600 lin mode=off_white,row,2.462833333333333,nan,ok,-600.1084157436189,nan,Uncertain: soft transition over 13 cycles
+SOFT2,SOFT2 base=1200 dur=0.2 P=600 lin mode=on_weakflicker,truth,2.411993457699686,600,lost,nan,nan,
+SOFT2,SOFT2 base=1200 dur=0.2 P=-600 smooth mode=off_white,truth,2.4496161444689455,-600,found,-600.1110180246565,True,Uncertain: soft transition over 11 cycles
+SOFT2,SOFT2 base=1200 dur=0.2 P=-600 smooth mode=off_white,row,2.4614,nan,ok,-600.1110180246565,nan,Uncertain: soft transition over 11 cycles
+SOFT2,SOFT2 base=1200 dur=0.2 P=600 smooth mode=on_weakflicker,truth,2.310918442340638,600,lost,nan,nan,
+SOFT2,SOFT2 base=1200 dur=0.3 P=-30 lin mode=off_white,truth,2.4553807668852836,-30,found,-29.919485758965266,True,Uncertain: soft transition over 18 cycles
+SOFT2,SOFT2 base=1200 dur=0.3 P=-30 lin mode=off_white,row,2.445333333333333,nan,ok,-29.919485758965266,nan,Uncertain: soft transition over 18 cycles
+SOFT2,SOFT2 base=1200 dur=0.3 P=30 lin mode=on_weakflicker,truth,2.28798656104111,30,lost,nan,nan,
+SOFT2,SOFT2 base=1200 dur=0.3 P=-30 smooth mode=off_white,truth,2.20955404160684,-30,found,-29.91597017073036,True,Uncertain: soft transition over 12 cycles
+SOFT2,SOFT2 base=1200 dur=0.3 P=-30 smooth mode=off_white,row,2.2592333333333334,nan,ok,-29.91597017073036,nan,Uncertain: soft transition over 12 cycles
+SOFT2,SOFT2 base=1200 dur=0.3 P=30 smooth mode=on_weakflicker,truth,2.3788276215482544,30,lost,nan,nan,
+SOFT2,SOFT2 base=1200 dur=0.3 P=-150 lin mode=off_white,truth,2.262708465428105,-150,found,-150.15004505153502,True,Uncertain: soft transition over 17 cycles
+SOFT2,SOFT2 base=1200 dur=0.3 P=-150 lin mode=off_white,row,2.2699,nan,ok,-150.15004505153502,nan,Uncertain: soft transition over 17 cycles
+SOFT2,SOFT2 base=1200 dur=0.3 P=150 lin mode=on_weakflicker,truth,2.2309337180428823,150,lost,nan,nan,
+SOFT2,SOFT2 base=1200 dur=0.3 P=-150 smooth mode=off_white,truth,2.457111138294429,-150,found,-149.78043514472188,True,Uncertain: soft transition over 15 cycles
+SOFT2,SOFT2 base=1200 dur=0.3 P=-150 smooth mode=off_white,row,2.4802333333333335,nan,ok,-149.78043514472188,nan,Uncertain: soft transition over 15 cycles
+SOFT2,SOFT2 base=1200 dur=0.3 P=150 smooth mode=on_weakflicker,truth,2.3547302360845923,150,lost,nan,nan,
+SOFT2,SOFT2 base=1200 dur=0.3 P=-600 lin mode=off_white,truth,2.402427807641028,-600,found,-599.9876548599618,True,Uncertain: soft transition over 18 cycles
+SOFT2,SOFT2 base=1200 dur=0.3 P=-600 lin mode=off_white,row,2.3981333333333335,nan,ok,-599.9876548599618,nan,Uncertain: soft transition over 18 cycles
+SOFT2,SOFT2 base=1200 dur=0.3 P=600 lin mode=on_weakflicker,truth,2.313204780905779,600,lost,nan,nan,
+SOFT2,SOFT2 base=1200 dur=0.3 P=-600 smooth mode=off_white,truth,2.243805070110729,-600,found,-599.9404195180757,True,Uncertain: soft transition over 17 cycles
+SOFT2,SOFT2 base=1200 dur=0.3 P=-600 smooth mode=off_white,row,2.2507,nan,ok,-599.9404195180757,nan,Uncertain: soft transition over 17 cycles
+SOFT2,SOFT2 base=1200 dur=0.3 P=600 smooth mode=on_weakflicker,truth,2.2388773720017006,600,lost,nan,nan,
+SOFT2,SOFT2 base=1200 dur=0.4 P=-30 lin mode=off_white,truth,2.3663969619915117,-30,found,-30.188412872680146,True,Uncertain: soft transition over 23 cycles
+SOFT2,SOFT2 base=1200 dur=0.4 P=-30 lin mode=off_white,row,2.3644666666666665,nan,ok,-30.188412872680146,nan,Uncertain: soft transition over 23 cycles
+SOFT2,SOFT2 base=1200 dur=0.4 P=30 lin mode=on_weakflicker,truth,2.351808033589001,30,lost,nan,nan,
+SOFT2,SOFT2 base=1200 dur=0.4 P=-30 smooth mode=off_white,truth,2.359525591905007,-30,found,-29.71064615375576,True,Uncertain: soft transition over 16 cycles
+SOFT2,SOFT2 base=1200 dur=0.4 P=-30 smooth mode=off_white,row,2.426066666666667,nan,ok,-29.71064615375576,nan,Uncertain: soft transition over 16 cycles
+SOFT2,SOFT2 base=1200 dur=0.4 P=30 smooth mode=on_weakflicker,truth,2.458161711454234,30,lost,nan,nan,
+SOFT2,SOFT2 base=1200 dur=0.4 P=-150 lin mode=off_white,truth,2.3624955561613885,-150,found,-149.72521835116822,True,Uncertain: soft transition over 24 cycles
+SOFT2,SOFT2 base=1200 dur=0.4 P=-150 lin mode=off_white,row,2.3553,nan,ok,-149.72521835116822,nan,Uncertain: soft transition over 24 cycles
+SOFT2,SOFT2 base=1200 dur=0.4 P=150 lin mode=on_weakflicker,truth,2.3569841039836406,150,lost,nan,nan,
+SOFT2,SOFT2 base=1200 dur=0.4 P=-150 smooth mode=off_white,truth,2.318187860482506,-150,found,-150.08177293048038,True,Uncertain: soft transition over 21 cycles
+SOFT2,SOFT2 base=1200 dur=0.4 P=-150 smooth mode=off_white,row,2.3379,nan,ok,-150.08177293048038,nan,Uncertain: soft transition over 21 cycles
+SOFT2,SOFT2 base=1200 dur=0.4 P=150 smooth mode=on_weakflicker,truth,2.2537655995766954,150,lost,nan,nan,
+SOFT2,SOFT2 base=1200 dur=0.4 P=-600 lin mode=off_white,truth,2.3121353804888245,-600,found,-600.229503322869,True,Uncertain: soft transition over 24 cycles
+SOFT2,SOFT2 base=1200 dur=0.4 P=-600 lin mode=off_white,row,2.3154,nan,ok,-600.229503322869,nan,Uncertain: soft transition over 24 cycles
+SOFT2,SOFT2 base=1200 dur=0.4 P=600 lin mode=on_weakflicker,truth,2.250229814700674,600,lost,nan,nan,
+SOFT2,SOFT2 base=1200 dur=0.4 P=-600 smooth mode=off_white,truth,2.398340220616667,-600,found,-599.8232781260185,True,Uncertain: soft transition over 23 cycles
+SOFT2,SOFT2 base=1200 dur=0.4 P=-600 smooth mode=off_white,row,2.4024,nan,ok,-599.8232781260185,nan,Uncertain: soft transition over 23 cycles
+SOFT2,SOFT2 base=1200 dur=0.4 P=600 smooth mode=on_weakflicker,truth,2.4939304691114033,600,lost,nan,nan,
+SOFT2,SOFT2 base=1200 dur=0.5 P=-30 lin mode=off_white,truth,2.245627578316394,-30,found,-29.75333426717839,True,Uncertain: soft transition over 28 cycles
+SOFT2,SOFT2 base=1200 dur=0.5 P=-30 lin mode=off_white,row,2.2443,nan,ok,-29.75333426717839,nan,Uncertain: soft transition over 28 cycles
+SOFT2,SOFT2 base=1200 dur=0.5 P=30 lin mode=on_weakflicker,truth,2.3464465566112893,30,lost,nan,nan,
+SOFT2,SOFT2 base=1200 dur=0.5 P=-30 smooth mode=off_white,truth,2.2012566098024977,-30,found,-29.675795870484308,True,Uncertain: soft transition over 22 cycles
+SOFT2,SOFT2 base=1200 dur=0.5 P=-30 smooth mode=off_white,row,2.271,nan,ok,-29.675795870484308,nan,Uncertain: soft transition over 22 cycles
+SOFT2,SOFT2 base=1200 dur=0.5 P=30 smooth mode=on_weakflicker,truth,2.2971292272076176,30,lost,nan,nan,
+SOFT2,SOFT2 base=1200 dur=0.5 P=-150 lin mode=off_white,truth,2.38151019271408,-150,found,-150.15458699868122,True,Uncertain: soft transition over 30 cycles
+SOFT2,SOFT2 base=1200 dur=0.5 P=-150 lin mode=off_white,row,2.373866666666667,nan,ok,-150.15458699868122,nan,Uncertain: soft transition over 30 cycles
+SOFT2,SOFT2 base=1200 dur=0.5 P=150 lin mode=on_weakflicker,truth,2.3926937588389543,150,lost,nan,nan,
+SOFT2,SOFT2 base=1200 dur=0.5 P=-150 smooth mode=off_white,truth,2.4863791837744778,-150,found,-150.13067649003892,True,Uncertain: soft transition over 27 cycles
+SOFT2,SOFT2 base=1200 dur=0.5 P=-150 smooth mode=off_white,row,2.5138,nan,ok,-150.13067649003892,nan,Uncertain: soft transition over 27 cycles
+SOFT2,SOFT2 base=1200 dur=0.5 P=150 smooth mode=on_weakflicker,truth,2.3693746123203288,150,lost,nan,nan,
+SOFT2,SOFT2 base=1200 dur=0.5 P=-600 lin mode=off_white,truth,2.483877340654902,-600,found,-600.2711317049836,True,Uncertain: soft transition over 31 cycles
+SOFT2,SOFT2 base=1200 dur=0.5 P=-600 lin mode=off_white,row,2.4720666666666666,nan,ok,-600.2711317049836,nan,Uncertain: soft transition over 31 cycles
+SOFT2,SOFT2 base=1200 dur=0.5 P=600 lin mode=on_weakflicker,truth,2.2789916407736244,600,lost,nan,nan,
+SOFT2,SOFT2 base=1200 dur=0.5 P=-600 smooth mode=off_white,truth,2.493001295014956,-600,found,-600.09082074395,True,Uncertain: soft transition over 28 cycles
+SOFT2,SOFT2 base=1200 dur=0.5 P=-600 smooth mode=off_white,row,2.512366666666667,nan,ok,-600.09082074395,nan,Uncertain: soft transition over 28 cycles
+SOFT2,SOFT2 base=1200 dur=0.5 P=600 smooth mode=on_weakflicker,truth,2.2922008087848584,600,lost,nan,nan,
+SOFT2,SOFT2 base=2500 dur=0.12 P=-30 lin mode=off_white,truth,2.3360395944058268,-30,found,-30.1459853984652,True,Uncertain: soft transition over 7 cycles
+SOFT2,SOFT2 base=2500 dur=0.12 P=-30 lin mode=off_white,row,2.3287333333333335,nan,ok,-30.1459853984652,nan,Uncertain: soft transition over 7 cycles
+SOFT2,SOFT2 base=2500 dur=0.12 P=30 lin mode=on_weakflicker,truth,2.3337949578402384,30,lost,nan,nan,
+SOFT2,SOFT2 base=2500 dur=0.12 P=-30 smooth mode=off_white,truth,2.267023135657802,-30,found,-30.00059099916689,True,Uncertain: gradual or multi-step change; possible multiple switches within the transition
+SOFT2,SOFT2 base=2500 dur=0.12 P=-30 smooth mode=off_white,row,2.2906333333333335,nan,ok,-30.00059099916689,nan,Uncertain: gradual or multi-step change; possible multiple switches within the transition
+SOFT2,SOFT2 base=2500 dur=0.12 P=30 smooth mode=on_weakflicker,truth,2.4057219046578036,30,lost,nan,nan,
+SOFT2,SOFT2 base=2500 dur=0.12 P=-150 lin mode=off_white,truth,2.496576151518065,-150,found,-149.64692362690857,True,Uncertain: soft transition over 7 cycles
+SOFT2,SOFT2 base=2500 dur=0.12 P=-150 lin mode=off_white,row,2.5018,nan,ok,-149.64692362690857,nan,Uncertain: soft transition over 7 cycles
+SOFT2,SOFT2 base=2500 dur=0.12 P=150 lin mode=on_weakflicker,truth,2.273583192314927,150,lost,nan,nan,
+SOFT2,SOFT2 base=2500 dur=0.12 P=-150 smooth mode=off_white,truth,2.357251875734737,-150,found,-150.09821078750656,True,Uncertain: soft transition over 6 cycles
+SOFT2,SOFT2 base=2500 dur=0.12 P=-150 smooth mode=off_white,row,2.3687666666666667,nan,ok,-150.09821078750656,nan,Uncertain: soft transition over 6 cycles
+SOFT2,SOFT2 base=2500 dur=0.12 P=150 smooth mode=on_weakflicker,truth,2.4929190943373936,150,lost,nan,nan,
+SOFT2,SOFT2 base=2500 dur=0.12 P=-600 lin mode=off_white,truth,2.44589740120084,-600,found,-600.4445651841852,True,Uncertain: soft transition over 8 cycles
+SOFT2,SOFT2 base=2500 dur=0.12 P=-600 lin mode=off_white,row,2.4427666666666665,nan,ok,-600.4445651841852,nan,Uncertain: soft transition over 8 cycles
+SOFT2,SOFT2 base=2500 dur=0.12 P=600 lin mode=on_weakflicker,truth,2.44296115870602,600,lost,nan,nan,
+SOFT2,SOFT2 base=2500 dur=0.12 P=-600 smooth mode=off_white,truth,2.3205508219322994,-600,found,-600.2693865841015,True,Uncertain: soft transition over 7 cycles
+SOFT2,SOFT2 base=2500 dur=0.12 P=-600 smooth mode=off_white,row,2.3277666666666668,nan,ok,-600.2693865841015,nan,Uncertain: soft transition over 7 cycles
+SOFT2,SOFT2 base=2500 dur=0.12 P=600 smooth mode=on_weakflicker,truth,2.2699371962557997,600,lost,nan,nan,
+SOFT2,SOFT2 base=2500 dur=0.2 P=-30 lin mode=off_white,truth,2.365617908156028,-30,found,-29.990672731295945,True,Uncertain: soft transition over 11 cycles
+SOFT2,SOFT2 base=2500 dur=0.2 P=-30 lin mode=off_white,row,2.3701666666666665,nan,ok,-29.990672731295945,nan,Uncertain: soft transition over 11 cycles
+SOFT2,SOFT2 base=2500 dur=0.2 P=30 lin mode=on_weakflicker,truth,2.439468672246381,30,lost,nan,nan,
+SOFT2,SOFT2 base=2500 dur=0.2 P=-30 smooth mode=off_white,truth,2.329280527004123,-30,found,-29.867009007065917,True,Uncertain: soft transition over 10 cycles
+SOFT2,SOFT2 base=2500 dur=0.2 P=-30 smooth mode=off_white,row,2.3358666666666665,nan,ok,-29.867009007065917,nan,Uncertain: soft transition over 10 cycles
+SOFT2,SOFT2 base=2500 dur=0.2 P=30 smooth mode=on_weakflicker,truth,2.294381095175707,30,lost,nan,nan,
+SOFT2,SOFT2 base=2500 dur=0.2 P=-150 lin mode=off_white,truth,2.350545196981689,-150,found,-150.06987548293455,True,Uncertain: soft transition over 12 cycles
+SOFT2,SOFT2 base=2500 dur=0.2 P=-150 lin mode=off_white,row,2.354033333333333,nan,ok,-150.06987548293455,nan,Uncertain: soft transition over 12 cycles
+SOFT2,SOFT2 base=2500 dur=0.2 P=150 lin mode=on_weakflicker,truth,2.2147424329125505,150,lost,nan,nan,
+SOFT2,SOFT2 base=2500 dur=0.2 P=-150 smooth mode=off_white,truth,2.300670291207783,-150,found,-150.00514297800146,True,Uncertain: soft transition over 11 cycles
+SOFT2,SOFT2 base=2500 dur=0.2 P=-150 smooth mode=off_white,row,2.3104666666666667,nan,ok,-150.00514297800146,nan,Uncertain: soft transition over 11 cycles
+SOFT2,SOFT2 base=2500 dur=0.2 P=150 smooth mode=on_weakflicker,truth,2.4828083887047763,150,lost,nan,nan,
+SOFT2,SOFT2 base=2500 dur=0.2 P=-600 lin mode=off_white,truth,2.403759499602279,-600,found,-600.0332931398902,True,Uncertain: soft transition over 12 cycles
+SOFT2,SOFT2 base=2500 dur=0.2 P=-600 lin mode=off_white,row,2.4052333333333333,nan,ok,-600.0332931398902,nan,Uncertain: soft transition over 12 cycles
+SOFT2,SOFT2 base=2500 dur=0.2 P=600 lin mode=on_weakflicker,truth,2.3001136051576254,600,lost,nan,nan,
+SOFT2,SOFT2 base=2500 dur=0.2 P=-600 smooth mode=off_white,truth,2.3280060854718205,-600,found,-600.1266215900687,True,Uncertain: soft transition over 11 cycles
+SOFT2,SOFT2 base=2500 dur=0.2 P=-600 smooth mode=off_white,row,2.3341666666666665,nan,ok,-600.1266215900687,nan,Uncertain: soft transition over 11 cycles
+SOFT2,SOFT2 base=2500 dur=0.2 P=600 smooth mode=on_weakflicker,truth,2.265219731504836,600,lost,nan,nan,
+SOFT2,SOFT2 base=2500 dur=0.3 P=-30 lin mode=off_white,truth,2.219755936034009,-30,found,-30.116964060094688,True,Uncertain: soft transition over 18 cycles
+SOFT2,SOFT2 base=2500 dur=0.3 P=-30 lin mode=off_white,row,2.205233333333333,nan,ok,-30.116964060094688,nan,Uncertain: soft transition over 18 cycles
+SOFT2,SOFT2 base=2500 dur=0.3 P=30 lin mode=on_weakflicker,truth,2.293759373912657,30,lost,nan,nan,
+SOFT2,SOFT2 base=2500 dur=0.3 P=-30 smooth mode=off_white,truth,2.2070553745423362,-30,found,-29.80896861907604,True,Uncertain: soft transition over 12 cycles
+SOFT2,SOFT2 base=2500 dur=0.3 P=-30 smooth mode=off_white,row,2.2571666666666665,nan,ok,-29.80896861907604,nan,Uncertain: soft transition over 12 cycles
+SOFT2,SOFT2 base=2500 dur=0.3 P=30 smooth mode=on_weakflicker,truth,2.4882647668322644,30,lost,nan,nan,
+SOFT2,SOFT2 base=2500 dur=0.3 P=-150 lin mode=off_white,truth,2.3403981970433962,-150,found,-150.21692633916473,True,Uncertain: soft transition over 17 cycles
+SOFT2,SOFT2 base=2500 dur=0.3 P=-150 lin mode=off_white,row,2.347366666666667,nan,ok,-150.21692633916473,nan,Uncertain: soft transition over 17 cycles
+SOFT2,SOFT2 base=2500 dur=0.3 P=150 lin mode=on_weakflicker,truth,2.3280240986172163,150,lost,nan,nan,
+SOFT2,SOFT2 base=2500 dur=0.3 P=-150 smooth mode=off_white,truth,2.30254317116748,-150,found,-149.7562265567958,True,Uncertain: soft transition over 15 cycles
+SOFT2,SOFT2 base=2500 dur=0.3 P=-150 smooth mode=off_white,row,2.327933333333333,nan,ok,-149.7562265567958,nan,Uncertain: soft transition over 15 cycles
+SOFT2,SOFT2 base=2500 dur=0.3 P=150 smooth mode=on_weakflicker,truth,2.384576938609465,150,lost,nan,nan,
+SOFT2,SOFT2 base=2500 dur=0.3 P=-600 lin mode=off_white,truth,2.3403137205945668,-600,found,-600.1279855531138,True,Uncertain: soft transition over 18 cycles
+SOFT2,SOFT2 base=2500 dur=0.3 P=-600 lin mode=off_white,row,2.3407666666666667,nan,ok,-600.1279855531138,nan,Uncertain: soft transition over 18 cycles
+SOFT2,SOFT2 base=2500 dur=0.3 P=600 lin mode=on_weakflicker,truth,2.428366890882455,600,lost,nan,nan,
+SOFT2,SOFT2 base=2500 dur=0.3 P=-600 smooth mode=off_white,truth,2.493221264584123,-600,found,-600.1009428880702,True,Uncertain: soft transition over 17 cycles
+SOFT2,SOFT2 base=2500 dur=0.3 P=-600 smooth mode=off_white,row,2.4968333333333335,nan,ok,-600.1009428880702,nan,Uncertain: soft transition over 17 cycles
+SOFT2,SOFT2 base=2500 dur=0.3 P=600 smooth mode=on_weakflicker,truth,2.2789369842540017,600,lost,nan,nan,
+SOFT2,SOFT2 base=2500 dur=0.4 P=-30 lin mode=off_white,truth,2.2995005698675346,-30,found,-29.99960277511036,True,Uncertain: soft transition over 22 cycles
+SOFT2,SOFT2 base=2500 dur=0.4 P=-30 lin mode=off_white,row,2.3053,nan,ok,-29.99960277511036,nan,Uncertain: soft transition over 22 cycles
+SOFT2,SOFT2 base=2500 dur=0.4 P=30 lin mode=on_weakflicker,truth,2.306381669546939,30,lost,nan,nan,
+SOFT2,SOFT2 base=2500 dur=0.4 P=-30 smooth mode=off_white,truth,2.444889340404345,-30,lost,nan,nan,
+SOFT2,SOFT2 base=2500 dur=0.4 P=30 smooth mode=on_weakflicker,truth,2.4964504917802888,30,lost,nan,nan,
+SOFT2,SOFT2 base=2500 dur=0.4 P=-150 lin mode=off_white,truth,2.394300126313009,-150,found,-149.87824670190957,True,Uncertain: soft transition over 24 cycles
+SOFT2,SOFT2 base=2500 dur=0.4 P=-150 lin mode=off_white,row,2.3869,nan,ok,-149.87824670190957,nan,Uncertain: soft transition over 24 cycles
+SOFT2,SOFT2 base=2500 dur=0.4 P=150 lin mode=on_weakflicker,truth,2.377831467791986,150,lost,nan,nan,
+SOFT2,SOFT2 base=2500 dur=0.4 P=-150 smooth mode=off_white,truth,2.321046769285085,-150,found,-149.96980508337447,True,Uncertain: soft transition over 21 cycles
+SOFT2,SOFT2 base=2500 dur=0.4 P=-150 smooth mode=off_white,row,2.348133333333333,nan,ok,-149.96980508337447,nan,Uncertain: soft transition over 21 cycles
+SOFT2,SOFT2 base=2500 dur=0.4 P=150 smooth mode=on_weakflicker,truth,2.2341700998919,150,lost,nan,nan,
+SOFT2,SOFT2 base=2500 dur=0.4 P=-600 lin mode=off_white,truth,2.492705653502156,-600,found,-600.2110668207047,True,Uncertain: soft transition over 24 cycles
+SOFT2,SOFT2 base=2500 dur=0.4 P=-600 lin mode=off_white,row,2.486866666666667,nan,ok,-600.2110668207047,nan,Uncertain: soft transition over 24 cycles
+SOFT2,SOFT2 base=2500 dur=0.4 P=600 lin mode=on_weakflicker,truth,2.2497464206459172,600,lost,nan,nan,
+SOFT2,SOFT2 base=2500 dur=0.4 P=-600 smooth mode=off_white,truth,2.3701610935116237,-600,found,-600.5926003499449,True,Uncertain: soft transition over 22 cycles
+SOFT2,SOFT2 base=2500 dur=0.4 P=-600 smooth mode=off_white,row,2.3844333333333334,nan,ok,-600.5926003499449,nan,Uncertain: soft transition over 22 cycles
+SOFT2,SOFT2 base=2500 dur=0.4 P=600 smooth mode=on_weakflicker,truth,2.2867083452380665,600,lost,nan,nan,
+SOFT2,SOFT2 base=2500 dur=0.5 P=-30 lin mode=off_white,truth,2.2101721676333934,-30,found,-30.010600573581996,True,Uncertain: soft transition over 28 cycles
+SOFT2,SOFT2 base=2500 dur=0.5 P=-30 lin mode=off_white,row,2.2031666666666667,nan,ok,-30.010600573581996,nan,Uncertain: soft transition over 28 cycles
+SOFT2,SOFT2 base=2500 dur=0.5 P=30 lin mode=on_weakflicker,truth,2.4664293102224026,30,lost,nan,nan,
+SOFT2,SOFT2 base=2500 dur=0.5 P=-30 smooth mode=off_white,truth,2.254368752628186,-30,found,-29.517981538690492,True,Uncertain: soft transition over 20 cycles
+SOFT2,SOFT2 base=2500 dur=0.5 P=-30 smooth mode=off_white,row,2.3352666666666666,nan,ok,-29.517981538690492,nan,Uncertain: soft transition over 20 cycles
+SOFT2,SOFT2 base=2500 dur=0.5 P=30 smooth mode=on_weakflicker,truth,2.277840444647264,30,lost,nan,nan,
+SOFT2,SOFT2 base=2500 dur=0.5 P=-150 lin mode=off_white,truth,2.4364173246349403,-150,found,-150.251690445049,True,Uncertain: soft transition over 29 cycles
+SOFT2,SOFT2 base=2500 dur=0.5 P=-150 lin mode=off_white,row,2.4489,nan,ok,-150.251690445049,nan,Uncertain: soft transition over 29 cycles
+SOFT2,SOFT2 base=2500 dur=0.5 P=150 lin mode=on_weakflicker,truth,2.250510577118967,150,lost,nan,nan,
+SOFT2,SOFT2 base=2500 dur=0.5 P=-150 smooth mode=off_white,truth,2.4531242006367657,-150,found,-149.81712212067032,True,Uncertain: soft transition over 25 cycles
+SOFT2,SOFT2 base=2500 dur=0.5 P=-150 smooth mode=off_white,row,2.4887,nan,ok,-149.81712212067032,nan,Uncertain: soft transition over 25 cycles
+SOFT2,SOFT2 base=2500 dur=0.5 P=150 smooth mode=on_weakflicker,truth,2.289715636942967,150,lost,nan,nan,
+SOFT2,SOFT2 base=2500 dur=0.5 P=-600 lin mode=off_white,truth,2.336321501828075,-600,found,-599.9309689655738,True,Uncertain: soft transition over 30 cycles
+SOFT2,SOFT2 base=2500 dur=0.5 P=-600 lin mode=off_white,row,2.3312666666666666,nan,ok,-599.9309689655738,nan,Uncertain: soft transition over 30 cycles
+SOFT2,SOFT2 base=2500 dur=0.5 P=600 lin mode=on_weakflicker,truth,2.4985242378902544,600,lost,nan,nan,
+SOFT2,SOFT2 base=2500 dur=0.5 P=-600 smooth mode=off_white,truth,2.3143183499504776,-600,found,-600.5428032032232,True,Uncertain: soft transition over 28 cycles
+SOFT2,SOFT2 base=2500 dur=0.5 P=-600 smooth mode=off_white,row,2.3353,nan,ok,-600.5428032032232,nan,Uncertain: soft transition over 28 cycles
+SOFT2,SOFT2 base=2500 dur=0.5 P=600 smooth mode=on_weakflicker,truth,2.4969310010491275,600,lost,nan,nan,
+SOFT2,SOFT2 base=3500 dur=0.12 P=-30 lin mode=off_white,truth,2.424096080492287,-30,found,-30.01405871261113,True,Uncertain: soft transition over 7 cycles
+SOFT2,SOFT2 base=3500 dur=0.12 P=-30 lin mode=off_white,row,2.4199333333333333,nan,ok,-30.01405871261113,nan,Uncertain: soft transition over 7 cycles
+SOFT2,SOFT2 base=3500 dur=0.12 P=30 lin mode=on_weakflicker,truth,2.275329102926041,30,lost,nan,nan,
+SOFT2,SOFT2 base=3500 dur=0.12 P=-30 smooth mode=off_white,truth,2.312912090703198,-30,found,-29.641770755355083,True,Uncertain: gradual or multi-step change; possible multiple switches within the transition
+SOFT2,SOFT2 base=3500 dur=0.12 P=-30 smooth mode=off_white,row,2.3870666666666667,nan,ok,-29.641770755355083,nan,Uncertain: gradual or multi-step change; possible multiple switches within the transition
+SOFT2,SOFT2 base=3500 dur=0.12 P=30 smooth mode=on_weakflicker,truth,2.257361369596496,30,lost,nan,nan,
+SOFT2,SOFT2 base=3500 dur=0.12 P=-150 lin mode=off_white,truth,2.3189400422155892,-150,found,-149.8899133082973,True,Uncertain: soft transition over 7 cycles
+SOFT2,SOFT2 base=3500 dur=0.12 P=-150 lin mode=off_white,row,2.3210333333333333,nan,ok,-149.8899133082973,nan,Uncertain: soft transition over 7 cycles
+SOFT2,SOFT2 base=3500 dur=0.12 P=150 lin mode=on_weakflicker,truth,2.2648965792381546,150,lost,nan,nan,
+SOFT2,SOFT2 base=3500 dur=0.12 P=-150 smooth mode=off_white,truth,2.362614767553468,-150,found,-150.21991412028638,True,Uncertain: soft transition over 7 cycles
+SOFT2,SOFT2 base=3500 dur=0.12 P=-150 smooth mode=off_white,row,2.367366666666667,nan,ok,-150.21991412028638,nan,Uncertain: soft transition over 7 cycles
+SOFT2,SOFT2 base=3500 dur=0.12 P=150 smooth mode=on_weakflicker,truth,2.395154458987879,150,lost,nan,nan,
+SOFT2,SOFT2 base=3500 dur=0.12 P=-600 lin mode=off_white,truth,2.474509657281306,-600,found,-600.4604106525039,True,Uncertain: soft transition over 7 cycles
+SOFT2,SOFT2 base=3500 dur=0.12 P=-600 lin mode=off_white,row,2.4732,nan,ok,-600.4604106525039,nan,Uncertain: soft transition over 7 cycles
+SOFT2,SOFT2 base=3500 dur=0.12 P=600 lin mode=on_weakflicker,truth,2.2660860585088156,600,lost,nan,nan,
+SOFT2,SOFT2 base=3500 dur=0.12 P=-600 smooth mode=off_white,truth,2.410836741180879,-600,found,-600.3475126185981,True,Uncertain: soft transition over 7 cycles
+SOFT2,SOFT2 base=3500 dur=0.12 P=-600 smooth mode=off_white,row,2.4099333333333335,nan,ok,-600.3475126185981,nan,Uncertain: soft transition over 7 cycles
+SOFT2,SOFT2 base=3500 dur=0.12 P=600 smooth mode=on_weakflicker,truth,2.2587778630447053,600,lost,nan,nan,
+SOFT2,SOFT2 base=3500 dur=0.2 P=-30 lin mode=off_white,truth,2.3846535238022044,-30,found,-29.66554068743153,True,Uncertain: soft transition over 11 cycles
+SOFT2,SOFT2 base=3500 dur=0.2 P=-30 lin mode=off_white,row,2.3817666666666666,nan,ok,-29.66554068743153,nan,Uncertain: soft transition over 11 cycles
+SOFT2,SOFT2 base=3500 dur=0.2 P=30 lin mode=on_weakflicker,truth,2.450377479612597,30,lost,nan,nan,
+SOFT2,SOFT2 base=3500 dur=0.2 P=-30 smooth mode=off_white,truth,2.4549676785313976,-30,found,-30.242292758799522,True,Uncertain: soft transition over 8 cycles
+SOFT2,SOFT2 base=3500 dur=0.2 P=-30 smooth mode=off_white,row,2.4847,nan,ok,-30.242292758799522,nan,Uncertain: soft transition over 8 cycles
+SOFT2,SOFT2 base=3500 dur=0.2 P=30 smooth mode=on_weakflicker,truth,2.459079810442984,30,lost,nan,nan,
+SOFT2,SOFT2 base=3500 dur=0.2 P=-150 lin mode=off_white,truth,2.3620201612106806,-150,found,-150.04338641375307,True,Uncertain: soft transition over 12 cycles
+SOFT2,SOFT2 base=3500 dur=0.2 P=-150 lin mode=off_white,row,2.3653666666666666,nan,ok,-150.04338641375307,nan,Uncertain: soft transition over 12 cycles
+SOFT2,SOFT2 base=3500 dur=0.2 P=150 lin mode=on_weakflicker,truth,2.3557327040972167,150,lost,nan,nan,
+SOFT2,SOFT2 base=3500 dur=0.2 P=-150 smooth mode=off_white,truth,2.445831050958288,-150,found,-150.12550690024227,True,Uncertain: soft transition over 10 cycles
+SOFT2,SOFT2 base=3500 dur=0.2 P=-150 smooth mode=off_white,row,2.4579666666666666,nan,ok,-150.12550690024227,nan,Uncertain: soft transition over 10 cycles
+SOFT2,SOFT2 base=3500 dur=0.2 P=150 smooth mode=on_weakflicker,truth,2.2913586340544834,150,lost,nan,nan,
+SOFT2,SOFT2 base=3500 dur=0.2 P=-600 lin mode=off_white,truth,2.2007884359318868,-600,found,-599.6454198360539,True,Uncertain: soft transition over 12 cycles
+SOFT2,SOFT2 base=3500 dur=0.2 P=-600 lin mode=off_white,row,2.2063,nan,ok,-599.6454198360539,nan,Uncertain: soft transition over 12 cycles
+SOFT2,SOFT2 base=3500 dur=0.2 P=600 lin mode=on_weakflicker,truth,2.468959726967812,600,lost,nan,nan,
+SOFT2,SOFT2 base=3500 dur=0.2 P=-600 smooth mode=off_white,truth,2.425822873856113,-600,found,-600.0001964479497,True,Uncertain: soft transition over 11 cycles
+SOFT2,SOFT2 base=3500 dur=0.2 P=-600 smooth mode=off_white,row,2.4338,nan,ok,-600.0001964479497,nan,Uncertain: soft transition over 11 cycles
+SOFT2,SOFT2 base=3500 dur=0.2 P=600 smooth mode=on_weakflicker,truth,2.4517168467107613,600,lost,nan,nan,
+SOFT2,SOFT2 base=3500 dur=0.3 P=-30 lin mode=off_white,truth,2.327580140983824,-30,found,-29.830788122088506,True,Uncertain: soft transition over 16 cycles
+SOFT2,SOFT2 base=3500 dur=0.3 P=-30 lin mode=off_white,row,2.3375666666666666,nan,ok,-29.830788122088506,nan,Uncertain: soft transition over 16 cycles
+SOFT2,SOFT2 base=3500 dur=0.3 P=30 lin mode=on_weakflicker,truth,2.2702527038443545,30,lost,nan,nan,
+SOFT2,SOFT2 base=3500 dur=0.3 P=-30 smooth mode=off_white,truth,2.3532851449711774,-30,found,-29.911942267736777,True,Uncertain: soft transition over 12 cycles
+SOFT2,SOFT2 base=3500 dur=0.3 P=-30 smooth mode=off_white,row,2.4041333333333332,nan,ok,-29.911942267736777,nan,Uncertain: soft transition over 12 cycles
+SOFT2,SOFT2 base=3500 dur=0.3 P=30 smooth mode=on_weakflicker,truth,2.257240561266979,30,lost,nan,nan,
+SOFT2,SOFT2 base=3500 dur=0.3 P=-150 lin mode=off_white,truth,2.25554791360681,-150,found,-150.1761511252962,True,Uncertain: soft transition over 19 cycles
+SOFT2,SOFT2 base=3500 dur=0.3 P=-150 lin mode=off_white,row,2.2401333333333335,nan,ok,-150.1761511252962,nan,Uncertain: soft transition over 19 cycles
+SOFT2,SOFT2 base=3500 dur=0.3 P=150 lin mode=on_weakflicker,truth,2.20010655979111,150,lost,nan,nan,
+SOFT2,SOFT2 base=3500 dur=0.3 P=-150 smooth mode=off_white,truth,2.293895869819047,-150,found,-150.06753512490286,True,Uncertain: soft transition over 15 cycles
+SOFT2,SOFT2 base=3500 dur=0.3 P=-150 smooth mode=off_white,row,2.3173666666666666,nan,ok,-150.06753512490286,nan,Uncertain: soft transition over 15 cycles
+SOFT2,SOFT2 base=3500 dur=0.3 P=150 smooth mode=on_weakflicker,truth,2.467875154942072,150,lost,nan,nan,
+SOFT2,SOFT2 base=3500 dur=0.3 P=-600 lin mode=off_white,truth,2.3535534571239682,-600,found,-600.1810907702747,True,Uncertain: soft transition over 19 cycles
+SOFT2,SOFT2 base=3500 dur=0.3 P=-600 lin mode=off_white,row,2.347166666666667,nan,ok,-600.1810907702747,nan,Uncertain: soft transition over 19 cycles
+SOFT2,SOFT2 base=3500 dur=0.3 P=600 lin mode=on_weakflicker,truth,2.4518061995703806,600,lost,nan,nan,
+SOFT2,SOFT2 base=3500 dur=0.3 P=-600 smooth mode=off_white,truth,2.3045475869825855,-600,found,-600.1978921966183,True,Uncertain: soft transition over 17 cycles
+SOFT2,SOFT2 base=3500 dur=0.3 P=-600 smooth mode=off_white,row,2.307733333333333,nan,ok,-600.1978921966183,nan,Uncertain: soft transition over 17 cycles
+SOFT2,SOFT2 base=3500 dur=0.3 P=600 smooth mode=on_weakflicker,truth,2.2858766246029374,600,lost,nan,nan,
+SOFT2,SOFT2 base=3500 dur=0.4 P=-30 lin mode=off_white,truth,2.4898490912577147,-30,found,-30.043335124017176,True,Uncertain: soft transition over 23 cycles
+SOFT2,SOFT2 base=3500 dur=0.4 P=-30 lin mode=off_white,row,2.481866666666667,nan,ok,-30.043335124017176,nan,Uncertain: soft transition over 23 cycles
+SOFT2,SOFT2 base=3500 dur=0.4 P=30 lin mode=on_weakflicker,truth,2.4901435180125953,30,lost,nan,nan,
+SOFT2,SOFT2 base=3500 dur=0.4 P=30 lin mode=on_weakflicker,extra,3.0466333333333333,nan,ok,-8.442978256806327,nan,"Uncertain: background ramp; level change below minimum ΔP (spike, cancelling switches, or a jump at the noise limit); ΔP from jump"
+SOFT2,SOFT2 base=3500 dur=0.4 P=-30 smooth mode=off_white,truth,2.341028693115664,-30,found,-29.435105660691534,True,Uncertain: soft transition over 16 cycles
+SOFT2,SOFT2 base=3500 dur=0.4 P=-30 smooth mode=off_white,row,2.4013333333333335,nan,ok,-29.435105660691534,nan,Uncertain: soft transition over 16 cycles
+SOFT2,SOFT2 base=3500 dur=0.4 P=30 smooth mode=on_weakflicker,truth,2.434169300954374,30,lost,nan,nan,
+SOFT2,SOFT2 base=3500 dur=0.4 P=-150 lin mode=off_white,truth,2.242575590709331,-150,found,-149.99650950947262,True,Uncertain: soft transition over 24 cycles
+SOFT2,SOFT2 base=3500 dur=0.4 P=-150 lin mode=off_white,row,2.2415333333333334,nan,ok,-149.99650950947262,nan,Uncertain: soft transition over 24 cycles
+SOFT2,SOFT2 base=3500 dur=0.4 P=150 lin mode=on_weakflicker,truth,2.3652002018805147,150,lost,nan,nan,
+SOFT2,SOFT2 base=3500 dur=0.4 P=-150 smooth mode=off_white,truth,2.338772276849853,-150,found,-149.9487541364224,True,Uncertain: soft transition over 21 cycles
+SOFT2,SOFT2 base=3500 dur=0.4 P=-150 smooth mode=off_white,row,2.3662666666666667,nan,ok,-149.9487541364224,nan,Uncertain: soft transition over 21 cycles
+SOFT2,SOFT2 base=3500 dur=0.4 P=150 smooth mode=on_weakflicker,truth,2.354668208872975,150,lost,nan,nan,
+SOFT2,SOFT2 base=3500 dur=0.4 P=-600 lin mode=off_white,truth,2.210227612526827,-600,found,-599.4330135549917,True,Uncertain: soft transition over 24 cycles
+SOFT2,SOFT2 base=3500 dur=0.4 P=-600 lin mode=off_white,row,2.2162,nan,ok,-599.4330135549917,nan,Uncertain: soft transition over 24 cycles
+SOFT2,SOFT2 base=3500 dur=0.4 P=600 lin mode=on_weakflicker,truth,2.3110004123243044,600,lost,nan,nan,
+SOFT2,SOFT2 base=3500 dur=0.4 P=-600 smooth mode=off_white,truth,2.34594128110817,-600,found,-599.4561594785687,True,Uncertain: soft transition over 22 cycles
+SOFT2,SOFT2 base=3500 dur=0.4 P=-600 smooth mode=off_white,row,2.3555333333333333,nan,ok,-599.4561594785687,nan,Uncertain: soft transition over 22 cycles
+SOFT2,SOFT2 base=3500 dur=0.4 P=600 smooth mode=on_weakflicker,truth,2.2934986897945784,600,lost,nan,nan,
+SOFT2,SOFT2 base=3500 dur=0.5 P=-30 lin mode=off_white,truth,2.36439746199575,-30,found,-29.828247120472952,True,Uncertain: soft transition over 28 cycles
+SOFT2,SOFT2 base=3500 dur=0.5 P=-30 lin mode=off_white,row,2.3463,nan,ok,-29.828247120472952,nan,Uncertain: soft transition over 28 cycles
+SOFT2,SOFT2 base=3500 dur=0.5 P=30 lin mode=on_weakflicker,truth,2.3965989836120767,30,lost,nan,nan,
+SOFT2,SOFT2 base=3500 dur=0.5 P=-30 smooth mode=off_white,truth,2.2994312299326953,-30,lost,nan,nan,
+SOFT2,SOFT2 base=3500 dur=0.5 P=30 smooth mode=on_weakflicker,truth,2.4845117286814458,30,lost,nan,nan,
+SOFT2,SOFT2 base=3500 dur=0.5 P=-150 lin mode=off_white,truth,2.375005331305997,-150,found,-149.90005308025138,True,Uncertain: soft transition over 29 cycles
+SOFT2,SOFT2 base=3500 dur=0.5 P=-150 lin mode=off_white,row,2.3813,nan,ok,-149.90005308025138,nan,Uncertain: soft transition over 29 cycles
+SOFT2,SOFT2 base=3500 dur=0.5 P=150 lin mode=on_weakflicker,truth,2.2907755099993024,150,lost,nan,nan,
+SOFT2,SOFT2 base=3500 dur=0.5 P=-150 smooth mode=off_white,truth,2.4032474378775213,-150,found,-149.94360254649018,True,Uncertain: soft transition over 26 cycles
+SOFT2,SOFT2 base=3500 dur=0.5 P=-150 smooth mode=off_white,row,2.4354666666666667,nan,ok,-149.94360254649018,nan,Uncertain: soft transition over 26 cycles
+SOFT2,SOFT2 base=3500 dur=0.5 P=150 smooth mode=on_weakflicker,truth,2.3873974374559506,150,lost,nan,nan,
+SOFT2,SOFT2 base=3500 dur=0.5 P=-600 lin mode=off_white,truth,2.484959958901101,-600,found,-599.8944986897054,True,Uncertain: soft transition over 30 cycles
+SOFT2,SOFT2 base=3500 dur=0.5 P=-600 lin mode=off_white,row,2.4857,nan,ok,-599.8944986897054,nan,Uncertain: soft transition over 30 cycles
+SOFT2,SOFT2 base=3500 dur=0.5 P=600 lin mode=on_weakflicker,truth,2.355872784105941,600,lost,nan,nan,
+SOFT2,SOFT2 base=3500 dur=0.5 P=-600 smooth mode=off_white,truth,2.3108510578176205,-600,found,-599.8892623857028,True,Uncertain: soft transition over 28 cycles
+SOFT2,SOFT2 base=3500 dur=0.5 P=-600 smooth mode=off_white,row,2.3214333333333332,nan,ok,-599.8892623857028,nan,Uncertain: soft transition over 28 cycles
+SOFT2,SOFT2 base=3500 dur=0.5 P=600 smooth mode=on_weakflicker,truth,2.46425493085733,600,lost,nan,nan,

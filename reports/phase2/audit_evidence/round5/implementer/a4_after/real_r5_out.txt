@@ -1,0 +1,2 @@
+phase2 package: c:\Users\Lenovo\Documents\uni\fyp\NILM\src\phase2\__init__.py
+read-mode opens during disaggregate() (excluding openpyxl temp/xlsx output): []

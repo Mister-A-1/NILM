@@ -1,0 +1,339 @@
+  ramp 120->90 W over 3 s
+      old: no switch
+      new: no switch
+  ramp 0->40 W over 2 s
+      old: no switch
+      new: no switch
+  ramp +40 W over 5.0s (300 cyc, 0.13 W/cyc)
+      old: no switch
+      new: no switch
+  ramp +40 W over 2.0s (120 cyc, 0.33 W/cyc)
+      old: no switch
+      new: no switch
+  ramp +40 W over 1.0s (60 cyc, 0.67 W/cyc)
+      old: no switch
+      new: no switch
+* ramp +40 W over 0.5s (30 cyc, 1.33 W/cyc)
+      old: no switch | EXTRA x1
+      new: no switch
+  ramp +40 W over 0.33s (20 cyc, 2.02 W/cyc)
+      old: no switch | EXTRA x1
+      new: no switch | EXTRA x1
+  ramp +40 W over 0.25s (15 cyc, 2.67 W/cyc)
+      old: no switch | EXTRA x1
+      new: no switch | EXTRA x1
+  ramp +40 W over 0.2s (12 cyc, 3.33 W/cyc)
+      old: no switch | EXTRA x1
+      new: no switch | EXTRA x1
+  ramp +40 W over 0.15s (9 cyc, 4.44 W/cyc)
+      old: no switch | EXTRA x1
+      new: no switch | EXTRA x1
+  ramp -40 W over 5.0s (300 cyc, 0.13 W/cyc)
+      old: no switch
+      new: no switch
+  ramp -40 W over 2.0s (120 cyc, 0.33 W/cyc)
+      old: no switch
+      new: no switch
+  ramp -40 W over 1.0s (60 cyc, 0.67 W/cyc)
+      old: no switch
+      new: no switch
+* ramp -40 W over 0.5s (30 cyc, 1.33 W/cyc)
+      old: no switch | EXTRA x1
+      new: no switch
+  ramp -40 W over 0.33s (20 cyc, 2.02 W/cyc)
+      old: no switch | EXTRA x1
+      new: no switch | EXTRA x1
+  ramp -40 W over 0.25s (15 cyc, 2.67 W/cyc)
+      old: no switch | EXTRA x1
+      new: no switch | EXTRA x1
+  ramp -40 W over 0.2s (12 cyc, 3.33 W/cyc)
+      old: no switch | EXTRA x1
+      new: no switch | EXTRA x1
+  ramp -40 W over 0.15s (9 cyc, 4.44 W/cyc)
+      old: no switch | EXTRA x1
+      new: no switch | EXTRA x1
+  ramp 0->40/2s noisy seed0
+      old: no switch
+      new: no switch
+  ramp 0->40/2s noisy seed1
+      old: no switch
+      new: no switch
+  ramp 0->40/2s noisy seed2
+      old: no switch
+      new: no switch
+  ramp -10 W over 5 s
+      old: no switch
+      new: no switch
+  ramp -30/2s then OFF 15W at 4.0
+      old: Verified (t+0.13,dP+0.00)
+      new: Verified (t+0.13,dP+0.00)
+  ramp +40/2s then ON 20W 0.3s after end
+      old: Verified (t+0.13,dP-0.00)
+      new: Verified (t+0.13,dP-0.00)
+  ramp +40/2s then ON 8W 0.5s after end
+      old: Verified (t+0.13,dP-0.00)
+      new: Verified (t+0.13,dP-0.00)
+* +30W step at 2.5 in 0->60/3s ramp
+      old: MISSED
+      new: Unc:next candidate too close; unsteady pre (t-0.87,dP+4.83)
+* -30W step at 2.5 in 0->60/3s ramp
+      old: MISSED
+      new: Unc:next candidate too close; unsteady pre (t-0.87,dP+5.17)
+* +10W step at 2.5 in 0->60/3s ramp
+      old: MISSED
+      new: Unc:next candidate too close; unsteady pre (t-0.87,dP+4.83)
+* +300W step at 2.5 in 0->60/3s ramp
+      old: MISSED
+      new: Unc:next candidate too close; unsteady pre (t-0.87,dP+4.83)
+  ON 300W at t=0.001
+      old: MISSED
+      new: MISSED
+  ON 300W at t=0.010
+      old: MISSED
+      new: MISSED
+  ON 300W at t=0.020
+      old: Unc:near boundary (t+0.35,dP-129.47)
+      new: Unc:near boundary (t+0.35,dP-129.47)
+  ON 300W at t=0.053
+      old: Unc:near boundary (t+0.37,dP+0.00)
+      new: Unc:near boundary (t+0.37,dP+0.00)
+  ON 300W at t=0.103
+      old: Unc:near boundary (t+0.37,dP+0.00)
+      new: Unc:near boundary (t+0.37,dP+0.00)
+  ON 300W at t=0.153
+      old: Unc:near boundary (t+0.37,dP+0.00)
+      new: Unc:near boundary (t+0.37,dP+0.00)
+  ON 300W at t=0.500
+      old: Verified (t-0.45,dP+0.00)
+      new: Verified (t-0.45,dP+0.00)
+  OFF 300W at t=0.010
+      old: MISSED
+      new: MISSED
+  OFF 300W at t=0.103
+      old: Unc:near boundary (t+0.37,dP-0.00)
+      new: Unc:near boundary (t+0.37,dP-0.00)
+  ON 12W at cycle 6
+      old: Unc:near boundary (t+0.37,dP+0.00)
+      new: Unc:near boundary (t+0.37,dP+0.00)
+  ON 6W at cycle 6
+      old: Unc:near boundary (t+0.37,dP+0.00)
+      new: Unc:near boundary (t+0.37,dP+0.00)
+  two early steps cycles 2 and 7 (+200,+100)
+      old: MISSED; Unc:near boundary (t+0.37,dP+54.58)
+      new: MISSED; Unc:near boundary (t+0.37,dP+54.58)
+  early ON cycle 4 noisy
+      old: Unc:near boundary (t+0.37,dP-0.68)
+      new: Unc:near boundary (t+0.37,dP-0.68)
+  recording starts in inrush tail (no switch)
+      old: no switch
+      new: no switch
+  50.0 Hz multi-event noisy
+      old: Verified (t-0.45,dP-0.02); Verified (t-0.44,dP-0.12); Verified (t-0.45,dP+0.08); Verified (t-0.45,dP+0.08)
+      new: Verified (t-0.45,dP-0.02); Verified (t-0.44,dP-0.12); Verified (t-0.45,dP+0.08); Verified (t-0.45,dP+0.08)
+  50.0 Hz small 10 W
+      old: Verified (t-0.44,dP+0.03); Verified (t-0.45,dP+0.06)
+      new: Verified (t-0.44,dP+0.03); Verified (t-0.45,dP+0.06)
+  59.95 Hz multi-event noisy
+      old: Verified (t-0.40,dP-0.08); Verified (t-0.35,dP-0.22); Verified (t-0.30,dP-0.14); Verified (t-0.25,dP-0.40)
+      new: Verified (t-0.40,dP-0.08); Verified (t-0.35,dP-0.22); Verified (t-0.30,dP-0.14); Verified (t-0.25,dP-0.40)
+  59.95 Hz small 10 W
+      old: Verified (t-0.35,dP-0.11); Verified (t-0.25,dP-0.16)
+      new: Verified (t-0.35,dP-0.11); Verified (t-0.25,dP-0.16)
+  6 W clean
+      old: Verified (t+0.13,dP+0.00); Verified (t-0.16,dP+0.00)
+      new: Verified (t+0.13,dP+0.00); Verified (t-0.16,dP+0.00)
+  6 W noisy seed0
+      old: Verified (t+0.13,dP+0.08); Verified (t-0.16,dP-0.05)
+      new: Verified (t+0.13,dP+0.08); Verified (t-0.16,dP-0.05)
+  6 W noisy seed1
+      old: Verified (t+0.13,dP+0.04); Verified (t-0.16,dP+0.05)
+      new: Verified (t+0.13,dP+0.04); Verified (t-0.16,dP+0.05)
+  6 W noisy seed2
+      old: Verified (t+0.13,dP-0.12); Verified (t-0.16,dP-0.25)
+      new: Verified (t+0.13,dP-0.12); Verified (t-0.16,dP-0.25)
+  6 W noisy seed3
+      old: Verified (t+0.13,dP-0.04); Verified (t-0.16,dP-0.03)
+      new: Verified (t+0.13,dP-0.04); Verified (t-0.16,dP-0.03)
+  6 W noisy seed4
+      old: Verified (t+0.13,dP+0.02); Verified (t-0.16,dP+0.12)
+      new: Verified (t+0.13,dP+0.02); Verified (t-0.16,dP+0.12)
+  8 W clean
+      old: Verified (t+0.13,dP+0.00); Verified (t-0.16,dP+0.00)
+      new: Verified (t+0.13,dP+0.00); Verified (t-0.16,dP+0.00)
+  8 W noisy seed0
+      old: Verified (t+0.13,dP+0.08); Verified (t-0.16,dP-0.05)
+      new: Verified (t+0.13,dP+0.08); Verified (t-0.16,dP-0.05)
+  8 W noisy seed1
+      old: Verified (t+0.13,dP+0.04); Verified (t-0.16,dP+0.05)
+      new: Verified (t+0.13,dP+0.04); Verified (t-0.16,dP+0.05)
+  8 W noisy seed2
+      old: Verified (t+0.13,dP-0.12); Verified (t-0.16,dP-0.25)
+      new: Verified (t+0.13,dP-0.12); Verified (t-0.16,dP-0.25)
+  8 W noisy seed3
+      old: Verified (t+0.13,dP-0.04); Verified (t-0.16,dP-0.03)
+      new: Verified (t+0.13,dP-0.04); Verified (t-0.16,dP-0.03)
+  8 W noisy seed4
+      old: Verified (t+0.13,dP+0.02); Verified (t-0.16,dP+0.12)
+      new: Verified (t+0.13,dP+0.02); Verified (t-0.16,dP+0.12)
+  10 W clean
+      old: Verified (t+0.13,dP+0.00); Verified (t-0.16,dP+0.00)
+      new: Verified (t+0.13,dP+0.00); Verified (t-0.16,dP+0.00)
+  10 W noisy seed0
+      old: Verified (t+0.13,dP+0.08); Verified (t-0.16,dP-0.05)
+      new: Verified (t+0.13,dP+0.08); Verified (t-0.16,dP-0.05)
+  10 W noisy seed1
+      old: Verified (t+0.13,dP+0.04); Verified (t-0.16,dP+0.05)
+      new: Verified (t+0.13,dP+0.04); Verified (t-0.16,dP+0.05)
+  10 W noisy seed2
+      old: Verified (t+0.13,dP-0.12); Verified (t-0.16,dP-0.25)
+      new: Verified (t+0.13,dP-0.12); Verified (t-0.16,dP-0.25)
+  10 W noisy seed3
+      old: Verified (t+0.13,dP-0.04); Verified (t-0.16,dP-0.03)
+      new: Verified (t+0.13,dP-0.04); Verified (t-0.16,dP-0.03)
+  10 W noisy seed4
+      old: Verified (t+0.13,dP+0.02); Verified (t-0.16,dP+0.12)
+      new: Verified (t+0.13,dP+0.02); Verified (t-0.16,dP+0.12)
+  15 W clean
+      old: Verified (t+0.13,dP+0.00); Verified (t-0.16,dP+0.00)
+      new: Verified (t+0.13,dP+0.00); Verified (t-0.16,dP+0.00)
+  15 W noisy seed0
+      old: Verified (t+0.13,dP+0.08); Verified (t-0.16,dP-0.05)
+      new: Verified (t+0.13,dP+0.08); Verified (t-0.16,dP-0.05)
+  15 W noisy seed1
+      old: Verified (t+0.13,dP+0.04); Verified (t-0.16,dP+0.05)
+      new: Verified (t+0.13,dP+0.04); Verified (t-0.16,dP+0.05)
+  15 W noisy seed2
+      old: Verified (t+0.13,dP-0.12); Verified (t-0.16,dP-0.25)
+      new: Verified (t+0.13,dP-0.12); Verified (t-0.16,dP-0.25)
+  15 W noisy seed3
+      old: Verified (t+0.13,dP-0.04); Verified (t-0.16,dP-0.03)
+      new: Verified (t+0.13,dP-0.04); Verified (t-0.16,dP-0.03)
+  15 W noisy seed4
+      old: Verified (t+0.13,dP+0.02); Verified (t-0.16,dP+0.12)
+      new: Verified (t+0.13,dP+0.02); Verified (t-0.16,dP+0.12)
+  20 W clean
+      old: Verified (t+0.13,dP+0.00); Verified (t-0.16,dP+0.00)
+      new: Verified (t+0.13,dP+0.00); Verified (t-0.16,dP+0.00)
+  20 W noisy seed0
+      old: Verified (t+0.13,dP+0.08); Verified (t-0.16,dP-0.05)
+      new: Verified (t+0.13,dP+0.08); Verified (t-0.16,dP-0.05)
+  20 W noisy seed1
+      old: Verified (t+0.13,dP+0.04); Verified (t-0.16,dP+0.05)
+      new: Verified (t+0.13,dP+0.04); Verified (t-0.16,dP+0.05)
+  20 W noisy seed2
+      old: Verified (t+0.13,dP-0.12); Verified (t-0.16,dP-0.25)
+      new: Verified (t+0.13,dP-0.12); Verified (t-0.16,dP-0.25)
+  20 W noisy seed3
+      old: Verified (t+0.13,dP-0.04); Verified (t-0.16,dP-0.03)
+      new: Verified (t+0.13,dP-0.04); Verified (t-0.16,dP-0.03)
+  20 W noisy seed4
+      old: Verified (t+0.13,dP+0.02); Verified (t-0.16,dP+0.12)
+      new: Verified (t+0.13,dP+0.02); Verified (t-0.16,dP+0.12)
+  inrush ON 400W x5 tau=0.05
+      old: Verified (t-0.87,dP+1.02)
+      new: Verified (t-0.87,dP+1.02)
+  inrush ON 400W x5 tau=0.15
+      old: Verified (t-0.87,dP+4.38)
+      new: Verified (t-0.87,dP+4.38)
+* inrush ON 400W x3 tau=0.4
+      old: Unc:unsteady post-window (t-0.87,dP+60.11) | EXTRA x1
+      new: Unc:unsteady post-window (t-0.87,dP+60.11)
+  inrush ON 50W x3 tau=0.1
+      old: Verified (t-0.87,dP+0.78)
+      new: Verified (t-0.87,dP+0.78)
+  inrush ON 20W x4 tau=0.03
+      old: Verified (t-0.87,dP+0.13)
+      new: Verified (t-0.87,dP+0.13)
+* inrush ON 1000W x6 tau=0.2
+      old: Unc:unsteady post-window (t-0.87,dP+36.27) | EXTRA x1
+      new: Unc:unsteady post-window (t-0.87,dP+36.27)
+  inrush 400W x5 tau .15 then OFF at 4.0
+      old: Verified (t-0.87,dP+4.38); Verified (t-0.87,dP-0.01)
+      new: Verified (t-0.87,dP+4.38); Verified (t-0.87,dP-0.01)
+  soft start 10W over 2 cycles
+      old: Verified (t+0.13,dP+0.00)
+      new: Verified (t+0.13,dP+0.00)
+  soft start 10W over 3 cycles
+      old: Verified (t+0.13,dP+0.00)
+      new: Verified (t+0.13,dP+0.00)
+* soft start 10W over 5 cycles
+      old: Verified (t+1.13,dP+0.00)
+      new: Unc:soft transition over 4 cycles (t+0.13,dP+0.00)
+* soft start 10W over 8 cycles
+      old: MISSED
+      new: Unc:soft transition over 7 cycles (t+0.13,dP+0.00)
+* soft start 10W over 10 cycles
+      old: MISSED
+      new: Unc:soft transition over 8 cycles (t+0.13,dP+0.00)
+* soft start 10W over 20 cycles
+      old: MISSED
+      new: Unc:soft transition over 17 cycles (t+0.13,dP-0.00)
+  soft start 50W over 2 cycles
+      old: Verified (t+0.13,dP+0.00)
+      new: Verified (t+0.13,dP+0.00)
+  soft start 50W over 3 cycles
+      old: Verified (t+0.13,dP+0.00)
+      new: Verified (t+0.13,dP+0.00)
+* soft start 50W over 5 cycles
+      old: Unc:unsettled transition (possible multipl (t+0.13,dP+0.00)
+      new: Unc:gradual or multi-step change (t+0.13,dP+0.00)
+* soft start 50W over 8 cycles
+      old: Unc:gradual or multi-step change (t+0.13,dP+0.00)
+      new: Unc:soft transition over 8 cycles (t+0.13,dP+0.00)
+* soft start 50W over 10 cycles
+      old: Unc:gradual or multi-step change (t+0.13,dP+0.00)
+      new: Unc:soft transition over 10 cycles (t+0.13,dP+0.00)
+* soft start 50W over 20 cycles
+      old: Unc:gradual or multi-step change (t+1.13,dP+0.00)
+      new: Unc:soft transition over 19 cycles (t+0.13,dP-0.00)
+  soft start 300W over 2 cycles
+      old: Verified (t+0.13,dP+0.00)
+      new: Verified (t+0.13,dP+0.00)
+  soft start 300W over 3 cycles
+      old: Verified (t+0.13,dP+0.00)
+      new: Verified (t+0.13,dP+0.00)
+* soft start 300W over 5 cycles
+      old: Unc:unsettled transition (possible multipl (t+0.13,dP+0.00)
+      new: Unc:gradual or multi-step change (t+0.13,dP+0.00)
+* soft start 300W over 8 cycles
+      old: Unc:gradual or multi-step change (t+0.13,dP+0.00)
+      new: Unc:soft transition over 8 cycles (t+0.13,dP+0.00)
+* soft start 300W over 10 cycles
+      old: Unc:gradual or multi-step change (t+0.13,dP+0.00)
+      new: Unc:soft transition over 10 cycles (t+0.13,dP+0.00)
+* soft start 300W over 20 cycles
+      old: Unc:gradual or multi-step change (t+0.13,dP+0.00)
+      new: Unc:soft transition over 20 cycles (t+0.13,dP+0.00)
+  step +10W on drift 3.0 W/s (0.050 W/cyc)
+      old: Verified (t-0.87,dP+0.80)
+      new: Verified (t-0.87,dP+0.80)
+  step +20W on drift 3.0 W/s (0.050 W/cyc)
+      old: Verified (t-0.87,dP+0.80)
+      new: Verified (t-0.87,dP+0.80)
+* step +10W on drift 6.0 W/s (0.100 W/cyc)
+      old: MISSED
+      new: Verified (t-0.87,dP+1.60)
+* step +20W on drift 6.0 W/s (0.100 W/cyc)
+      old: MISSED
+      new: Verified (t-0.87,dP+1.60)
+  step +10W on drift -3.0 W/s (-0.050 W/cyc)
+      old: Verified (t+0.13,dP-0.80)
+      new: Verified (t+0.13,dP-0.80)
+  step +20W on drift -3.0 W/s (-0.050 W/cyc)
+      old: Verified (t+0.13,dP-0.80)
+      new: Verified (t+0.13,dP-0.80)
+* 8W at 2.0 + 300W at 2.25 (15 cyc)
+      old: Unc:2 overlapping candidates merged (t+0.13,dP+300.00); MISSED
+      new: Unc:closely spaced switches (ΔP from jump) (t-0.87,dP+0.00); Unc:closely spaced switches (ΔP from jump) (t-0.87,dP+0.00)
+  8W at 2.0 + 300W at 2.4 (24 cyc)
+      old: Verified (t+0.13,dP+0.00); Verified (t-0.87,dP-0.00)
+      new: Verified (t+0.13,dP+0.00); Verified (t-0.87,dP-0.00)
+* 300W ON at 2.0 (inrush) + 30W at 2.3 (18 cyc, during settling)
+      old: Verified (t-0.87,dP+32.48); MISSED
+      new: Unc:contains another switch during settlin (t-0.87,dP-0.24); Unc:switch inside transition of previous c (t-0.87,dP+2.72)
+* drift then 40W at 3.0 then 25W at 3.3
+      old: MISSED; Verified (t-0.87,dP+1.60)
+      new: Verified (t-0.87,dP+1.60); Verified (t-0.87,dP+1.60)
+* ramp 1-2.9s then -200W OFF at 3.0, +200W at 3.2
+      old: MISSED; MISSED
+      new: Unc:closely spaced switches (ΔP from jump) (t-0.87,dP+0.00); Unc:closely spaced switches (ΔP from jump) (t-0.87,dP-0.00)

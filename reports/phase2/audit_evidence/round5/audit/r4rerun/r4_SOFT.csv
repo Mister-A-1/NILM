@@ -1,0 +1,479 @@
+fam,case,kind,t,true_dp,outcome,dp,sign_ok,status
+SOFT,SOFT base=1200 dur=0.12 P=30 lin nz=white,truth,2.374099300783115,30,found,30.052690743460744,True,Uncertain: soft transition over 7 cycles
+SOFT,SOFT base=1200 dur=0.12 P=30 lin nz=white,row,2.3735333333333335,nan,ok,30.052690743460744,nan,Uncertain: soft transition over 7 cycles
+SOFT,SOFT base=1200 dur=0.12 P=30 lin nz=flicker+white,truth,2.3321727990770276,30,lost,nan,nan,
+SOFT,SOFT base=1200 dur=0.12 P=30 lin nz=flicker+white,extra,0.39163333333333333,nan,ok,-10.452146220982513,nan,"Uncertain: measurement scatter too large for the tolerance (noise or load wander); background ramp; level change below minimum ΔP (spike, cancelling switches, or a jump at the noise limit); ΔP from jump"
+SOFT,SOFT base=1200 dur=0.12 P=30 smooth nz=white,truth,2.4510435529976204,30,found,29.8777161598955,True,Uncertain: soft transition over 6 cycles
+SOFT,SOFT base=1200 dur=0.12 P=30 smooth nz=white,row,2.4631333333333334,nan,ok,29.8777161598955,nan,Uncertain: soft transition over 6 cycles
+SOFT,SOFT base=1200 dur=0.12 P=-30 smooth nz=flicker+white,truth,2.368387272267798,-30,lost,nan,nan,
+SOFT,SOFT base=1200 dur=0.12 P=30 cos nz=white,truth,2.362736930515474,30,found,29.955515261428218,True,Uncertain: soft transition over 6 cycles
+SOFT,SOFT base=1200 dur=0.12 P=30 cos nz=white,row,2.3684,nan,ok,29.955515261428218,nan,Uncertain: soft transition over 6 cycles
+SOFT,SOFT base=1200 dur=0.12 P=30 cos nz=flicker+white,truth,2.308600813106925,30,found,21.45686450688845,True,Uncertain: measurement scatter too large for the tolerance (noise or load wander); background ramp; possible multiple switches within the transition; ΔP from jump
+SOFT,SOFT base=1200 dur=0.12 P=30 cos nz=flicker+white,row,2.3707333333333334,nan,ok,21.45686450688845,nan,Uncertain: measurement scatter too large for the tolerance (noise or load wander); background ramp; possible multiple switches within the transition; ΔP from jump
+SOFT,SOFT base=1200 dur=0.12 P=150 lin nz=white,truth,2.3282860978652753,150,found,149.95953960774432,True,Uncertain: soft transition over 7 cycles
+SOFT,SOFT base=1200 dur=0.12 P=150 lin nz=white,row,2.3251666666666666,nan,ok,149.95953960774432,nan,Uncertain: soft transition over 7 cycles
+SOFT,SOFT base=1200 dur=0.12 P=-150 lin nz=flicker+white,truth,2.413782707359699,-150,found,-151.3564600667935,True,Uncertain: soft transition over 8 cycles
+SOFT,SOFT base=1200 dur=0.12 P=-150 lin nz=flicker+white,row,2.4070666666666667,nan,ok,-151.3564600667935,nan,Uncertain: soft transition over 8 cycles
+SOFT,SOFT base=1200 dur=0.12 P=150 smooth nz=white,truth,2.3801003905847544,150,found,150.16516849591426,True,Uncertain: soft transition over 7 cycles
+SOFT,SOFT base=1200 dur=0.12 P=150 smooth nz=white,row,2.3787,nan,ok,150.16516849591426,nan,Uncertain: soft transition over 7 cycles
+SOFT,SOFT base=1200 dur=0.12 P=150 smooth nz=flicker+white,truth,2.2554103161870658,150,found,150.6146142462742,True,Uncertain: soft transition over 8 cycles
+SOFT,SOFT base=1200 dur=0.12 P=150 smooth nz=flicker+white,row,2.236266666666667,nan,ok,150.6146142462742,nan,Uncertain: soft transition over 8 cycles
+SOFT,SOFT base=1200 dur=0.12 P=150 cos nz=white,truth,2.2121586766237735,150,found,150.18564790761616,True,Uncertain: soft transition over 6 cycles
+SOFT,SOFT base=1200 dur=0.12 P=150 cos nz=white,row,2.2181333333333333,nan,ok,150.18564790761616,nan,Uncertain: soft transition over 6 cycles
+SOFT,SOFT base=1200 dur=0.12 P=-150 cos nz=flicker+white,truth,2.245658661622417,-150,lost,nan,nan,
+SOFT,SOFT base=1200 dur=0.12 P=600 lin nz=white,truth,2.3318886766908773,600,found,600.0322355228222,True,Uncertain: soft transition over 8 cycles
+SOFT,SOFT base=1200 dur=0.12 P=600 lin nz=white,row,2.3299333333333334,nan,ok,600.0322355228222,nan,Uncertain: soft transition over 8 cycles
+SOFT,SOFT base=1200 dur=0.12 P=600 lin nz=flicker+white,truth,2.326132576608718,600,lost,nan,nan,
+SOFT,SOFT base=1200 dur=0.12 P=600 smooth nz=white,truth,2.2310840327034134,600,found,600.0361866946055,True,Uncertain: soft transition over 7 cycles
+SOFT,SOFT base=1200 dur=0.12 P=600 smooth nz=white,row,2.2369,nan,ok,600.0361866946055,nan,Uncertain: soft transition over 7 cycles
+SOFT,SOFT base=1200 dur=0.12 P=-600 smooth nz=flicker+white,truth,2.4496566363631396,-600,found,-603.7733593145981,True,Uncertain: soft transition over 7 cycles
+SOFT,SOFT base=1200 dur=0.12 P=-600 smooth nz=flicker+white,row,2.455966666666667,nan,ok,-603.7733593145981,nan,Uncertain: soft transition over 7 cycles
+SOFT,SOFT base=1200 dur=0.12 P=600 cos nz=white,truth,2.326091563232569,600,found,600.0722838995409,True,Uncertain: soft transition over 7 cycles
+SOFT,SOFT base=1200 dur=0.12 P=600 cos nz=white,row,2.324666666666667,nan,ok,600.0722838995409,nan,Uncertain: soft transition over 7 cycles
+SOFT,SOFT base=1200 dur=0.12 P=600 cos nz=flicker+white,truth,2.2121975159148213,600,lost,nan,nan,
+SOFT,SOFT base=1200 dur=0.2 P=30 lin nz=white,truth,2.4790606773385937,30,found,29.94501554780595,True,Uncertain: soft transition over 12 cycles
+SOFT,SOFT base=1200 dur=0.2 P=30 lin nz=white,row,2.477533333333333,nan,ok,29.94501554780595,nan,Uncertain: soft transition over 12 cycles
+SOFT,SOFT base=1200 dur=0.2 P=-30 lin nz=flicker+white,truth,2.4976772673095815,-30,lost,nan,nan,
+SOFT,SOFT base=1200 dur=0.2 P=30 smooth nz=white,truth,2.3775868775317335,30,found,29.90346829269197,True,Uncertain: soft transition over 10 cycles
+SOFT,SOFT base=1200 dur=0.2 P=30 smooth nz=white,row,2.3961333333333332,nan,ok,29.90346829269197,nan,Uncertain: soft transition over 10 cycles
+SOFT,SOFT base=1200 dur=0.2 P=30 smooth nz=flicker+white,truth,2.4262774396440747,30,lost,nan,nan,
+SOFT,SOFT base=1200 dur=0.2 P=30 cos nz=white,truth,2.2905440526740697,30,found,29.790808420406393,True,Uncertain: soft transition over 9 cycles
+SOFT,SOFT base=1200 dur=0.2 P=30 cos nz=white,row,2.3113333333333332,nan,ok,29.790808420406393,nan,Uncertain: soft transition over 9 cycles
+SOFT,SOFT base=1200 dur=0.2 P=-30 cos nz=flicker+white,truth,2.488474008145989,-30,lost,nan,nan,
+SOFT,SOFT base=1200 dur=0.2 P=150 lin nz=white,truth,2.4717100699451544,150,found,150.13177849335898,True,Uncertain: soft transition over 12 cycles
+SOFT,SOFT base=1200 dur=0.2 P=150 lin nz=white,row,2.478666666666667,nan,ok,150.13177849335898,nan,Uncertain: soft transition over 12 cycles
+SOFT,SOFT base=1200 dur=0.2 P=150 lin nz=flicker+white,truth,2.253029855277151,150,lost,nan,nan,
+SOFT,SOFT base=1200 dur=0.2 P=150 smooth nz=white,truth,2.3530897668417086,150,found,149.9835740483495,True,Uncertain: soft transition over 11 cycles
+SOFT,SOFT base=1200 dur=0.2 P=150 smooth nz=white,row,2.3592666666666666,nan,ok,149.9835740483495,nan,Uncertain: soft transition over 11 cycles
+SOFT,SOFT base=1200 dur=0.2 P=-150 smooth nz=flicker+white,truth,2.2071179417861764,-150,found,-149.00328193365476,True,Uncertain: soft transition over 12 cycles
+SOFT,SOFT base=1200 dur=0.2 P=-150 smooth nz=flicker+white,row,2.2224666666666666,nan,ok,-149.00328193365476,nan,Uncertain: soft transition over 12 cycles
+SOFT,SOFT base=1200 dur=0.2 P=150 cos nz=white,truth,2.3433372955475074,150,found,149.8582639130468,True,Uncertain: soft transition over 11 cycles
+SOFT,SOFT base=1200 dur=0.2 P=150 cos nz=white,row,2.353266666666667,nan,ok,149.8582639130468,nan,Uncertain: soft transition over 11 cycles
+SOFT,SOFT base=1200 dur=0.2 P=150 cos nz=flicker+white,truth,2.4820034224298255,150,lost,nan,nan,
+SOFT,SOFT base=1200 dur=0.2 P=600 lin nz=white,truth,2.2118053497245267,600,found,599.8185269474691,True,Uncertain: soft transition over 12 cycles
+SOFT,SOFT base=1200 dur=0.2 P=600 lin nz=white,row,2.2135,nan,ok,599.8185269474691,nan,Uncertain: soft transition over 12 cycles
+SOFT,SOFT base=1200 dur=0.2 P=-600 lin nz=flicker+white,truth,2.3524846161916857,-600,late,-596.1146415424369,True,Uncertain: soft transition over 17 cycles
+SOFT,SOFT base=1200 dur=0.2 P=-600 lin nz=flicker+white,row,2.269066666666667,nan,ok,-596.1146415424369,nan,Uncertain: soft transition over 17 cycles
+SOFT,SOFT base=1200 dur=0.2 P=600 smooth nz=white,truth,2.249413280766911,600,found,599.9606771003203,True,Uncertain: soft transition over 12 cycles
+SOFT,SOFT base=1200 dur=0.2 P=600 smooth nz=white,row,2.2481,nan,ok,599.9606771003203,nan,Uncertain: soft transition over 12 cycles
+SOFT,SOFT base=1200 dur=0.2 P=600 smooth nz=flicker+white,truth,2.318165674385131,600,found,600.7677118667266,True,Uncertain: soft transition over 12 cycles
+SOFT,SOFT base=1200 dur=0.2 P=600 smooth nz=flicker+white,row,2.3100666666666667,nan,ok,600.7677118667266,nan,Uncertain: soft transition over 12 cycles
+SOFT,SOFT base=1200 dur=0.2 P=600 cos nz=white,truth,2.3398823416306733,600,found,599.9386983756099,True,Uncertain: soft transition over 11 cycles
+SOFT,SOFT base=1200 dur=0.2 P=600 cos nz=white,row,2.3507333333333333,nan,ok,599.9386983756099,nan,Uncertain: soft transition over 11 cycles
+SOFT,SOFT base=1200 dur=0.2 P=-600 cos nz=flicker+white,truth,2.485921932883279,-600,found,-600.549019709702,True,Uncertain: soft transition over 11 cycles
+SOFT,SOFT base=1200 dur=0.2 P=-600 cos nz=flicker+white,row,2.4952,nan,ok,-600.549019709702,nan,Uncertain: soft transition over 11 cycles
+SOFT,SOFT base=1200 dur=0.3 P=30 lin nz=white,truth,2.239961441395321,30,found,29.73156610192723,True,Uncertain: soft transition over 17 cycles
+SOFT,SOFT base=1200 dur=0.3 P=30 lin nz=white,row,2.2477666666666667,nan,ok,29.73156610192723,nan,Uncertain: soft transition over 17 cycles
+SOFT,SOFT base=1200 dur=0.3 P=30 lin nz=flicker+white,truth,2.205005585982612,30,lost,nan,nan,
+SOFT,SOFT base=1200 dur=0.3 P=30 smooth nz=white,truth,2.430452244141418,30,found,29.974413116411597,True,Uncertain: soft transition over 15 cycles
+SOFT,SOFT base=1200 dur=0.3 P=30 smooth nz=white,row,2.4594,nan,ok,29.974413116411597,nan,Uncertain: soft transition over 15 cycles
+SOFT,SOFT base=1200 dur=0.3 P=-30 smooth nz=flicker+white,truth,2.239587355963463,-30,found,-35.30738869480683,True,Uncertain: soft transition over 11 cycles
+SOFT,SOFT base=1200 dur=0.3 P=-30 smooth nz=flicker+white,row,2.2924333333333333,nan,ok,-35.30738869480683,nan,Uncertain: soft transition over 11 cycles
+SOFT,SOFT base=1200 dur=0.3 P=30 cos nz=white,truth,2.4356808332714714,30,found,30.16374918942256,True,Uncertain: soft transition over 15 cycles
+SOFT,SOFT base=1200 dur=0.3 P=30 cos nz=white,row,2.4553333333333334,nan,ok,30.16374918942256,nan,Uncertain: soft transition over 15 cycles
+SOFT,SOFT base=1200 dur=0.3 P=30 cos nz=flicker+white,truth,2.2538746153308846,30,found,30.992319601811914,True,Uncertain: soft transition over 14 cycles
+SOFT,SOFT base=1200 dur=0.3 P=30 cos nz=flicker+white,row,2.3015333333333334,nan,ok,30.992319601811914,nan,Uncertain: soft transition over 14 cycles
+SOFT,SOFT base=1200 dur=0.3 P=150 lin nz=white,truth,2.394529643913172,150,found,149.92007706241066,True,Uncertain: soft transition over 18 cycles
+SOFT,SOFT base=1200 dur=0.3 P=150 lin nz=white,row,2.3879333333333332,nan,ok,149.92007706241066,nan,Uncertain: soft transition over 18 cycles
+SOFT,SOFT base=1200 dur=0.3 P=-150 lin nz=flicker+white,truth,2.262695222170202,-150,lost,nan,nan,
+SOFT,SOFT base=1200 dur=0.3 P=-150 lin nz=flicker+white,extra,2.0231666666666666,nan,ok,-145.90351240064751,nan,Uncertain: soft transition over 32 cycles
+SOFT,SOFT base=1200 dur=0.3 P=150 smooth nz=white,truth,2.239052120421739,150,found,150.29254525069928,True,Uncertain: soft transition over 16 cycles
+SOFT,SOFT base=1200 dur=0.3 P=150 smooth nz=white,row,2.2654,nan,ok,150.29254525069928,nan,Uncertain: soft transition over 16 cycles
+SOFT,SOFT base=1200 dur=0.3 P=150 smooth nz=flicker+white,truth,2.2509437730265747,150,found,159.66273905054732,True,Uncertain: soft transition over 20 cycles
+SOFT,SOFT base=1200 dur=0.3 P=150 smooth nz=flicker+white,row,2.2412,nan,ok,159.66273905054732,nan,Uncertain: soft transition over 20 cycles
+SOFT,SOFT base=1200 dur=0.3 P=150 cos nz=white,truth,2.4831247323928807,150,found,150.00738870799,True,Uncertain: soft transition over 16 cycles
+SOFT,SOFT base=1200 dur=0.3 P=150 cos nz=white,row,2.5024333333333333,nan,ok,150.00738870799,nan,Uncertain: soft transition over 16 cycles
+SOFT,SOFT base=1200 dur=0.3 P=-150 cos nz=flicker+white,truth,2.3254917673694075,-150,found,-150.73530813520642,True,Uncertain: soft transition over 15 cycles
+SOFT,SOFT base=1200 dur=0.3 P=-150 cos nz=flicker+white,row,2.338433333333333,nan,ok,-150.73530813520642,nan,Uncertain: soft transition over 15 cycles
+SOFT,SOFT base=1200 dur=0.3 P=600 lin nz=white,truth,2.398452709138538,600,found,599.9756959144036,True,Uncertain: soft transition over 18 cycles
+SOFT,SOFT base=1200 dur=0.3 P=600 lin nz=white,row,2.3943666666666665,nan,ok,599.9756959144036,nan,Uncertain: soft transition over 18 cycles
+SOFT,SOFT base=1200 dur=0.3 P=600 lin nz=flicker+white,truth,2.430982038240619,600,found,597.2885496850131,True,Uncertain: soft transition over 19 cycles
+SOFT,SOFT base=1200 dur=0.3 P=600 lin nz=flicker+white,row,2.4281,nan,ok,597.2885496850131,nan,Uncertain: soft transition over 19 cycles
+SOFT,SOFT base=1200 dur=0.3 P=600 smooth nz=white,truth,2.2477692508611797,600,found,599.9995359953093,True,Uncertain: soft transition over 17 cycles
+SOFT,SOFT base=1200 dur=0.3 P=600 smooth nz=white,row,2.2543,nan,ok,599.9995359953093,nan,Uncertain: soft transition over 17 cycles
+SOFT,SOFT base=1200 dur=0.3 P=-600 smooth nz=flicker+white,truth,2.222300358022216,-600,found,-605.9605182077255,True,Uncertain: soft transition over 16 cycles
+SOFT,SOFT base=1200 dur=0.3 P=-600 smooth nz=flicker+white,row,2.2350666666666665,nan,ok,-605.9605182077255,nan,Uncertain: soft transition over 16 cycles
+SOFT,SOFT base=1200 dur=0.3 P=600 cos nz=white,truth,2.459421383712094,600,found,599.9381595315585,True,Uncertain: soft transition over 17 cycles
+SOFT,SOFT base=1200 dur=0.3 P=600 cos nz=white,row,2.4739,nan,ok,599.9381595315585,nan,Uncertain: soft transition over 17 cycles
+SOFT,SOFT base=1200 dur=0.3 P=600 cos nz=flicker+white,truth,2.45415097552237,600,found,593.5200762838908,True,Uncertain: soft transition over 17 cycles
+SOFT,SOFT base=1200 dur=0.3 P=600 cos nz=flicker+white,row,2.4673333333333334,nan,ok,593.5200762838908,nan,Uncertain: soft transition over 17 cycles
+SOFT,SOFT base=1200 dur=0.4 P=30 lin nz=white,truth,2.256691353547611,30,found,30.150601546650705,True,Uncertain: soft transition over 24 cycles
+SOFT,SOFT base=1200 dur=0.4 P=30 lin nz=white,row,2.2470666666666665,nan,ok,30.150601546650705,nan,Uncertain: soft transition over 24 cycles
+SOFT,SOFT base=1200 dur=0.4 P=-30 lin nz=flicker+white,truth,2.2910158309436848,-30,lost,nan,nan,
+SOFT,SOFT base=1200 dur=0.4 P=30 smooth nz=white,truth,2.4256086700811954,30,found,30.02428745749421,True,Uncertain: soft transition over 20 cycles
+SOFT,SOFT base=1200 dur=0.4 P=30 smooth nz=white,row,2.4554,nan,ok,30.02428745749421,nan,Uncertain: soft transition over 20 cycles
+SOFT,SOFT base=1200 dur=0.4 P=30 smooth nz=flicker+white,truth,2.415398204721133,30,lost,nan,nan,
+SOFT,SOFT base=1200 dur=0.4 P=30 cos nz=white,truth,2.234810104045472,30,found,29.61460268955193,True,Uncertain: soft transition over 18 cycles
+SOFT,SOFT base=1200 dur=0.4 P=30 cos nz=white,row,2.278966666666667,nan,ok,29.61460268955193,nan,Uncertain: soft transition over 18 cycles
+SOFT,SOFT base=1200 dur=0.4 P=-30 cos nz=flicker+white,truth,2.3883156525914013,-30,lost,nan,nan,
+SOFT,SOFT base=1200 dur=0.4 P=150 lin nz=white,truth,2.280803902083378,150,found,150.10914463028325,True,Uncertain: soft transition over 24 cycles
+SOFT,SOFT base=1200 dur=0.4 P=150 lin nz=white,row,2.2787,nan,ok,150.10914463028325,nan,Uncertain: soft transition over 24 cycles
+SOFT,SOFT base=1200 dur=0.4 P=150 lin nz=flicker+white,truth,2.4146032196599876,150,lost,nan,nan,
+SOFT,SOFT base=1200 dur=0.4 P=150 smooth nz=white,truth,2.3906504405589084,150,found,149.88147685525314,True,Uncertain: soft transition over 22 cycles
+SOFT,SOFT base=1200 dur=0.4 P=150 smooth nz=white,row,2.4073333333333333,nan,ok,149.88147685525314,nan,Uncertain: soft transition over 22 cycles
+SOFT,SOFT base=1200 dur=0.4 P=-150 smooth nz=flicker+white,truth,2.2851079902416065,-150,found,-143.58176318696178,True,Uncertain: soft transition over 22 cycles
+SOFT,SOFT base=1200 dur=0.4 P=-150 smooth nz=flicker+white,row,2.3081,nan,ok,-143.58176318696178,nan,Uncertain: soft transition over 22 cycles
+SOFT,SOFT base=1200 dur=0.4 P=150 cos nz=white,truth,2.4623131835561805,150,found,150.11345255540982,True,Uncertain: soft transition over 21 cycles
+SOFT,SOFT base=1200 dur=0.4 P=150 cos nz=white,row,2.485133333333333,nan,ok,150.11345255540982,nan,Uncertain: soft transition over 21 cycles
+SOFT,SOFT base=1200 dur=0.4 P=150 cos nz=flicker+white,truth,2.350902611455596,150,lost,nan,nan,
+SOFT,SOFT base=1200 dur=0.4 P=600 lin nz=white,truth,2.463654989712775,600,found,599.8604306159141,True,Uncertain: soft transition over 24 cycles
+SOFT,SOFT base=1200 dur=0.4 P=600 lin nz=white,row,2.4687666666666668,nan,ok,599.8604306159141,nan,Uncertain: soft transition over 24 cycles
+SOFT,SOFT base=1200 dur=0.4 P=-600 lin nz=flicker+white,truth,2.257088677341498,-600,found,-600.9486937598467,True,Uncertain: soft transition over 24 cycles
+SOFT,SOFT base=1200 dur=0.4 P=-600 lin nz=flicker+white,row,2.2605333333333335,nan,ok,-600.9486937598467,nan,Uncertain: soft transition over 24 cycles
+SOFT,SOFT base=1200 dur=0.4 P=600 smooth nz=white,truth,2.3872902849683,600,found,599.8204207117356,True,Uncertain: soft transition over 23 cycles
+SOFT,SOFT base=1200 dur=0.4 P=600 smooth nz=white,row,2.392733333333333,nan,ok,599.8204207117356,nan,Uncertain: soft transition over 23 cycles
+SOFT,SOFT base=1200 dur=0.4 P=600 smooth nz=flicker+white,truth,2.273510364214899,600,found,601.3047787998116,True,Uncertain: soft transition over 23 cycles
+SOFT,SOFT base=1200 dur=0.4 P=600 smooth nz=flicker+white,row,2.2911,nan,ok,601.3047787998116,nan,Uncertain: soft transition over 23 cycles
+SOFT,SOFT base=1200 dur=0.4 P=600 cos nz=white,truth,2.450382123246753,600,found,599.9907607031892,True,Uncertain: soft transition over 23 cycles
+SOFT,SOFT base=1200 dur=0.4 P=600 cos nz=white,row,2.4611666666666667,nan,ok,599.9907607031892,nan,Uncertain: soft transition over 23 cycles
+SOFT,SOFT base=1200 dur=0.4 P=-600 cos nz=flicker+white,truth,2.4368930660663497,-600,found,-596.0500388102189,True,Uncertain: soft transition over 21 cycles
+SOFT,SOFT base=1200 dur=0.4 P=-600 cos nz=flicker+white,row,2.4632666666666667,nan,ok,-596.0500388102189,nan,Uncertain: soft transition over 21 cycles
+SOFT,SOFT base=1200 dur=0.5 P=30 lin nz=white,truth,2.4036677591390063,30,found,29.844137485924648,True,Uncertain: soft transition over 30 cycles
+SOFT,SOFT base=1200 dur=0.5 P=30 lin nz=white,row,2.3868666666666667,nan,ok,29.844137485924648,nan,Uncertain: soft transition over 30 cycles
+SOFT,SOFT base=1200 dur=0.5 P=30 lin nz=flicker+white,truth,2.22440863583073,30,lost,nan,nan,
+SOFT,SOFT base=1200 dur=0.5 P=30 smooth nz=white,truth,2.2271425641253457,30,found,30.001038882836156,True,Uncertain: soft transition over 25 cycles
+SOFT,SOFT base=1200 dur=0.5 P=30 smooth nz=white,row,2.2692,nan,ok,30.001038882836156,nan,Uncertain: soft transition over 25 cycles
+SOFT,SOFT base=1200 dur=0.5 P=-30 smooth nz=flicker+white,truth,2.2336857350462065,-30,found,-29.12162644962882,True,Uncertain: soft transition over 14 cycles
+SOFT,SOFT base=1200 dur=0.5 P=-30 smooth nz=flicker+white,row,2.3305666666666665,nan,ok,-29.12162644962882,nan,Uncertain: soft transition over 14 cycles
+SOFT,SOFT base=1200 dur=0.5 P=30 cos nz=white,truth,2.3277107408333366,30,found,29.50857172420524,True,Uncertain: soft transition over 23 cycles
+SOFT,SOFT base=1200 dur=0.5 P=30 cos nz=white,row,2.387366666666667,nan,ok,29.50857172420524,nan,Uncertain: soft transition over 23 cycles
+SOFT,SOFT base=1200 dur=0.5 P=30 cos nz=flicker+white,truth,2.252231190428272,30,lost,nan,nan,
+SOFT,SOFT base=1200 dur=0.5 P=150 lin nz=white,truth,2.353107452258091,150,found,149.8053563717981,True,Uncertain: soft transition over 30 cycles
+SOFT,SOFT base=1200 dur=0.5 P=150 lin nz=white,row,2.3438,nan,ok,149.8053563717981,nan,Uncertain: soft transition over 30 cycles
+SOFT,SOFT base=1200 dur=0.5 P=-150 lin nz=flicker+white,truth,2.3828362210187755,-150,found,-147.92362916443358,True,Uncertain: soft transition over 30 cycles
+SOFT,SOFT base=1200 dur=0.5 P=-150 lin nz=flicker+white,row,2.3688,nan,ok,-147.92362916443358,nan,Uncertain: soft transition over 30 cycles
+SOFT,SOFT base=1200 dur=0.5 P=150 smooth nz=white,truth,2.3371646076303305,150,found,150.27434310008994,True,Uncertain: soft transition over 28 cycles
+SOFT,SOFT base=1200 dur=0.5 P=150 smooth nz=white,row,2.3552,nan,ok,150.27434310008994,nan,Uncertain: soft transition over 28 cycles
+SOFT,SOFT base=1200 dur=0.5 P=150 smooth nz=flicker+white,truth,2.3942379320565395,150,found,155.24167033944127,True,Uncertain: soft transition over 23 cycles
+SOFT,SOFT base=1200 dur=0.5 P=150 smooth nz=flicker+white,row,2.4436,nan,ok,155.24167033944127,nan,Uncertain: soft transition over 23 cycles
+SOFT,SOFT base=1200 dur=0.5 P=150 cos nz=white,truth,2.476904434774964,150,found,149.81004856789355,True,Uncertain: soft transition over 27 cycles
+SOFT,SOFT base=1200 dur=0.5 P=150 cos nz=white,row,2.5009,nan,ok,149.81004856789355,nan,Uncertain: soft transition over 27 cycles
+SOFT,SOFT base=1200 dur=0.5 P=-150 cos nz=flicker+white,truth,2.326430407424982,-150,found,-147.04175044504086,True,Uncertain: soft transition over 26 cycles
+SOFT,SOFT base=1200 dur=0.5 P=-150 cos nz=flicker+white,row,2.3455333333333335,nan,ok,-147.04175044504086,nan,Uncertain: soft transition over 26 cycles
+SOFT,SOFT base=1200 dur=0.5 P=600 lin nz=white,truth,2.2303187963969187,600,found,600.0184356097081,True,Uncertain: soft transition over 31 cycles
+SOFT,SOFT base=1200 dur=0.5 P=600 lin nz=white,row,2.2219,nan,ok,600.0184356097081,nan,Uncertain: soft transition over 31 cycles
+SOFT,SOFT base=1200 dur=0.5 P=600 lin nz=flicker+white,truth,2.4372423334612967,600,found,594.6139089349113,True,Uncertain: soft transition over 30 cycles
+SOFT,SOFT base=1200 dur=0.5 P=600 lin nz=flicker+white,row,2.4334333333333333,nan,ok,594.6139089349113,nan,Uncertain: soft transition over 30 cycles
+SOFT,SOFT base=1200 dur=0.5 P=600 smooth nz=white,truth,2.3792720864034527,600,found,600.1080098714822,True,Uncertain: soft transition over 28 cycles
+SOFT,SOFT base=1200 dur=0.5 P=600 smooth nz=white,row,2.3905666666666665,nan,ok,600.1080098714822,nan,Uncertain: soft transition over 28 cycles
+SOFT,SOFT base=1200 dur=0.5 P=-600 smooth nz=flicker+white,truth,2.2782632622165218,-600,found,-607.5224074541693,True,Uncertain: soft transition over 28 cycles
+SOFT,SOFT base=1200 dur=0.5 P=-600 smooth nz=flicker+white,row,2.307933333333333,nan,ok,-607.5224074541693,nan,Uncertain: soft transition over 28 cycles
+SOFT,SOFT base=1200 dur=0.5 P=600 cos nz=white,truth,2.3319206233798364,600,found,599.8684378625289,True,Uncertain: soft transition over 28 cycles
+SOFT,SOFT base=1200 dur=0.5 P=600 cos nz=white,row,2.347366666666667,nan,ok,599.8684378625289,nan,Uncertain: soft transition over 28 cycles
+SOFT,SOFT base=1200 dur=0.5 P=600 cos nz=flicker+white,truth,2.2040841440794856,600,found,590.4707901900292,True,Uncertain: soft transition over 25 cycles
+SOFT,SOFT base=1200 dur=0.5 P=600 cos nz=flicker+white,row,2.2411666666666665,nan,ok,590.4707901900292,nan,Uncertain: soft transition over 25 cycles
+SOFT,SOFT base=2500 dur=0.12 P=30 lin nz=white,truth,2.3489958113757172,30,found,30.0017297744007,True,Uncertain: soft transition over 7 cycles
+SOFT,SOFT base=2500 dur=0.12 P=30 lin nz=white,row,2.3446,nan,ok,30.0017297744007,nan,Uncertain: soft transition over 7 cycles
+SOFT,SOFT base=2500 dur=0.12 P=-30 lin nz=flicker+white,truth,2.488455027845108,-30,lost,nan,nan,
+SOFT,SOFT base=2500 dur=0.12 P=30 smooth nz=white,truth,2.3940440681285042,30,found,29.970937307555232,True,Uncertain: soft transition over 6 cycles
+SOFT,SOFT base=2500 dur=0.12 P=30 smooth nz=white,row,2.4074666666666666,nan,ok,29.970937307555232,nan,Uncertain: soft transition over 6 cycles
+SOFT,SOFT base=2500 dur=0.12 P=30 smooth nz=flicker+white,truth,2.286185243195093,30,lost,nan,nan,
+SOFT,SOFT base=2500 dur=0.12 P=30 cos nz=white,truth,2.3496521698235475,30,found,30.095846345939208,True,Uncertain: soft transition over 7 cycles
+SOFT,SOFT base=2500 dur=0.12 P=30 cos nz=white,row,2.3468,nan,ok,30.095846345939208,nan,Uncertain: soft transition over 7 cycles
+SOFT,SOFT base=2500 dur=0.12 P=-30 cos nz=flicker+white,truth,2.345462184356286,-30,lost,nan,nan,
+SOFT,SOFT base=2500 dur=0.12 P=150 lin nz=white,truth,2.228377908097653,150,found,149.98060771022347,True,Uncertain: soft transition over 8 cycles
+SOFT,SOFT base=2500 dur=0.12 P=150 lin nz=white,row,2.2219333333333333,nan,ok,149.98060771022347,nan,Uncertain: soft transition over 8 cycles
+SOFT,SOFT base=2500 dur=0.12 P=150 lin nz=flicker+white,truth,2.382566148593429,150,lost,nan,nan,
+SOFT,SOFT base=2500 dur=0.12 P=150 smooth nz=white,truth,2.2920680643732663,150,found,150.15027622043362,True,Uncertain: soft transition over 6 cycles
+SOFT,SOFT base=2500 dur=0.12 P=150 smooth nz=white,row,2.3017333333333334,nan,ok,150.15027622043362,nan,Uncertain: soft transition over 6 cycles
+SOFT,SOFT base=2500 dur=0.12 P=-150 smooth nz=flicker+white,truth,2.4705233725440308,-150,lost,nan,nan,
+SOFT,SOFT base=2500 dur=0.12 P=150 cos nz=white,truth,2.4180809300650647,150,found,149.7603026125662,True,Uncertain: soft transition over 7 cycles
+SOFT,SOFT base=2500 dur=0.12 P=150 cos nz=white,row,2.4202333333333335,nan,ok,149.7603026125662,nan,Uncertain: soft transition over 7 cycles
+SOFT,SOFT base=2500 dur=0.12 P=150 cos nz=flicker+white,truth,2.4452224734501358,150,found,146.14453205547215,True,Uncertain: soft transition over 8 cycles
+SOFT,SOFT base=2500 dur=0.12 P=150 cos nz=flicker+white,row,2.451766666666667,nan,ok,146.14453205547215,nan,Uncertain: soft transition over 8 cycles
+SOFT,SOFT base=2500 dur=0.12 P=600 lin nz=white,truth,2.460953656755278,600,found,599.8774027716195,True,Uncertain: soft transition over 7 cycles
+SOFT,SOFT base=2500 dur=0.12 P=600 lin nz=white,row,2.4648333333333334,nan,ok,599.8774027716195,nan,Uncertain: soft transition over 7 cycles
+SOFT,SOFT base=2500 dur=0.12 P=-600 lin nz=flicker+white,truth,2.230758208549485,-600,found,-604.9850358704098,True,Uncertain: soft transition over 8 cycles
+SOFT,SOFT base=2500 dur=0.12 P=-600 lin nz=flicker+white,row,2.2289,nan,ok,-604.9850358704098,nan,Uncertain: soft transition over 8 cycles
+SOFT,SOFT base=2500 dur=0.12 P=600 smooth nz=white,truth,2.233955285416731,600,found,600.1208740023762,True,Uncertain: soft transition over 7 cycles
+SOFT,SOFT base=2500 dur=0.12 P=600 smooth nz=white,row,2.2368,nan,ok,600.1208740023762,nan,Uncertain: soft transition over 7 cycles
+SOFT,SOFT base=2500 dur=0.12 P=600 smooth nz=flicker+white,truth,2.221866131730269,600,found,593.0797466373015,True,Uncertain: soft transition over 7 cycles
+SOFT,SOFT base=2500 dur=0.12 P=600 smooth nz=flicker+white,row,2.2234333333333334,nan,ok,593.0797466373015,nan,Uncertain: soft transition over 7 cycles
+SOFT,SOFT base=2500 dur=0.12 P=600 cos nz=white,truth,2.2388230347710527,600,found,599.89134881974,True,Uncertain: soft transition over 7 cycles
+SOFT,SOFT base=2500 dur=0.12 P=600 cos nz=white,row,2.2344,nan,ok,599.89134881974,nan,Uncertain: soft transition over 7 cycles
+SOFT,SOFT base=2500 dur=0.12 P=-600 cos nz=flicker+white,truth,2.4426461105640325,-600,found,-592.2534596625405,True,Uncertain: soft transition over 6 cycles
+SOFT,SOFT base=2500 dur=0.12 P=-600 cos nz=flicker+white,row,2.4567,nan,ok,-592.2534596625405,nan,Uncertain: soft transition over 6 cycles
+SOFT,SOFT base=2500 dur=0.2 P=30 lin nz=white,truth,2.474622471662568,30,found,29.738031507587948,True,Uncertain: soft transition over 12 cycles
+SOFT,SOFT base=2500 dur=0.2 P=30 lin nz=white,row,2.4699,nan,ok,29.738031507587948,nan,Uncertain: soft transition over 12 cycles
+SOFT,SOFT base=2500 dur=0.2 P=30 lin nz=flicker+white,truth,2.4039245709648878,30,lost,nan,nan,
+SOFT,SOFT base=2500 dur=0.2 P=30 smooth nz=white,truth,2.4438166883652612,30,found,29.631561729506757,True,Uncertain: soft transition over 9 cycles
+SOFT,SOFT base=2500 dur=0.2 P=30 smooth nz=white,row,2.4686666666666666,nan,ok,29.631561729506757,nan,Uncertain: soft transition over 9 cycles
+SOFT,SOFT base=2500 dur=0.2 P=-30 smooth nz=flicker+white,truth,2.475634589302419,-30,lost,nan,nan,
+SOFT,SOFT base=2500 dur=0.2 P=30 cos nz=white,truth,2.4622842049449627,30,found,29.92895295093149,True,Uncertain: soft transition over 9 cycles
+SOFT,SOFT base=2500 dur=0.2 P=30 cos nz=white,row,2.4822333333333333,nan,ok,29.92895295093149,nan,Uncertain: soft transition over 9 cycles
+SOFT,SOFT base=2500 dur=0.2 P=30 cos nz=flicker+white,truth,2.2175775435888236,30,lost,nan,nan,
+SOFT,SOFT base=2500 dur=0.2 P=30 cos nz=flicker+white,extra,1.466,nan,ok,-16.364652767035295,nan,"Uncertain: measurement scatter too large for the tolerance (noise or load wander); background ramp; level change below minimum ΔP (spike, cancelling switches, or a jump at the noise limit); ΔP from jump"
+SOFT,SOFT base=2500 dur=0.2 P=150 lin nz=white,truth,2.3736692306051776,150,found,150.35638338278204,True,Uncertain: soft transition over 12 cycles
+SOFT,SOFT base=2500 dur=0.2 P=150 lin nz=white,row,2.372,nan,ok,150.35638338278204,nan,Uncertain: soft transition over 12 cycles
+SOFT,SOFT base=2500 dur=0.2 P=-150 lin nz=flicker+white,truth,2.3464735254831375,-150,found,-153.036646491777,True,Uncertain: soft transition over 11 cycles
+SOFT,SOFT base=2500 dur=0.2 P=-150 lin nz=flicker+white,row,2.355766666666667,nan,ok,-153.036646491777,nan,Uncertain: soft transition over 11 cycles
+SOFT,SOFT base=2500 dur=0.2 P=150 smooth nz=white,truth,2.259831280512133,150,found,150.119434468314,True,Uncertain: soft transition over 11 cycles
+SOFT,SOFT base=2500 dur=0.2 P=150 smooth nz=white,row,2.2645666666666666,nan,ok,150.119434468314,nan,Uncertain: soft transition over 11 cycles
+SOFT,SOFT base=2500 dur=0.2 P=150 smooth nz=flicker+white,truth,2.35171427062564,150,lost,nan,nan,
+SOFT,SOFT base=2500 dur=0.2 P=150 cos nz=white,truth,2.412947049639315,150,found,150.0380686538192,True,Uncertain: soft transition over 11 cycles
+SOFT,SOFT base=2500 dur=0.2 P=150 cos nz=white,row,2.418633333333333,nan,ok,150.0380686538192,nan,Uncertain: soft transition over 11 cycles
+SOFT,SOFT base=2500 dur=0.2 P=-150 cos nz=flicker+white,truth,2.377321340142076,-150,lost,nan,nan,
+SOFT,SOFT base=2500 dur=0.2 P=-150 cos nz=flicker+white,extra,6.3862,nan,ok,12.358789766750306,nan,Uncertain: near boundary
+SOFT,SOFT base=2500 dur=0.2 P=600 lin nz=white,truth,2.2123527289818656,600,found,600.2280583856018,True,Uncertain: soft transition over 13 cycles
+SOFT,SOFT base=2500 dur=0.2 P=600 lin nz=white,row,2.2032,nan,ok,600.2280583856018,nan,Uncertain: soft transition over 13 cycles
+SOFT,SOFT base=2500 dur=0.2 P=600 lin nz=flicker+white,truth,2.2812667950352803,600,found,605.2332417477337,True,Uncertain: soft transition over 12 cycles
+SOFT,SOFT base=2500 dur=0.2 P=600 lin nz=flicker+white,row,2.2735666666666665,nan,ok,605.2332417477337,nan,Uncertain: soft transition over 12 cycles
+SOFT,SOFT base=2500 dur=0.2 P=600 smooth nz=white,truth,2.3981459031488743,600,found,600.1914906010556,True,Uncertain: soft transition over 11 cycles
+SOFT,SOFT base=2500 dur=0.2 P=600 smooth nz=white,row,2.4037333333333333,nan,ok,600.1914906010556,nan,Uncertain: soft transition over 11 cycles
+SOFT,SOFT base=2500 dur=0.2 P=-600 smooth nz=flicker+white,truth,2.3595629075666875,-600,lost,nan,nan,
+SOFT,SOFT base=2500 dur=0.2 P=600 cos nz=white,truth,2.317808744444854,600,found,600.004860087568,True,Uncertain: soft transition over 12 cycles
+SOFT,SOFT base=2500 dur=0.2 P=600 cos nz=white,row,2.3210333333333333,nan,ok,600.004860087568,nan,Uncertain: soft transition over 12 cycles
+SOFT,SOFT base=2500 dur=0.2 P=600 cos nz=flicker+white,truth,2.239804826268959,600,found,599.7143366624791,True,Uncertain: soft transition over 10 cycles
+SOFT,SOFT base=2500 dur=0.2 P=600 cos nz=flicker+white,row,2.253233333333333,nan,ok,599.7143366624791,nan,Uncertain: soft transition over 10 cycles
+SOFT,SOFT base=2500 dur=0.3 P=30 lin nz=white,truth,2.2531281217217627,30,found,29.881785811185182,True,Uncertain: soft transition over 16 cycles
+SOFT,SOFT base=2500 dur=0.3 P=30 lin nz=white,row,2.267333333333333,nan,ok,29.881785811185182,nan,Uncertain: soft transition over 16 cycles
+SOFT,SOFT base=2500 dur=0.3 P=-30 lin nz=flicker+white,truth,2.2762876024541017,-30,lost,nan,nan,
+SOFT,SOFT base=2500 dur=0.3 P=30 smooth nz=white,truth,2.352937716038023,30,found,29.739610513001935,True,Uncertain: soft transition over 14 cycles
+SOFT,SOFT base=2500 dur=0.3 P=30 smooth nz=white,row,2.3898333333333333,nan,ok,29.739610513001935,nan,Uncertain: soft transition over 14 cycles
+SOFT,SOFT base=2500 dur=0.3 P=30 smooth nz=flicker+white,truth,2.306249722622931,30,lost,nan,nan,
+SOFT,SOFT base=2500 dur=0.3 P=30 cos nz=white,truth,2.4163431876909547,30,found,29.557537689037872,True,Uncertain: soft transition over 13 cycles
+SOFT,SOFT base=2500 dur=0.3 P=30 cos nz=white,row,2.459966666666667,nan,ok,29.557537689037872,nan,Uncertain: soft transition over 13 cycles
+SOFT,SOFT base=2500 dur=0.3 P=-30 cos nz=flicker+white,truth,2.391915529674166,-30,lost,nan,nan,
+SOFT,SOFT base=2500 dur=0.3 P=150 lin nz=white,truth,2.3497319523667786,150,found,150.22769431552524,True,Uncertain: soft transition over 18 cycles
+SOFT,SOFT base=2500 dur=0.3 P=150 lin nz=white,row,2.3484,nan,ok,150.22769431552524,nan,Uncertain: soft transition over 18 cycles
+SOFT,SOFT base=2500 dur=0.3 P=150 lin nz=flicker+white,truth,2.3503211981979906,150,lost,nan,nan,
+SOFT,SOFT base=2500 dur=0.3 P=150 smooth nz=white,truth,2.4160039503900954,150,found,149.6849941626392,True,Uncertain: soft transition over 16 cycles
+SOFT,SOFT base=2500 dur=0.3 P=150 smooth nz=white,row,2.4347,nan,ok,149.6849941626392,nan,Uncertain: soft transition over 16 cycles
+SOFT,SOFT base=2500 dur=0.3 P=-150 smooth nz=flicker+white,truth,2.3313608151130696,-150,lost,nan,nan,
+SOFT,SOFT base=2500 dur=0.3 P=-150 smooth nz=flicker+white,extra,2.7418,nan,ok,-18.41194014022267,nan,Uncertain: measurement scatter too large for the tolerance (noise or load wander); background ramp; unsteady pre-window; ΔP from jump
+SOFT,SOFT base=2500 dur=0.3 P=150 cos nz=white,truth,2.300659522770806,150,found,149.8868635157378,True,Uncertain: soft transition over 15 cycles
+SOFT,SOFT base=2500 dur=0.3 P=150 cos nz=white,row,2.332,nan,ok,149.8868635157378,nan,Uncertain: soft transition over 15 cycles
+SOFT,SOFT base=2500 dur=0.3 P=150 cos nz=flicker+white,truth,2.205273769760358,150,lost,nan,nan,
+SOFT,SOFT base=2500 dur=0.3 P=600 lin nz=white,truth,2.4678186173229686,600,found,599.9211669536353,True,Uncertain: soft transition over 19 cycles
+SOFT,SOFT base=2500 dur=0.3 P=600 lin nz=white,row,2.4579666666666666,nan,ok,599.9211669536353,nan,Uncertain: soft transition over 19 cycles
+SOFT,SOFT base=2500 dur=0.3 P=-600 lin nz=flicker+white,truth,2.306934726462952,-600,found,-609.7720057778452,True,Uncertain: soft transition over 17 cycles
+SOFT,SOFT base=2500 dur=0.3 P=-600 lin nz=flicker+white,row,2.3105,nan,ok,-609.7720057778452,nan,Uncertain: soft transition over 17 cycles
+SOFT,SOFT base=2500 dur=0.3 P=600 smooth nz=white,truth,2.3455213670690234,600,found,599.9782352883003,True,Uncertain: soft transition over 17 cycles
+SOFT,SOFT base=2500 dur=0.3 P=600 smooth nz=white,row,2.356333333333333,nan,ok,599.9782352883003,nan,Uncertain: soft transition over 17 cycles
+SOFT,SOFT base=2500 dur=0.3 P=600 smooth nz=flicker+white,truth,2.489438518714,600,found,587.2985923677929,True,Uncertain: soft transition over 16 cycles
+SOFT,SOFT base=2500 dur=0.3 P=600 smooth nz=flicker+white,row,2.5052333333333334,nan,ok,587.2985923677929,nan,Uncertain: soft transition over 16 cycles
+SOFT,SOFT base=2500 dur=0.3 P=600 cos nz=white,truth,2.2654882731087467,600,found,599.8632388759052,True,Uncertain: soft transition over 17 cycles
+SOFT,SOFT base=2500 dur=0.3 P=600 cos nz=white,row,2.2670666666666666,nan,ok,599.8632388759052,nan,Uncertain: soft transition over 17 cycles
+SOFT,SOFT base=2500 dur=0.3 P=-600 cos nz=flicker+white,truth,2.2023935489552464,-600,found,-580.6170499662371,True,Uncertain: soft transition over 14 cycles
+SOFT,SOFT base=2500 dur=0.3 P=-600 cos nz=flicker+white,row,2.2439,nan,ok,-580.6170499662371,nan,Uncertain: soft transition over 14 cycles
+SOFT,SOFT base=2500 dur=0.4 P=30 lin nz=white,truth,2.2227981478336862,30,found,30.167291124445,True,Uncertain: soft transition over 24 cycles
+SOFT,SOFT base=2500 dur=0.4 P=30 lin nz=white,row,2.2208666666666668,nan,ok,30.167291124445,nan,Uncertain: soft transition over 24 cycles
+SOFT,SOFT base=2500 dur=0.4 P=30 lin nz=flicker+white,truth,2.395392817278269,30,lost,nan,nan,
+SOFT,SOFT base=2500 dur=0.4 P=30 smooth nz=white,truth,2.381293088406956,30,found,29.742395311314795,True,Uncertain: soft transition over 19 cycles
+SOFT,SOFT base=2500 dur=0.4 P=30 smooth nz=white,row,2.4208,nan,ok,29.742395311314795,nan,Uncertain: soft transition over 19 cycles
+SOFT,SOFT base=2500 dur=0.4 P=-30 smooth nz=flicker+white,truth,2.2155297259253213,-30,lost,nan,nan,
+SOFT,SOFT base=2500 dur=0.4 P=30 cos nz=white,truth,2.20198258831061,30,found,29.631320175282326,True,Uncertain: soft transition over 17 cycles
+SOFT,SOFT base=2500 dur=0.4 P=30 cos nz=white,row,2.2568,nan,ok,29.631320175282326,nan,Uncertain: soft transition over 17 cycles
+SOFT,SOFT base=2500 dur=0.4 P=30 cos nz=flicker+white,truth,2.360979256293834,30,lost,nan,nan,
+SOFT,SOFT base=2500 dur=0.4 P=150 lin nz=white,truth,2.296020024237395,150,found,150.12982644089425,True,Uncertain: soft transition over 24 cycles
+SOFT,SOFT base=2500 dur=0.4 P=150 lin nz=white,row,2.3007,nan,ok,150.12982644089425,nan,Uncertain: soft transition over 24 cycles
+SOFT,SOFT base=2500 dur=0.4 P=-150 lin nz=flicker+white,truth,2.236348288342882,-150,late,-173.49471267734225,True,Uncertain: soft transition over 28 cycles
+SOFT,SOFT base=2500 dur=0.4 P=-150 lin nz=flicker+white,row,2.175866666666667,nan,ok,-173.49471267734225,nan,Uncertain: soft transition over 28 cycles
+SOFT,SOFT base=2500 dur=0.4 P=150 smooth nz=white,truth,2.419036001341887,150,found,149.75209502553207,True,Uncertain: soft transition over 21 cycles
+SOFT,SOFT base=2500 dur=0.4 P=150 smooth nz=white,row,2.4472,nan,ok,149.75209502553207,nan,Uncertain: soft transition over 21 cycles
+SOFT,SOFT base=2500 dur=0.4 P=150 smooth nz=flicker+white,truth,2.3131941708559096,150,lost,nan,nan,
+SOFT,SOFT base=2500 dur=0.4 P=150 cos nz=white,truth,2.314319282365433,150,found,150.23709512343385,True,Uncertain: soft transition over 21 cycles
+SOFT,SOFT base=2500 dur=0.4 P=150 cos nz=white,row,2.341066666666667,nan,ok,150.23709512343385,nan,Uncertain: soft transition over 21 cycles
+SOFT,SOFT base=2500 dur=0.4 P=-150 cos nz=flicker+white,truth,2.336948476994236,-150,found,-159.1479965202725,True,Uncertain: soft transition over 18 cycles
+SOFT,SOFT base=2500 dur=0.4 P=-150 cos nz=flicker+white,row,2.4123,nan,ok,-159.1479965202725,nan,Uncertain: soft transition over 18 cycles
+SOFT,SOFT base=2500 dur=0.4 P=600 lin nz=white,truth,2.2292491401696997,600,found,600.1929347858977,True,Uncertain: soft transition over 24 cycles
+SOFT,SOFT base=2500 dur=0.4 P=600 lin nz=white,row,2.2318,nan,ok,600.1929347858977,nan,Uncertain: soft transition over 24 cycles
+SOFT,SOFT base=2500 dur=0.4 P=600 lin nz=flicker+white,truth,2.3046821194685543,600,found,595.0397991201526,True,Uncertain: soft transition over 25 cycles
+SOFT,SOFT base=2500 dur=0.4 P=600 lin nz=flicker+white,row,2.279733333333333,nan,ok,595.0397991201526,nan,Uncertain: soft transition over 25 cycles
+SOFT,SOFT base=2500 dur=0.4 P=600 smooth nz=white,truth,2.2111583212253967,600,found,600.0222972469141,True,Uncertain: soft transition over 23 cycles
+SOFT,SOFT base=2500 dur=0.4 P=600 smooth nz=white,row,2.2179333333333333,nan,ok,600.0222972469141,nan,Uncertain: soft transition over 23 cycles
+SOFT,SOFT base=2500 dur=0.4 P=-600 smooth nz=flicker+white,truth,2.2385873322989283,-600,lost,nan,nan,
+SOFT,SOFT base=2500 dur=0.4 P=600 cos nz=white,truth,2.3916109811020294,600,found,600.0430101680017,True,Uncertain: soft transition over 22 cycles
+SOFT,SOFT base=2500 dur=0.4 P=600 cos nz=white,row,2.4082333333333334,nan,ok,600.0430101680017,nan,Uncertain: soft transition over 22 cycles
+SOFT,SOFT base=2500 dur=0.4 P=600 cos nz=flicker+white,truth,2.4217631303602,600,found,586.8304075828873,True,Uncertain: soft transition over 20 cycles
+SOFT,SOFT base=2500 dur=0.4 P=600 cos nz=flicker+white,row,2.476366666666667,nan,ok,586.8304075828873,nan,Uncertain: soft transition over 20 cycles
+SOFT,SOFT base=2500 dur=0.5 P=30 lin nz=white,truth,2.361925857820446,30,found,29.627357045780627,True,Uncertain: soft transition over 29 cycles
+SOFT,SOFT base=2500 dur=0.5 P=30 lin nz=white,row,2.3496,nan,ok,29.627357045780627,nan,Uncertain: soft transition over 29 cycles
+SOFT,SOFT base=2500 dur=0.5 P=-30 lin nz=flicker+white,truth,2.3756601633796635,-30,lost,nan,nan,
+SOFT,SOFT base=2500 dur=0.5 P=30 smooth nz=white,truth,2.408907225338752,30,found,29.8853595092869,True,Uncertain: soft transition over 23 cycles
+SOFT,SOFT base=2500 dur=0.5 P=30 smooth nz=white,row,2.4663,nan,ok,29.8853595092869,nan,Uncertain: soft transition over 23 cycles
+SOFT,SOFT base=2500 dur=0.5 P=30 smooth nz=flicker+white,truth,2.400576428402077,30,lost,nan,nan,
+SOFT,SOFT base=2500 dur=0.5 P=30 cos nz=white,truth,2.481940838692222,30,found,29.8467166481023,True,Uncertain: soft transition over 22 cycles
+SOFT,SOFT base=2500 dur=0.5 P=30 cos nz=white,row,2.5722666666666667,nan,ok,29.8467166481023,nan,Uncertain: soft transition over 22 cycles
+SOFT,SOFT base=2500 dur=0.5 P=-30 cos nz=flicker+white,truth,2.401321147559628,-30,lost,nan,nan,
+SOFT,SOFT base=2500 dur=0.5 P=150 lin nz=white,truth,2.25244085355639,150,found,149.99342951439803,True,Uncertain: soft transition over 30 cycles
+SOFT,SOFT base=2500 dur=0.5 P=150 lin nz=white,row,2.2462666666666666,nan,ok,149.99342951439803,nan,Uncertain: soft transition over 30 cycles
+SOFT,SOFT base=2500 dur=0.5 P=150 lin nz=flicker+white,truth,2.429127697345938,150,found,150.86375343793588,True,Uncertain: soft transition over 24 cycles
+SOFT,SOFT base=2500 dur=0.5 P=150 lin nz=flicker+white,row,2.4762333333333335,nan,ok,150.86375343793588,nan,Uncertain: soft transition over 24 cycles
+SOFT,SOFT base=2500 dur=0.5 P=150 smooth nz=white,truth,2.3002936643484198,150,found,149.6927349185753,True,Uncertain: soft transition over 27 cycles
+SOFT,SOFT base=2500 dur=0.5 P=150 smooth nz=white,row,2.321,nan,ok,149.6927349185753,nan,Uncertain: soft transition over 27 cycles
+SOFT,SOFT base=2500 dur=0.5 P=-150 smooth nz=flicker+white,truth,2.49547331003584,-150,found,-153.24224862328447,True,Uncertain: soft transition over 22 cycles
+SOFT,SOFT base=2500 dur=0.5 P=-150 smooth nz=flicker+white,row,2.5825,nan,ok,-153.24224862328447,nan,Uncertain: soft transition over 22 cycles
+SOFT,SOFT base=2500 dur=0.5 P=150 cos nz=white,truth,2.3513049444879517,150,found,149.7820589414482,True,Uncertain: soft transition over 26 cycles
+SOFT,SOFT base=2500 dur=0.5 P=150 cos nz=white,row,2.3813,nan,ok,149.7820589414482,nan,Uncertain: soft transition over 26 cycles
+SOFT,SOFT base=2500 dur=0.5 P=150 cos nz=flicker+white,truth,2.4375125497515513,150,found,169.91648079362858,True,Uncertain: soft transition over 25 cycles
+SOFT,SOFT base=2500 dur=0.5 P=150 cos nz=flicker+white,row,2.4330333333333334,nan,ok,169.91648079362858,nan,Uncertain: soft transition over 25 cycles
+SOFT,SOFT base=2500 dur=0.5 P=600 lin nz=white,truth,2.2679210211265763,600,found,599.977713152754,True,Uncertain: soft transition over 30 cycles
+SOFT,SOFT base=2500 dur=0.5 P=600 lin nz=white,row,2.2687666666666666,nan,ok,599.977713152754,nan,Uncertain: soft transition over 30 cycles
+SOFT,SOFT base=2500 dur=0.5 P=-600 lin nz=flicker+white,truth,2.27708129025396,-600,found,-594.4195671465459,True,Uncertain: soft transition over 29 cycles
+SOFT,SOFT base=2500 dur=0.5 P=-600 lin nz=flicker+white,row,2.2914,nan,ok,-594.4195671465459,nan,Uncertain: soft transition over 29 cycles
+SOFT,SOFT base=2500 dur=0.5 P=600 smooth nz=white,truth,2.2380044409186555,600,found,599.5098615457841,True,Uncertain: soft transition over 28 cycles
+SOFT,SOFT base=2500 dur=0.5 P=600 smooth nz=white,row,2.2523,nan,ok,599.5098615457841,nan,Uncertain: soft transition over 28 cycles
+SOFT,SOFT base=2500 dur=0.5 P=600 smooth nz=flicker+white,truth,2.403892145260135,600,lost,nan,nan,
+SOFT,SOFT base=2500 dur=0.5 P=600 cos nz=white,truth,2.325099473879578,600,found,600.2434124017054,True,Uncertain: soft transition over 28 cycles
+SOFT,SOFT base=2500 dur=0.5 P=600 cos nz=white,row,2.3381,nan,ok,600.2434124017054,nan,Uncertain: soft transition over 28 cycles
+SOFT,SOFT base=2500 dur=0.5 P=-600 cos nz=flicker+white,truth,2.490206347768562,-600,found,-589.7384366952306,True,Uncertain: soft transition over 24 cycles
+SOFT,SOFT base=2500 dur=0.5 P=-600 cos nz=flicker+white,row,2.5355666666666665,nan,ok,-589.7384366952306,nan,Uncertain: soft transition over 24 cycles
+SOFT,SOFT base=3500 dur=0.12 P=30 lin nz=white,truth,2.3730671504697796,30,found,30.204155355759212,True,Uncertain: soft transition over 7 cycles
+SOFT,SOFT base=3500 dur=0.12 P=30 lin nz=white,row,2.3745333333333334,nan,ok,30.204155355759212,nan,Uncertain: soft transition over 7 cycles
+SOFT,SOFT base=3500 dur=0.12 P=30 lin nz=flicker+white,truth,2.407739573676382,30,lost,nan,nan,
+SOFT,SOFT base=3500 dur=0.12 P=30 smooth nz=white,truth,2.4077442437528513,30,found,29.95997662594391,True,Uncertain: possible multiple switches within the transition; gradual or multi-step change
+SOFT,SOFT base=3500 dur=0.12 P=30 smooth nz=white,row,2.4814,nan,ok,29.95997662594391,nan,Uncertain: possible multiple switches within the transition; gradual or multi-step change
+SOFT,SOFT base=3500 dur=0.12 P=-30 smooth nz=flicker+white,truth,2.2641042851232527,-30,lost,nan,nan,
+SOFT,SOFT base=3500 dur=0.12 P=30 cos nz=white,truth,2.2155383806424362,30,found,30.447680581696204,True,Uncertain: possible multiple switches within the transition; gradual or multi-step change
+SOFT,SOFT base=3500 dur=0.12 P=30 cos nz=white,row,2.2338,nan,ok,30.447680581696204,nan,Uncertain: possible multiple switches within the transition; gradual or multi-step change
+SOFT,SOFT base=3500 dur=0.12 P=30 cos nz=flicker+white,truth,2.2406789358378107,30,lost,nan,nan,
+SOFT,SOFT base=3500 dur=0.12 P=150 lin nz=white,truth,2.3289825464711424,150,found,149.81839092798555,True,Uncertain: soft transition over 8 cycles
+SOFT,SOFT base=3500 dur=0.12 P=150 lin nz=white,row,2.325,nan,ok,149.81839092798555,nan,Uncertain: soft transition over 8 cycles
+SOFT,SOFT base=3500 dur=0.12 P=-150 lin nz=flicker+white,truth,2.4308230403219637,-150,lost,nan,nan,
+SOFT,SOFT base=3500 dur=0.12 P=150 smooth nz=white,truth,2.2179430314029704,150,found,149.73674457825246,True,Uncertain: soft transition over 7 cycles
+SOFT,SOFT base=3500 dur=0.12 P=150 smooth nz=white,row,2.2158333333333333,nan,ok,149.73674457825246,nan,Uncertain: soft transition over 7 cycles
+SOFT,SOFT base=3500 dur=0.12 P=150 smooth nz=flicker+white,truth,2.211402496176329,150,lost,nan,nan,
+SOFT,SOFT base=3500 dur=0.12 P=150 cos nz=white,truth,2.479585773289671,150,found,149.66641993176518,True,Uncertain: soft transition over 6 cycles
+SOFT,SOFT base=3500 dur=0.12 P=150 cos nz=white,row,2.492,nan,ok,149.66641993176518,nan,Uncertain: soft transition over 6 cycles
+SOFT,SOFT base=3500 dur=0.12 P=-150 cos nz=flicker+white,truth,2.203521603107189,-150,found,-83.19405029907693,True,Uncertain: measurement scatter too large for the tolerance (noise or load wander); background ramp; possible multiple switches within the transition; ΔP from jump
+SOFT,SOFT base=3500 dur=0.12 P=-150 cos nz=flicker+white,row,2.2845666666666666,nan,ok,-83.19405029907693,nan,Uncertain: measurement scatter too large for the tolerance (noise or load wander); background ramp; possible multiple switches within the transition; ΔP from jump
+SOFT,SOFT base=3500 dur=0.12 P=600 lin nz=white,truth,2.288460253715141,600,found,600.0939692644442,True,Uncertain: soft transition over 7 cycles
+SOFT,SOFT base=3500 dur=0.12 P=600 lin nz=white,row,2.2898,nan,ok,600.0939692644442,nan,Uncertain: soft transition over 7 cycles
+SOFT,SOFT base=3500 dur=0.12 P=600 lin nz=flicker+white,truth,2.454840059170266,600,found,595.5101967044106,True,Uncertain: soft transition over 7 cycles
+SOFT,SOFT base=3500 dur=0.12 P=600 lin nz=flicker+white,row,2.4590666666666667,nan,ok,595.5101967044106,nan,Uncertain: soft transition over 7 cycles
+SOFT,SOFT base=3500 dur=0.12 P=600 smooth nz=white,truth,2.4753219653554273,600,found,599.7701684970589,True,Uncertain: soft transition over 7 cycles
+SOFT,SOFT base=3500 dur=0.12 P=600 smooth nz=white,row,2.4697666666666667,nan,ok,599.7701684970589,nan,Uncertain: soft transition over 7 cycles
+SOFT,SOFT base=3500 dur=0.12 P=-600 smooth nz=flicker+white,truth,2.4811734946722326,-600,found,-616.208801640737,True,Uncertain: soft transition over 7 cycles
+SOFT,SOFT base=3500 dur=0.12 P=-600 smooth nz=flicker+white,row,2.4836,nan,ok,-616.208801640737,nan,Uncertain: soft transition over 7 cycles
+SOFT,SOFT base=3500 dur=0.12 P=600 cos nz=white,truth,2.4109461526641707,600,found,600.2049090119335,True,Uncertain: soft transition over 7 cycles
+SOFT,SOFT base=3500 dur=0.12 P=600 cos nz=white,row,2.4194666666666667,nan,ok,600.2049090119335,nan,Uncertain: soft transition over 7 cycles
+SOFT,SOFT base=3500 dur=0.12 P=600 cos nz=flicker+white,truth,2.3253060043567952,600,found,627.8685035382978,True,Uncertain: soft transition over 14 cycles
+SOFT,SOFT base=3500 dur=0.12 P=600 cos nz=flicker+white,row,2.3352333333333335,nan,ok,627.8685035382978,nan,Uncertain: soft transition over 14 cycles
+SOFT,SOFT base=3500 dur=0.2 P=30 lin nz=white,truth,2.2072690682202207,30,found,30.42950856410289,True,Uncertain: soft transition over 12 cycles
+SOFT,SOFT base=3500 dur=0.2 P=30 lin nz=white,row,2.2041,nan,ok,30.42950856410289,nan,Uncertain: soft transition over 12 cycles
+SOFT,SOFT base=3500 dur=0.2 P=-30 lin nz=flicker+white,truth,2.2593577164518406,-30,lost,nan,nan,
+SOFT,SOFT base=3500 dur=0.2 P=30 smooth nz=white,truth,2.4766517501375858,30,found,30.139730593566583,True,Uncertain: soft transition over 10 cycles; 1 small jump(s) within the rise
+SOFT,SOFT base=3500 dur=0.2 P=30 smooth nz=white,row,2.490066666666667,nan,ok,30.139730593566583,nan,Uncertain: soft transition over 10 cycles; 1 small jump(s) within the rise
+SOFT,SOFT base=3500 dur=0.2 P=30 smooth nz=flicker+white,truth,2.2787447458628702,30,lost,nan,nan,
+SOFT,SOFT base=3500 dur=0.2 P=30 cos nz=white,truth,2.357722712166585,30,found,30.024580591899394,True,Uncertain: soft transition over 9 cycles
+SOFT,SOFT base=3500 dur=0.2 P=30 cos nz=white,row,2.3783666666666665,nan,ok,30.024580591899394,nan,Uncertain: soft transition over 9 cycles
+SOFT,SOFT base=3500 dur=0.2 P=-30 cos nz=flicker+white,truth,2.3153352491036223,-30,lost,nan,nan,
+SOFT,SOFT base=3500 dur=0.2 P=150 lin nz=white,truth,2.46128401461222,150,found,149.9320069454261,True,Uncertain: soft transition over 12 cycles
+SOFT,SOFT base=3500 dur=0.2 P=150 lin nz=white,row,2.4585666666666666,nan,ok,149.9320069454261,nan,Uncertain: soft transition over 12 cycles
+SOFT,SOFT base=3500 dur=0.2 P=150 lin nz=flicker+white,truth,2.2883110997292535,150,lost,nan,nan,
+SOFT,SOFT base=3500 dur=0.2 P=150 smooth nz=white,truth,2.208040268913211,150,found,150.0044247541291,True,Uncertain: soft transition over 11 cycles
+SOFT,SOFT base=3500 dur=0.2 P=150 smooth nz=white,row,2.219733333333333,nan,ok,150.0044247541291,nan,Uncertain: soft transition over 11 cycles
+SOFT,SOFT base=3500 dur=0.2 P=-150 smooth nz=flicker+white,truth,2.2166465669558453,-150,lost,nan,nan,
+SOFT,SOFT base=3500 dur=0.2 P=150 cos nz=white,truth,2.474632982500106,150,found,150.01410929006488,True,Uncertain: soft transition over 11 cycles
+SOFT,SOFT base=3500 dur=0.2 P=150 cos nz=white,row,2.484933333333333,nan,ok,150.01410929006488,nan,Uncertain: soft transition over 11 cycles
+SOFT,SOFT base=3500 dur=0.2 P=150 cos nz=flicker+white,truth,2.403884293955017,150,found,52.45449073849068,True,Uncertain: measurement scatter too large for the tolerance (noise or load wander); background ramp; possible multiple switches within the transition; ΔP from jump
+SOFT,SOFT base=3500 dur=0.2 P=150 cos nz=flicker+white,row,2.4961,nan,ok,52.45449073849068,nan,Uncertain: measurement scatter too large for the tolerance (noise or load wander); background ramp; possible multiple switches within the transition; ΔP from jump
+SOFT,SOFT base=3500 dur=0.2 P=600 lin nz=white,truth,2.4804145180010466,600,found,599.8062124165108,True,Uncertain: soft transition over 13 cycles
+SOFT,SOFT base=3500 dur=0.2 P=600 lin nz=white,row,2.4721333333333333,nan,ok,599.8062124165108,nan,Uncertain: soft transition over 13 cycles
+SOFT,SOFT base=3500 dur=0.2 P=-600 lin nz=flicker+white,truth,2.421405414014382,-600,found,-592.5513970219718,True,Uncertain: soft transition over 12 cycles
+SOFT,SOFT base=3500 dur=0.2 P=-600 lin nz=flicker+white,row,2.4267,nan,ok,-592.5513970219718,nan,Uncertain: soft transition over 12 cycles
+SOFT,SOFT base=3500 dur=0.2 P=600 smooth nz=white,truth,2.3138711390571642,600,found,599.9515761671232,True,Uncertain: soft transition over 11 cycles
+SOFT,SOFT base=3500 dur=0.2 P=600 smooth nz=white,row,2.3246,nan,ok,599.9515761671232,nan,Uncertain: soft transition over 11 cycles
+SOFT,SOFT base=3500 dur=0.2 P=600 smooth nz=flicker+white,truth,2.3070626014292883,600,found,635.5477060874118,True,Uncertain: soft transition over 17 cycles
+SOFT,SOFT base=3500 dur=0.2 P=600 smooth nz=flicker+white,row,2.3232666666666666,nan,ok,635.5477060874118,nan,Uncertain: soft transition over 17 cycles
+SOFT,SOFT base=3500 dur=0.2 P=600 cos nz=white,truth,2.4616857285045044,600,found,600.2431361948211,True,Uncertain: soft transition over 11 cycles
+SOFT,SOFT base=3500 dur=0.2 P=600 cos nz=white,row,2.4659333333333335,nan,ok,600.2431361948211,nan,Uncertain: soft transition over 11 cycles
+SOFT,SOFT base=3500 dur=0.2 P=-600 cos nz=flicker+white,truth,2.2662186905903012,-600,found,-590.0232659642643,True,Uncertain: soft transition over 11 cycles
+SOFT,SOFT base=3500 dur=0.2 P=-600 cos nz=flicker+white,row,2.2689333333333335,nan,ok,-590.0232659642643,nan,Uncertain: soft transition over 11 cycles
+SOFT,SOFT base=3500 dur=0.3 P=30 lin nz=white,truth,2.38247521160913,30,found,30.108479398531927,True,Uncertain: soft transition over 18 cycles
+SOFT,SOFT base=3500 dur=0.3 P=30 lin nz=white,row,2.3688333333333333,nan,ok,30.108479398531927,nan,Uncertain: soft transition over 18 cycles
+SOFT,SOFT base=3500 dur=0.3 P=30 lin nz=flicker+white,truth,2.2455732771117027,30,lost,nan,nan,
+SOFT,SOFT base=3500 dur=0.3 P=30 smooth nz=white,truth,2.440648164936217,30,found,29.535806836896427,True,Uncertain: soft transition over 13 cycles
+SOFT,SOFT base=3500 dur=0.3 P=30 smooth nz=white,row,2.4845,nan,ok,29.535806836896427,nan,Uncertain: soft transition over 13 cycles
+SOFT,SOFT base=3500 dur=0.3 P=-30 smooth nz=flicker+white,truth,2.2912560482569577,-30,lost,nan,nan,
+SOFT,SOFT base=3500 dur=0.3 P=30 cos nz=white,truth,2.306250352487183,30,found,29.832244020169583,True,Uncertain: soft transition over 14 cycles
+SOFT,SOFT base=3500 dur=0.3 P=30 cos nz=white,row,2.3359666666666667,nan,ok,29.832244020169583,nan,Uncertain: soft transition over 14 cycles
+SOFT,SOFT base=3500 dur=0.3 P=30 cos nz=flicker+white,truth,2.449238550166781,30,lost,nan,nan,
+SOFT,SOFT base=3500 dur=0.3 P=150 lin nz=white,truth,2.458895678375915,150,found,149.99769046747042,True,Uncertain: soft transition over 19 cycles
+SOFT,SOFT base=3500 dur=0.3 P=150 lin nz=white,row,2.4445333333333332,nan,ok,149.99769046747042,nan,Uncertain: soft transition over 19 cycles
+SOFT,SOFT base=3500 dur=0.3 P=-150 lin nz=flicker+white,truth,2.2548819568233136,-150,lost,nan,nan,
+SOFT,SOFT base=3500 dur=0.3 P=-150 lin nz=flicker+white,extra,6.137266666666667,nan,ok,-18.354312862365987,nan,"Uncertain: measurement scatter too large for the tolerance (noise or load wander); level change below minimum ΔP (spike, cancelling switches, or a jump at the noise limit); ΔP from jump"
+SOFT,SOFT base=3500 dur=0.3 P=150 smooth nz=white,truth,2.2080925998635608,150,found,150.35026774412518,True,Uncertain: soft transition over 16 cycles
+SOFT,SOFT base=3500 dur=0.3 P=150 smooth nz=white,row,2.2250666666666667,nan,ok,150.35026774412518,nan,Uncertain: soft transition over 16 cycles
+SOFT,SOFT base=3500 dur=0.3 P=150 smooth nz=flicker+white,truth,2.332514624989536,150,lost,nan,nan,
+SOFT,SOFT base=3500 dur=0.3 P=150 cos nz=white,truth,2.328848293820015,150,found,149.95760776757197,True,Uncertain: soft transition over 16 cycles
+SOFT,SOFT base=3500 dur=0.3 P=150 cos nz=white,row,2.3396,nan,ok,149.95760776757197,nan,Uncertain: soft transition over 16 cycles
+SOFT,SOFT base=3500 dur=0.3 P=-150 cos nz=flicker+white,truth,2.294770935007553,-150,found,-134.45910656478736,True,Uncertain: soft transition over 12 cycles
+SOFT,SOFT base=3500 dur=0.3 P=-150 cos nz=flicker+white,row,2.3592,nan,ok,-134.45910656478736,nan,Uncertain: soft transition over 12 cycles
+SOFT,SOFT base=3500 dur=0.3 P=600 lin nz=white,truth,2.3334390906294242,600,found,600.0897930003316,True,Uncertain: soft transition over 19 cycles
+SOFT,SOFT base=3500 dur=0.3 P=600 lin nz=white,row,2.3231,nan,ok,600.0897930003316,nan,Uncertain: soft transition over 19 cycles
+SOFT,SOFT base=3500 dur=0.3 P=600 lin nz=flicker+white,truth,2.2902099947295094,600,found,576.593042539108,True,Uncertain: soft transition over 17 cycles
+SOFT,SOFT base=3500 dur=0.3 P=600 lin nz=flicker+white,row,2.302766666666667,nan,ok,576.593042539108,nan,Uncertain: soft transition over 17 cycles
+SOFT,SOFT base=3500 dur=0.3 P=600 smooth nz=white,truth,2.4702425481699946,600,found,600.1988547203086,True,Uncertain: soft transition over 17 cycles
+SOFT,SOFT base=3500 dur=0.3 P=600 smooth nz=white,row,2.4840333333333335,nan,ok,600.1988547203086,nan,Uncertain: soft transition over 17 cycles
+SOFT,SOFT base=3500 dur=0.3 P=-600 smooth nz=flicker+white,truth,2.306599444266604,-600,found,-578.7515932332799,True,Uncertain: soft transition over 16 cycles
+SOFT,SOFT base=3500 dur=0.3 P=-600 smooth nz=flicker+white,row,2.325,nan,ok,-578.7515932332799,nan,Uncertain: soft transition over 16 cycles
+SOFT,SOFT base=3500 dur=0.3 P=600 cos nz=white,truth,2.497163518738185,600,found,599.8643027860626,True,Uncertain: soft transition over 17 cycles
+SOFT,SOFT base=3500 dur=0.3 P=600 cos nz=white,row,2.5078666666666667,nan,ok,599.8643027860626,nan,Uncertain: soft transition over 17 cycles
+SOFT,SOFT base=3500 dur=0.3 P=600 cos nz=flicker+white,truth,2.4372282999985915,600,found,601.9803440954606,True,Uncertain: soft transition over 17 cycles
+SOFT,SOFT base=3500 dur=0.3 P=600 cos nz=flicker+white,row,2.4326,nan,ok,601.9803440954606,nan,Uncertain: soft transition over 17 cycles
+SOFT,SOFT base=3500 dur=0.4 P=30 lin nz=white,truth,2.4993697519312557,30,found,30.07396904239158,True,Uncertain: soft transition over 22 cycles
+SOFT,SOFT base=3500 dur=0.4 P=30 lin nz=white,row,2.504166666666667,nan,ok,30.07396904239158,nan,Uncertain: soft transition over 22 cycles
+SOFT,SOFT base=3500 dur=0.4 P=-30 lin nz=flicker+white,truth,2.4611533280088453,-30,lost,nan,nan,
+SOFT,SOFT base=3500 dur=0.4 P=30 smooth nz=white,truth,2.4113530864131882,30,found,29.568599527034166,True,Uncertain: soft transition over 17 cycles
+SOFT,SOFT base=3500 dur=0.4 P=30 smooth nz=white,row,2.4703666666666666,nan,ok,29.568599527034166,nan,Uncertain: soft transition over 17 cycles
+SOFT,SOFT base=3500 dur=0.4 P=30 smooth nz=flicker+white,truth,2.2728088764237175,30,lost,nan,nan,
+SOFT,SOFT base=3500 dur=0.4 P=30 cos nz=white,truth,2.3060514878062617,30,found,29.682592344704062,True,Uncertain: soft transition over 17 cycles
+SOFT,SOFT base=3500 dur=0.4 P=30 cos nz=white,row,2.3606,nan,ok,29.682592344704062,nan,Uncertain: soft transition over 17 cycles
+SOFT,SOFT base=3500 dur=0.4 P=-30 cos nz=flicker+white,truth,2.4527276220388243,-30,lost,nan,nan,
+SOFT,SOFT base=3500 dur=0.4 P=150 lin nz=white,truth,2.263188601756509,150,found,149.95701770628057,True,Uncertain: soft transition over 23 cycles
+SOFT,SOFT base=3500 dur=0.4 P=150 lin nz=white,row,2.2731333333333335,nan,ok,149.95701770628057,nan,Uncertain: soft transition over 23 cycles
+SOFT,SOFT base=3500 dur=0.4 P=150 lin nz=flicker+white,truth,2.4743341130262326,150,found,117.5618728532304,True,Uncertain: soft transition over 17 cycles
+SOFT,SOFT base=3500 dur=0.4 P=150 lin nz=flicker+white,row,2.4638333333333335,nan,ok,117.5618728532304,nan,Uncertain: soft transition over 17 cycles
+SOFT,SOFT base=3500 dur=0.4 P=150 smooth nz=white,truth,2.269256068201884,150,found,150.33413992755368,True,Uncertain: soft transition over 22 cycles
+SOFT,SOFT base=3500 dur=0.4 P=150 smooth nz=white,row,2.2826666666666666,nan,ok,150.33413992755368,nan,Uncertain: soft transition over 22 cycles
+SOFT,SOFT base=3500 dur=0.4 P=-150 smooth nz=flicker+white,truth,2.4008784994489467,-150,lost,nan,nan,
+SOFT,SOFT base=3500 dur=0.4 P=150 cos nz=white,truth,2.31773539220617,150,found,150.10006436814774,True,Uncertain: soft transition over 21 cycles
+SOFT,SOFT base=3500 dur=0.4 P=150 cos nz=white,row,2.3326,nan,ok,150.10006436814774,nan,Uncertain: soft transition over 21 cycles
+SOFT,SOFT base=3500 dur=0.4 P=150 cos nz=flicker+white,truth,2.218265386624339,150,found,148.97016585545134,True,Uncertain: soft transition over 19 cycles
+SOFT,SOFT base=3500 dur=0.4 P=150 cos nz=flicker+white,row,2.2773,nan,ok,148.97016585545134,nan,Uncertain: soft transition over 19 cycles
+SOFT,SOFT base=3500 dur=0.4 P=600 lin nz=white,truth,2.387084365706831,600,found,599.7022502663876,True,Uncertain: soft transition over 25 cycles
+SOFT,SOFT base=3500 dur=0.4 P=600 lin nz=white,row,2.3799333333333332,nan,ok,599.7022502663876,nan,Uncertain: soft transition over 25 cycles
+SOFT,SOFT base=3500 dur=0.4 P=-600 lin nz=flicker+white,truth,2.392986690164816,-600,found,-603.1360970320275,True,Uncertain: soft transition over 23 cycles
+SOFT,SOFT base=3500 dur=0.4 P=-600 lin nz=flicker+white,row,2.4048333333333334,nan,ok,-603.1360970320275,nan,Uncertain: soft transition over 23 cycles
+SOFT,SOFT base=3500 dur=0.4 P=600 smooth nz=white,truth,2.237553620006286,600,found,599.9301055071724,True,Uncertain: soft transition over 22 cycles
+SOFT,SOFT base=3500 dur=0.4 P=600 smooth nz=white,row,2.2565333333333335,nan,ok,599.9301055071724,nan,Uncertain: soft transition over 22 cycles
+SOFT,SOFT base=3500 dur=0.4 P=600 smooth nz=flicker+white,truth,2.469752150306432,600,found,605.3919744841182,True,Uncertain: soft transition over 21 cycles
+SOFT,SOFT base=3500 dur=0.4 P=600 smooth nz=flicker+white,row,2.5017,nan,ok,605.3919744841182,nan,Uncertain: soft transition over 21 cycles
+SOFT,SOFT base=3500 dur=0.4 P=600 cos nz=white,truth,2.2525387574510205,600,found,599.833095002356,True,Uncertain: soft transition over 22 cycles
+SOFT,SOFT base=3500 dur=0.4 P=600 cos nz=white,row,2.2640333333333333,nan,ok,599.833095002356,nan,Uncertain: soft transition over 22 cycles
+SOFT,SOFT base=3500 dur=0.4 P=-600 cos nz=flicker+white,truth,2.3841119732948304,-600,found,-584.4343673371854,True,Uncertain: soft transition over 20 cycles
+SOFT,SOFT base=3500 dur=0.4 P=-600 cos nz=flicker+white,row,2.4083,nan,ok,-584.4343673371854,nan,Uncertain: soft transition over 20 cycles
+SOFT,SOFT base=3500 dur=0.5 P=30 lin nz=white,truth,2.246890519708578,30,found,29.742360340881078,True,Uncertain: soft transition over 29 cycles
+SOFT,SOFT base=3500 dur=0.5 P=30 lin nz=white,row,2.2414,nan,ok,29.742360340881078,nan,Uncertain: soft transition over 29 cycles
+SOFT,SOFT base=3500 dur=0.5 P=30 lin nz=flicker+white,truth,2.29355146557646,30,lost,nan,nan,
+SOFT,SOFT base=3500 dur=0.5 P=30 smooth nz=white,truth,2.4460908061093973,30,found,29.351644966992808,True,Uncertain: soft transition over 22 cycles
+SOFT,SOFT base=3500 dur=0.5 P=30 smooth nz=white,row,2.5101,nan,ok,29.351644966992808,nan,Uncertain: soft transition over 22 cycles
+SOFT,SOFT base=3500 dur=0.5 P=-30 smooth nz=flicker+white,truth,2.306298727667386,-30,lost,nan,nan,
+SOFT,SOFT base=3500 dur=0.5 P=30 cos nz=white,truth,2.3569291888615025,30,found,29.792859850441346,True,Uncertain: soft transition over 21 cycles
+SOFT,SOFT base=3500 dur=0.5 P=30 cos nz=white,row,2.4389,nan,ok,29.792859850441346,nan,Uncertain: soft transition over 21 cycles
+SOFT,SOFT base=3500 dur=0.5 P=30 cos nz=flicker+white,truth,2.3354302207995667,30,lost,nan,nan,
+SOFT,SOFT base=3500 dur=0.5 P=150 lin nz=white,truth,2.278271927141664,150,found,150.11948020287628,True,Uncertain: soft transition over 31 cycles
+SOFT,SOFT base=3500 dur=0.5 P=150 lin nz=white,row,2.2615666666666665,nan,ok,150.11948020287628,nan,Uncertain: soft transition over 31 cycles
+SOFT,SOFT base=3500 dur=0.5 P=-150 lin nz=flicker+white,truth,2.496881469665426,-150,found,-163.80703582203114,True,Uncertain: soft transition over 19 cycles
+SOFT,SOFT base=3500 dur=0.5 P=-150 lin nz=flicker+white,row,2.5742,nan,ok,-163.80703582203114,nan,Uncertain: soft transition over 19 cycles
+SOFT,SOFT base=3500 dur=0.5 P=150 smooth nz=white,truth,2.4472489771618147,150,found,149.87496384737915,True,Uncertain: soft transition over 26 cycles
+SOFT,SOFT base=3500 dur=0.5 P=150 smooth nz=white,row,2.485333333333333,nan,ok,149.87496384737915,nan,Uncertain: soft transition over 26 cycles
+SOFT,SOFT base=3500 dur=0.5 P=150 smooth nz=flicker+white,truth,2.4206913309283546,150,found,134.50367057720268,True,Uncertain: soft transition over 15 cycles
+SOFT,SOFT base=3500 dur=0.5 P=150 smooth nz=flicker+white,row,2.5785,nan,ok,134.50367057720268,nan,Uncertain: soft transition over 15 cycles
+SOFT,SOFT base=3500 dur=0.5 P=150 cos nz=white,truth,2.2988456384263465,150,found,149.795772452851,True,Uncertain: soft transition over 26 cycles
+SOFT,SOFT base=3500 dur=0.5 P=150 cos nz=white,row,2.3201,nan,ok,149.795772452851,nan,Uncertain: soft transition over 26 cycles
+SOFT,SOFT base=3500 dur=0.5 P=-150 cos nz=flicker+white,truth,2.2944395642478557,-150,found,-134.05679110877236,True,Uncertain: soft transition over 18 cycles
+SOFT,SOFT base=3500 dur=0.5 P=-150 cos nz=flicker+white,row,2.3785333333333334,nan,ok,-134.05679110877236,nan,Uncertain: soft transition over 18 cycles
+SOFT,SOFT base=3500 dur=0.5 P=600 lin nz=white,truth,2.2306256314034267,600,found,600.1391347337203,True,Uncertain: soft transition over 30 cycles
+SOFT,SOFT base=3500 dur=0.5 P=600 lin nz=white,row,2.2277666666666667,nan,ok,600.1391347337203,nan,Uncertain: soft transition over 30 cycles
+SOFT,SOFT base=3500 dur=0.5 P=600 lin nz=flicker+white,truth,2.4627680111812977,600,lost,nan,nan,
+SOFT,SOFT base=3500 dur=0.5 P=600 smooth nz=white,truth,2.447919523372656,600,found,599.8652908336398,True,Uncertain: soft transition over 28 cycles
+SOFT,SOFT base=3500 dur=0.5 P=600 smooth nz=white,row,2.4640666666666666,nan,ok,599.8652908336398,nan,Uncertain: soft transition over 28 cycles
+SOFT,SOFT base=3500 dur=0.5 P=-600 smooth nz=flicker+white,truth,2.42772429635297,-600,found,-589.130392527712,True,Uncertain: soft transition over 26 cycles
+SOFT,SOFT base=3500 dur=0.5 P=-600 smooth nz=flicker+white,row,2.457866666666667,nan,ok,-589.130392527712,nan,Uncertain: soft transition over 26 cycles
+SOFT,SOFT base=3500 dur=0.5 P=600 cos nz=white,truth,2.2498709239684844,600,found,599.6546144139338,True,Uncertain: soft transition over 28 cycles
+SOFT,SOFT base=3500 dur=0.5 P=600 cos nz=white,row,2.2680666666666665,nan,ok,599.6546144139338,nan,Uncertain: soft transition over 28 cycles
+SOFT,SOFT base=3500 dur=0.5 P=600 cos nz=flicker+white,truth,2.438202294346149,600,lost,nan,nan,
+SOFT,SOFT base=3500 dur=0.5 P=600 cos nz=flicker+white,extra,3.596033333333333,nan,ok,37.87458864729342,nan,"Uncertain: measurement scatter too large for the tolerance (noise or load wander); background ramp; level change below minimum ΔP (spike, cancelling switches, or a jump at the noise limit); ΔP from jump"

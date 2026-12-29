@@ -1,0 +1,77 @@
+1877 bit-exact True 30000.0 300000
+1878 bit-exact True 30000.0 300000
+2000 bit-exact True 30000.0 600000
+2200 bit-exact True 30000.0 300000
+2452 bit-exact True 30000.0 600000
+rejected 1876
+rejected 2453
+file opens during disaggregate():
+    ('open', '4', 'w+')
+    ('open', '4', 'wb')
+    ('open', 'C:\\Users\\Lenovo\\AppData\\Local\\Temp\\claude\\7e41250e0cd34b5a\\f0fd9a93-af73-4fa3-ab03-372e95ef93cc\\scratchpad\\audit3\\rec_1877.xlsx', 'wb')
+    ('open', 'C:\\Users\\Lenovo\\AppData\\Local\\Temp\\claude\\7e41250e0cd34b5a\\f0fd9a93-af73-4fa3-ab03-372e95ef93cc\\scratchpad\\audit3\\rec_1878.xlsx', 'wb')
+    ('open', 'C:\\Users\\Lenovo\\AppData\\Local\\Temp\\claude\\7e41250e0cd34b5a\\f0fd9a93-af73-4fa3-ab03-372e95ef93cc\\scratchpad\\audit3\\rec_2000.xlsx', 'wb')
+    ('open', 'C:\\Users\\Lenovo\\AppData\\Local\\Temp\\claude\\7e41250e0cd34b5a\\f0fd9a93-af73-4fa3-ab03-372e95ef93cc\\scratchpad\\audit3\\rec_2200.xlsx', 'wb')
+    ('open', 'C:\\Users\\Lenovo\\AppData\\Local\\Temp\\claude\\7e41250e0cd34b5a\\f0fd9a93-af73-4fa3-ab03-372e95ef93cc\\scratchpad\\audit3\\rec_2452.xlsx', 'wb')
+    ('open', 'C:\\Users\\Lenovo\\AppData\\Local\\Temp\\openpyxl.3pn664if', 'rb')
+    ('open', 'C:\\Users\\Lenovo\\AppData\\Local\\Temp\\openpyxl.3pn664if', 'w')
+    ('open', 'C:\\Users\\Lenovo\\AppData\\Local\\Temp\\openpyxl.kqhefv51', 'rb')
+    ('open', 'C:\\Users\\Lenovo\\AppData\\Local\\Temp\\openpyxl.kqhefv51', 'w')
+    ('open', 'C:\\Users\\Lenovo\\AppData\\Local\\Temp\\openpyxl.oi6p_kw0', 'rb')
+    ('open', 'C:\\Users\\Lenovo\\AppData\\Local\\Temp\\openpyxl.oi6p_kw0', 'w')
+    ('open', 'C:\\Users\\Lenovo\\AppData\\Local\\Temp\\openpyxl.pfl2tce4', 'rb')
+    ('open', 'C:\\Users\\Lenovo\\AppData\\Local\\Temp\\openpyxl.pfl2tce4', 'w')
+    ('open', 'C:\\Users\\Lenovo\\AppData\\Local\\Temp\\openpyxl.qz725rhv', 'rb')
+    ('open', 'C:\\Users\\Lenovo\\AppData\\Local\\Temp\\openpyxl.qz725rhv', 'w')
+    ('open', 'C:\\Users\\Lenovo\\AppData\\Local\\Temp\\openpyxl.t2t0p172', 'rb')
+    ('open', 'C:\\Users\\Lenovo\\AppData\\Local\\Temp\\openpyxl.t2t0p172', 'w')
+    ('open', 'C:\\Users\\Lenovo\\AppData\\Local\\Temp\\openpyxl.u2hk0w5t', 'rb')
+    ('open', 'C:\\Users\\Lenovo\\AppData\\Local\\Temp\\openpyxl.u2hk0w5t', 'w')
+    ('open', 'C:\\Users\\Lenovo\\AppData\\Local\\Temp\\openpyxl.wq4xrb2f', 'rb')
+    ('open', 'C:\\Users\\Lenovo\\AppData\\Local\\Temp\\openpyxl.wq4xrb2f', 'w')
+    ('open', 'C:\\Users\\Lenovo\\AppData\\Local\\Temp\\openpyxl.x7liah02', 'rb')
+    ('open', 'C:\\Users\\Lenovo\\AppData\\Local\\Temp\\openpyxl.x7liah02', 'w')
+    ('open', 'C:\\Users\\Lenovo\\AppData\\Local\\Temp\\openpyxl.ywd09umf', 'rb')
+    ('open', 'C:\\Users\\Lenovo\\AppData\\Local\\Temp\\openpyxl.ywd09umf', 'w')
+    ('os.open', 'C:\\Users\\Lenovo\\AppData\\Local\\Temp\\m0d49m4c', '34050')
+    ('os.open', 'C:\\Users\\Lenovo\\AppData\\Local\\Temp\\openpyxl.3pn664if', '34050')
+    ('os.open', 'C:\\Users\\Lenovo\\AppData\\Local\\Temp\\openpyxl.kqhefv51', '34050')
+    ('os.open', 'C:\\Users\\Lenovo\\AppData\\Local\\Temp\\openpyxl.oi6p_kw0', '34050')
+    ('os.open', 'C:\\Users\\Lenovo\\AppData\\Local\\Temp\\openpyxl.pfl2tce4', '34050')
+    ('os.open', 'C:\\Users\\Lenovo\\AppData\\Local\\Temp\\openpyxl.qz725rhv', '34050')
+    ('os.open', 'C:\\Users\\Lenovo\\AppData\\Local\\Temp\\openpyxl.t2t0p172', '34050')
+    ('os.open', 'C:\\Users\\Lenovo\\AppData\\Local\\Temp\\openpyxl.u2hk0w5t', '34050')
+    ('os.open', 'C:\\Users\\Lenovo\\AppData\\Local\\Temp\\openpyxl.wq4xrb2f', '34050')
+    ('os.open', 'C:\\Users\\Lenovo\\AppData\\Local\\Temp\\openpyxl.x7liah02', '34050')
+    ('os.open', 'C:\\Users\\Lenovo\\AppData\\Local\\Temp\\openpyxl.ywd09umf', '34050')
+opens outside the scratch output path: [('open', '4', 'w+'), ('open', '4', 'wb'), ('open', 'C:\\Users\\Lenovo\\AppData\\Local\\Temp\\openpyxl.3pn664if', 'rb'), ('open', 'C:\\Users\\Lenovo\\AppData\\Local\\Temp\\openpyxl.3pn664if', 'w'), ('open', 'C:\\Users\\Lenovo\\AppData\\Local\\Temp\\openpyxl.kqhefv51', 'rb'), ('open', 'C:\\Users\\Lenovo\\AppData\\Local\\Temp\\openpyxl.kqhefv51', 'w'), ('open', 'C:\\Users\\Lenovo\\AppData\\Local\\Temp\\openpyxl.oi6p_kw0', 'rb'), ('open', 'C:\\Users\\Lenovo\\AppData\\Local\\Temp\\openpyxl.oi6p_kw0', 'w'), ('open', 'C:\\Users\\Lenovo\\AppData\\Local\\Temp\\openpyxl.pfl2tce4', 'rb'), ('open', 'C:\\Users\\Lenovo\\AppData\\Local\\Temp\\openpyxl.pfl2tce4', 'w'), ('open', 'C:\\Users\\Lenovo\\AppData\\Local\\Temp\\openpyxl.qz725rhv', 'rb'), ('open', 'C:\\Users\\Lenovo\\AppData\\Local\\Temp\\openpyxl.qz725rhv', 'w'), ('open', 'C:\\Users\\Lenovo\\AppData\\Local\\Temp\\openpyxl.t2t0p172', 'rb'), ('open', 'C:\\Users\\Lenovo\\AppData\\Local\\Temp\\openpyxl.t2t0p172', 'w'), ('open', 'C:\\Users\\Lenovo\\AppData\\Local\\Temp\\openpyxl.u2hk0w5t', 'rb'), ('open', 'C:\\Users\\Lenovo\\AppData\\Local\\Temp\\openpyxl.u2hk0w5t', 'w'), ('open', 'C:\\Users\\Lenovo\\AppData\\Local\\Temp\\openpyxl.wq4xrb2f', 'rb'), ('open', 'C:\\Users\\Lenovo\\AppData\\Local\\Temp\\openpyxl.wq4xrb2f', 'w'), ('open', 'C:\\Users\\Lenovo\\AppData\\Local\\Temp\\openpyxl.x7liah02', 'rb'), ('open', 'C:\\Users\\Lenovo\\AppData\\Local\\Temp\\openpyxl.x7liah02', 'w'), ('open', 'C:\\Users\\Lenovo\\AppData\\Local\\Temp\\openpyxl.ywd09umf', 'rb'), ('open', 'C:\\Users\\Lenovo\\AppData\\Local\\Temp\\openpyxl.ywd09umf', 'w'), ('os.open', 'C:\\Users\\Lenovo\\AppData\\Local\\Temp\\m0d49m4c', '34050'), ('os.open', 'C:\\Users\\Lenovo\\AppData\\Local\\Temp\\openpyxl.3pn664if', '34050'), ('os.open', 'C:\\Users\\Lenovo\\AppData\\Local\\Temp\\openpyxl.kqhefv51', '34050'), ('os.open', 'C:\\Users\\Lenovo\\AppData\\Local\\Temp\\openpyxl.oi6p_kw0', '34050'), ('os.open', 'C:\\Users\\Lenovo\\AppData\\Local\\Temp\\openpyxl.pfl2tce4', '34050'), ('os.open', 'C:\\Users\\Lenovo\\AppData\\Local\\Temp\\openpyxl.qz725rhv', '34050'), ('os.open', 'C:\\Users\\Lenovo\\AppData\\Local\\Temp\\openpyxl.t2t0p172', '34050'), ('os.open', 'C:\\Users\\Lenovo\\AppData\\Local\\Temp\\openpyxl.u2hk0w5t', '34050'), ('os.open', 'C:\\Users\\Lenovo\\AppData\\Local\\Temp\\openpyxl.wq4xrb2f', '34050'), ('os.open', 'C:\\Users\\Lenovo\\AppData\\Local\\Temp\\openpyxl.x7liah02', '34050'), ('os.open', 'C:\\Users\\Lenovo\\AppData\\Local\\Temp\\openpyxl.ywd09umf', '34050')]
+1877 vs reports/phase2: sheets_eq=True summary_eq=True events_eq=True
+1877 vs after_round2: sheets_eq=True summary_eq=True events_eq=True
+   internal events table equals after_round2 csv: True
+   sheets ['Input Summary', 'Appliance Events'] header ['Appliance ID', 'Timestamp (s)', 'Event', 'ΔP (W)', 'ΔQ (var)', 'ΔIrms (A)', 'Status']
+   ids {'Unassigned'} ON/OFF==sign(dP) True Detected=rows True rows+rejected=table True V/U 4 / 0 (4, 0) not-monitored 0 cands 7 n_summary_rows 24
+   statuses: ['Rejected: below minimum ΔP', 'Rejected: gradual change', 'Verified']
+1878 vs reports/phase2: sheets_eq=True summary_eq=True events_eq=True
+1878 vs after_round2: sheets_eq=True summary_eq=True events_eq=True
+   internal events table equals after_round2 csv: True
+   sheets ['Input Summary', 'Appliance Events'] header ['Appliance ID', 'Timestamp (s)', 'Event', 'ΔP (W)', 'ΔQ (var)', 'ΔIrms (A)', 'Status']
+   ids {'Unassigned'} ON/OFF==sign(dP) True Detected=rows True rows+rejected=table True V/U 3 / 1 (3, 1) not-monitored 51 cands 5 n_summary_rows 24
+   statuses: ['Rejected: gradual change', 'Uncertain: unsteady post-window', 'Verified']
+2000 vs reports/phase2: sheets_eq=True summary_eq=True events_eq=True
+2000 vs after_round2: sheets_eq=True summary_eq=True events_eq=True
+   internal events table equals after_round2 csv: False
+   sheets ['Input Summary', 'Appliance Events'] header ['Appliance ID', 'Timestamp (s)', 'Event', 'ΔP (W)', 'ΔQ (var)', 'ΔIrms (A)', 'Status']
+   ids {'Unassigned'} ON/OFF==sign(dP) True Detected=rows True rows+rejected=table True V/U 4 / 2 (4, 2) not-monitored 55 cands 8 n_summary_rows 24
+   statuses: ['Rejected: gradual change', 'Rejected: gradual change (within transition of adjacent candidate)', 'Uncertain: unsettled transition (possible multiple steps)', 'Uncertain: unsteady post-window', 'Verified']
+2200 vs reports/phase2: sheets_eq=True summary_eq=True events_eq=True
+2200 vs after_round2: sheets_eq=True summary_eq=True events_eq=True
+   internal events table equals after_round2 csv: True
+   sheets ['Input Summary', 'Appliance Events'] header ['Appliance ID', 'Timestamp (s)', 'Event', 'ΔP (W)', 'ΔQ (var)', 'ΔIrms (A)', 'Status']
+   ids {'Unassigned'} ON/OFF==sign(dP) True Detected=rows True rows+rejected=table True V/U 3 / 1 (3, 1) not-monitored 0 cands 5 n_summary_rows 24
+   statuses: ['Rejected: below minimum ΔP', 'Uncertain: near boundary', 'Verified']
+2452 vs reports/phase2: sheets_eq=True summary_eq=True events_eq=True
+2452 vs after_round2: sheets_eq=True summary_eq=True events_eq=True
+   internal events table equals after_round2 csv: True
+   sheets ['Input Summary', 'Appliance Events'] header ['Appliance ID', 'Timestamp (s)', 'Event', 'ΔP (W)', 'ΔQ (var)', 'ΔIrms (A)', 'Status']
+   ids {'Unassigned'} ON/OFF==sign(dP) True Detected=rows True rows+rejected=table True V/U 4 / 0 (4, 0) not-monitored 1 cands 5 n_summary_rows 24
+   statuses: ['Rejected: below minimum ΔP', 'Verified']

@@ -1,0 +1,353 @@
+=== R1 ramps (old: 120->90/3s gave 2 Uncertain OFF; 0->40/2s gave 2 Uncertain ON)
+ramp 120->90 W over 3 s: cands=5 shown=0 rej=5 sigma=0.022 initref='cycle 0 (0.000 s)' notmon=0
+    rejected: t=1.7092 cusum_cyc=102 cyc=102 OFF dP=-5.00 J=-0.00 [Rejected: gradual change]
+    rejected: t=2.3259 cusum_cyc=139 cyc=139 OFF dP=-4.50 J=-0.00 [Rejected: below minimum ΔP]
+    rejected: t=2.9759 cusum_cyc=178 cyc=178 OFF dP=-6.17 J=-0.00 [Rejected: gradual change]
+    rejected: t=3.6426 cusum_cyc=218 cyc=218 OFF dP=-5.67 J=-0.00 [Rejected: gradual change]
+    rejected: t=4.2926 cusum_cyc=257 cyc=257 OFF dP=-3.17 J=-0.00 [Rejected: below minimum ΔP]
+ramp 0->40 W over 2 s: cands=4 shown=0 rej=4 sigma=0.000 initref='cycle 0 (0.000 s)' notmon=32
+    rejected: t=2.1092 cusum_cyc=126 cyc=126 ON dP=+5.18 J=+0.00 [Rejected: gradual change]
+    rejected: t=2.4592 cusum_cyc=147 cyc=147 ON dP=+7.00 J=+0.00 [Rejected: gradual change]
+    rejected: t=2.8592 cusum_cyc=171 cyc=171 ON dP=+5.33 J=+0.00 [Rejected: gradual change]
+    rejected: t=3.2426 cusum_cyc=194 cyc=194 ON dP=+17.80 J=+0.00 [Rejected: gradual change]
+ramp +40 W over 5.0s (300 cyc, 0.13 W/cyc): cands=5 shown=0 rej=5 sigma=0.000 initref='cycle 0 (0.000 s)' notmon=0
+ramp +40 W over 2.0s (120 cyc, 0.33 W/cyc): cands=4 shown=0 rej=4 sigma=0.000 initref='cycle 0 (0.000 s)' notmon=32
+ramp +40 W over 1.0s (60 cyc, 0.67 W/cyc): cands=1 shown=0 rej=1 sigma=0.000 initref='cycle 0 (0.000 s)' notmon=47
+ramp +40 W over 0.5s (30 cyc, 1.33 W/cyc): cands=1 shown=0 rej=1 sigma=0.000 initref='cycle 0 (0.000 s)' notmon=22
+ramp +40 W over 0.33s (20 cyc, 2.02 W/cyc): cands=1 shown=1 rej=0 sigma=0.000 initref='cycle 0 (0.000 s)' notmon=14
+    EXTRA: t=2.0092 cusum_cyc=120 cyc=120 ON dP=+40.00 J=+nan [Uncertain: soft transition over 19 cycles]
+ramp +40 W over 0.25s (15 cyc, 2.67 W/cyc): cands=1 shown=1 rej=0 sigma=0.000 initref='cycle 0 (0.000 s)' notmon=10
+    EXTRA: t=1.9926 cusum_cyc=120 cyc=119 ON dP=+40.00 J=+nan [Uncertain: soft transition over 15 cycles]
+ramp +40 W over 0.2s (12 cyc, 3.33 W/cyc): cands=1 shown=1 rej=0 sigma=0.000 initref='cycle 0 (0.000 s)' notmon=8
+    EXTRA: t=1.9926 cusum_cyc=120 cyc=119 ON dP=+40.00 J=+nan [Uncertain: soft transition over 12 cycles]
+ramp +40 W over 0.15s (9 cyc, 4.44 W/cyc): cands=1 shown=1 rej=0 sigma=0.000 initref='cycle 0 (0.000 s)' notmon=5
+    EXTRA: t=1.9926 cusum_cyc=120 cyc=119 ON dP=+40.00 J=+nan [Uncertain: soft transition over 9 cycles]
+ramp -40 W over 5.0s (300 cyc, 0.13 W/cyc): cands=5 shown=0 rej=5 sigma=0.000 initref='cycle 0 (0.000 s)' notmon=0
+ramp -40 W over 2.0s (120 cyc, 0.33 W/cyc): cands=3 shown=0 rej=3 sigma=0.000 initref='cycle 0 (0.000 s)' notmon=55
+ramp -40 W over 1.0s (60 cyc, 0.67 W/cyc): cands=1 shown=0 rej=1 sigma=0.000 initref='cycle 0 (0.000 s)' notmon=47
+ramp -40 W over 0.5s (30 cyc, 1.33 W/cyc): cands=1 shown=0 rej=1 sigma=0.000 initref='cycle 0 (0.000 s)' notmon=22
+ramp -40 W over 0.33s (20 cyc, 2.02 W/cyc): cands=1 shown=1 rej=0 sigma=0.000 initref='cycle 0 (0.000 s)' notmon=14
+    EXTRA: t=2.0092 cusum_cyc=120 cyc=120 OFF dP=-40.00 J=+nan [Uncertain: soft transition over 19 cycles]
+ramp -40 W over 0.25s (15 cyc, 2.67 W/cyc): cands=1 shown=1 rej=0 sigma=0.000 initref='cycle 0 (0.000 s)' notmon=10
+    EXTRA: t=1.9926 cusum_cyc=120 cyc=119 OFF dP=-40.00 J=+nan [Uncertain: soft transition over 15 cycles]
+ramp -40 W over 0.2s (12 cyc, 3.33 W/cyc): cands=1 shown=1 rej=0 sigma=0.000 initref='cycle 0 (0.000 s)' notmon=8
+    EXTRA: t=1.9926 cusum_cyc=120 cyc=119 OFF dP=-40.00 J=+nan [Uncertain: soft transition over 12 cycles]
+ramp -40 W over 0.15s (9 cyc, 4.44 W/cyc): cands=1 shown=1 rej=0 sigma=0.000 initref='cycle 0 (0.000 s)' notmon=5
+    EXTRA: t=1.9926 cusum_cyc=120 cyc=119 OFF dP=-40.00 J=+nan [Uncertain: soft transition over 9 cycles]
+ramp 0->40/2s noisy seed0: cands=3 shown=0 rej=3 sigma=0.267 initref='cycle 0 (0.000 s)' notmon=57
+ramp 0->40/2s noisy seed1: cands=3 shown=0 rej=3 sigma=0.285 initref='cycle 0 (0.000 s)' notmon=56
+ramp 0->40/2s noisy seed2: cands=3 shown=0 rej=3 sigma=0.335 initref='cycle 0 (0.000 s)' notmon=56
+ramp -10 W over 5 s: cands=2 shown=0 rej=2 sigma=0.000 initref='cycle 0 (0.000 s)' notmon=0
+    rejected: t=2.1092 cusum_cyc=126 cyc=126 OFF dP=-0.53 J=-0.00 [Rejected: below minimum ΔP]
+    rejected: t=4.6759 cusum_cyc=280 cyc=280 OFF dP=-0.53 J=-0.00 [Rejected: below minimum ΔP]
+
+=== R2 ramp then genuine step
+ramp -30/2s then OFF 15W at 4.0: cands=5 shown=1 rej=4 sigma=0.000 initref='cycle 0 (0.000 s)' notmon=0
+    TRUE t=4.0071 dP=-15.0: OFF t_err=+0.13cyc dP_err=+0.00 J=-15.00 [Verified]
+    rejected: t=1.1426 cusum_cyc=68 cyc=68 OFF dP=-6.24 J=-0.00 [Rejected: gradual change]
+    rejected: t=1.5759 cusum_cyc=94 cyc=94 OFF dP=-4.25 J=-0.00 [Rejected: below minimum ΔP]
+    rejected: t=2.0592 cusum_cyc=123 cyc=123 OFF dP=-4.00 J=-0.00 [Rejected: below minimum ΔP]
+    rejected: t=2.5259 cusum_cyc=151 cyc=151 OFF dP=-8.98 J=-0.00 [Rejected: gradual change]
+ramp +40/2s then ON 20W 0.3s after end: cands=4 shown=1 rej=3 sigma=0.000 initref='cycle 0 (0.000 s)' notmon=55
+    TRUE t=3.3071 dP=+20.0: ON t_err=+0.13cyc dP_err=-0.00 J=+20.00 [Verified]
+    rejected: t=1.1092 cusum_cyc=66 cyc=66 ON dP=+5.52 J=+0.00 [Rejected: gradual change]
+    rejected: t=1.4259 cusum_cyc=85 cyc=85 ON dP=+7.33 J=+0.00 [Rejected: gradual change]
+    rejected: t=1.8259 cusum_cyc=109 cyc=109 ON dP=+25.33 J=+0.00 [Rejected: gradual change]
+ramp +40/2s then ON 8W 0.5s after end: cands=4 shown=1 rej=3 sigma=0.000 initref='cycle 0 (0.000 s)' notmon=55
+    TRUE t=3.5071 dP=+8.0: ON t_err=+0.13cyc dP_err=-0.00 J=+8.00 [Verified]
+    rejected: t=1.1092 cusum_cyc=66 cyc=66 ON dP=+5.52 J=+0.00 [Rejected: gradual change]
+    rejected: t=1.4259 cusum_cyc=85 cyc=85 ON dP=+7.33 J=+0.00 [Rejected: gradual change]
+    rejected: t=1.8259 cusum_cyc=109 cyc=109 ON dP=+25.33 J=+0.00 [Rejected: gradual change]
+
+=== R3 step during ramp
++30W step at 2.5 in 0->60/3s ramp: cands=8 shown=1 rej=7 sigma=0.262 initref='cycle 0 (0.000 s)' notmon=7
+    TRUE t=2.5071 dP=+30.0: ON t_err=-0.87cyc dP_err=+4.83 J=+30.00 [Uncertain: next candidate too close; unsteady pre-window]
+    rejected: t=1.1092 cusum_cyc=66 cyc=66 ON dP=+5.52 J=+0.00 [Rejected: gradual change]
+    rejected: t=1.4259 cusum_cyc=85 cyc=85 ON dP=+7.33 J=+0.00 [Rejected: gradual change]
+    rejected: t=1.8259 cusum_cyc=109 cyc=109 ON dP=+6.00 J=+0.00 [Rejected: gradual change]
+    rejected: t=2.7092 cusum_cyc=162 cyc=162 ON dP=+5.67 J=+0.00 [Rejected: gradual change]
+    rejected: t=3.0926 cusum_cyc=185 cyc=185 ON dP=+5.67 J=+0.00 [Rejected: gradual change]
+    rejected: t=3.4759 cusum_cyc=208 cyc=208 ON dP=+5.67 J=+0.00 [Rejected: gradual change]
+    rejected: t=3.8426 cusum_cyc=230 cyc=230 ON dP=+5.80 J=+0.00 [Rejected: gradual change]
+-30W step at 2.5 in 0->60/3s ramp: cands=7 shown=1 rej=6 sigma=0.262 initref='cycle 0 (0.000 s)' notmon=9
+    TRUE t=2.5071 dP=-30.0: OFF t_err=-0.87cyc dP_err=+5.17 J=-30.00 [Uncertain: next candidate too close; unsteady pre-window]
+    rejected: t=1.1092 cusum_cyc=66 cyc=66 ON dP=+5.52 J=+0.00 [Rejected: gradual change]
+    rejected: t=1.4259 cusum_cyc=85 cyc=85 ON dP=+7.33 J=+0.00 [Rejected: gradual change]
+    rejected: t=1.8259 cusum_cyc=109 cyc=109 ON dP=+6.00 J=+0.00 [Rejected: gradual change]
+    rejected: t=2.7426 cusum_cyc=164 cyc=164 ON dP=+7.67 J=+0.00 [Rejected: gradual change]
+    rejected: t=3.1259 cusum_cyc=187 cyc=187 ON dP=+7.33 J=+0.00 [Rejected: gradual change]
+    rejected: t=3.5092 cusum_cyc=210 cyc=210 ON dP=+12.47 J=+0.00 [Rejected: gradual change]
++10W step at 2.5 in 0->60/3s ramp: cands=8 shown=1 rej=8 sigma=0.262 initref='cycle 0 (0.000 s)' notmon=8
+    TRUE t=2.5071 dP=+10.0: ON t_err=-0.87cyc dP_err=+4.83 J=+10.00 [Uncertain: next candidate too close; unsteady pre-window]
+    rejected: t=1.1092 cusum_cyc=66 cyc=66 ON dP=+5.52 J=+0.00 [Rejected: gradual change]
+    rejected: t=1.4259 cusum_cyc=85 cyc=85 ON dP=+7.33 J=+0.00 [Rejected: gradual change]
+    rejected: t=1.8259 cusum_cyc=109 cyc=109 ON dP=+6.00 J=+0.00 [Rejected: gradual change]
+    rejected: t=2.2259 cusum_cyc=133 cyc=133 ON dP=+5.33 J=+0.00 [Rejected: gradual change]
+    rejected: t=2.7092 cusum_cyc=162 cyc=162 ON dP=+5.67 J=+0.00 [Rejected: gradual change]
+    rejected: t=3.0926 cusum_cyc=185 cyc=185 ON dP=+8.00 J=+0.00 [Rejected: gradual change]
+    rejected: t=3.4926 cusum_cyc=209 cyc=209 ON dP=+7.33 J=+0.00 [Rejected: gradual change]
+    rejected: t=3.8759 cusum_cyc=232 cyc=232 ON dP=+5.13 J=+0.00 [Rejected: gradual change]
++300W step at 2.5 in 0->60/3s ramp: cands=7 shown=1 rej=6 sigma=0.262 initref='cycle 0 (0.000 s)' notmon=30
+    TRUE t=2.5071 dP=+300.0: ON t_err=-0.87cyc dP_err=+4.83 J=+300.00 [Uncertain: next candidate too close; unsteady pre-window]
+    rejected: t=1.1092 cusum_cyc=66 cyc=66 ON dP=+5.52 J=+0.00 [Rejected: gradual change]
+    rejected: t=1.4259 cusum_cyc=85 cyc=85 ON dP=+7.33 J=+0.00 [Rejected: gradual change]
+    rejected: t=2.7092 cusum_cyc=162 cyc=162 ON dP=+5.33 J=+0.00 [Rejected: gradual change]
+    rejected: t=3.0926 cusum_cyc=185 cyc=185 ON dP=+5.33 J=+0.00 [Rejected: gradual change]
+    rejected: t=3.4759 cusum_cyc=208 cyc=208 ON dP=+5.33 J=+0.00 [Rejected: gradual change]
+    rejected: t=3.8426 cusum_cyc=230 cyc=230 ON dP=+5.33 J=+0.00 [Rejected: gradual change]
+
+=== E early switching
+ON 300W at t=0.001: cands=0 shown=0 rej=0 sigma=0.000 initref='cycle 0 (0.000 s)' notmon=0
+    TRUE t=0.0010 dP=+300.0: MISSED
+ON 300W at t=0.010: cands=0 shown=0 rej=0 sigma=0.000 initref='cycle 0 (0.000 s)' notmon=0
+    TRUE t=0.0100 dP=+300.0: MISSED
+ON 300W at t=0.020: cands=1 shown=1 rej=0 sigma=0.000 initref='cycle 1 (0.026 s); earlier cycles checked by backward CUSUM only' notmon=0
+    TRUE t=0.0200 dP=+300.0: ON t_err=+0.35cyc dP_err=-129.47 J=+nan [Uncertain: near boundary]
+ON 300W at t=0.053: cands=1 shown=1 rej=0 sigma=0.000 initref='cycle 3 (0.059 s); earlier cycles checked by backward CUSUM only' notmon=0
+    TRUE t=0.0530 dP=+300.0: ON t_err=+0.37cyc dP_err=+0.00 J=+nan [Uncertain: near boundary]
+ON 300W at t=0.103: cands=1 shown=1 rej=0 sigma=0.000 initref='cycle 6 (0.109 s); earlier cycles checked by backward CUSUM only' notmon=0
+    TRUE t=0.1030 dP=+300.0: ON t_err=+0.37cyc dP_err=+0.00 J=+300.00 [Uncertain: near boundary]
+ON 300W at t=0.153: cands=1 shown=1 rej=0 sigma=0.000 initref='cycle 9 (0.159 s); earlier cycles checked by backward CUSUM only' notmon=0
+    TRUE t=0.1530 dP=+300.0: ON t_err=+0.37cyc dP_err=+0.00 J=+300.00 [Uncertain: near boundary]
+ON 300W at t=0.500: cands=1 shown=1 rej=0 sigma=0.000 initref='cycle 0 (0.000 s)' notmon=0
+    TRUE t=0.5000 dP=+300.0: ON t_err=-0.45cyc dP_err=+0.00 J=+300.00 [Verified]
+OFF 300W at t=0.010: cands=0 shown=0 rej=0 sigma=0.000 initref='cycle 0 (0.000 s)' notmon=0
+    TRUE t=0.0100 dP=-300.0: MISSED
+OFF 300W at t=0.103: cands=1 shown=1 rej=0 sigma=0.000 initref='cycle 6 (0.109 s); earlier cycles checked by backward CUSUM only' notmon=0
+    TRUE t=0.1030 dP=-300.0: OFF t_err=+0.37cyc dP_err=-0.00 J=-300.00 [Uncertain: near boundary]
+ON 12W at cycle 6: cands=1 shown=1 rej=0 sigma=0.000 initref='cycle 6 (0.109 s); earlier cycles checked by backward CUSUM only' notmon=0
+    TRUE t=0.1030 dP=+12.0: ON t_err=+0.37cyc dP_err=+0.00 J=+12.00 [Uncertain: near boundary]
+ON 6W at cycle 6: cands=1 shown=1 rej=0 sigma=0.000 initref='cycle 6 (0.109 s); earlier cycles checked by backward CUSUM only' notmon=0
+    TRUE t=0.1030 dP=+6.0: ON t_err=+0.37cyc dP_err=+0.00 J=+6.00 [Uncertain: near boundary]
+two early steps cycles 2 and 7 (+200,+100): cands=1 shown=1 rej=0 sigma=0.000 initref='cycle 7 (0.126 s); earlier cycles checked by backward CUSUM only' notmon=0
+    TRUE t=0.0363 dP=+200.0: MISSED
+    TRUE t=0.1197 dP=+100.0: ON t_err=+0.37cyc dP_err=+54.58 J=+100.00 [Uncertain: near boundary]
+early ON cycle 4 noisy: cands=1 shown=1 rej=0 sigma=0.283 initref='cycle 4 (0.076 s); earlier cycles checked by backward CUSUM only' notmon=0
+    TRUE t=0.0697 dP=+50.0: ON t_err=+0.37cyc dP_err=-0.68 J=+27.23 [Uncertain: near boundary]
+recording starts in inrush tail (no switch): cands=1 shown=0 rej=1 sigma=0.000 initref='cycle 31 (0.526 s); earlier cycles checked by backward CUSUM only' notmon=0
+    rejected: t=0.5259 cusum_cyc=31 cyc=31 OFF dP=-16.60 J=+nan [Rejected: gradual change]
+
+=== F off-nominal frequency
+50.0 Hz multi-event noisy: cands=4 shown=4 rej=0 sigma=0.312 initref='cycle 0 (0.000 s)' notmon=0
+    TRUE t=1.0000 dP=+400.0: ON t_err=-0.45cyc dP_err=-0.02 J=+399.72 [Verified]
+    TRUE t=2.0000 dP=+60.0: ON t_err=-0.44cyc dP_err=-0.12 J=+60.38 [Verified]
+    TRUE t=3.0000 dP=-400.0: OFF t_err=-0.45cyc dP_err=+0.08 J=-400.05 [Verified]
+    TRUE t=4.0000 dP=-60.0: OFF t_err=-0.45cyc dP_err=+0.08 J=-59.94 [Verified]
+50.0 Hz small 10 W: cands=2 shown=2 rej=0 sigma=0.377 initref='cycle 0 (0.000 s)' notmon=0
+    TRUE t=2.0000 dP=+10.0: ON t_err=-0.44cyc dP_err=+0.03 J=+10.71 [Verified]
+    TRUE t=4.0000 dP=-10.0: OFF t_err=-0.45cyc dP_err=+0.06 J=-11.04 [Verified]
+59.95 Hz multi-event noisy: cands=4 shown=4 rej=0 sigma=0.437 initref='cycle 0 (0.000 s)' notmon=0
+    TRUE t=1.0000 dP=+400.0: ON t_err=-0.40cyc dP_err=-0.08 J=+399.47 [Verified]
+    TRUE t=2.0000 dP=+60.0: ON t_err=-0.35cyc dP_err=-0.22 J=+61.70 [Verified]
+    TRUE t=3.0000 dP=-400.0: OFF t_err=-0.30cyc dP_err=-0.14 J=-401.10 [Verified]
+    TRUE t=4.0000 dP=-60.0: OFF t_err=-0.25cyc dP_err=-0.40 J=-60.68 [Verified]
+59.95 Hz small 10 W: cands=2 shown=2 rej=0 sigma=0.581 initref='cycle 0 (0.000 s)' notmon=0
+    TRUE t=2.0000 dP=+10.0: ON t_err=-0.35cyc dP_err=-0.11 J=+10.62 [Verified]
+    TRUE t=4.0000 dP=-10.0: OFF t_err=-0.25cyc dP_err=-0.16 J=-11.24 [Verified]
+
+=== S small switches
+6 W clean: cands=2 shown=2 rej=0 sigma=0.000 initref='cycle 0 (0.000 s)' notmon=0
+    TRUE t=2.0071 dP=+6.0: ON t_err=+0.13cyc dP_err=+0.00 J=+6.00 [Verified]
+    TRUE t=4.0119 dP=-6.0: OFF t_err=-0.16cyc dP_err=+0.00 J=-6.00 [Verified]
+6 W noisy seed0: cands=2 shown=2 rej=0 sigma=0.300 initref='cycle 0 (0.000 s)' notmon=0
+    TRUE t=2.0071 dP=+6.0: ON t_err=+0.13cyc dP_err=+0.08 J=+6.40 [Verified]
+    TRUE t=4.0119 dP=-6.0: OFF t_err=-0.16cyc dP_err=-0.05 J=-5.92 [Verified]
+6 W noisy seed1: cands=2 shown=2 rej=0 sigma=0.327 initref='cycle 0 (0.000 s)' notmon=0
+    TRUE t=2.0071 dP=+6.0: ON t_err=+0.13cyc dP_err=+0.04 J=+7.65 [Verified]
+    TRUE t=4.0119 dP=-6.0: OFF t_err=-0.16cyc dP_err=+0.05 J=-6.49 [Verified]
+6 W noisy seed2: cands=2 shown=2 rej=0 sigma=0.356 initref='cycle 0 (0.000 s)' notmon=0
+    TRUE t=2.0071 dP=+6.0: ON t_err=+0.13cyc dP_err=-0.12 J=+6.56 [Verified]
+    TRUE t=4.0119 dP=-6.0: OFF t_err=-0.16cyc dP_err=-0.25 J=-6.76 [Verified]
+6 W noisy seed3: cands=2 shown=2 rej=0 sigma=0.301 initref='cycle 0 (0.000 s)' notmon=0
+    TRUE t=2.0071 dP=+6.0: ON t_err=+0.13cyc dP_err=-0.04 J=+7.16 [Verified]
+    TRUE t=4.0119 dP=-6.0: OFF t_err=-0.16cyc dP_err=-0.03 J=-6.84 [Verified]
+6 W noisy seed4: cands=2 shown=2 rej=0 sigma=0.377 initref='cycle 0 (0.000 s)' notmon=0
+    TRUE t=2.0071 dP=+6.0: ON t_err=+0.13cyc dP_err=+0.02 J=+7.29 [Verified]
+    TRUE t=4.0119 dP=-6.0: OFF t_err=-0.16cyc dP_err=+0.12 J=-6.04 [Verified]
+8 W clean: cands=2 shown=2 rej=0 sigma=0.000 initref='cycle 0 (0.000 s)' notmon=0
+    TRUE t=2.0071 dP=+8.0: ON t_err=+0.13cyc dP_err=+0.00 J=+8.00 [Verified]
+    TRUE t=4.0119 dP=-8.0: OFF t_err=-0.16cyc dP_err=+0.00 J=-8.00 [Verified]
+8 W noisy seed0: cands=2 shown=2 rej=0 sigma=0.305 initref='cycle 0 (0.000 s)' notmon=0
+    TRUE t=2.0071 dP=+8.0: ON t_err=+0.13cyc dP_err=+0.08 J=+8.40 [Verified]
+    TRUE t=4.0119 dP=-8.0: OFF t_err=-0.16cyc dP_err=-0.05 J=-7.92 [Verified]
+8 W noisy seed1: cands=2 shown=2 rej=0 sigma=0.330 initref='cycle 0 (0.000 s)' notmon=0
+    TRUE t=2.0071 dP=+8.0: ON t_err=+0.13cyc dP_err=+0.04 J=+9.66 [Verified]
+    TRUE t=4.0119 dP=-8.0: OFF t_err=-0.16cyc dP_err=+0.05 J=-8.50 [Verified]
+8 W noisy seed2: cands=2 shown=2 rej=0 sigma=0.356 initref='cycle 0 (0.000 s)' notmon=0
+    TRUE t=2.0071 dP=+8.0: ON t_err=+0.13cyc dP_err=-0.12 J=+8.42 [Verified]
+    TRUE t=4.0119 dP=-8.0: OFF t_err=-0.16cyc dP_err=-0.25 J=-8.76 [Verified]
+8 W noisy seed3: cands=2 shown=2 rej=0 sigma=0.308 initref='cycle 0 (0.000 s)' notmon=0
+    TRUE t=2.0071 dP=+8.0: ON t_err=+0.13cyc dP_err=-0.04 J=+9.16 [Verified]
+    TRUE t=4.0119 dP=-8.0: OFF t_err=-0.16cyc dP_err=-0.03 J=-8.84 [Verified]
+8 W noisy seed4: cands=2 shown=2 rej=0 sigma=0.382 initref='cycle 0 (0.000 s)' notmon=0
+    TRUE t=2.0071 dP=+8.0: ON t_err=+0.13cyc dP_err=+0.02 J=+9.29 [Verified]
+    TRUE t=4.0119 dP=-8.0: OFF t_err=-0.16cyc dP_err=+0.12 J=-8.04 [Verified]
+10 W clean: cands=2 shown=2 rej=0 sigma=0.000 initref='cycle 0 (0.000 s)' notmon=0
+    TRUE t=2.0071 dP=+10.0: ON t_err=+0.13cyc dP_err=+0.00 J=+10.00 [Verified]
+    TRUE t=4.0119 dP=-10.0: OFF t_err=-0.16cyc dP_err=+0.00 J=-10.00 [Verified]
+10 W noisy seed0: cands=2 shown=2 rej=0 sigma=0.307 initref='cycle 0 (0.000 s)' notmon=0
+    TRUE t=2.0071 dP=+10.0: ON t_err=+0.13cyc dP_err=+0.08 J=+10.40 [Verified]
+    TRUE t=4.0119 dP=-10.0: OFF t_err=-0.16cyc dP_err=-0.05 J=-9.92 [Verified]
+10 W noisy seed1: cands=2 shown=2 rej=0 sigma=0.327 initref='cycle 0 (0.000 s)' notmon=0
+    TRUE t=2.0071 dP=+10.0: ON t_err=+0.13cyc dP_err=+0.04 J=+11.66 [Verified]
+    TRUE t=4.0119 dP=-10.0: OFF t_err=-0.16cyc dP_err=+0.05 J=-10.50 [Verified]
+10 W noisy seed2: cands=2 shown=2 rej=0 sigma=0.358 initref='cycle 0 (0.000 s)' notmon=0
+    TRUE t=2.0071 dP=+10.0: ON t_err=+0.13cyc dP_err=-0.12 J=+10.42 [Verified]
+    TRUE t=4.0119 dP=-10.0: OFF t_err=-0.16cyc dP_err=-0.25 J=-10.76 [Verified]
+10 W noisy seed3: cands=2 shown=2 rej=0 sigma=0.308 initref='cycle 0 (0.000 s)' notmon=0
+    TRUE t=2.0071 dP=+10.0: ON t_err=+0.13cyc dP_err=-0.04 J=+11.16 [Verified]
+    TRUE t=4.0119 dP=-10.0: OFF t_err=-0.16cyc dP_err=-0.03 J=-10.84 [Verified]
+10 W noisy seed4: cands=2 shown=2 rej=0 sigma=0.382 initref='cycle 0 (0.000 s)' notmon=0
+    TRUE t=2.0071 dP=+10.0: ON t_err=+0.13cyc dP_err=+0.02 J=+11.29 [Verified]
+    TRUE t=4.0119 dP=-10.0: OFF t_err=-0.16cyc dP_err=+0.12 J=-10.04 [Verified]
+15 W clean: cands=2 shown=2 rej=0 sigma=0.000 initref='cycle 0 (0.000 s)' notmon=0
+    TRUE t=2.0071 dP=+15.0: ON t_err=+0.13cyc dP_err=+0.00 J=+15.00 [Verified]
+    TRUE t=4.0119 dP=-15.0: OFF t_err=-0.16cyc dP_err=+0.00 J=-15.00 [Verified]
+15 W noisy seed0: cands=2 shown=2 rej=0 sigma=0.308 initref='cycle 0 (0.000 s)' notmon=0
+    TRUE t=2.0071 dP=+15.0: ON t_err=+0.13cyc dP_err=+0.08 J=+15.40 [Verified]
+    TRUE t=4.0119 dP=-15.0: OFF t_err=-0.16cyc dP_err=-0.05 J=-14.92 [Verified]
+15 W noisy seed1: cands=2 shown=2 rej=0 sigma=0.327 initref='cycle 0 (0.000 s)' notmon=0
+    TRUE t=2.0071 dP=+15.0: ON t_err=+0.13cyc dP_err=+0.04 J=+16.67 [Verified]
+    TRUE t=4.0119 dP=-15.0: OFF t_err=-0.16cyc dP_err=+0.05 J=-15.51 [Verified]
+15 W noisy seed2: cands=2 shown=2 rej=0 sigma=0.360 initref='cycle 0 (0.000 s)' notmon=0
+    TRUE t=2.0071 dP=+15.0: ON t_err=+0.13cyc dP_err=-0.12 J=+15.42 [Verified]
+    TRUE t=4.0119 dP=-15.0: OFF t_err=-0.16cyc dP_err=-0.25 J=-15.48 [Verified]
+15 W noisy seed3: cands=2 shown=2 rej=0 sigma=0.301 initref='cycle 0 (0.000 s)' notmon=0
+    TRUE t=2.0071 dP=+15.0: ON t_err=+0.13cyc dP_err=-0.04 J=+16.17 [Verified]
+    TRUE t=4.0119 dP=-15.0: OFF t_err=-0.16cyc dP_err=-0.03 J=-15.84 [Verified]
+15 W noisy seed4: cands=2 shown=2 rej=0 sigma=0.382 initref='cycle 0 (0.000 s)' notmon=0
+    TRUE t=2.0071 dP=+15.0: ON t_err=+0.13cyc dP_err=+0.02 J=+16.29 [Verified]
+    TRUE t=4.0119 dP=-15.0: OFF t_err=-0.16cyc dP_err=+0.12 J=-15.04 [Verified]
+20 W clean: cands=2 shown=2 rej=0 sigma=0.000 initref='cycle 0 (0.000 s)' notmon=0
+    TRUE t=2.0071 dP=+20.0: ON t_err=+0.13cyc dP_err=+0.00 J=+20.00 [Verified]
+    TRUE t=4.0119 dP=-20.0: OFF t_err=-0.16cyc dP_err=+0.00 J=-20.00 [Verified]
+20 W noisy seed0: cands=2 shown=2 rej=0 sigma=0.308 initref='cycle 0 (0.000 s)' notmon=0
+    TRUE t=2.0071 dP=+20.0: ON t_err=+0.13cyc dP_err=+0.08 J=+20.40 [Verified]
+    TRUE t=4.0119 dP=-20.0: OFF t_err=-0.16cyc dP_err=-0.05 J=-19.92 [Verified]
+20 W noisy seed1: cands=2 shown=2 rej=0 sigma=0.327 initref='cycle 0 (0.000 s)' notmon=0
+    TRUE t=2.0071 dP=+20.0: ON t_err=+0.13cyc dP_err=+0.04 J=+21.68 [Verified]
+    TRUE t=4.0119 dP=-20.0: OFF t_err=-0.16cyc dP_err=+0.05 J=-20.52 [Verified]
+20 W noisy seed2: cands=2 shown=2 rej=0 sigma=0.360 initref='cycle 0 (0.000 s)' notmon=0
+    TRUE t=2.0071 dP=+20.0: ON t_err=+0.13cyc dP_err=-0.12 J=+20.21 [Verified]
+    TRUE t=4.0119 dP=-20.0: OFF t_err=-0.16cyc dP_err=-0.25 J=-20.48 [Verified]
+20 W noisy seed3: cands=2 shown=2 rej=0 sigma=0.303 initref='cycle 0 (0.000 s)' notmon=0
+    TRUE t=2.0071 dP=+20.0: ON t_err=+0.13cyc dP_err=-0.04 J=+21.17 [Verified]
+    TRUE t=4.0119 dP=-20.0: OFF t_err=-0.16cyc dP_err=-0.03 J=-20.84 [Verified]
+20 W noisy seed4: cands=2 shown=2 rej=0 sigma=0.385 initref='cycle 0 (0.000 s)' notmon=0
+    TRUE t=2.0071 dP=+20.0: ON t_err=+0.13cyc dP_err=+0.02 J=+21.29 [Verified]
+    TRUE t=4.0119 dP=-20.0: OFF t_err=-0.16cyc dP_err=+0.12 J=-20.04 [Verified]
+
+=== I inrush / soft start / drifting background
+inrush ON 400W x5 tau=0.05: cands=1 shown=1 rej=0 sigma=0.000 initref='cycle 0 (0.000 s)' notmon=17
+    TRUE t=2.0071 dP=+400.0: ON t_err=-0.87cyc dP_err=+1.02 J=+1930.23 [Verified]
+inrush ON 400W x5 tau=0.15: cands=1 shown=1 rej=0 sigma=0.000 initref='cycle 0 (0.000 s)' notmon=48
+    TRUE t=2.0071 dP=+400.0: ON t_err=-0.87cyc dP_err=+4.38 J=+2166.98 [Verified]
+inrush ON 400W x3 tau=0.4: cands=3 shown=1 rej=2 sigma=0.020 initref='cycle 0 (0.000 s)' notmon=84
+    TRUE t=2.0071 dP=+400.0: ON t_err=-0.87cyc dP_err=+60.11 J=+1209.29 [Uncertain: unsteady post-window]
+    rejected: t=3.1759 cusum_cyc=190 cyc=190 OFF dP=-46.70 J=+nan [Rejected: gradual change]
+    rejected: t=3.7759 cusum_cyc=226 cyc=226 OFF dP=-6.53 J=+nan [Rejected: gradual change]
+inrush ON 50W x3 tau=0.1: cands=1 shown=1 rej=0 sigma=0.000 initref='cycle 0 (0.000 s)' notmon=23
+    TRUE t=2.0071 dP=+50.0: ON t_err=-0.87cyc dP_err=+0.78 J=+156.88 [Verified]
+inrush ON 20W x4 tau=0.03: cands=1 shown=1 rej=0 sigma=0.000 initref='cycle 0 (0.000 s)' notmon=5
+    TRUE t=2.0071 dP=+20.0: ON t_err=-0.87cyc dP_err=+0.13 J=+71.04 [Verified]
+inrush ON 1000W x6 tau=0.2: cands=3 shown=1 rej=2 sigma=0.000 initref='cycle 0 (0.000 s)' notmon=57
+    TRUE t=2.0071 dP=+1000.0: ON t_err=-0.87cyc dP_err=+36.27 J=+6256.52 [Uncertain: unsteady post-window]
+    rejected: t=3.1259 cusum_cyc=187 cyc=187 OFF dP=-26.71 J=+nan [Rejected: gradual change]
+    rejected: t=3.3259 cusum_cyc=199 cyc=199 OFF dP=+nan J=+nan [Rejected: gradual change (within transition of adjacent candidate)]
+inrush 400W x5 tau .15 then OFF at 4.0: cands=2 shown=2 rej=0 sigma=0.000 initref='cycle 0 (0.000 s)' notmon=48
+    TRUE t=2.0071 dP=+400.0: ON t_err=-0.87cyc dP_err=+4.38 J=+2166.98 [Verified]
+    TRUE t=4.0071 dP=-400.0: OFF t_err=-0.87cyc dP_err=-0.01 J=-400.00 [Verified]
+soft start 10W over 2 cycles: cands=1 shown=1 rej=0 sigma=0.000 initref='cycle 0 (0.000 s)' notmon=0
+    TRUE t=2.0071 dP=+10.0: ON t_err=+0.13cyc dP_err=+0.00 J=+9.99 [Verified]
+soft start 10W over 3 cycles: cands=1 shown=1 rej=0 sigma=0.000 initref='cycle 0 (0.000 s)' notmon=0
+    TRUE t=2.0071 dP=+10.0: ON t_err=+0.13cyc dP_err=+0.00 J=+9.99 [Verified]
+soft start 10W over 5 cycles: cands=1 shown=1 rej=0 sigma=0.000 initref='cycle 0 (0.000 s)' notmon=0
+    TRUE t=2.0071 dP=+10.0: ON t_err=+0.13cyc dP_err=+0.00 J=+nan [Uncertain: soft transition over 4 cycles]
+soft start 10W over 8 cycles: cands=1 shown=1 rej=0 sigma=0.000 initref='cycle 0 (0.000 s)' notmon=0
+    TRUE t=2.0071 dP=+10.0: ON t_err=+0.13cyc dP_err=+0.00 J=+nan [Uncertain: soft transition over 7 cycles]
+soft start 10W over 10 cycles: cands=1 shown=1 rej=0 sigma=0.000 initref='cycle 0 (0.000 s)' notmon=0
+    TRUE t=2.0071 dP=+10.0: ON t_err=+0.13cyc dP_err=+0.00 J=+nan [Uncertain: soft transition over 8 cycles]
+soft start 10W over 20 cycles: cands=1 shown=1 rej=0 sigma=0.000 initref='cycle 0 (0.000 s)' notmon=5
+    TRUE t=2.0071 dP=+10.0: ON t_err=+0.13cyc dP_err=-0.00 J=+nan [Uncertain: soft transition over 17 cycles]
+soft start 50W over 2 cycles: cands=1 shown=1 rej=0 sigma=0.000 initref='cycle 0 (0.000 s)' notmon=1
+    TRUE t=2.0071 dP=+50.0: ON t_err=+0.13cyc dP_err=+0.00 J=+49.95 [Verified]
+soft start 50W over 3 cycles: cands=1 shown=1 rej=0 sigma=0.000 initref='cycle 0 (0.000 s)' notmon=1
+    TRUE t=2.0071 dP=+50.0: ON t_err=+0.13cyc dP_err=+0.00 J=+49.97 [Verified]
+soft start 50W over 5 cycles: cands=1 shown=1 rej=0 sigma=0.000 initref='cycle 0 (0.000 s)' notmon=3
+    TRUE t=2.0071 dP=+50.0: ON t_err=+0.13cyc dP_err=+0.00 J=+15.34 [Uncertain: gradual or multi-step change]
+soft start 50W over 8 cycles: cands=1 shown=1 rej=0 sigma=0.000 initref='cycle 0 (0.000 s)' notmon=5
+    TRUE t=2.0071 dP=+50.0: ON t_err=+0.13cyc dP_err=+0.00 J=+nan [Uncertain: soft transition over 8 cycles]
+soft start 50W over 10 cycles: cands=1 shown=1 rej=0 sigma=0.000 initref='cycle 0 (0.000 s)' notmon=6
+    TRUE t=2.0071 dP=+50.0: ON t_err=+0.13cyc dP_err=+0.00 J=+nan [Uncertain: soft transition over 10 cycles]
+soft start 50W over 20 cycles: cands=1 shown=1 rej=0 sigma=0.000 initref='cycle 0 (0.000 s)' notmon=15
+    TRUE t=2.0071 dP=+50.0: ON t_err=+0.13cyc dP_err=-0.00 J=+nan [Uncertain: soft transition over 19 cycles]
+soft start 300W over 2 cycles: cands=1 shown=1 rej=0 sigma=0.000 initref='cycle 0 (0.000 s)' notmon=1
+    TRUE t=2.0071 dP=+300.0: ON t_err=+0.13cyc dP_err=+0.00 J=+299.72 [Verified]
+soft start 300W over 3 cycles: cands=1 shown=1 rej=0 sigma=0.000 initref='cycle 0 (0.000 s)' notmon=2
+    TRUE t=2.0071 dP=+300.0: ON t_err=+0.13cyc dP_err=+0.00 J=+299.79 [Verified]
+soft start 300W over 5 cycles: cands=1 shown=1 rej=0 sigma=0.000 initref='cycle 0 (0.000 s)' notmon=4
+    TRUE t=2.0071 dP=+300.0: ON t_err=+0.13cyc dP_err=+0.00 J=+92.03 [Uncertain: gradual or multi-step change]
+soft start 300W over 8 cycles: cands=1 shown=1 rej=0 sigma=0.000 initref='cycle 0 (0.000 s)' notmon=7
+    TRUE t=2.0071 dP=+300.0: ON t_err=+0.13cyc dP_err=+0.00 J=+nan [Uncertain: soft transition over 8 cycles]
+soft start 300W over 10 cycles: cands=1 shown=1 rej=0 sigma=0.000 initref='cycle 0 (0.000 s)' notmon=9
+    TRUE t=2.0071 dP=+300.0: ON t_err=+0.13cyc dP_err=+0.00 J=+nan [Uncertain: soft transition over 10 cycles]
+soft start 300W over 20 cycles: cands=1 shown=1 rej=0 sigma=0.000 initref='cycle 0 (0.000 s)' notmon=17
+    TRUE t=2.0071 dP=+300.0: ON t_err=+0.13cyc dP_err=+0.00 J=+nan [Uncertain: soft transition over 20 cycles]
+step +10W on drift 3.0 W/s (0.050 W/cyc): cands=3 shown=1 rej=2 sigma=0.000 initref='cycle 0 (0.000 s)' notmon=0
+    TRUE t=3.0071 dP=+10.0: ON t_err=-0.87cyc dP_err=+0.80 J=+10.00 [Verified]
+    rejected: t=1.3426 cusum_cyc=80 cyc=80 ON dP=+0.80 J=+0.00 [Rejected: below minimum ΔP]
+    rejected: t=4.3426 cusum_cyc=260 cyc=260 ON dP=+0.80 J=+0.00 [Rejected: below minimum ΔP]
+step +20W on drift 3.0 W/s (0.050 W/cyc): cands=3 shown=1 rej=2 sigma=0.000 initref='cycle 0 (0.000 s)' notmon=0
+    TRUE t=3.0071 dP=+20.0: ON t_err=-0.87cyc dP_err=+0.80 J=+20.00 [Verified]
+    rejected: t=1.3426 cusum_cyc=80 cyc=80 ON dP=+0.80 J=+0.00 [Rejected: below minimum ΔP]
+    rejected: t=4.3426 cusum_cyc=260 cyc=260 ON dP=+0.80 J=+0.00 [Rejected: below minimum ΔP]
+step +10W on drift 6.0 W/s (0.100 W/cyc): cands=5 shown=1 rej=4 sigma=0.000 initref='cycle 0 (0.000 s)' notmon=0
+    TRUE t=3.0071 dP=+10.0: ON t_err=-0.87cyc dP_err=+1.60 J=+10.00 [Verified]
+    rejected: t=0.6759 cusum_cyc=40 cyc=40 ON dP=+1.60 J=+0.00 [Rejected: below minimum ΔP]
+    rejected: t=1.6759 cusum_cyc=100 cyc=100 ON dP=+1.60 J=+0.00 [Rejected: below minimum ΔP]
+    rejected: t=3.6592 cusum_cyc=219 cyc=219 ON dP=+1.60 J=+0.00 [Rejected: below minimum ΔP]
+    rejected: t=4.6759 cusum_cyc=280 cyc=280 ON dP=+1.60 J=+0.00 [Rejected: below minimum ΔP]
+step +20W on drift 6.0 W/s (0.100 W/cyc): cands=5 shown=1 rej=4 sigma=0.000 initref='cycle 0 (0.000 s)' notmon=0
+    TRUE t=3.0071 dP=+20.0: ON t_err=-0.87cyc dP_err=+1.60 J=+20.00 [Verified]
+    rejected: t=0.6759 cusum_cyc=40 cyc=40 ON dP=+1.60 J=+0.00 [Rejected: below minimum ΔP]
+    rejected: t=1.6759 cusum_cyc=100 cyc=100 ON dP=+1.60 J=+0.00 [Rejected: below minimum ΔP]
+    rejected: t=3.6759 cusum_cyc=220 cyc=220 ON dP=+1.60 J=+0.00 [Rejected: below minimum ΔP]
+    rejected: t=4.6759 cusum_cyc=280 cyc=280 ON dP=+1.60 J=+0.00 [Rejected: below minimum ΔP]
+step +10W on drift -3.0 W/s (-0.050 W/cyc): cands=3 shown=1 rej=2 sigma=0.000 initref='cycle 0 (0.000 s)' notmon=0
+    TRUE t=3.0071 dP=+10.0: ON t_err=+0.13cyc dP_err=-0.80 J=+10.00 [Verified]
+    rejected: t=1.3426 cusum_cyc=80 cyc=80 OFF dP=-0.80 J=-0.00 [Rejected: below minimum ΔP]
+    rejected: t=4.3759 cusum_cyc=262 cyc=262 OFF dP=-0.80 J=-0.00 [Rejected: below minimum ΔP]
+step +20W on drift -3.0 W/s (-0.050 W/cyc): cands=3 shown=1 rej=2 sigma=0.000 initref='cycle 0 (0.000 s)' notmon=0
+    TRUE t=3.0071 dP=+20.0: ON t_err=+0.13cyc dP_err=-0.80 J=+20.00 [Verified]
+    rejected: t=1.3426 cusum_cyc=80 cyc=80 OFF dP=-0.80 J=-0.00 [Rejected: below minimum ΔP]
+    rejected: t=4.3592 cusum_cyc=261 cyc=261 OFF dP=-0.80 J=-0.00 [Rejected: below minimum ΔP]
+
+=== RA re-anchoring cannot move onto wrong event
+8W at 2.0 + 300W at 2.25 (15 cyc): cands=2 shown=2 rej=0 sigma=0.000 initref='cycle 0 (0.000 s)' notmon=0
+    TRUE t=2.0071 dP=+8.0: ON t_err=-0.87cyc dP_err=+0.00 J=+8.00 [Uncertain: closely spaced switches (ΔP from jump)]
+    TRUE t=2.2571 dP=+300.0: ON t_err=-0.87cyc dP_err=+0.00 J=+300.00 [Uncertain: closely spaced switches (ΔP from jump)]
+8W at 2.0 + 300W at 2.4 (24 cyc): cands=2 shown=2 rej=0 sigma=0.000 initref='cycle 0 (0.000 s)' notmon=0
+    TRUE t=2.0071 dP=+8.0: ON t_err=+0.13cyc dP_err=+0.00 J=+8.00 [Verified]
+    TRUE t=2.4071 dP=+300.0: ON t_err=-0.87cyc dP_err=-0.00 J=+300.00 [Verified]
+300W ON at 2.0 (inrush) + 30W at 2.3 (18 cyc, during settling): cands=1 shown=2 rej=0 sigma=0.000 initref='cycle 0 (0.000 s)' notmon=32
+    TRUE t=2.0071 dP=+300.0: ON t_err=-0.87cyc dP_err=-0.24 J=+1582.56 [Uncertain: contains another switch during settling (split)]
+    TRUE t=2.3071 dP=+30.0: ON t_err=-0.87cyc dP_err=+2.72 J=+32.72 [Uncertain: switch inside transition of previous candidate]
+drift then 40W at 3.0 then 25W at 3.3: cands=6 shown=2 rej=4 sigma=0.000 initref='cycle 0 (0.000 s)' notmon=0
+    TRUE t=3.0071 dP=+40.0: ON t_err=-0.87cyc dP_err=+1.60 J=+40.00 [Verified]
+    TRUE t=3.3071 dP=+25.0: ON t_err=-0.87cyc dP_err=+1.60 J=+25.00 [Verified]
+    rejected: t=0.6759 cusum_cyc=40 cyc=40 ON dP=+1.60 J=+0.00 [Rejected: below minimum ΔP]
+    rejected: t=1.6759 cusum_cyc=100 cyc=100 ON dP=+1.60 J=+0.00 [Rejected: below minimum ΔP]
+    rejected: t=3.9759 cusum_cyc=238 cyc=238 ON dP=+1.60 J=+0.00 [Rejected: below minimum ΔP]
+    rejected: t=4.9759 cusum_cyc=298 cyc=298 ON dP=+1.60 J=+0.00 [Rejected: below minimum ΔP]
+ramp 1-2.9s then -200W OFF at 3.0, +200W at 3.2: cands=6 shown=2 rej=4 sigma=0.000 initref='cycle 0 (0.000 s)' notmon=0
+    TRUE t=3.0071 dP=-200.0: OFF t_err=-0.87cyc dP_err=+0.00 J=-200.00 [Uncertain: closely spaced switches (ΔP from jump)]
+    TRUE t=3.2071 dP=+200.0: ON t_err=-0.87cyc dP_err=-0.00 J=+200.00 [Uncertain: closely spaced switches (ΔP from jump)]
+    rejected: t=1.1259 cusum_cyc=67 cyc=67 ON dP=+4.07 J=+0.00 [Rejected: below minimum ΔP]
+    rejected: t=1.5426 cusum_cyc=92 cyc=92 ON dP=+4.21 J=+0.00 [Rejected: below minimum ΔP]
+    rejected: t=2.0092 cusum_cyc=120 cyc=120 ON dP=+4.21 J=+0.00 [Rejected: below minimum ΔP]
+    rejected: t=2.4759 cusum_cyc=148 cyc=148 ON dP=+4.21 J=+0.00 [Rejected: below minimum ΔP]
+
+=== False alarms flat 5 x 60 s
+  white: candidates=0 reported=0
+  wander 0.3%: candidates=2 reported=0
+  clean: candidates=0 reported=0

@@ -1,0 +1,86 @@
+1877 bit-exact True 30000.0 300000
+1878 bit-exact True 30000.0 300000
+2000 bit-exact True 30000.0 600000
+2200 bit-exact True 30000.0 300000
+2452 bit-exact True 30000.0 600000
+rejected 1876
+rejected 2453
+file opens during disaggregate():
+    ('open', '4', 'w+')
+    ('open', '4', 'wb')
+    ('open', 'C:\\Users\\Lenovo\\AppData\\Local\\Temp\\claude\\7e41250e0cd34b5a\\f0fd9a93-af73-4fa3-ab03-372e95ef93cc\\scratchpad\\audit_r3\\real\\rec_1877.xlsx', 'wb')
+    ('open', 'C:\\Users\\Lenovo\\AppData\\Local\\Temp\\claude\\7e41250e0cd34b5a\\f0fd9a93-af73-4fa3-ab03-372e95ef93cc\\scratchpad\\audit_r3\\real\\rec_1878.xlsx', 'wb')
+    ('open', 'C:\\Users\\Lenovo\\AppData\\Local\\Temp\\claude\\7e41250e0cd34b5a\\f0fd9a93-af73-4fa3-ab03-372e95ef93cc\\scratchpad\\audit_r3\\real\\rec_2000.xlsx', 'wb')
+    ('open', 'C:\\Users\\Lenovo\\AppData\\Local\\Temp\\claude\\7e41250e0cd34b5a\\f0fd9a93-af73-4fa3-ab03-372e95ef93cc\\scratchpad\\audit_r3\\real\\rec_2200.xlsx', 'wb')
+    ('open', 'C:\\Users\\Lenovo\\AppData\\Local\\Temp\\claude\\7e41250e0cd34b5a\\f0fd9a93-af73-4fa3-ab03-372e95ef93cc\\scratchpad\\audit_r3\\real\\rec_2452.xlsx', 'wb')
+    ('open', 'C:\\Users\\Lenovo\\AppData\\Local\\Temp\\openpyxl.0rrpyw82', 'rb')
+    ('open', 'C:\\Users\\Lenovo\\AppData\\Local\\Temp\\openpyxl.0rrpyw82', 'w')
+    ('open', 'C:\\Users\\Lenovo\\AppData\\Local\\Temp\\openpyxl.5v2jw1ea', 'rb')
+    ('open', 'C:\\Users\\Lenovo\\AppData\\Local\\Temp\\openpyxl.5v2jw1ea', 'w')
+    ('open', 'C:\\Users\\Lenovo\\AppData\\Local\\Temp\\openpyxl.70i7axd4', 'rb')
+    ('open', 'C:\\Users\\Lenovo\\AppData\\Local\\Temp\\openpyxl.70i7axd4', 'w')
+    ('open', 'C:\\Users\\Lenovo\\AppData\\Local\\Temp\\openpyxl.g_2rdr9y', 'rb')
+    ('open', 'C:\\Users\\Lenovo\\AppData\\Local\\Temp\\openpyxl.g_2rdr9y', 'w')
+    ('open', 'C:\\Users\\Lenovo\\AppData\\Local\\Temp\\openpyxl.imqzttwc', 'rb')
+    ('open', 'C:\\Users\\Lenovo\\AppData\\Local\\Temp\\openpyxl.imqzttwc', 'w')
+    ('open', 'C:\\Users\\Lenovo\\AppData\\Local\\Temp\\openpyxl.l9gb30w3', 'rb')
+    ('open', 'C:\\Users\\Lenovo\\AppData\\Local\\Temp\\openpyxl.l9gb30w3', 'w')
+    ('open', 'C:\\Users\\Lenovo\\AppData\\Local\\Temp\\openpyxl.n0yfj0du', 'rb')
+    ('open', 'C:\\Users\\Lenovo\\AppData\\Local\\Temp\\openpyxl.n0yfj0du', 'w')
+    ('open', 'C:\\Users\\Lenovo\\AppData\\Local\\Temp\\openpyxl.pz880gpx', 'rb')
+    ('open', 'C:\\Users\\Lenovo\\AppData\\Local\\Temp\\openpyxl.pz880gpx', 'w')
+    ('open', 'C:\\Users\\Lenovo\\AppData\\Local\\Temp\\openpyxl.s8rq0ngb', 'rb')
+    ('open', 'C:\\Users\\Lenovo\\AppData\\Local\\Temp\\openpyxl.s8rq0ngb', 'w')
+    ('open', 'C:\\Users\\Lenovo\\AppData\\Local\\Temp\\openpyxl.u_omnfyv', 'rb')
+    ('open', 'C:\\Users\\Lenovo\\AppData\\Local\\Temp\\openpyxl.u_omnfyv', 'w')
+    ('os.open', 'C:\\Users\\Lenovo\\AppData\\Local\\Temp\\5wwltegm', '34050')
+    ('os.open', 'C:\\Users\\Lenovo\\AppData\\Local\\Temp\\openpyxl.0rrpyw82', '34050')
+    ('os.open', 'C:\\Users\\Lenovo\\AppData\\Local\\Temp\\openpyxl.5v2jw1ea', '34050')
+    ('os.open', 'C:\\Users\\Lenovo\\AppData\\Local\\Temp\\openpyxl.70i7axd4', '34050')
+    ('os.open', 'C:\\Users\\Lenovo\\AppData\\Local\\Temp\\openpyxl.g_2rdr9y', '34050')
+    ('os.open', 'C:\\Users\\Lenovo\\AppData\\Local\\Temp\\openpyxl.imqzttwc', '34050')
+    ('os.open', 'C:\\Users\\Lenovo\\AppData\\Local\\Temp\\openpyxl.l9gb30w3', '34050')
+    ('os.open', 'C:\\Users\\Lenovo\\AppData\\Local\\Temp\\openpyxl.n0yfj0du', '34050')
+    ('os.open', 'C:\\Users\\Lenovo\\AppData\\Local\\Temp\\openpyxl.pz880gpx', '34050')
+    ('os.open', 'C:\\Users\\Lenovo\\AppData\\Local\\Temp\\openpyxl.s8rq0ngb', '34050')
+    ('os.open', 'C:\\Users\\Lenovo\\AppData\\Local\\Temp\\openpyxl.u_omnfyv', '34050')
+opens outside the scratch output path: [('open', '4', 'w+'), ('open', '4', 'wb'), ('open', 'C:\\Users\\Lenovo\\AppData\\Local\\Temp\\openpyxl.0rrpyw82', 'rb'), ('open', 'C:\\Users\\Lenovo\\AppData\\Local\\Temp\\openpyxl.0rrpyw82', 'w'), ('open', 'C:\\Users\\Lenovo\\AppData\\Local\\Temp\\openpyxl.5v2jw1ea', 'rb'), ('open', 'C:\\Users\\Lenovo\\AppData\\Local\\Temp\\openpyxl.5v2jw1ea', 'w'), ('open', 'C:\\Users\\Lenovo\\AppData\\Local\\Temp\\openpyxl.70i7axd4', 'rb'), ('open', 'C:\\Users\\Lenovo\\AppData\\Local\\Temp\\openpyxl.70i7axd4', 'w'), ('open', 'C:\\Users\\Lenovo\\AppData\\Local\\Temp\\openpyxl.g_2rdr9y', 'rb'), ('open', 'C:\\Users\\Lenovo\\AppData\\Local\\Temp\\openpyxl.g_2rdr9y', 'w'), ('open', 'C:\\Users\\Lenovo\\AppData\\Local\\Temp\\openpyxl.imqzttwc', 'rb'), ('open', 'C:\\Users\\Lenovo\\AppData\\Local\\Temp\\openpyxl.imqzttwc', 'w'), ('open', 'C:\\Users\\Lenovo\\AppData\\Local\\Temp\\openpyxl.l9gb30w3', 'rb'), ('open', 'C:\\Users\\Lenovo\\AppData\\Local\\Temp\\openpyxl.l9gb30w3', 'w'), ('open', 'C:\\Users\\Lenovo\\AppData\\Local\\Temp\\openpyxl.n0yfj0du', 'rb'), ('open', 'C:\\Users\\Lenovo\\AppData\\Local\\Temp\\openpyxl.n0yfj0du', 'w'), ('open', 'C:\\Users\\Lenovo\\AppData\\Local\\Temp\\openpyxl.pz880gpx', 'rb'), ('open', 'C:\\Users\\Lenovo\\AppData\\Local\\Temp\\openpyxl.pz880gpx', 'w'), ('open', 'C:\\Users\\Lenovo\\AppData\\Local\\Temp\\openpyxl.s8rq0ngb', 'rb'), ('open', 'C:\\Users\\Lenovo\\AppData\\Local\\Temp\\openpyxl.s8rq0ngb', 'w'), ('open', 'C:\\Users\\Lenovo\\AppData\\Local\\Temp\\openpyxl.u_omnfyv', 'rb'), ('open', 'C:\\Users\\Lenovo\\AppData\\Local\\Temp\\openpyxl.u_omnfyv', 'w'), ('os.open', 'C:\\Users\\Lenovo\\AppData\\Local\\Temp\\5wwltegm', '34050'), ('os.open', 'C:\\Users\\Lenovo\\AppData\\Local\\Temp\\openpyxl.0rrpyw82', '34050'), ('os.open', 'C:\\Users\\Lenovo\\AppData\\Local\\Temp\\openpyxl.5v2jw1ea', '34050'), ('os.open', 'C:\\Users\\Lenovo\\AppData\\Local\\Temp\\openpyxl.70i7axd4', '34050'), ('os.open', 'C:\\Users\\Lenovo\\AppData\\Local\\Temp\\openpyxl.g_2rdr9y', '34050'), ('os.open', 'C:\\Users\\Lenovo\\AppData\\Local\\Temp\\openpyxl.imqzttwc', '34050'), ('os.open', 'C:\\Users\\Lenovo\\AppData\\Local\\Temp\\openpyxl.l9gb30w3', '34050'), ('os.open', 'C:\\Users\\Lenovo\\AppData\\Local\\Temp\\openpyxl.n0yfj0du', '34050'), ('os.open', 'C:\\Users\\Lenovo\\AppData\\Local\\Temp\\openpyxl.pz880gpx', '34050'), ('os.open', 'C:\\Users\\Lenovo\\AppData\\Local\\Temp\\openpyxl.s8rq0ngb', '34050'), ('os.open', 'C:\\Users\\Lenovo\\AppData\\Local\\Temp\\openpyxl.u_omnfyv', '34050')]
+
+#### 1877: mine vs reports/phase2: sheets_eq=True summary_eq=True events_eq=True
+   sheets ['Input Summary', 'Appliance Events'] header ['Appliance ID', 'Timestamp (s)', 'Event', 'ΔP (W)', 'ΔQ (var)', 'ΔIrms (A)', 'Status']
+   ids {'Unassigned'} ON/OFF==sign(dP) True Detected=rows True rows+rejected=table True no Rejected listed True V/U 4 / 0 (4, 0) n_summary_rows 24
+   rows round2=4 round3=4; Verified round2=4 round3=4; round2 Verified rows all identical in round3: True
+   sigma_hat=0.043 W, soft tol=3.00 W, median 10-cycle ptp=0.29 W
+
+#### 1878: mine vs reports/phase2: sheets_eq=True summary_eq=True events_eq=True
+   sheets ['Input Summary', 'Appliance Events'] header ['Appliance ID', 'Timestamp (s)', 'Event', 'ΔP (W)', 'ΔQ (var)', 'ΔIrms (A)', 'Status']
+   ids {'Unassigned'} ON/OFF==sign(dP) True Detected=rows True rows+rejected=table True no Rejected listed True V/U 3 / 1 (3, 1) n_summary_rows 24
+   rows round2=4 round3=4; Verified round2=3 round3=3; round2 Verified rows all identical in round3: True
+   ROUND2 ONLY ('Unassigned', 2.992, 'ON', 482.12, 'Uncertain: unsteady post-window')
+   ROUND3 ONLY ('Unassigned', 2.992, 'ON', 482.12, 'Uncertain: transient after switch (inrush or another switch; ΔP = settled change); unsteady post-window')
+   sigma_hat=0.029 W, soft tol=3.00 W, median 10-cycle ptp=0.17 W
+
+#### 2000: mine vs reports/phase2: sheets_eq=True summary_eq=True events_eq=True
+   sheets ['Input Summary', 'Appliance Events'] header ['Appliance ID', 'Timestamp (s)', 'Event', 'ΔP (W)', 'ΔQ (var)', 'ΔIrms (A)', 'Status']
+   ids {'Unassigned'} ON/OFF==sign(dP) True Detected=rows True rows+rejected=table True no Rejected listed True V/U 4 / 4 (4, 4) n_summary_rows 24
+   rows round2=6 round3=8; Verified round2=4 round3=4; round2 Verified rows all identical in round3: True
+   ROUND2 ONLY ('Unassigned', 4.374, 'ON', 61.18, 'Uncertain: unsteady post-window')
+   ROUND3 ONLY ('Unassigned', 4.374, 'ON', 63.25, 'Uncertain: transient after switch (inrush or another switch; ΔP = settled change); unsteady post-window; contains another switch during settling (split)')
+   ROUND3 ONLY ('Unassigned', 4.507, 'ON', 16.87, 'Uncertain: switch inside transition of previous candidate')
+   ROUND3 ONLY ('Unassigned', 4.691, 'OFF', -18.94, 'Uncertain: switch inside transition of previous candidate')
+   summary changes vs round2: [('Detected events', 6, 8), ('Verified / Uncertain events', '4 / 2', '4 / 4')]
+   sigma_hat=0.040 W, soft tol=3.00 W, median 10-cycle ptp=0.29 W
+   2000 per-cycle P 255-320: [370.2 369.4 371.  369.4 370.  370.  370.6 638.1 907.8 908.8 909.  906.3 901.3 900.  898.1 900.9 903.2 896.4 889.2 886.  883.1 872.7 866.2 854.1 843.7 825.7 812.4 793.7 780.9 768.3 758.9 753.5 750.  748.  746.2 744.1
+ 742.  739.8 737.8 735.6 733.  729.1 724.4 719.2 713.3 706.2 697.1 685.4 670.  646.  609.6 568.  530.3 504.2 485.8 473.9 463.4 458.2 453.6 449.6 446.1 443.5 441.9 440.2 438.7]
+
+#### 2200: mine vs reports/phase2: sheets_eq=True summary_eq=True events_eq=True
+   sheets ['Input Summary', 'Appliance Events'] header ['Appliance ID', 'Timestamp (s)', 'Event', 'ΔP (W)', 'ΔQ (var)', 'ΔIrms (A)', 'Status']
+   ids {'Unassigned'} ON/OFF==sign(dP) True Detected=rows True rows+rejected=table True no Rejected listed True V/U 3 / 1 (3, 1) n_summary_rows 24
+   rows round2=4 round3=4; Verified round2=3 round3=3; round2 Verified rows all identical in round3: True
+   sigma_hat=0.667 W, soft tol=4.00 W, median 10-cycle ptp=0.90 W
+
+#### 2452: mine vs reports/phase2: sheets_eq=True summary_eq=True events_eq=True
+   sheets ['Input Summary', 'Appliance Events'] header ['Appliance ID', 'Timestamp (s)', 'Event', 'ΔP (W)', 'ΔQ (var)', 'ΔIrms (A)', 'Status']
+   ids {'Unassigned'} ON/OFF==sign(dP) True Detected=rows True rows+rejected=table True no Rejected listed True V/U 4 / 0 (4, 0) n_summary_rows 24
+   rows round2=4 round3=4; Verified round2=4 round3=4; round2 Verified rows all identical in round3: True
+   sigma_hat=0.013 W, soft tol=3.00 W, median 10-cycle ptp=0.03 W

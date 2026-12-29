@@ -1,0 +1,12 @@
+base 30 seed 7: sigma_hat 0.278 std 0.281 lag1 autocorr +0.04 tol 3.00 frac 10-cycle blocks ptp>tol 0.000
+base 30 seed 8: sigma_hat 0.257 std 0.267 lag1 autocorr +0.03 tol 3.00 frac 10-cycle blocks ptp>tol 0.000
+base 200 seed 7: sigma_hat 0.284 std 0.282 lag1 autocorr +0.04 tol 3.00 frac 10-cycle blocks ptp>tol 0.000
+base 200 seed 8: sigma_hat 0.274 std 0.267 lag1 autocorr +0.02 tol 3.00 frac 10-cycle blocks ptp>tol 0.000
+base 500 seed 7: sigma_hat 0.274 std 0.286 lag1 autocorr +0.03 tol 3.00 frac 10-cycle blocks ptp>tol 0.000
+base 500 seed 8: sigma_hat 0.275 std 0.271 lag1 autocorr +0.00 tol 3.00 frac 10-cycle blocks ptp>tol 0.000
+base 800 seed 7: sigma_hat 0.285 std 0.294 lag1 autocorr +0.02 tol 3.00 frac 10-cycle blocks ptp>tol 0.000
+base 800 seed 8: sigma_hat 0.272 std 0.279 lag1 autocorr -0.01 tol 3.00 frac 10-cycle blocks ptp>tol 0.000
+base 1200 seed 7: sigma_hat 0.298 std 0.311 lag1 autocorr +0.01 tol 3.00 frac 10-cycle blocks ptp>tol 0.000
+base 1200 seed 8: sigma_hat 0.274 std 0.295 lag1 autocorr -0.03 tol 3.00 frac 10-cycle blocks ptp>tol 0.000
+base 2000 seed 7: sigma_hat 0.346 std 0.361 lag1 autocorr -0.02 tol 3.00 frac 10-cycle blocks ptp>tol 0.000
+base 2000 seed 8: sigma_hat 0.325 std 0.344 lag1 autocorr -0.06 tol 3.00 frac 10-cycle blocks ptp>tol 0.000

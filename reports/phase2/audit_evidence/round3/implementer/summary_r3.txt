@@ -1,0 +1,352 @@
+
+################ BEFORE ################
+H1 (720 runs) lost-or-wrong by |D|: {10: '56/144', 20: '19/144', 30: '10/144', 100: '1/144', 300: '0/144'} | of which wrong direction: 3
+   clean: total 540 Verified 240 Uncertain 241 missed 59 wrong_dir 1 t>2 0 extras 4 summary_mismatch 0
+   noisy: total 180 Verified 58 Uncertain 98 missed 24 wrong_dir 2 t>2 0 extras 2 summary_mismatch 0
+   lost/wrong cells (D, slope): n = {(-100, -0.5): 1, (-30, -0.5): 3, (-20, -0.5): 4, (-20, -0.2): 2, (-20, 0.5): 1, (-10, -0.5): 4, (-10, -0.2): 7, (-10, 0.2): 2, (-10, 0.5): 12, (10, -0.5): 12, (10, -0.2): 3, (10, 0.2): 7, (10, 0.5): 9, (20, -0.5): 2, (20, 0.2): 2, (20, 0.5): 8, (30, 0.5): 7}
+M2 soft start listed /5 at 0.2/0.3/0.4/0.5 s: {10: '4/0/0/0', 50: '5/5/4/0', 300: '5/5/5/0'} | extras in soft runs: 1
+M2 expo          runs listed /20: {10: 1, 50: 15, 300: 19}  per dur(0.2/.3/.4/.5): {10: '1/0/0/0', 50: '5/4/3/3', 300: '5/5/5/4'}
+M2 ramp_in_drift runs listed /20: {10: 1, 50: 3, 300: 3}  per dur(0.2/.3/.4/.5): {10: '0/1/0/0', 50: '1/1/1/0', 300: '1/1/1/0'}
+M2 wobble        runs listed /20: {10: 1, 50: 9, 300: 13}  per dur(0.2/.3/.4/.5): {10: '1/0/0/0', 50: '1/4/3/1', 300: '3/0/5/5'}
+M2 ramp2x        runs listed /20: {10: 0, 50: 4, 300: 5}  per dur(0.2/.3/.4/.5): {10: '0/0/0/0', 50: '4/0/0/0', 300: '5/0/0/0'}
+M3 (300 W x5 inrush, tau 0.1 s) main | second, clean / noisy:
+    +10 W: 10c: V312|LOST / V312|LOST   14c: V312|LOST / V312|LOST   18c: V312|LOST / V312|LOST   25c: V312|LOST / V312|LOST   40c: U301|found / U301|found
+    +30 W: 10c: V332|LOST / V332|LOST   14c: V332|LOST / V332|LOST   18c: U300|found / U299|found   25c: U302|found / U301|found   40c: U301|found / U301|found
+   +100 W: 10c: U299|found / U298|found   14c: U298|found / U293|found   18c: U300|found / U299|found   25c: U302|found / U302|found   40c: U301|found / U301|found
+    -10 W: 10c: V292|LOST / V292|LOST   14c: V292|LOST / V292|LOST   18c: V292|LOST / V292|LOST   25c: V292|LOST / V292|LOST   40c: V291|LOST / V291|LOST
+    -30 W: 10c: V272|LOST / V272|LOST   14c: V272|LOST / V272|LOST   18c: V272|LOST / V272|LOST   25c: V272|LOST / V272|LOST   40c: V271|LOST / V271|LOST
+   -100 W: 10c: V202|LOST / V202|LOST   14c: V202|LOST / V202|LOST   18c: V202|LOST / V202|LOST   25c: V202|LOST / V202|LOST   40c: V201|LOST / V201|LOST
+   M3 main Verified in 42/60 runs; second switch found 18/60
+M4 tail only: ON listed 27 /27; false extras 0 | OFF 0.3 s into tail found 0 /27; OFF 2.5 s later found 27 /27 | extras in OFF-during runs 0
+    M4 OFF-during LOST: ('clean', 0.2, 100) no candidate
+    M4 OFF-during LOST: ('clean', 0.2, 400) no candidate
+    M4 OFF-during LOST: ('clean', 0.2, 1000) no candidate
+    M4 OFF-during LOST: ('clean', 0.3, 100) no candidate
+    M4 OFF-during LOST: ('clean', 0.3, 400) no candidate
+    M4 OFF-during LOST: ('clean', 0.3, 1000) no candidate
+    M4 OFF-during LOST: ('clean', 0.4, 100) no candidate
+    M4 OFF-during LOST: ('clean', 0.4, 400) no candidate
+    M4 OFF-during LOST: ('clean', 0.4, 1000) no candidate
+    M4 OFF-during LOST: ('n1', 0.2, 100) no candidate
+    M4 OFF-during LOST: ('n1', 0.2, 400) no candidate
+    M4 OFF-during LOST: ('n1', 0.2, 1000) no candidate
+    M4 OFF-during LOST: ('n1', 0.3, 100) no candidate
+    M4 OFF-during LOST: ('n1', 0.3, 400) no candidate
+    M4 OFF-during LOST: ('n1', 0.3, 1000) no candidate
+    M4 OFF-during LOST: ('n1', 0.4, 100) no candidate
+    M4 OFF-during LOST: ('n1', 0.4, 400) no candidate
+    M4 OFF-during LOST: ('n1', 0.4, 1000) no candidate
+    M4 OFF-during LOST: ('n2', 0.2, 100) no candidate
+    M4 OFF-during LOST: ('n2', 0.2, 400) no candidate
+    M4 OFF-during LOST: ('n2', 0.2, 1000) no candidate
+    M4 OFF-during LOST: ('n2', 0.3, 100) no candidate
+    M4 OFF-during LOST: ('n2', 0.3, 400) no candidate
+    M4 OFF-during LOST: ('n2', 0.3, 1000) no candidate
+    M4 OFF-during LOST: ('n2', 0.4, 100) no candidate
+    M4 OFF-during LOST: ('n2', 0.4, 400) no candidate
+    M4 OFF-during LOST: ('n2', 0.4, 1000) no candidate
+others / wobble: see raw blocks below
+=== events 3 cycles apart
+ON300 + ON200 3cyc
+  [+300W@2.007] ON terr=-0.87 dP=+500.00 <Uncertain: gradual or multi-step change>
+  [+200W@2.057] MISSED <no candidate>
+ON300 + OFF100 3cyc
+  [+300W@2.007] ON terr=-0.87 dP=+200.00 <Verified>
+  [-100W@2.057] MISSED <no candidate>
+ON30 + ON20 3cyc
+  [+30W@2.007] ON terr=+0.13 dP=+50.00 <Verified>
+  [+20W@2.057] MISSED <Verified>
+ON300 + OFF300(other) 3cyc (net 0)
+  [+300W@2.007] MISSED <Rejected: below minimum ΔP>
+  [-300W@2.057] MISSED <no candidate>
+ON300 + ON100 gap 5
+  [+300W@2.007] ON terr=-0.87 dP=+400.00 <Uncertain: unsettled transition (possible multiple steps)>
+  [+100W@2.090] MISSED <no candidate>
+ON300 + ON100 gap 6
+  [+300W@2.007] ON terr=-0.87 dP=+400.00 <Uncertain: unsettled transition (possible multiple steps)>
+  [+100W@2.107] MISSED <no candidate>
+ON300 + ON100 gap 7
+  [+300W@2.007] ON terr=-0.87 dP=+400.00 <Uncertain: unsettled transition (possible multiple steps)>
+  [+100W@2.124] MISSED <no candidate>
+ON300 + ON100 gap 8
+  [+300W@2.007] ON terr=-0.87 dP=+300.00 <Uncertain: contains another switch during settling (split)>
+  [+100W@2.140] ON terr=-0.87 dP=+100.00 <Uncertain: switch inside transition of previous candidate>
+ON300 + ON100 gap 9
+  [+300W@2.007] ON terr=-0.87 dP=+300.00 <Uncertain: contains another switch during settling (split)>
+  [+100W@2.157] ON terr=-0.87 dP=+100.00 <Uncertain: switch inside transition of previous candidate>
+ON300 + ON100 gap 12
+  [+300W@2.007] ON terr=-0.87 dP=+300.00 <Uncertain: closely spaced switches (ΔP from jump)>
+  [+100W@2.207] ON terr=-0.87 dP=+100.00 <Uncertain: closely spaced switches (ΔP from jump)>
+
+=== first-cycle limit
+ON300 at 0.001
+  [+300W@0.001] MISSED <no candidate>
+   summary: cycle 0 (0.000 s); a switch before the first complete cycle has no pre-level; one inside cycle 0-1 has an unreliable dP
+ON300 at 0.01
+  [+300W@0.010] MISSED <no candidate>
+   summary: cycle 0 (0.000 s); a switch before the first complete cycle has no pre-level; one inside cycle 0-1 has an unreliable dP
+ON300 at 0.02
+  [+300W@0.020] ON terr=+0.35 dP=+170.53 <Uncertain: near boundary>
+   summary: cycle 1 (0.026 s); cycles 0-0 checked by backward CUSUM only (at most one change; none before the first complete cycle)
+ON300 at 0.03
+  [+300W@0.030] ON terr=+0.75 dP=+300.00 <Uncertain: near boundary>
+   summary: cycle 2 (0.043 s); cycles 0-1 checked by backward CUSUM only (at most one change; none before the first complete cycle)
+
+H1b {(20, 'found'): 36, (-20, 'found'): 36, (100, 'found'): 36, (-100, 'found'): 36}
+=== H1c: step after inrush, near end of monitoring pause
+inrush400 tau.15 + +30W at +45cyc
+  [+400W@2.007] ON terr=-0.87 dP=+404.24 <Uncertain: contains another switch during settling (split)>
+  [+30W@2.757] ON terr=-0.87 dP=+30.14 <Uncertain: switch inside transition of previous candidate>
+inrush400 tau.15 + -30W at +45cyc
+  [+400W@2.007] ON terr=-0.87 dP=+374.38 <Verified>
+  [-30W@2.757] MISSED <no candidate>
+inrush400 tau.15 + +30W at +55cyc
+  [+400W@2.007] ON terr=-0.87 dP=+401.97 <Uncertain: contains another switch during settling (split)>
+  [+30W@2.924] ON terr=-0.87 dP=+30.05 <Uncertain: switch inside transition of previous candidate>
+inrush400 tau.15 + -30W at +55cyc
+  [+400W@2.007] ON terr=-0.87 dP=+372.01 <Verified>
+  [-30W@2.924] MISSED <no candidate>
+inrush400 tau.15 + +30W at +62cyc
+  [+400W@2.007] ON terr=-0.87 dP=+404.38 <Verified>
+  [+30W@3.040] ON terr=+0.13 dP=+26.74 <Verified>
+inrush400 tau.15 + -30W at +62cyc
+  [+400W@2.007] ON terr=-0.87 dP=+406.11 <Uncertain: unsteady post-window>
+  [-30W@3.040] OFF terr=-0.87 dP=-33.64 <Verified>
+inrush400 tau.15 + +30W at +70cyc
+  [+400W@2.007] ON terr=-0.87 dP=+404.38 <Verified>
+  [+30W@3.174] ON terr=+0.13 dP=+28.66 <Verified>
+inrush400 tau.15 + -30W at +70cyc
+  [+400W@2.007] ON terr=-0.87 dP=+406.11 <Uncertain: unsteady post-window>
+  [-30W@3.174] OFF terr=-0.87 dP=-31.50 <Verified>
+
+=== 10 W soft start vs base load
+soft10 base50 0.2s
+  [+10W@2.007] ON terr=+0.13 dP=+10.00 <Uncertain: soft transition over 10 cycles>
+soft10 base50 0.3s
+  [+10W@2.007] ON terr=+0.13 dP=+10.00 <Uncertain: soft transition over 15 cycles>
+soft10 base50 0.4s
+  [+10W@2.007] MISSED <no candidate>
+soft10 base100 0.2s
+  [+10W@2.007] ON terr=+0.13 dP=+10.00 <Uncertain: soft transition over 10 cycles>
+soft10 base100 0.3s
+  [+10W@2.007] ON terr=+0.13 dP=+10.00 <Uncertain: soft transition over 15 cycles>
+soft10 base100 0.4s
+  [+10W@2.007] MISSED <no candidate>
+soft10 base200 0.2s
+  [+10W@2.007] ON terr=+0.13 dP=+10.00 <Uncertain: soft transition over 9 cycles>
+soft10 base200 0.3s
+  [+10W@2.007] MISSED <no candidate>
+soft10 base200 0.4s
+  [+10W@2.007] MISSED <no candidate>
+soft10 base500 0.2s
+  [+10W@2.007] MISSED <Rejected: gradual change>
+soft10 base500 0.3s
+  [+10W@2.007] MISSED <no candidate>
+soft10 base500 0.4s
+  [+10W@2.007] MISSED <no candidate>
+
+=== small steps, heavier noise si=0.15
+   (10, 'Uncertain: unsettled transition (possible multiple steps)') 1
+   (10, 'Verified') 9
+   (10, 'extras') 0
+   (15, 'Uncertain: unsettled transition (possible multiple steps)') 1
+   (15, 'Verified') 9
+   (15, 'extras') 0
+   (20, 'Uncertain: unsettled transition (possible multiple steps)') 1
+   (20, 'Verified') 9
+   (20, 'extras') 0
+   (6, 'extras') 0
+   (6, False) 10
+   (8, 'Uncertain: unsettled transition (possible multiple steps)') 1
+   (8, 'Verified') 7
+   (8, 'extras') 0
+   (8, False) 2
+
+A_W period_s noise -> runs_with_listed_events / runs ; listed statuses
+  10  0.8 clean  -> 1/1  {'Uncertain: soft transition': 1}
+  10  0.8 noisy  -> 3/4  {'Uncertain: soft transition': 5}
+  10  1.2 clean  -> 1/1  {'Verified': 1}
+  10  1.2 noisy  -> 4/4  {'Uncertain: soft transition': 6, 'Verified': 2, 'Uncertain: unsteady pre-window': 2}
+  10  1.6 clean  -> 0/1  {}
+  10  1.6 noisy  -> 1/4  {'Uncertain: soft transition': 1}
+  10  2.0 clean  -> 0/1  {}
+  10  2.0 noisy  -> 0/4  {}
+  25  0.8 clean  -> 1/1  {'Uncertain: soft transition': 1}
+  25  0.8 noisy  -> 4/4  {'Uncertain: soft transition': 5}
+  25  1.2 clean  -> 1/1  {'Uncertain: unsteady pre-window': 1}
+  25  1.2 noisy  -> 4/4  {'Uncertain: soft transition': 12, 'Uncertain: unsteady pre-window': 4}
+  25  1.6 clean  -> 1/1  {'Uncertain: soft transition': 1}
+  25  1.6 noisy  -> 4/4  {'Uncertain: soft transition': 5}
+  25  2.0 clean  -> 1/1  {'Uncertain: soft transition': 1}
+  25  2.0 noisy  -> 1/4  {'Uncertain: soft transition': 1}
+  50  0.8 clean  -> 1/1  {'Uncertain: soft transition': 1}
+  50  0.8 noisy  -> 4/4  {'Uncertain: soft transition': 4}
+  50  1.2 clean  -> 1/1  {'Uncertain: unsteady pre-window': 1}
+  50  1.2 noisy  -> 4/4  {'Uncertain: soft transition': 1, 'Uncertain: unsteady pre-window': 4}
+  50  1.6 clean  -> 1/1  {'Uncertain: soft transition': 2}
+  50  1.6 noisy  -> 4/4  {'Uncertain: soft transition': 7}
+  50  2.0 clean  -> 0/1  {}
+  50  2.0 noisy  -> 3/4  {'Uncertain: soft transition': 3}
+
+################ AFTER ################
+H1 (720 runs) lost-or-wrong by |D|: {10: '1/144', 20: '0/144', 30: '0/144', 100: '0/144', 300: '0/144'} | of which wrong direction: 0
+   clean: total 540 Verified 180 Uncertain 360 missed 0 wrong_dir 0 t>2 0 extras 0 summary_mismatch 0
+   noisy: total 180 Verified 53 Uncertain 126 missed 1 wrong_dir 0 t>2 0 extras 1 summary_mismatch 0
+   lost/wrong cells (D, slope): n = {(-10, 0.5): 1}
+M2 soft start listed /5 at 0.2/0.3/0.4/0.5 s: {10: '3/4/3/1', 50: '5/5/4/5', 300: '5/5/5/5'} | extras in soft runs: 0
+M2 expo          runs listed /20: {10: 1, 50: 10, 300: 10}  per dur(0.2/.3/.4/.5): {10: '1/0/0/0', 50: '5/4/1/0', 300: '5/5/0/0'}
+M2 ramp_in_drift runs listed /20: {10: 0, 50: 3, 300: 4}  per dur(0.2/.3/.4/.5): {10: '0/0/0/0', 50: '1/1/1/0', 300: '1/1/1/1'}
+M2 wobble        runs listed /20: {10: 0, 50: 1, 300: 1}  per dur(0.2/.3/.4/.5): {10: '0/0/0/0', 50: '1/0/0/0', 300: '1/0/0/0'}
+M2 ramp2x        runs listed /20: {10: 3, 50: 4, 300: 5}  per dur(0.2/.3/.4/.5): {10: '3/0/0/0', 50: '4/0/0/0', 300: '5/0/0/0'}
+M3 (300 W x5 inrush, tau 0.1 s) main | second, clean / noisy:
+    +10 W: 10c: U312|LOST / U312|LOST   14c: U312|LOST / U312|LOST   18c: U312|LOST / U312|LOST   25c: U301|found / U301|found   40c: U300|found / U300|found
+    +30 W: 10c: U332|LOST / U332|LOST   14c: U332|LOST / U332|LOST   18c: U300|found / U299|found   25c: U302|found / U301|found   40c: U300|found / U301|found
+   +100 W: 10c: U311|found / U309|found   14c: U298|found / U293|found   18c: U300|found / U299|found   25c: U302|found / U302|found   40c: U300|found / U301|found
+    -10 W: 10c: U292|LOST / U292|LOST   14c: U292|LOST / U292|LOST   18c: U292|LOST / U292|LOST   25c: U301|found / U302|found   40c: U300|found / U302|found
+    -30 W: 10c: U272|LOST / U272|LOST   14c: U272|LOST / U272|LOST   18c: U298|found / U299|found   25c: U301|found / U302|found   40c: U300|found / U302|found
+   -100 W: 10c: U202|LOST / U202|LOST   14c: U293|found / U297|found   18c: U299|found / U299|found   25c: U301|found / U302|found   40c: U300|found / U300|found
+   M3 main Verified in 0/60 runs; second switch found 38/60
+M4 tail only: ON listed 27 /27; false extras 0 | OFF 0.3 s into tail found 27 /27; OFF 2.5 s later found 27 /27 | extras in OFF-during runs 0
+others / wobble: see raw blocks below
+=== events 3 cycles apart
+ON300 + ON200 3cyc
+  [+300W@2.007] ON terr=-0.87 dP=+500.00 <Uncertain: gradual or multi-step change>
+  [+200W@2.057] MISSED <no candidate>
+ON300 + OFF100 3cyc
+  [+300W@2.007] ON terr=-0.87 dP=+200.00 <Uncertain: transient after switch (inrush or another switch; ΔP = settled change)>
+  [-100W@2.057] MISSED <no candidate>
+ON30 + ON20 3cyc
+  [+30W@2.007] ON terr=+0.13 dP=+50.00 <Uncertain: possible multiple switches within the transition>
+  [+20W@2.057] MISSED <Uncertain: possible multiple switches within the transition>
+ON300 + OFF300(other) 3cyc (net 0)
+  [+300W@2.007] ON terr=-0.87 dP=+300.00 <Uncertain: level change below minimum ΔP (spike, cancelling switches, or a jump at the noise limit); ΔP from jump>
+  [-300W@2.057] MISSED <no candidate>
+ON300 + ON100 gap 5
+  [+300W@2.007] ON terr=-0.87 dP=+300.00 <Uncertain: contains another switch during settling (split)>
+  [+100W@2.090] ON terr=-0.87 dP=+100.00 <Uncertain: switch inside transition of previous candidate>
+ON300 + ON100 gap 6
+  [+300W@2.007] ON terr=-0.87 dP=+300.00 <Uncertain: contains another switch during settling (split)>
+  [+100W@2.107] ON terr=-0.87 dP=+100.00 <Uncertain: switch inside transition of previous candidate>
+ON300 + ON100 gap 7
+  [+300W@2.007] ON terr=-0.87 dP=+300.00 <Uncertain: contains another switch during settling (split)>
+  [+100W@2.124] ON terr=-0.87 dP=+100.00 <Uncertain: switch inside transition of previous candidate>
+ON300 + ON100 gap 8
+  [+300W@2.007] ON terr=-0.87 dP=+300.00 <Uncertain: contains another switch during settling (split)>
+  [+100W@2.140] ON terr=-0.87 dP=+100.00 <Uncertain: switch inside transition of previous candidate>
+ON300 + ON100 gap 9
+  [+300W@2.007] ON terr=-0.87 dP=+300.00 <Uncertain: contains another switch during settling (split)>
+  [+100W@2.157] ON terr=-0.87 dP=+100.00 <Uncertain: switch inside transition of previous candidate>
+ON300 + ON100 gap 12
+  [+300W@2.007] ON terr=-0.87 dP=+300.00 <Uncertain: closely spaced switches (ΔP from jump)>
+  [+100W@2.207] ON terr=-0.87 dP=+100.00 <Uncertain: closely spaced switches (ΔP from jump)>
+
+=== first-cycle limit
+ON300 at 0.001
+  [+300W@0.001] MISSED <no candidate>
+   summary: cycle 0 (0.000 s); a switch before the first complete cycle has no pre-level; one inside cycle 0-1 has an unreliable dP
+ON300 at 0.01
+  [+300W@0.010] MISSED <no candidate>
+   summary: cycle 0 (0.000 s); a switch before the first complete cycle has no pre-level; one inside cycle 0-1 has an unreliable dP
+ON300 at 0.02
+  [+300W@0.020] ON terr=+0.35 dP=+170.53 <Uncertain: near boundary>
+   summary: cycle 1 (0.026 s); cycles 0-0 checked by backward CUSUM only (at most one change; none before the first complete cycle)
+ON300 at 0.03
+  [+300W@0.030] ON terr=+0.75 dP=+300.00 <Uncertain: near boundary>
+   summary: cycle 2 (0.043 s); cycles 0-1 checked by backward CUSUM only (at most one change; none before the first complete cycle)
+
+H1b {(20, 'found'): 36, (-20, 'found'): 36, (100, 'found'): 36, (-100, 'found'): 36}
+=== H1c: step after inrush, near end of monitoring pause
+inrush400 tau.15 + +30W at +45cyc
+  [+400W@2.007] ON terr=-0.87 dP=+404.24 <Uncertain: transient after switch (inrush or another switch; ΔP = settled change); contains another switch during settling (split)>
+  [+30W@2.757] ON terr=-0.87 dP=+30.14 <Uncertain: switch inside transition of previous candidate>
+inrush400 tau.15 + -30W at +45cyc
+  [+400W@2.007] ON terr=-0.87 dP=+404.24 <Uncertain: transient after switch (inrush or another switch; ΔP = settled change); contains another switch during settling (split)>
+  [-30W@2.757] OFF terr=-0.87 dP=-29.86 <Uncertain: switch inside transition of previous candidate>
+inrush400 tau.15 + +30W at +55cyc
+  [+400W@2.007] ON terr=-0.87 dP=+401.56 <Uncertain: transient after switch (inrush or another switch; ΔP = settled change); contains another switch during settling (split)>
+  [+30W@2.924] ON terr=-0.87 dP=+30.05 <Uncertain: switch inside transition of previous candidate>
+inrush400 tau.15 + -30W at +55cyc
+  [+400W@2.007] ON terr=-0.87 dP=+401.56 <Uncertain: transient after switch (inrush or another switch; ΔP = settled change); contains another switch during settling (split)>
+  [-30W@2.924] OFF terr=-0.87 dP=-29.95 <Uncertain: switch inside transition of previous candidate>
+inrush400 tau.15 + +30W at +62cyc
+  [+400W@2.007] ON terr=-0.87 dP=+404.38 <Uncertain: transient after switch (inrush or another switch; ΔP = settled change)>
+  [+30W@3.040] ON terr=+0.13 dP=+30.02 <Uncertain: ΔP from jump>
+inrush400 tau.15 + -30W at +62cyc
+  [+400W@2.007] ON terr=-0.87 dP=+406.11 <Uncertain: transient after switch (inrush or another switch; ΔP = settled change); unsteady post-window>
+  [-30W@3.040] OFF terr=-0.87 dP=-29.98 <Uncertain: ΔP from jump>
+inrush400 tau.15 + +30W at +70cyc
+  [+400W@2.007] ON terr=-0.87 dP=+404.38 <Uncertain: transient after switch (inrush or another switch; ΔP = settled change)>
+  [+30W@3.174] ON terr=+0.13 dP=+28.66 <Verified>
+inrush400 tau.15 + -30W at +70cyc
+  [+400W@2.007] ON terr=-0.87 dP=+406.11 <Uncertain: transient after switch (inrush or another switch; ΔP = settled change); unsteady post-window>
+  [-30W@3.174] OFF terr=-0.87 dP=-29.99 <Uncertain: ΔP from jump>
+
+=== 10 W soft start vs base load
+soft10 base50 0.2s
+  [+10W@2.007] ON terr=+0.13 dP=+10.00 <Uncertain: soft transition over 12 cycles>
+soft10 base50 0.3s
+  [+10W@2.007] ON terr=+0.13 dP=+10.00 <Uncertain: soft transition over 18 cycles>
+soft10 base50 0.4s
+  [+10W@2.007] ON terr=+0.13 dP=+10.00 <Uncertain: soft transition over 24 cycles>
+soft10 base100 0.2s
+  [+10W@2.007] ON terr=+0.13 dP=+10.00 <Uncertain: soft transition over 12 cycles>
+soft10 base100 0.3s
+  [+10W@2.007] ON terr=+0.13 dP=+10.00 <Uncertain: soft transition over 18 cycles>
+soft10 base100 0.4s
+  [+10W@2.007] ON terr=+0.13 dP=+10.00 <Uncertain: soft transition over 24 cycles>
+soft10 base200 0.2s
+  [+10W@2.007] ON terr=+0.13 dP=+10.00 <Uncertain: soft transition over 12 cycles>
+soft10 base200 0.3s
+  [+10W@2.007] ON terr=+0.13 dP=+10.00 <Uncertain: soft transition over 18 cycles>
+soft10 base200 0.4s
+  [+10W@2.007] ON terr=+0.13 dP=+10.00 <Uncertain: soft transition over 24 cycles>
+soft10 base500 0.2s
+  [+10W@2.007] ON terr=+0.13 dP=+10.00 <Uncertain: soft transition over 12 cycles>
+soft10 base500 0.3s
+  [+10W@2.007] ON terr=+0.13 dP=+10.00 <Uncertain: soft transition over 18 cycles>
+soft10 base500 0.4s
+  [+10W@2.007] ON terr=+0.13 dP=+10.00 <Uncertain: soft transition over 24 cycles>
+
+=== small steps, heavier noise si=0.15
+   (10, 'Uncertain: unsettled transition (possible multiple steps)') 1
+   (10, 'Verified') 9
+   (10, 'extras') 0
+   (15, 'Uncertain: unsettled transition (possible multiple steps)') 1
+   (15, 'Verified') 9
+   (15, 'extras') 0
+   (20, 'Uncertain: unsettled transition (possible multiple steps)') 1
+   (20, 'Verified') 9
+   (20, 'extras') 0
+   (6, 'Uncertain: level change below minimum ΔP (spike, cancelling switches, or a jump at the noise limit); ΔP from jump') 4
+   (6, 'extras') 0
+   (6, False) 6
+   (8, 'Uncertain: unsettled transition (possible multiple steps)') 1
+   (8, 'Verified') 7
+   (8, 'extras') 0
+   (8, False) 2
+
+A_W period_s noise -> runs_with_listed_events / runs ; listed statuses
+  10  0.8 clean  -> 0/1  {}
+  10  0.8 noisy  -> 0/4  {}
+  10  1.2 clean  -> 1/1  {'Verified': 1}
+  10  1.2 noisy  -> 4/4  {'Uncertain: ΔP from jump': 1, 'Uncertain: unsteady pre-window; ΔP from jump': 2, 'Verified': 1}
+  10  1.6 clean  -> 0/1  {}
+  10  1.6 noisy  -> 0/4  {}
+  10  2.0 clean  -> 0/1  {}
+  10  2.0 noisy  -> 0/4  {}
+  25  0.8 clean  -> 0/1  {}
+  25  0.8 noisy  -> 0/4  {}
+  25  1.2 clean  -> 1/1  {'Uncertain: unsteady pre-window; ΔP from jump': 1}
+  25  1.2 noisy  -> 4/4  {'Uncertain: unsteady pre-window; ΔP from jump': 4}
+  25  1.6 clean  -> 0/1  {}
+  25  1.6 noisy  -> 0/4  {}
+  25  2.0 clean  -> 0/1  {}
+  25  2.0 noisy  -> 0/4  {}
+  50  0.8 clean  -> 0/1  {}
+  50  0.8 noisy  -> 0/4  {}
+  50  1.2 clean  -> 1/1  {'Uncertain: unsteady pre-window; ΔP from jump': 1}
+  50  1.2 noisy  -> 4/4  {'Uncertain: unsteady pre-window; ΔP from jump': 4}
+  50  1.6 clean  -> 0/1  {}
+  50  1.6 noisy  -> 0/4  {}
+  50  2.0 clean  -> 0/1  {}
+  50  2.0 noisy  -> 0/4  {}
